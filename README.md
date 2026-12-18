@@ -1,0 +1,40 @@
+# IronFelix
+
+Исторический приключенческий 3D-экшен с элементами RPG. Первая цель проекта — вертикальный срез с персонажем, камерой от третьего лица, небольшой исторической локацией, NPC, взаимодействием, диалогом и одним полноценным квестом.
+
+## Текущее состояние
+
+Проект основан на Blueprint-шаблоне Third Person. Есть карта, Blueprint-персонаж, Game Mode, Player Controller, входные действия и минимальный основной C++-модуль `IronFelix` без игровых классов. Историческая локация, диалоги и квест вертикального среза ещё не подтверждены как реализованные. Результаты проверок и их ограничения описаны в [прогрессе](Docs/PROGRESS.md).
+
+## Окружение и открытие
+
+- `IronFelix.uproject` указывает `EngineAssociation: 5.9`. На исследованной машине найдена UE **5.9.0**, changelist **61469031** (`++UE5+Release-5.9`).
+- Исследованное окружение: macOS 26.6.2, arm64, Xcode 26.4, SDK 26.4. Editor target собран локально для arm64.
+- При первом получении проекта и отсутствии `Config/DefaultEngine.ini` скопируйте `Config/DefaultEngine.ini.example` в `Config/DefaultEngine.ini`. Не перезаписывайте существующий локальный файл. UE сгенерирует собственный токен Android File Server при инициализации соответствующих настроек. Локальный файл игнорируется Git; изменения общих настроек вручную переносите в шаблон без токена и проверяйте результат. Не используйте `git add -f` для локального файла.
+- Откройте `IronFelix.uproject` через Unreal Engine 5.9 / Epic Games Launcher. Дождитесь подготовки шейдеров и загрузки карты, затем запустите Play in Editor.
+- Если Finder показывает выбор редактора без доступной версии, окно можно отменить и запустить проект напрямую установленным редактором:
+
+  ```sh
+  '/Users/Shared/Epic Games/UE_5.9/Engine/Binaries/Mac/UnrealEditor' "$(pwd)/IronFelix.uproject"
+  ```
+- Стартовая карта по настройкам: `/Game/ThirdPerson/Lvl_ThirdPerson`; Game Mode: `/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode`.
+- Git и Git LFS установлены. Локальный репозиторий и LFS настроены; удалённый репозиторий не подключён.
+
+На новой машине установите Git LFS и выполните `git lfs install`; проверьте `git lfs version`, `git status` и `git check-attr filter -- Content/ThirdPerson/Lvl_ThirdPerson.umap`. Перед подключением будущего удалённого Git-хоста проверьте поддержку LFS, квоты и отсутствие секретов в индексируемых файлах.
+
+Команда локальной сборки Editor target для найденной установки UE 5.9:
+
+```sh
+'/Users/Shared/Epic Games/UE_5.9/Engine/Build/BatchFiles/Mac/Build.sh' IronFelixEditor Mac Development -Project="$(pwd)/IronFelix.uproject" -architecture=arm64 -NoHotReloadFromIDE
+```
+
+Выполняйте её из корня проекта; если движок установлен в другом месте, измените путь к `Build.sh`.
+
+## Документы
+
+- [Архитектура](Docs/ARCHITECTURE.md)
+- [Дорожная карта и первая итерация](Docs/ROADMAP.md)
+- [Текущее состояние и аудит](Docs/PROGRESS.md)
+- [Архитектурные решения](Docs/DECISIONS.md)
+- [Стандарты разработки](Docs/CONVENTIONS.md)
+- [Инструкции для агентов](AGENTS.md)

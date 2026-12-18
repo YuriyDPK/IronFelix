@@ -1,0 +1,32 @@
+# Unreal-generated project output
+# UE generates an Android File Server token in this local configuration.
+/Config/DefaultEngine.ini
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/**/Binaries/
+/Plugins/**/Intermediate/
+/Plugins/**/Saved/
+/Plugins/**/DerivedDataCache/
+
+# Generated project and IDE state
+/.vs/
+/.vscode/
+/.idea/
+/*.sln
+/*.suo
+/*.opensdf
+/*.sdf
+/*.VC.db
+/*.VC.VC.opendb
+/*.xcodeproj/
+/*.xcworkspace/
+**/xcuserdata/
+**/*.xcuserstate
+
+# Operating system and transient files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

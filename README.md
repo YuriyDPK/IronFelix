@@ -37,4 +37,5 @@
 - [Текущее состояние и аудит](Docs/PROGRESS.md)
 - [Архитектурные решения](Docs/DECISIONS.md)
 - [Стандарты разработки](Docs/CONVENTIONS.md)
+- [Настройка и проверка Interaction System](Docs/INTERACTION.md)
 - [Инструкции для агентов](AGENTS.md)

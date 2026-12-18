@@ -18,9 +18,9 @@
   '/Users/Shared/Epic Games/UE_5.9/Engine/Binaries/Mac/UnrealEditor' "$(pwd)/IronFelix.uproject"
   ```
 - Стартовая карта по настройкам: `/Game/ThirdPerson/Lvl_ThirdPerson`; Game Mode: `/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode`.
-- Git и Git LFS установлены. Локальный репозиторий и LFS настроены; удалённый репозиторий не подключён.
+- Git и Git LFS установлены. Локальный репозиторий и LFS настроены; `origin` указывает на репозиторий GitHub IronFelix.
 
-На новой машине установите Git LFS и выполните `git lfs install`; проверьте `git lfs version`, `git status` и `git check-attr filter -- Content/ThirdPerson/Lvl_ThirdPerson.umap`. Перед подключением будущего удалённого Git-хоста проверьте поддержку LFS, квоты и отсутствие секретов в индексируемых файлах.
+На новой машине установите Git LFS и выполните `git lfs install`; проверьте `git lfs version`, `git status` и `git check-attr filter -- Content/ThirdPerson/Lvl_ThirdPerson.umap`. Перед отправкой проверьте квоты LFS и отсутствие секретов в индексируемых файлах.
 
 Команда локальной сборки Editor target для найденной установки UE 5.9:
 

@@ -39,8 +39,28 @@ bool FInteractionPIETest::RunTest(const FString& Parameters)
 			&& TestNotNull(TEXT("Placed interaction actor"), Target))
 		{
 			TestNotNull(TEXT("Character owns InteractionComponent"), Character->FindComponentByClass<UInteractionComponent>());
+			// Start within the interaction radius regardless of the camera's offset.
+			const FVector TowardTarget = (Target->GetActorLocation() - Character->GetActorLocation()).GetSafeNormal2D();
+			Character->SetActorLocation(Character->GetActorLocation() + TowardTarget * 40.0f, true);
 			FVector Location;
 			FRotator Rotation;
+			Controller->GetPlayerViewPoint(Location, Rotation);
+			Controller->SetControlRotation((Target->GetActorLocation() - Location).Rotation());
+		}
+		return true;
+	}));
+	ADD_LATENT_AUTOMATION_COMMAND(FWaitLatentCommand(0.5f));
+	// The offset spring arm moves the camera while it rotates. Refine the aim
+	// from the new view position after lag has settled, as a player would.
+	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([]()
+	{
+		UWorld* World = GEditor ? GEditor->PlayWorld : nullptr;
+		APlayerController* Controller = World ? World->GetFirstPlayerController() : nullptr;
+		AInteractionTestActor* Target = nullptr;
+		if (World) { for (TActorIterator<AInteractionTestActor> It(World); It; ++It) { Target = *It; break; } }
+		if (Controller && Target)
+		{
+			FVector Location; FRotator Rotation;
 			Controller->GetPlayerViewPoint(Location, Rotation);
 			Controller->SetControlRotation((Target->GetActorLocation() - Location).Rotation());
 		}

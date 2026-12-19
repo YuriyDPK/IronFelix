@@ -9,10 +9,11 @@ import unreal as u
 
 base = "/Game/Environment/Nevsky"
 sector = os.getenv("NEV_SECTOR", "west")
-assert sector in ("east", "west", "palace")
+assert sector in ("east", "west", "palace", "isaac")
+isaac = sector == "isaac"
 east = sector != "west"
 root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "Palace/Build" if sector == "palace" else "East/Build" if east else "Nevsky/Build"
+    "Isaac/Build" if isaac else "Palace/Build" if sector == "palace" else "East/Build" if east else "Nevsky/Build"
 )
 manifest = json.loads((root / "manifest.json").read_text())
 lib = u.EditorAssetLibrary

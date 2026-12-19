@@ -1,0 +1,2666 @@
+{
+  "epoch": "Конец декабря 1917 года по старому стилю",
+  "map": "/Game/Maps/Petrograd/Main/Petrograd_Blockout",
+  "attribution": "© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+  "sources": "Expansion_register.json",
+  "note": "Параметры модели в метрах, габариты и опорные точки FBX в см. Не архивные обмеры. Координата актора может отличаться от центра здания.",
+  "comparisons": [
+    {
+      "view": "Plaza",
+      "photo": "https://russiainphoto.ru/photos/12874/",
+      "subject": "Ось площади",
+      "credit": "1900-е · МАММ / МДФ",
+      "limits": "Памятник правее собора, перед портиком сквер. Сопоставьте раскрытие площади и крайние звонницы. Высота и плотность крон условны."
+    },
+    {
+      "view": "Perspective",
+      "photo": "https://russiainphoto.ru/photos/239322/",
+      "subject": "Купол с бокового подхода",
+      "credit": "1900–1905 · собрание А. Н. Одинокова",
+      "limits": "Сравните соотношение барабана, купола и фонаря. Деревья не повторяют сезон открытки. Фонари и малые формы не восстановлены."
+    },
+    {
+      "view": "Portico",
+      "photo": "https://russiainphoto.ru/photos/145851/",
+      "subject": "Масштаб портика",
+      "credit": "Июнь 1917 · МАММ / МДФ",
+      "limits": "Сопоставление колонн и высоты соседней застройки. Положение фотографа оценочное, скульптура фронтона не воспроизведена."
+    },
+    {
+      "view": "Side",
+      "photo": "https://russiainphoto.ru/photos/230836/",
+      "subject": "Памятник Николаю I",
+      "credit": "31 мая 1906 · И. Кузнецов · ГМИИ им. А. С. Пушкина",
+      "limits": "На стереопаре различимы ограда, конная фигура и ярусы постамента. В модели условны рельефы, поза, пропорции всадника и решётка."
+    },
+    {
+      "view": "Entrance",
+      "photo": "https://russiainphoto.ru/photos/237854/",
+      "subject": "Мариинский дворец",
+      "credit": "1969 · издательство ЛИК · собрание А. Н. Одинокова",
+      "limits": "Поздний контроль ризалитов и арок. Фотография не подтверждает облик 1917 года. Упрощены балкон, парапет, въезд и боковые пандусы."
+    }
+  ],
+  "positions": {
+    "I01": {
+      "title": "Исаакиевский собор",
+      "osm": "r3229838",
+      "confidence": "B",
+      "sources": "ISA PLAN",
+      "decision": "Четыре портика, купол на колоннаде, угловые звонницы. Высоту сверять отдельно от плана.",
+      "mesh": "SM_Nev_I01",
+      "pivot_ue_cm": [
+        -28634.63,
+        -53111.91,
+        0
+      ],
+      "model_bounds_cm": [
+        10412.0,
+        11648.18,
+        10175.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 79080
+    },
+    "I02": {
+      "title": "Мариинский дворец",
+      "osm": "r2001070",
+      "confidence": "B",
+      "sources": "MAR MAY STACK",
+      "decision": "Ризалиты главного фасада, въезд, боковые крылья и дворы. Проверить пандусы и балкон по виду 1917 года.",
+      "mesh": "SM_Nev_I02",
+      "pivot_ue_cm": [
+        -64327.26,
+        -40047.12,
+        0
+      ],
+      "model_bounds_cm": [
+        13080.17,
+        13433.24,
+        1881.0
+      ],
+      "model_profile": {
+        "levels": [
+          5.3,
+          6.6,
+          4.2
+        ],
+        "style": "palace",
+        "spacing": 4.5,
+        "roof": 2.3
+      },
+      "model_openings": 333,
+      "source_triangles": 35626
+    },
+    "I03": {
+      "title": "Памятник Николаю I",
+      "osm": "n1123474657",
+      "confidence": "B",
+      "sources": "MAY S",
+      "decision": "Точка композиционной оси. Для пьедестала и направления конной фигуры нужен вид с площади.",
+      "mesh": "SM_Nev_I03",
+      "pivot_ue_cm": [
+        -50691.63,
+        -40372.32,
+        0
+      ],
+      "model_bounds_cm": [
+        1554.23,
+        1554.23,
+        1640.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 6616
+    },
+    "I04": {
+      "title": "Синий мост",
+      "osm": "r3299061",
+      "confidence": "B",
+      "sources": "BLUE",
+      "decision": "Чугунный свод, расширенный до 97,3 м в 1842–1843 гг. Каменное мощение. Современный абрис требует замены.",
+      "mesh": "SM_Nev_I04",
+      "pivot_ue_cm": [
+        -54325.1,
+        -32971.09,
+        0
+      ],
+      "model_bounds_cm": [
+        5582.57,
+        9581.89,
+        552.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 3794
+    },
+    "I05": {
+      "title": "Гороховая, 2 · здание ВЧК",
+      "osm": "r1027343",
+      "confidence": "B",
+      "sources": "CHEKA S",
+      "decision": "Один угловой корпус с Адмиралтейским проспектом. Функция на конец декабря. Двор, надписи и входы уточнить.",
+      "mesh": "SM_Nev_I05",
+      "pivot_ue_cm": [
+        -2590.34,
+        -29110.41,
+        0
+      ],
+      "model_bounds_cm": [
+        7518.08,
+        8085.74,
+        2076.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.6,
+          5.1,
+          4.8,
+          3.8
+        ],
+        "style": "police",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 160,
+      "source_triangles": 12136
+    },
+    "I06": {
+      "title": "Исаакиевский сквер",
+      "osm": "w23076273",
+      "confidence": "C",
+      "sources": "S M",
+      "decision": "Граница для сверки. Поздние дорожки и посадки не копировать.",
+      "mesh": "SM_Nev_I06",
+      "pivot_ue_cm": [
+        -46725.12,
+        -44667.38,
+        0
+      ],
+      "model_bounds_cm": [
+        13641.62,
+        9750.76,
+        18.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 619
+    },
+    "I07": {
+      "title": "Дом Лобанова-Ростовского",
+      "osm": "r3077276",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Проверить портик и изменения двора, не переносить гостиничную надстройку без проверки.",
+      "mesh": "SM_Nev_I07",
+      "pivot_ue_cm": [
+        -15848.84,
+        -41433.69,
+        0
+      ],
+      "model_bounds_cm": [
+        15014.94,
+        8238.82,
+        1896.0
+      ],
+      "model_profile": {
+        "levels": [
+          5.2,
+          6,
+          5.3
+        ],
+        "style": "lions",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 285,
+      "source_triangles": 21464
+    },
+    "I08": {
+      "title": "Гостиница «Астория»",
+      "osm": "r3107676",
+      "confidence": "C",
+      "sources": "MAY",
+      "decision": "Сопоставить высоту угла и завершение кровли с дореволюционными видами.",
+      "mesh": "SM_Nev_I08",
+      "pivot_ue_cm": [
+        -44013.76,
+        -38270.71,
+        0
+      ],
+      "model_bounds_cm": [
+        7489.64,
+        6314.74,
+        3086.0
+      ],
+      "model_profile": {
+        "levels": [
+          5.3,
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.9
+        ],
+        "style": "hotel",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 258,
+      "source_triangles": 18244
+    },
+    "I09": {
+      "title": "«Англетер» · участок",
+      "osm": "w49861780",
+      "confidence": "C",
+      "sources": "S ANG",
+      "decision": "Современная наружная линия только ориентир. Нужен предшествующий корпус.",
+      "mesh": "SM_Nev_I09",
+      "pivot_ue_cm": [
+        -29215.04,
+        -37848.93,
+        0
+      ],
+      "model_bounds_cm": [
+        8075.39,
+        8619.85,
+        2056.0
+      ],
+      "model_profile": {
+        "levels": [
+          5.2,
+          4.4,
+          4.4,
+          4.1
+        ],
+        "style": "angle",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 244,
+      "source_triangles": 15050
+    },
+    "I10": {
+      "title": "Бывшее германское посольство",
+      "osm": "r1101399",
+      "confidence": "C",
+      "sources": "GER",
+      "decision": "Проверить границы корпуса. Исключить снятую в 1914 г. венчающую группу.",
+      "mesh": "SM_Nev_I10",
+      "pivot_ue_cm": [
+        -43669.7,
+        -51316.37,
+        0
+      ],
+      "model_bounds_cm": [
+        6921.28,
+        6564.27,
+        1896.0
+      ],
+      "model_profile": {
+        "levels": [
+          5.2,
+          6,
+          5.3
+        ],
+        "style": "embassy",
+        "spacing": 4.5,
+        "roof": 2.3
+      },
+      "model_openings": 108,
+      "source_triangles": 11912
+    },
+    "I11": {
+      "title": "Конногвардейский манеж",
+      "osm": "r11284410",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Уточнить состав комплекса и портик. Не объединять манеж с казармами в один объём.",
+      "mesh": "SM_Nev_I11",
+      "pivot_ue_cm": [
+        -34621.88,
+        -79022.71,
+        0
+      ],
+      "model_bounds_cm": [
+        9927.61,
+        13994.5,
+        1820.5
+      ],
+      "model_profile": {
+        "levels": [
+          13.4
+        ],
+        "style": "manege",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 47,
+      "source_triangles": 11404
+    },
+    "I12": {
+      "title": "Красный мост",
+      "osm": "r5552481",
+      "confidence": "B",
+      "sources": "RED",
+      "decision": "Продолжение Гороховой через Мойку. Чугунная версия, без поздней замены пролёта.",
+      "mesh": "SM_Nev_I12",
+      "pivot_ue_cm": [
+        -39544.07,
+        -1878.08,
+        0
+      ],
+      "model_bounds_cm": [
+        2682.92,
+        3042.36,
+        552.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 4830
+    },
+    "I13": {
+      "title": "Гороховая, 1",
+      "osm": "r1026244",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Противоположный угол у Адмиралтейства. Проверить нумерацию и фотографию.",
+      "mesh": "SM_Nev_I13",
+      "pivot_ue_cm": [
+        -4228.03,
+        -30912.91,
+        0
+      ],
+      "model_bounds_cm": [
+        6984.59,
+        7430.96,
+        1986.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.6,
+          4.6,
+          4.3,
+          3.9
+        ],
+        "style": "arched",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 92,
+      "source_triangles": 7012
+    },
+    "I14": {
+      "title": "Гороховая, 3",
+      "osm": "r1026240",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Сверить надстройки и высоту брандмауэра с архивом.",
+      "mesh": "SM_Nev_I14",
+      "pivot_ue_cm": [
+        -7311.96,
+        -28600.66,
+        0
+      ],
+      "model_bounds_cm": [
+        7700.56,
+        7615.57,
+        2246.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.2,
+          4.1,
+          4.1,
+          4,
+          3.6
+        ],
+        "style": "plain",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 155,
+      "source_triangles": 9163
+    },
+    "I15": {
+      "title": "Гороховая, 4",
+      "osm": "r1027335",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Проверить границу с домом 2 и двор.",
+      "mesh": "SM_Nev_I15",
+      "pivot_ue_cm": [
+        -8135.37,
+        -24937.04,
+        0
+      ],
+      "model_bounds_cm": [
+        6488.61,
+        7293.34,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.4,
+          4.3,
+          4.3,
+          4,
+          3.6
+        ],
+        "style": "arched",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 65,
+      "source_triangles": 5152
+    },
+    "I16": {
+      "title": "Гороховая, 6",
+      "osm": "r1027338",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Проверить угол и конфигурацию флигелей.",
+      "mesh": "SM_Nev_I16",
+      "pivot_ue_cm": [
+        -10499.54,
+        -23151.93,
+        0
+      ],
+      "model_bounds_cm": [
+        5135.57,
+        5485.52,
+        2356.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.3,
+          4.3,
+          4.1,
+          3.9
+        ],
+        "style": "plain",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 40,
+      "source_triangles": 2636
+    },
+    "I17": {
+      "title": "Гороховая, 5",
+      "osm": "r1026241",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Уточнить фасад по Гоголя и дворовый проезд.",
+      "mesh": "SM_Nev_I17",
+      "pivot_ue_cm": [
+        -9562.51,
+        -26911.74,
+        0
+      ],
+      "model_bounds_cm": [
+        5119.31,
+        5288.95,
+        2326.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.4,
+          4.5,
+          4.3,
+          3.9,
+          3.7
+        ],
+        "style": "gables",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 60,
+      "source_triangles": 4054
+    },
+    "I18": {
+      "title": "Морская, 44 · участок",
+      "osm": "r1069798",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Сверить историческую нумерацию и ведомственное здание.",
+      "mesh": "SM_Nev_I18",
+      "pivot_ue_cm": [
+        -50807.04,
+        -47212.89,
+        0
+      ],
+      "model_bounds_cm": [
+        7147.43,
+        6315.61,
+        1746.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.8,
+          5.4,
+          4.8
+        ],
+        "style": "order",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 114,
+      "source_triangles": 8263
+    },
+    "I19": {
+      "title": "Гоголя, 18 · участок",
+      "osm": "r1258397",
+      "confidence": "C",
+      "sources": "S GOG",
+      "decision": "Контроль фасадной линии. Современная этажность не подтверждает историческую.",
+      "mesh": "SM_Nev_I19",
+      "pivot_ue_cm": [
+        -23376.31,
+        -29784.15,
+        0
+      ],
+      "model_bounds_cm": [
+        7222.81,
+        6611.1,
+        1636.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.8,
+          5,
+          4.1
+        ],
+        "style": "arched",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 36,
+      "source_triangles": 3855
+    },
+    "I20": {
+      "title": "Вознесенский, 2 · участок",
+      "osm": "r1025989",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Сверить угол и состояние кровли по фото.",
+      "mesh": "SM_Nev_I20",
+      "pivot_ue_cm": [
+        -8047.01,
+        -35990.02,
+        0
+      ],
+      "model_bounds_cm": [
+        6781.81,
+        5680.98,
+        2326.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.3,
+          4.1,
+          3.7
+        ],
+        "style": "gables",
+        "spacing": 3.75,
+        "roof": 2.3
+      },
+      "model_openings": 165,
+      "source_triangles": 10391
+    },
+    "IFr1025986": {
+      "title": "улица Гоголя 15/7",
+      "osm": "r1025986",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1025986",
+      "pivot_ue_cm": [
+        -15013.92,
+        -22971.96,
+        0
+      ],
+      "model_bounds_cm": [
+        5793.21,
+        5724.2,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.77,
+        "roof": 2.0
+      },
+      "model_openings": 85,
+      "source_triangles": 5173
+    },
+    "IFr1026243": {
+      "title": "улица Гоголя 23",
+      "osm": "r1026243",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1026243",
+      "pivot_ue_cm": [
+        -23973.28,
+        -35068.24,
+        0
+      ],
+      "model_bounds_cm": [
+        6364.62,
+        4420.22,
+        1946.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.49,
+        "roof": 2.6
+      },
+      "model_openings": 140,
+      "source_triangles": 9125
+    },
+    "IFr1027337": {
+      "title": "улица Гоголя 7",
+      "osm": "r1027337",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1027337",
+      "pivot_ue_cm": [
+        -6167.81,
+        -10643.68,
+        0
+      ],
+      "model_bounds_cm": [
+        7089.63,
+        6300.52,
+        2336.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.77,
+        "roof": 2.3
+      },
+      "model_openings": 135,
+      "source_triangles": 8588
+    },
+    "IFr1027341": {
+      "title": "Гороховая улица 8/13",
+      "osm": "r1027341",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1027341",
+      "pivot_ue_cm": [
+        -13440.82,
+        -20576.81,
+        0
+      ],
+      "model_bounds_cm": [
+        5649.37,
+        6029.61,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.35,
+        "roof": 2.0
+      },
+      "model_openings": 100,
+      "source_triangles": 6794
+    },
+    "IFr1027342": {
+      "title": "улица Гоголя 11",
+      "osm": "r1027342",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1027342",
+      "pivot_ue_cm": [
+        -9419.97,
+        -15081.59,
+        0
+      ],
+      "model_bounds_cm": [
+        7236.72,
+        6226.41,
+        2336.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.49,
+        "roof": 2.3
+      },
+      "model_openings": 40,
+      "source_triangles": 2883
+    },
+    "IFr1027344": {
+      "title": "улица Гоголя 9",
+      "osm": "r1027344",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1027344",
+      "pivot_ue_cm": [
+        -7733.17,
+        -12779.88,
+        0
+      ],
+      "model_bounds_cm": [
+        7347.55,
+        6442.39,
+        2396.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.77,
+        "roof": 2.9
+      },
+      "model_openings": 75,
+      "source_triangles": 5626
+    },
+    "IFr1069800": {
+      "title": "набережная реки Мойки 93",
+      "osm": "r1069800",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1069800",
+      "pivot_ue_cm": [
+        -54195.54,
+        -54457.47,
+        0
+      ],
+      "model_bounds_cm": [
+        6861.17,
+        5383.04,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.91,
+        "roof": 1.7
+      },
+      "model_openings": 124,
+      "source_triangles": 8746
+    },
+    "IFr1069801": {
+      "title": "Морская улица 46",
+      "osm": "r1069801",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1069801",
+      "pivot_ue_cm": [
+        -52725.2,
+        -51307.1,
+        0
+      ],
+      "model_bounds_cm": [
+        6746.54,
+        5423.42,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.05,
+        "roof": 2.0
+      },
+      "model_openings": 75,
+      "source_triangles": 5429
+    },
+    "IFr1101395": {
+      "title": "Морская улица 43",
+      "osm": "r1101395",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1101395",
+      "pivot_ue_cm": [
+        -45809.52,
+        -55468.14,
+        0
+      ],
+      "model_bounds_cm": [
+        6357.45,
+        5961.91,
+        1436.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.49,
+        "roof": 1.7
+      },
+      "model_openings": 66,
+      "source_triangles": 5135
+    },
+    "IFr1101397": {
+      "title": "Морская улица 45",
+      "osm": "r1101397",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1101397",
+      "pivot_ue_cm": [
+        -47362.28,
+        -58537.4,
+        0
+      ],
+      "model_bounds_cm": [
+        5935.32,
+        5406.79,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.77,
+        "roof": 2.3
+      },
+      "model_openings": 88,
+      "source_triangles": 5947
+    },
+    "IFr1101405": {
+      "title": "Почтамтская улица 2/9",
+      "osm": "r1101405",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1101405",
+      "pivot_ue_cm": [
+        -38964.49,
+        -54825.59,
+        0
+      ],
+      "model_bounds_cm": [
+        8442.65,
+        9880.59,
+        1436.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.91,
+        "roof": 1.7
+      },
+      "model_openings": 120,
+      "source_triangles": 9114
+    },
+    "IFr1101408": {
+      "title": "Почтамтская улица 1",
+      "osm": "r1101408",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1101408",
+      "pivot_ue_cm": [
+        -39167.96,
+        -58775.83,
+        0
+      ],
+      "model_bounds_cm": [
+        6003.74,
+        7487.1,
+        2366.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.35,
+        "roof": 2.6
+      },
+      "model_openings": 190,
+      "source_triangles": 12266
+    },
+    "IFr1251285": {
+      "title": "Морская улица 37",
+      "osm": "r1251285",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1251285",
+      "pivot_ue_cm": [
+        -41711.13,
+        -33131.08,
+        0
+      ],
+      "model_bounds_cm": [
+        7943.28,
+        6989.53,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.35,
+        "roof": 1.7
+      },
+      "model_openings": 60,
+      "source_triangles": 4633
+    },
+    "IFr1258398": {
+      "title": "улица Гоголя 16",
+      "osm": "r1258398",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1258398",
+      "pivot_ue_cm": [
+        -21346.47,
+        -26980.77,
+        0
+      ],
+      "model_bounds_cm": [
+        7083.33,
+        6536.72,
+        1946.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.49,
+        "roof": 2.6
+      },
+      "model_openings": 152,
+      "source_triangles": 8200
+    },
+    "IFr1265666": {
+      "title": "Морская улица 35",
+      "osm": "r1265666",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1265666",
+      "pivot_ue_cm": [
+        -39342.64,
+        -29890.85,
+        0
+      ],
+      "model_bounds_cm": [
+        7135.55,
+        5957.81,
+        1466.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.77,
+        "roof": 2.0
+      },
+      "model_openings": 21,
+      "source_triangles": 2161
+    },
+    "IFr1265667": {
+      "title": "Морская улица 27",
+      "osm": "r1265667",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1265667",
+      "pivot_ue_cm": [
+        -25782.93,
+        -22544.92,
+        0
+      ],
+      "model_bounds_cm": [
+        6927.55,
+        6299.03,
+        2336.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.91,
+        "roof": 2.3
+      },
+      "model_openings": 115,
+      "source_triangles": 7290
+    },
+    "IFr1385597": {
+      "title": "Морская улица 18",
+      "osm": "r1385597",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1385597",
+      "pivot_ue_cm": [
+        -20396.84,
+        262.95,
+        0
+      ],
+      "model_bounds_cm": [
+        11370.09,
+        9633.19,
+        2336.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.77,
+        "roof": 2.3
+      },
+      "model_openings": 370,
+      "source_triangles": 22177
+    },
+    "IFr1878250": {
+      "title": "Морская улица 34",
+      "osm": "r1878250",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr1878250",
+      "pivot_ue_cm": [
+        -36264.5,
+        -21383.73,
+        0
+      ],
+      "model_bounds_cm": [
+        5178.37,
+        4848.63,
+        2276.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.77,
+        "roof": 1.7
+      },
+      "model_openings": 95,
+      "source_triangles": 5387
+    },
+    "IFr2663141": {
+      "title": "Морская улица 28/13",
+      "osm": "r2663141",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr2663141",
+      "pivot_ue_cm": [
+        -31572.97,
+        -14939.91,
+        0
+      ],
+      "model_bounds_cm": [
+        7132.36,
+        6776.82,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.05,
+        "roof": 2.0
+      },
+      "model_openings": 145,
+      "source_triangles": 9485
+    },
+    "IFr284113": {
+      "title": "улица Якубовича 2",
+      "osm": "r284113",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr284113",
+      "pivot_ue_cm": [
+        -33208.32,
+        -69940.75,
+        0
+      ],
+      "model_bounds_cm": [
+        5006.7,
+        5573.6,
+        2366.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.91,
+        "roof": 2.6
+      },
+      "model_openings": 110,
+      "source_triangles": 7069
+    },
+    "IFr3107674": {
+      "title": "Морская улица 42",
+      "osm": "r3107674",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr3107674",
+      "pivot_ue_cm": [
+        -45292.92,
+        -35007.67,
+        0
+      ],
+      "model_bounds_cm": [
+        9015.59,
+        10687.0,
+        1556.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.77,
+        "roof": 2.9
+      },
+      "model_openings": 213,
+      "source_triangles": 12117
+    },
+    "IFr3107675": {
+      "title": "Морская улица 38",
+      "osm": "r3107675",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr3107675",
+      "pivot_ue_cm": [
+        -39626.83,
+        -26003.25,
+        0
+      ],
+      "model_bounds_cm": [
+        7984.45,
+        7397.0,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.91,
+        "roof": 1.7
+      },
+      "model_openings": 60,
+      "source_triangles": 4971
+    },
+    "IFr3107677": {
+      "title": "Морская улица 40",
+      "osm": "r3107677",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr3107677",
+      "pivot_ue_cm": [
+        -45627.49,
+        -21848.99,
+        0
+      ],
+      "model_bounds_cm": [
+        7092.47,
+        6522.75,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.19,
+        "roof": 2.3
+      },
+      "model_openings": 76,
+      "source_triangles": 5292
+    },
+    "IFr3119552": {
+      "title": "Морская улица 25",
+      "osm": "r3119552",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr3119552",
+      "pivot_ue_cm": [
+        -21831.19,
+        -17121.06,
+        0
+      ],
+      "model_bounds_cm": [
+        7743.44,
+        7218.6,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.63,
+        "roof": 2.3
+      },
+      "model_openings": 112,
+      "source_triangles": 8202
+    },
+    "IFr3119553": {
+      "title": "улица Гоголя 12",
+      "osm": "r3119553",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr3119553",
+      "pivot_ue_cm": [
+        -16874.51,
+        -20807.17,
+        0
+      ],
+      "model_bounds_cm": [
+        7547.67,
+        7068.52,
+        1946.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.77,
+        "roof": 2.6
+      },
+      "model_openings": 176,
+      "source_triangles": 11239
+    },
+    "IFr3757406": {
+      "title": "улица Гоголя 5",
+      "osm": "r3757406",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr3757406",
+      "pivot_ue_cm": [
+        -4479.87,
+        -8340.34,
+        0
+      ],
+      "model_bounds_cm": [
+        5249.85,
+        4926.48,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.63,
+        "roof": 2.0
+      },
+      "model_openings": 130,
+      "source_triangles": 6670
+    },
+    "IFr401987": {
+      "title": "Морская улица 31",
+      "osm": "r401987",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr401987",
+      "pivot_ue_cm": [
+        -28763.12,
+        -26635.96,
+        0
+      ],
+      "model_bounds_cm": [
+        8099.63,
+        7470.02,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 4.05,
+        "roof": 2.3
+      },
+      "model_openings": 164,
+      "source_triangles": 11608
+    },
+    "IFr419767": {
+      "title": "Морская улица 11",
+      "osm": "r419767",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr419767",
+      "pivot_ue_cm": [
+        -8043.14,
+        7251.35,
+        0
+      ],
+      "model_bounds_cm": [
+        7458.77,
+        5741.56,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 4.05,
+        "roof": 2.3
+      },
+      "model_openings": 172,
+      "source_triangles": 11599
+    },
+    "IFr448431": {
+      "title": "улица Гоголя 6",
+      "osm": "r448431",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr448431",
+      "pivot_ue_cm": [
+        -9082.32,
+        -10611.75,
+        0
+      ],
+      "model_bounds_cm": [
+        7406.6,
+        6933.27,
+        1886.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.91,
+        "roof": 2.0
+      },
+      "model_openings": 32,
+      "source_triangles": 3242
+    },
+    "IFr448432": {
+      "title": "улица Гоголя 8 литА",
+      "osm": "r448432",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr448432",
+      "pivot_ue_cm": [
+        -12024.76,
+        -14673.43,
+        0
+      ],
+      "model_bounds_cm": [
+        8172.91,
+        7847.72,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.05,
+        "roof": 2.3
+      },
+      "model_openings": 68,
+      "source_triangles": 5866
+    },
+    "IFr448433": {
+      "title": "Морская улица 23/12",
+      "osm": "r448433",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr448433",
+      "pivot_ue_cm": [
+        -20847.42,
+        -15968.2,
+        0
+      ],
+      "model_bounds_cm": [
+        7626.85,
+        7262.01,
+        2366.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.19,
+        "roof": 2.6
+      },
+      "model_openings": 130,
+      "source_triangles": 8383
+    },
+    "IFr448434": {
+      "title": "Морская улица 21",
+      "osm": "r448434",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr448434",
+      "pivot_ue_cm": [
+        -18517.78,
+        -12760.7,
+        0
+      ],
+      "model_bounds_cm": [
+        7363.75,
+        6816.93,
+        1556.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.35,
+        "roof": 2.9
+      },
+      "model_openings": 90,
+      "source_triangles": 5431
+    },
+    "IFr448437": {
+      "title": "Морская улица 15",
+      "osm": "r448437",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr448437",
+      "pivot_ue_cm": [
+        -19376.46,
+        -2885.93,
+        0
+      ],
+      "model_bounds_cm": [
+        7186.09,
+        6599.03,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.77,
+        "roof": 2.3
+      },
+      "model_openings": 32,
+      "source_triangles": 3095
+    },
+    "IFr448438": {
+      "title": "Морская улица 13",
+      "osm": "r448438",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr448438",
+      "pivot_ue_cm": [
+        -17467.86,
+        -214.67,
+        0
+      ],
+      "model_bounds_cm": [
+        7599.46,
+        7041.12,
+        1946.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.91,
+        "roof": 2.6
+      },
+      "model_openings": 100,
+      "source_triangles": 6047
+    },
+    "IFr448441": {
+      "title": "Морская улица 24",
+      "osm": "r448441",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr448441",
+      "pivot_ue_cm": [
+        -26491.37,
+        -8132.28,
+        0
+      ],
+      "model_bounds_cm": [
+        6614.34,
+        5772.92,
+        1886.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.35,
+        "roof": 2.0
+      },
+      "model_openings": 44,
+      "source_triangles": 3175
+    },
+    "IFr545140": {
+      "title": "набережная реки Мойки 61",
+      "osm": "r545140",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr545140",
+      "pivot_ue_cm": [
+        -11966.96,
+        8326.74,
+        0
+      ],
+      "model_bounds_cm": [
+        11521.07,
+        9665.05,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.49,
+        "roof": 1.7
+      },
+      "model_openings": 340,
+      "source_triangles": 23417
+    },
+    "IFr7732397": {
+      "title": "Морская улица 17",
+      "osm": "r7732397",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFr7732397",
+      "pivot_ue_cm": [
+        -15310.15,
+        -8340.03,
+        0
+      ],
+      "model_bounds_cm": [
+        6322.47,
+        5527.41,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.49,
+        "roof": 2.3
+      },
+      "model_openings": 112,
+      "source_triangles": 7488
+    },
+    "IFw171470722": {
+      "title": "Исаакиевская площадь 5",
+      "osm": "w171470722",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw171470722",
+      "pivot_ue_cm": [
+        -37665.7,
+        -62706.87,
+        0
+      ],
+      "model_bounds_cm": [
+        4869.39,
+        5439.36,
+        1826.69
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.77,
+        "roof": 2.3
+      },
+      "model_openings": 128,
+      "source_triangles": 6473
+    },
+    "IFw232349540": {
+      "title": "набережная реки Мойки 75",
+      "osm": "w232349540",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw232349540",
+      "pivot_ue_cm": [
+        -41184.35,
+        -11099.15,
+        0
+      ],
+      "model_bounds_cm": [
+        3222.26,
+        3753.01,
+        1436.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.77,
+        "roof": 1.7
+      },
+      "model_openings": 48,
+      "source_triangles": 3926
+    },
+    "IFw232349541": {
+      "title": "набережная реки Мойки 77",
+      "osm": "w232349541",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw232349541",
+      "pivot_ue_cm": [
+        -41213.37,
+        -14414.78,
+        0
+      ],
+      "model_bounds_cm": [
+        2177.61,
+        3355.26,
+        1866.23
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.91,
+        "roof": 2.0
+      },
+      "model_openings": 56,
+      "source_triangles": 3491
+    },
+    "IFw232360845": {
+      "title": "Морская улица 33",
+      "osm": "w232360845",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw232360845",
+      "pivot_ue_cm": [
+        -31146.16,
+        -28389.95,
+        0
+      ],
+      "model_bounds_cm": [
+        7350.43,
+        6326.89,
+        1436.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.77,
+        "roof": 1.7
+      },
+      "model_openings": 99,
+      "source_triangles": 7063
+    },
+    "IFw49697152": {
+      "title": "Морская улица 29",
+      "osm": "w49697152",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw49697152",
+      "pivot_ue_cm": [
+        -31140.71,
+        -18673.11,
+        0
+      ],
+      "model_bounds_cm": [
+        4253.57,
+        3719.05,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.49,
+        "roof": 2.3
+      },
+      "model_openings": 80,
+      "source_triangles": 5549
+    },
+    "IFw49831568": {
+      "title": "улица Гоголя 20",
+      "osm": "w49831568",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw49831568",
+      "pivot_ue_cm": [
+        -25487.45,
+        -32699.94,
+        0
+      ],
+      "model_bounds_cm": [
+        6274.74,
+        6242.09,
+        1505.86
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.77,
+        "roof": 2.6
+      },
+      "model_openings": 72,
+      "source_triangles": 5944
+    },
+    "IFw49831592": {
+      "title": "улица Гоголя 22",
+      "osm": "w49831592",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw49831592",
+      "pivot_ue_cm": [
+        -29215.04,
+        -37848.93,
+        0
+      ],
+      "model_bounds_cm": [
+        4920.43,
+        5762.78,
+        1496.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.19,
+        "roof": 2.3
+      },
+      "model_openings": 90,
+      "source_triangles": 6968
+    },
+    "IFw49832664": {
+      "title": "Морская улица 30 литА",
+      "osm": "w49832664",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw49832664",
+      "pivot_ue_cm": [
+        -33214.07,
+        -17193.13,
+        0
+      ],
+      "model_bounds_cm": [
+        5287.5,
+        4964.51,
+        2396.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.35,
+        "roof": 2.9
+      },
+      "model_openings": 115,
+      "source_triangles": 7363
+    },
+    "IFw49832665": {
+      "title": "Морская улица 32",
+      "osm": "w49832665",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw49832665",
+      "pivot_ue_cm": [
+        -34740.41,
+        -19290.94,
+        0
+      ],
+      "model_bounds_cm": [
+        4708.57,
+        4345.71,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.49,
+        "roof": 1.7
+      },
+      "model_openings": 116,
+      "source_triangles": 7845
+    },
+    "IFw49832667": {
+      "title": "Морская улица 36",
+      "osm": "w49832667",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw49832667",
+      "pivot_ue_cm": [
+        -37835.38,
+        -23541.96,
+        0
+      ],
+      "model_bounds_cm": [
+        4266.65,
+        4341.8,
+        2336.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.77,
+        "roof": 2.3
+      },
+      "model_openings": 90,
+      "source_triangles": 6261
+    },
+    "IFw49832668": {
+      "title": "набережная реки Мойки 79",
+      "osm": "w49832668",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw49832668",
+      "pivot_ue_cm": [
+        -42231.66,
+        -13634.79,
+        0
+      ],
+      "model_bounds_cm": [
+        2112.63,
+        3259.68,
+        1945.82
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.91,
+        "roof": 2.6
+      },
+      "model_openings": 56,
+      "source_triangles": 4004
+    },
+    "IFw49832671": {
+      "title": "набережная реки Мойки 73 литА",
+      "osm": "w49832671",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw49832671",
+      "pivot_ue_cm": [
+        -34085.15,
+        -8056.58,
+        0
+      ],
+      "model_bounds_cm": [
+        6418.2,
+        6563.31,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.35,
+        "roof": 2.0
+      },
+      "model_openings": 170,
+      "source_triangles": 10280
+    },
+    "IFw49832676": {
+      "title": "набережная реки Мойки 81",
+      "osm": "w49832676",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw49832676",
+      "pivot_ue_cm": [
+        -42086.85,
+        -16843.07,
+        0
+      ],
+      "model_bounds_cm": [
+        5303.31,
+        5422.75,
+        1886.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.05,
+        "roof": 2.0
+      },
+      "model_openings": 116,
+      "source_triangles": 8824
+    },
+    "IFw51411008": {
+      "title": "Кирпичный переулок 4",
+      "osm": "w51411008",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw51411008",
+      "pivot_ue_cm": [
+        -7892.08,
+        -315.23,
+        0
+      ],
+      "model_bounds_cm": [
+        5297.36,
+        3146.58,
+        1946.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.05,
+        "roof": 2.6
+      },
+      "model_openings": 136,
+      "source_triangles": 9096
+    },
+    "IFw52153127": {
+      "title": "улица Гоголя 4/1",
+      "osm": "w52153127",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw52153127",
+      "pivot_ue_cm": [
+        -10990.6,
+        -4371.78,
+        0
+      ],
+      "model_bounds_cm": [
+        6585.51,
+        6765.6,
+        2336.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 4.05,
+        "roof": 2.3
+      },
+      "model_openings": 100,
+      "source_triangles": 7468
+    },
+    "IFw52153135": {
+      "title": "набережная реки Мойки 65",
+      "osm": "w52153135",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw52153135",
+      "pivot_ue_cm": [
+        -29505.79,
+        742.57,
+        0
+      ],
+      "model_bounds_cm": [
+        8591.75,
+        6147.38,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 4.19,
+        "roof": 1.7
+      },
+      "model_openings": 212,
+      "source_triangles": 13529
+    },
+    "IFw52153146": {
+      "title": "Морская улица 20",
+      "osm": "w52153146",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw52153146",
+      "pivot_ue_cm": [
+        -23330.48,
+        -3755.17,
+        0
+      ],
+      "model_bounds_cm": [
+        12088.25,
+        7670.77,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.77,
+        "roof": 2.0
+      },
+      "model_openings": 335,
+      "source_triangles": 17005
+    },
+    "IFw52153147": {
+      "title": "Морская улица 22",
+      "osm": "w52153147",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw52153147",
+      "pivot_ue_cm": [
+        -24949.37,
+        -5982.01,
+        0
+      ],
+      "model_bounds_cm": [
+        6650.57,
+        5783.54,
+        2336.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.91,
+        "roof": 2.3
+      },
+      "model_openings": 30,
+      "source_triangles": 2698
+    },
+    "IFw52153150": {
+      "title": "улица Гоголя 10",
+      "osm": "w52153150",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw52153150",
+      "pivot_ue_cm": [
+        -16990.38,
+        -17717.07,
+        0
+      ],
+      "model_bounds_cm": [
+        8896.02,
+        8888.11,
+        1436.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.35,
+        "roof": 1.7
+      },
+      "model_openings": 249,
+      "source_triangles": 13003
+    },
+    "IFw52153154": {
+      "title": "набережная реки Мойки 69",
+      "osm": "w52153154",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw52153154",
+      "pivot_ue_cm": [
+        -36531.43,
+        -176.25,
+        0
+      ],
+      "model_bounds_cm": [
+        2129.86,
+        2716.4,
+        1493.96
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.91,
+        "roof": 2.9
+      },
+      "model_openings": 33,
+      "source_triangles": 1985
+    },
+    "IFw52153156": {
+      "title": "набережная реки Мойки 67",
+      "osm": "w52153156",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw52153156",
+      "pivot_ue_cm": [
+        -33237.92,
+        3370.06,
+        0
+      ],
+      "model_bounds_cm": [
+        4560.61,
+        6001.31,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.19,
+        "roof": 2.0
+      },
+      "model_openings": 165,
+      "source_triangles": 10480
+    },
+    "IFw52153158": {
+      "title": "Гороховая улица 16/71",
+      "osm": "w52153158",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw52153158",
+      "pivot_ue_cm": [
+        -33200.5,
+        -6647.63,
+        0
+      ],
+      "model_bounds_cm": [
+        6692.12,
+        6512.86,
+        2366.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.49,
+        "roof": 2.6
+      },
+      "model_openings": 255,
+      "source_triangles": 12912
+    },
+    "IFw52153160": {
+      "title": "Гороховая улица 14/26",
+      "osm": "w52153160",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw52153160",
+      "pivot_ue_cm": [
+        -30924.31,
+        -4846.8,
+        0
+      ],
+      "model_bounds_cm": [
+        6782.31,
+        6058.86,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.77,
+        "roof": 1.7
+      },
+      "model_openings": 184,
+      "source_triangles": 12247
+    },
+    "IFw66061236": {
+      "title": "улица Гоголя 17",
+      "osm": "w66061236",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw66061236",
+      "pivot_ue_cm": [
+        -19578.32,
+        -29044.35,
+        0
+      ],
+      "model_bounds_cm": [
+        6126.01,
+        5647.38,
+        1466.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.77,
+        "roof": 2.0
+      },
+      "model_openings": 132,
+      "source_triangles": 10308
+    },
+    "IFw66067670": {
+      "title": "улица Гоголя 21",
+      "osm": "w66067670",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw66067670",
+      "pivot_ue_cm": [
+        -21948.93,
+        -35196.19,
+        0
+      ],
+      "model_bounds_cm": [
+        5714.79,
+        5400.73,
+        1429.52
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.91,
+        "roof": 1.7
+      },
+      "model_openings": 138,
+      "source_triangles": 7622
+    },
+    "IFw66067685": {
+      "title": "Вознесенский проспект 4",
+      "osm": "w66067685",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw66067685",
+      "pivot_ue_cm": [
+        -17833.21,
+        -39089.53,
+        0
+      ],
+      "model_bounds_cm": [
+        3875.11,
+        1939.58,
+        2273.01
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.05,
+        "roof": 1.7
+      },
+      "model_openings": 110,
+      "source_triangles": 6504
+    },
+    "IFw66331463": {
+      "title": "набережная реки Мойки 58",
+      "osm": "w66331463",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw66331463",
+      "pivot_ue_cm": [
+        -48292.39,
+        -11736.98,
+        0
+      ],
+      "model_bounds_cm": [
+        4163.92,
+        7362.44,
+        2366.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.63,
+        "roof": 2.6
+      },
+      "model_openings": 265,
+      "source_triangles": 15370
+    },
+    "IFw66339281": {
+      "title": "переулок Антоненко 2",
+      "osm": "w66339281",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw66339281",
+      "pivot_ue_cm": [
+        -60504.19,
+        -24529.72,
+        0
+      ],
+      "model_bounds_cm": [
+        8216.84,
+        7821.47,
+        1886.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.49,
+        "roof": 2.0
+      },
+      "model_openings": 272,
+      "source_triangles": 16773
+    },
+    "IFw69741370": {
+      "title": "Исаакиевская площадь 5",
+      "osm": "w69741370",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw69741370",
+      "pivot_ue_cm": [
+        -34677.33,
+        -65290.76,
+        0
+      ],
+      "model_bounds_cm": [
+        4440.26,
+        4731.94,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 4.19,
+        "roof": 1.7
+      },
+      "model_openings": 68,
+      "source_triangles": 3963
+    },
+    "IFw69741391": {
+      "title": "Почтамтская улица 4",
+      "osm": "w69741391",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw69741391",
+      "pivot_ue_cm": [
+        -42657.1,
+        -61129.03,
+        0
+      ],
+      "model_bounds_cm": [
+        6275.9,
+        5324.54,
+        1886.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 4.19,
+        "roof": 2.0
+      },
+      "model_openings": 80,
+      "source_triangles": 5508
+    },
+    "IFw69741401": {
+      "title": "улица Якубовича 2 литБ",
+      "osm": "w69741401",
+      "confidence": "C",
+      "note": "Современный контур для заполнения фронта. Состояние и адрес 1917 года не установлены.",
+      "mesh": "SM_Nev_IFw69741401",
+      "pivot_ue_cm": [
+        -30233.19,
+        -64932.93,
+        0
+      ],
+      "model_bounds_cm": [
+        3990.91,
+        4014.32,
+        1886.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.63,
+        "roof": 2.0
+      },
+      "model_openings": 84,
+      "source_triangles": 5394
+    }
+  }
+}

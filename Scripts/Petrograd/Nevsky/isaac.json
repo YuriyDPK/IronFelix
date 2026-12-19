@@ -1,0 +1,925 @@
+{
+  "I02": {
+    "levels": [
+      5.3,
+      6.6,
+      4.2
+    ],
+    "style": "palace",
+    "spacing": 4.5,
+    "roof": 2.3
+  },
+  "I05": {
+    "levels": [
+      4.6,
+      5.1,
+      4.8,
+      3.8
+    ],
+    "style": "police",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I07": {
+    "levels": [
+      5.2,
+      6,
+      5.3
+    ],
+    "style": "lions",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I08": {
+    "levels": [
+      5.3,
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.9
+    ],
+    "style": "hotel",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I09": {
+    "levels": [
+      5.2,
+      4.4,
+      4.4,
+      4.1
+    ],
+    "style": "angle",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I10": {
+    "levels": [
+      5.2,
+      6,
+      5.3
+    ],
+    "style": "embassy",
+    "spacing": 4.5,
+    "roof": 2.3
+  },
+  "I11": {
+    "levels": [
+      13.4
+    ],
+    "style": "manege",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I13": {
+    "levels": [
+      4.6,
+      4.6,
+      4.3,
+      3.9
+    ],
+    "style": "arched",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I14": {
+    "levels": [
+      4.2,
+      4.1,
+      4.1,
+      4,
+      3.6
+    ],
+    "style": "plain",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I15": {
+    "levels": [
+      4.4,
+      4.3,
+      4.3,
+      4,
+      3.6
+    ],
+    "style": "arched",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I16": {
+    "levels": [
+      4.5,
+      4.3,
+      4.3,
+      4.1,
+      3.9
+    ],
+    "style": "plain",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I17": {
+    "levels": [
+      4.4,
+      4.5,
+      4.3,
+      3.9,
+      3.7
+    ],
+    "style": "gables",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I18": {
+    "levels": [
+      4.8,
+      5.4,
+      4.8
+    ],
+    "style": "order",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I19": {
+    "levels": [
+      4.8,
+      5,
+      4.1
+    ],
+    "style": "arched",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "I20": {
+    "levels": [
+      4.5,
+      4.2,
+      4.3,
+      4.1,
+      3.7
+    ],
+    "style": "gables",
+    "spacing": 3.75,
+    "roof": 2.3
+  },
+  "IFr1025986": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.77,
+    "roof": 2.0
+  },
+  "IFr1026243": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.49,
+    "roof": 2.6
+  },
+  "IFr1027337": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.77,
+    "roof": 2.3
+  },
+  "IFr1027341": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.35,
+    "roof": 2.0
+  },
+  "IFr1027342": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.49,
+    "roof": 2.3
+  },
+  "IFr1027344": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.77,
+    "roof": 2.9
+  },
+  "IFr1069800": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.91,
+    "roof": 1.7
+  },
+  "IFr1069801": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.05,
+    "roof": 2.0
+  },
+  "IFr1101395": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.49,
+    "roof": 1.7
+  },
+  "IFr1101397": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.77,
+    "roof": 2.3
+  },
+  "IFr1101405": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.91,
+    "roof": 1.7
+  },
+  "IFr1101408": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.35,
+    "roof": 2.6
+  },
+  "IFr1251285": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.35,
+    "roof": 1.7
+  },
+  "IFr1258398": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.49,
+    "roof": 2.6
+  },
+  "IFr1265666": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.77,
+    "roof": 2.0
+  },
+  "IFr1265667": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.91,
+    "roof": 2.3
+  },
+  "IFr1385597": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.77,
+    "roof": 2.3
+  },
+  "IFr1878250": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.77,
+    "roof": 1.7
+  },
+  "IFr2663141": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.05,
+    "roof": 2.0
+  },
+  "IFr284113": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.91,
+    "roof": 2.6
+  },
+  "IFr3107674": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.77,
+    "roof": 2.9
+  },
+  "IFr3107675": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.91,
+    "roof": 1.7
+  },
+  "IFr3107677": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.19,
+    "roof": 2.3
+  },
+  "IFr3119552": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.63,
+    "roof": 2.3
+  },
+  "IFr3119553": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.77,
+    "roof": 2.6
+  },
+  "IFr3757406": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.63,
+    "roof": 2.0
+  },
+  "IFr401987": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 4.05,
+    "roof": 2.3
+  },
+  "IFr419767": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 4.05,
+    "roof": 2.3
+  },
+  "IFr448431": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.91,
+    "roof": 2.0
+  },
+  "IFr448432": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.05,
+    "roof": 2.3
+  },
+  "IFr448433": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.19,
+    "roof": 2.6
+  },
+  "IFr448434": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.35,
+    "roof": 2.9
+  },
+  "IFr448437": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.77,
+    "roof": 2.3
+  },
+  "IFr448438": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.91,
+    "roof": 2.6
+  },
+  "IFr448441": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.35,
+    "roof": 2.0
+  },
+  "IFr545140": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.49,
+    "roof": 1.7
+  },
+  "IFr7732397": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.49,
+    "roof": 2.3
+  },
+  "IFw171470722": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.77,
+    "roof": 2.3
+  },
+  "IFw232349540": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.77,
+    "roof": 1.7
+  },
+  "IFw232349541": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.91,
+    "roof": 2.0
+  },
+  "IFw232360845": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.77,
+    "roof": 1.7
+  },
+  "IFw49697152": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.49,
+    "roof": 2.3
+  },
+  "IFw49831568": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.77,
+    "roof": 2.6
+  },
+  "IFw49831592": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.19,
+    "roof": 2.3
+  },
+  "IFw49832664": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.35,
+    "roof": 2.9
+  },
+  "IFw49832665": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.49,
+    "roof": 1.7
+  },
+  "IFw49832667": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.77,
+    "roof": 2.3
+  },
+  "IFw49832668": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.91,
+    "roof": 2.6
+  },
+  "IFw49832671": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.35,
+    "roof": 2.0
+  },
+  "IFw49832676": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.05,
+    "roof": 2.0
+  },
+  "IFw51411008": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.05,
+    "roof": 2.6
+  },
+  "IFw52153127": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 4.05,
+    "roof": 2.3
+  },
+  "IFw52153135": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 4.19,
+    "roof": 1.7
+  },
+  "IFw52153146": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.77,
+    "roof": 2.0
+  },
+  "IFw52153147": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.91,
+    "roof": 2.3
+  },
+  "IFw52153150": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.35,
+    "roof": 1.7
+  },
+  "IFw52153154": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.91,
+    "roof": 2.9
+  },
+  "IFw52153156": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.19,
+    "roof": 2.0
+  },
+  "IFw52153158": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.49,
+    "roof": 2.6
+  },
+  "IFw52153160": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.77,
+    "roof": 1.7
+  },
+  "IFw66061236": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.77,
+    "roof": 2.0
+  },
+  "IFw66067670": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.91,
+    "roof": 1.7
+  },
+  "IFw66067685": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.05,
+    "roof": 1.7
+  },
+  "IFw66331463": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.63,
+    "roof": 2.6
+  },
+  "IFw66339281": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.49,
+    "roof": 2.0
+  },
+  "IFw69741370": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 4.19,
+    "roof": 1.7
+  },
+  "IFw69741391": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 4.19,
+    "roof": 2.0
+  },
+  "IFw69741401": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.63,
+    "roof": 2.0
+  }
+}

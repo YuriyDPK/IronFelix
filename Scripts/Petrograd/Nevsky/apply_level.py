@@ -13,22 +13,23 @@ import unreal as u
 
 base = "/Game/Maps/Petrograd/"
 sector = os.environ.get("NEV_SECTOR", "west")
-assert sector in ("east", "west", "palace")
+assert sector in ("east", "west", "palace", "isaac")
+isaac = sector == "isaac"
 palace = sector == "palace"
 extension = sector != "west"
 target = {
     "sandbox": base
     + (
-        "Tests/Palace_Sandbox"
+        "Tests/Isaac_Sandbox" if isaac else "Tests/Palace_Sandbox"
         if palace
         else "Tests/East_Sandbox" if extension else "Tests/Nevsky_Sandbox"
     ),
     "main": base + "Main/Petrograd_Blockout",
 }[os.environ["NEV_TARGET"]]
 root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "Palace/Build" if palace else "East/Build" if extension else "Nevsky/Build"
+    "Isaac/Build" if isaac else "Palace/Build" if palace else "East/Build" if extension else "Nevsky/Build"
 )
-tag = "IronFelix_NevskyPalace" if palace else "IronFelix_NevskyEast" if extension else "IronFelix_Nevsky"
+tag = "IronFelix_Isaac" if isaac else "IronFelix_NevskyPalace" if palace else "IronFelix_NevskyEast" if extension else "IronFelix_Nevsky"
 old = "IronFelix_Petrograd_Generated"
 lock = "Nevsky_Manual"
 levels = u.get_editor_subsystem(u.LevelEditorSubsystem)
@@ -109,7 +110,13 @@ def apply():
     data = json.loads((root / "imported.json").read_text())
     manifest = json.loads((root / "manifest.json").read_text())["assets"]
     assert {k: {x: y for x, y in d.items() if x != "path"} for k, d in data.items()} == manifest
-    assert len(data) == (20 if palace else 37 if extension else 17)
+    if isaac:
+        assert all(k.startswith("I") for k in data)
+        assert {"I01","I02","I03","I04","I05","I12","IRoad","IMoika"} <= data.keys()
+        for other, count in (("IronFelix_Nevsky",17),("IronFelix_NevskyEast",37),("IronFelix_NevskyPalace",20)):
+            assert sum(other in map(str,a.tags) for a in actors.get_all_level_actors()) == count
+    else:
+        assert len(data) == (20 if palace else 37 if extension else 17)
     rows, legacy, original = index()
     assert (
         set(rows) == set(data)
@@ -120,7 +127,7 @@ def apply():
             and not legacy
             and os.getenv("NEV_EXTEND") == "1"
             and lib.does_asset_exist(
-                base + ("Tests/Petrograd_BeforePalace07" if palace else "Tests/Petrograd_BeforeEast07")
+                base + ("Tests/Petrograd_BeforeIsaac" if isaac else "Tests/Petrograd_BeforePalace07" if palace else "Tests/Petrograd_BeforeEast07")
             )
             and (
                 not palace
@@ -155,6 +162,10 @@ def apply():
         expected[key] = m.get_path_name()
         loc = u.Vector(*info["location"])
         if a:
+            if isaac:
+                assert (a.get_actor_location()-loc).length()<0.5, "Moved manually, add "+lock
+                assert max(abs(t) for t in (a.get_actor_rotation().roll,a.get_actor_rotation().pitch,a.get_actor_rotation().yaw))<.01, "Rotated manually, add "+lock
+                assert (a.get_actor_scale3d()-u.Vector(1,1,1)).length()<0.001, "Rescaled manually, add "+lock
             prev = component(a).static_mesh
             rev = lib.get_metadata_tag(prev, "NevskySource")
             assert rev and "NEV_HASH_" + rev[:12] in map(str, a.tags), "Manual mesh, add " + lock
@@ -163,7 +174,7 @@ def apply():
         changes[key] = (m, loc, info["hash"][:12])
     if extension and os.getenv("NEV_LODS") == "1":
         for key in (
-            (
+            tuple(k for k in data if data[k]["triangles"] > 18000 and k not in ("IRoad","IMoika")) if isaac else (
                 "PWinter",
                 "PAdmiralty",
                 "PStaffWest",
@@ -188,7 +199,7 @@ def apply():
                     bp if "instances" in data[key] else u.StaticMeshActor, loc, u.Rotator(), False
                 )
                 a.set_actor_label("NEV_" + key)
-                a.set_folder_path("Nevsky/Palace" if palace else "Nevsky/East" if extension else "Nevsky")
+                a.set_folder_path("Petrograd/Isaac" if isaac else "Nevsky/Palace" if palace else "Nevsky/East" if extension else "Nevsky")
             a.modify()
             comp = component(a)
             if "instances" in data[key]:
@@ -214,9 +225,9 @@ def apply():
         if extension and not rows:
             nav.modify()
             nav.set_actor_location(
-                u.Vector(8500, 16000, 500) if palace else u.Vector(-20000, 44000, 500), False, False
+                u.Vector(-3000, 16000, 500) if isaac else u.Vector(8500, 16000, 500) if palace else u.Vector(-20000, 44000, 500), False, False
             )
-            nav.set_actor_scale3d(u.Vector(825, 1160, 25) if palace else u.Vector(490, 790, 20))
+            nav.set_actor_scale3d(u.Vector(990, 1160, 25) if isaac else u.Vector(825, 1160, 25) if palace else u.Vector(490, 790, 20))
             original[nav.get_path_name()] = index()[2][nav.get_path_name()]
         if legacy:
             nav.modify()

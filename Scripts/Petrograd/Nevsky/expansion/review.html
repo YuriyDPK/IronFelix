@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Петроград · декабрь 1917 | IronFelix</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#15373c;background:#e4dfd4;font:16px/1.5 system-ui}main{max-width:1800px;margin:auto}nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:16px;background:#15373c;color:white}nav strong{margin:0 12px;font-size:13px;letter-spacing:2px}
+button,select{font:inherit;border:1px solid #c0c6ba;background:#fffdf6;color:#15373c;border-radius:4px;padding:.42rem .65rem;cursor:pointer;max-width:100%}button[aria-pressed=true]{color:white;background:#ad4126;border-color:#ad4126}
+#panel{display:grid;grid-template-columns:minmax(0,1fr) 335px;align-items:start;background:#faf7ee}aside{padding:18px;border-left:1px solid #dad5c9}svg{width:100%;height:auto;display:block}#map{overflow:auto;max-height:90vh}
+label{display:block;font-size:14px}aside select{width:100%;margin:5px 0 15px;font-size:14px}h2{font-size:23px;line-height:1.18;margin:.6em 0}article{padding:10px 0}small,b{font-size:13px;color:#a33e25}p{margin:.65em 0}a{color:#176566}aside a{display:block;font-size:14px;margin:6px 0}footer{padding:14px 22px;font-size:14px}nav label{margin-left:auto}
+[data-key],[data-route]{cursor:pointer}path.active{stroke:#cc471b;stroke-width:6}g.active rect,g[data-key]:hover rect{fill:#bf431a}g.active text,g[data-key]:hover text{fill:white}svg text{user-select:none}.past .today{display:none}
+@media(max-width:970px){#panel{display:block}aside{border-left:none;border-top:1px solid #ccc}nav label{margin:0}#map svg{min-width:860px}}
+</style>
+<main><nav><strong>IRONFELIX / A</strong>
+<button data-tab="A">Обзор</button><button data-tab="I">Исаакиевская площадь</button>
+<button data-tab="C">Спас и дворец</button><button data-tab="D">Замок и сады</button>
+<label><input id="modern" type="checkbox" checked> Современный фон</label>
+<button id="zoom">Увеличить</button></nav>
+<section id="panel"><div id="map"></div>
+<aside><label>Объекты и исторические поправки<select id="obj"></select></label>
+<label>Контрольный маршрут<select id="road"></select></label>
+<article id="card" aria-live="polite"></article>
+<small>Выберите номер на схеме или строку в перечне. Координаты относятся к современной подоснове. Точные отметки высот неизвестны.</small>
+</aside></section>
+<footer>Этап A · Согласован конец декабря 1917 года по старому стилю. Только географический план.
+<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors · ODbL 1.0</a> ·
+<a href="https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Suvorin_1917.jpg">Суворин</a> ·
+<a href="https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Mayak_1917.jpg">Маяк</a> ·
+<a href="Expansion_register.json">Реестр JSON</a></footer></main>
+<script>
+const [data, sheets] = /*DATA*/;
+const get=id=>document.getElementById(id);
+const map=get('map'), card=get('card'), obj=get('obj'), road=get('road');
+const tabs=document.querySelectorAll('[data-tab]');
+let current='',large=false;
+function item(el,caption,id){el.add(new Option(caption,id))}
+item(obj,'Все объекты','');item(road,'Все маршруты','');
+Object.entries(data.sites).forEach(([k,r])=>item(obj,k+' · '+r.title,k));
+data.corridors.forEach(r=>item(road,r.id+' · '+r.title,r.id));
+function text(tag,s,url){
+ const el=document.createElement(tag);el.textContent=s;
+ if(url){el.href=url;el.target='_blank';el.rel='noopener'}card.append(el);
+}
+function display(tab){
+ current=tab;map.innerHTML=sheets[tab];map.scrollTo(0,0);
+ map.firstChild.style.width=large?'170%':'100%';
+ tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===tab)));
+ card.replaceChildren();obj.value='';road.value='';
+ text('b','ПЛАН • '+tab);
+ text('h2',map.querySelector('title').textContent);
+ text('p',({A:'Два направления от принятого Невского. Отдельные листы показывают площадки, мосты и границы исследований.',I:'У собора и дворца в 1917 году разные площади. Южнее Морской обозначена Мариинская. На Гороховой, 2 запланирован один угловой корпус.',C:'Михайловская площадь с овальным сквером. К западу от сада — широкий деревянный мост у Спаса. Контур из OSM требует коррекции.',D:'Марсово поле без позднего парка. В Летнем саду требуется восстановить часовню у Невы и проверить ворота. Современные дорожки даны для сравнения.'})[tab]);
+ text('a','Открыть векторный лист','Expansion_'+tab+'.svg');
+}
+function detail(k,route=false,fromMap=false){
+ const tab=k==='LINK'?'A':k[0];
+ if(!k){display(current);return}
+ if(!fromMap&&current!==tab)display(tab);
+ map.querySelectorAll('.active').forEach(e=>e.classList.remove('active'));
+ card.replaceChildren();obj.value=route?'':k;road.value=route?k:'';
+ if(route){
+  const r=data.corridors.find(v=>v.id===k);
+  map.querySelectorAll('[data-route="'+k+'"]').forEach(e=>e.classList.add('active'));
+  text('b',k+' • '+r.length_m.toLocaleString('ru')+' м');text('h2',r.title);
+  text('p','Узлов в цепочке — '+r.nodes.length+'. Длина по современной оси улиц, без учёта одностороннего движения. Геометрия проезда и NavMesh пока не проверены.');
+  text('p','Стыки OSM · '+r.nodes[0]+' → '+r.nodes.at(-1));return;
+ }
+ const r=data.sites[k];
+ map.querySelectorAll('[data-key="'+k+'"]').forEach(e=>e.classList.add('active'));
+ text('b',k+' • '+(r.confidence==='B'?'B · есть историческая опора':'C · требуется проверка'));
+ text('h2',r.title);text('p',r.decision);
+ if(r.modern_bbox_en_m)text('p','Габарит по осям восток × север, м · '+r.modern_bbox_en_m.join(' × '));
+ text('p','UE · X, Y в см · '+r.reference_ue_xy_cm.map(Math.round).join(', '));
+ text('a','Открыть современную привязку','https://www.openstreetmap.org/'+({r:'relation',w:'way',n:'node'})[r.osm[0]]+'/'+r.osm.slice(1));
+ r.sources.split(' ').forEach(s=>text('a',data.references[s].title,data.references[s].url));
+}
+tabs.forEach(b=>b.onclick=()=>display(b.dataset.tab));
+map.onclick=e=>{const target=e.target.closest('[data-key],[data-route]');if(target)detail(target.dataset.key||target.dataset.route,!!target.dataset.route,true)};
+obj.onchange=()=>detail(obj.value);road.onchange=()=>detail(road.value,true);
+get('modern').onchange=e=>map.classList.toggle('past',!e.target.checked);
+get('zoom').onclick=e=>{large=!large;map.firstChild.style.width=large?'170%':'100%';e.target.textContent=large?'Уместить':'Увеличить'};
+display('A');
+</script></html>

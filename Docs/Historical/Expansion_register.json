@@ -1,0 +1,2658 @@
+{
+  "epoch": "Конец декабря 1917 года по старому стилю",
+  "origin_lon_lat": [
+    30.3122811,
+    59.9372941
+  ],
+  "origin_ue_xy_cm": [
+    7131.26,
+    -18865.448
+  ],
+  "attribution": "© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+  "sources": {
+    "isaac": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=30.2940,59.9265,30.3215,59.9378",
+      "sha256": "45c7a72abee4c22a6b67bcbee4b8fdcf24859b183ee392e881f00254857b89dc"
+    },
+    "mikhail": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=30.3200,59.9330,30.3460,59.9480",
+      "sha256": "9597b8ca5290e4c4944532ae70311a5ea6cd8ce484bb9a72c29c79d43f8fa4d1"
+    }
+  },
+  "references": {
+    "S": {
+      "id": "S",
+      "title": "Суворин, 1917 · просмотрен план, сверены связи и названия",
+      "url": "https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Suvorin_1917.jpg"
+    },
+    "M": {
+      "id": "M",
+      "title": "Маяк, 1917 · просмотрен план, сверены сады, кварталы и площадь",
+      "url": "https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Mayak_1917.jpg"
+    },
+    "GOG": {
+      "id": "GOG",
+      "title": "Топонимическая комиссия · улица Гоголя",
+      "url": "https://www.toponimika.spb.ru/cat/ul-gogolya.html"
+    },
+    "MOR": {
+      "id": "MOR",
+      "title": "Топонимическая комиссия · Морская",
+      "url": "https://toponimika.spb.ru/cat/morskaya-ul-18.html"
+    },
+    "SQ": {
+      "id": "SQ",
+      "title": "Топонимическая комиссия · граница двух площадей",
+      "url": "https://toponimika.spb.ru/cat/isaakievskaya-pl.html"
+    },
+    "ART": {
+      "id": "ART",
+      "title": "Топонимическая комиссия · Михайловская площадь",
+      "url": "https://toponimika.spb.ru/cat/mikhajlovskaya-pl-2.html"
+    },
+    "PUSH": {
+      "id": "PUSH",
+      "title": "Культура.РФ · сквер и памятник Пушкину",
+      "url": "https://www.culture.ru/institutes/12034/ploshad-iskusstv-v-sankt-peterburge"
+    },
+    "ENG": {
+      "id": "ENG",
+      "title": "Топонимическая комиссия · Инженерная и павильоны",
+      "url": "https://www.toponimika.spb.ru/cat/inzhenernaya-ul.html"
+    },
+    "CHEKA": {
+      "id": "CHEKA",
+      "title": "Музей политической истории · Гороховая, 2 и ВЧК",
+      "url": "https://www.polithistory.ru/gorohovaya_about"
+    },
+    "ISA": {
+      "id": "ISA",
+      "title": "Музей Исаакиевского собора · размеры и ордер",
+      "url": "https://cathedral.ru/ru/isaac/architecture"
+    },
+    "PLAN": {
+      "id": "PLAN",
+      "title": "Президентская библиотека · план Монферрана, каталог",
+      "url": "https://www.prlib.ru/item/1269908"
+    },
+    "MAY": {
+      "id": "MAY",
+      "title": "Президентская библиотека · виды двух площадей 1 мая 1917 года, подборка",
+      "url": "https://www.prlib.ru/section/689943"
+    },
+    "MAR": {
+      "id": "MAR",
+      "title": "Президентская библиотека · Мариинская площадь, май 1917, карточка",
+      "url": "https://www.prlib.ru/item/680144"
+    },
+    "STACK": {
+      "id": "STACK",
+      "title": "Культура.РФ · Штакеншнейдер и Мариинский дворец",
+      "url": "https://www.culture.ru/materials/176443/lyubimyi-arkhitektor-imperatora-nikolaya-i"
+    },
+    "GER": {
+      "id": "GER",
+      "title": "Интерфакс · состояние скульптур посольства",
+      "url": "https://www.interfax-russia.ru/realty/news/skulptury-dioskurov-ne-vernutsya-na-zdanie-byvshego-posolstva-germanii-v-peterburge"
+    },
+    "BLUE": {
+      "id": "BLUE",
+      "title": "Мостотрест · Синий",
+      "url": "https://mostotrest-spb.ru/bridges/sinij"
+    },
+    "RED": {
+      "id": "RED",
+      "title": "Мостотрест · Красный",
+      "url": "https://mostotrest-spb.ru/bridges/krasnyj"
+    },
+    "TEMPLE": {
+      "id": "TEMPLE",
+      "title": "Мостотрест · история моста перед Спасом",
+      "url": "https://mostotrest-spb.ru/bridges/novo-konyushennyj"
+    },
+    "ITAL": {
+      "id": "ITAL",
+      "title": "Мостотрест · Итальянский",
+      "url": "https://mostotrest-spb.ru/bridges/italyanskij"
+    },
+    "TRI": {
+      "id": "TRI",
+      "title": "Мостотрест · Трёхмостье",
+      "url": "https://mostotrest-spb.ru/bridges/malo-konyushennyj"
+    },
+    "SECOND": {
+      "id": "SECOND",
+      "title": "Мостотрест · разрыв истории переправ на месте 2-го Садового",
+      "url": "https://mostotrest-spb.ru/bridges/2-j-sadovyj"
+    },
+    "FIRST": {
+      "id": "FIRST",
+      "title": "Мостотрест · 1-й Садовый",
+      "url": "https://en.mostotrest-spb.ru/bridges/1-j-sadovyj"
+    },
+    "PANT": {
+      "id": "PANT",
+      "title": "Мостотрест · Пантелеймоновский",
+      "url": "https://mostotrest-spb.ru/bridges/pantelejmonovskij"
+    },
+    "UP": {
+      "id": "UP",
+      "title": "Мостотрест · Верхний Лебяжий",
+      "url": "https://www.mostotrest-spb.ru/bridges/verhnij-lebyazhij"
+    },
+    "LOW": {
+      "id": "LOW",
+      "title": "Мостотрест · Нижний Лебяжий",
+      "url": "https://mostotrest-spb.ru/bridges/nizhnij-lebyazhij"
+    },
+    "SPAS": {
+      "id": "SPAS",
+      "title": "Музей · архитектура Спаса на Крови",
+      "url": "https://cathedral.ru/ru/spas/architecture"
+    },
+    "ROSSI": {
+      "id": "ROSSI",
+      "title": "Русский музей · Михайловский дворец, история и иллюстрации",
+      "url": "https://rusmuseum.ru/upload/medialibrary/4ad/Mikhailovsky%20Palace.pdf"
+    },
+    "BEN": {
+      "id": "BEN",
+      "title": "Русский музей · сроки строительства корпуса Бенуа",
+      "url": "https://rusmuseum.ru/museums/benois-wing/"
+    },
+    "GARD": {
+      "id": "GARD",
+      "title": "Русский музей · Михайловский сад",
+      "url": "https://igardens.ru/gardens-of-russian-museum/mikhailovsky-garden/"
+    },
+    "GPLAN": {
+      "id": "GPLAN",
+      "title": "Музей Академии художеств · Росси, план парка у Мойки 1823 года, каталог",
+      "url": "https://collection.artsacademymuseum.org/entity/OBJECT/45858"
+    },
+    "PAV": {
+      "id": "PAV",
+      "title": "Русский музей · вид павильона в 1905 году и современное состояние",
+      "url": "https://igardens.ru/pavilion_rossi-3/"
+    },
+    "MARS": {
+      "id": "MARS",
+      "title": "Городской туристский портал · захоронения и последующее благоустройство",
+      "url": "https://visit-petersburg.ru/leisure/places/marsovo-pole/"
+    },
+    "CASTLE": {
+      "id": "CASTLE",
+      "title": "Русский музей · Инженерный замок",
+      "url": "https://app.rusmuseum.ru/mikhailovsky-castle/history/"
+    },
+    "CAN": {
+      "id": "CAN",
+      "title": "Топонимическая комиссия · Инженерный канал",
+      "url": "https://toponimika.spb.ru/cat/inzhenernyj-kan.html"
+    },
+    "SUM": {
+      "id": "SUM",
+      "title": "Русский музей · Летний сад",
+      "url": "https://rusmuseum.ru/museums/summer-garden/"
+    },
+    "CHAP": {
+      "id": "CHAP",
+      "title": "Сады Русского музея · часовня и перемещение ворот",
+      "url": "https://igardens.ru/счастливое-спасение-у-летнего-сада/"
+    },
+    "POND": {
+      "id": "POND",
+      "title": "Сады Русского музея · Менажерийный пруд",
+      "url": "https://igardens.ru/bosket_managerie_pond/"
+    },
+    "REST": {
+      "id": "REST",
+      "title": "Сады Русского музея · история фонтанов",
+      "url": "https://igardens.ru/restoration_of_the_summer_garden/"
+    },
+    "RAIL": {
+      "id": "RAIL",
+      "title": "Музей · ограда сада со стороны Спаса",
+      "url": "https://cathedral.ru/ru/spas-railing"
+    },
+    "COFFEE": {
+      "id": "COFFEE",
+      "title": "Сады Русского музея · садовые домики и решётка",
+      "url": "https://igardens.ru/in_the_time_of_nicholas_i/"
+    },
+    "WASH": {
+      "id": "WASH",
+      "title": "Мостотрест · Прачечный мост",
+      "url": "https://mostotrest-spb.ru/bridges/prachechnyj"
+    },
+    "ANG": {
+      "id": "ANG",
+      "title": "Санкт-Петербургские ведомости · снос «Англетера»",
+      "url": "https://spbvedomosti.ru/news/nasledie/zhivaya-tsep-u-gostinitsy-kak-snosili-angleter/"
+    }
+  },
+  "sites": {
+    "I01": {
+      "id": "I01",
+      "osm": "r3229838",
+      "kind": "landmark",
+      "title": "Исаакиевский собор",
+      "confidence": "B",
+      "sources": "ISA PLAN",
+      "decision": "Четыре портика, купол на колоннаде, угловые звонницы. Высоту сверять отдельно от плана.",
+      "reference_wgs84": [
+        30.30615625,
+        59.93408375
+      ],
+      "reference_local_ne_cm": [
+        -35765.308,
+        -34244.628
+      ],
+      "reference_ue_xy_cm": [
+        -28634.049,
+        -53110.077
+      ],
+      "modern_bbox_en_m": [
+        106.1,
+        97.8
+      ],
+      "modern_area_m2": 6355.0,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "Исаакиевская площадь 4",
+      "historical_height_m": 101.5,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I02": {
+      "id": "I02",
+      "osm": "r2001070",
+      "kind": "landmark",
+      "title": "Мариинский дворец",
+      "confidence": "B",
+      "sources": "MAR MAY STACK",
+      "decision": "Ризалиты главного фасада, въезд, боковые крылья и дворы. Проверить пандусы и балкон по виду 1917 года.",
+      "reference_wgs84": [
+        30.30967635,
+        59.93069355
+      ],
+      "reference_local_ne_cm": [
+        -73537.21,
+        -14564.895
+      ],
+      "reference_ue_xy_cm": [
+        -66405.95,
+        -33430.343
+      ],
+      "modern_bbox_en_m": [
+        133.3,
+        129.2
+      ],
+      "modern_area_m2": 7414.8,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "Исаакиевская площадь 6",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I03": {
+      "id": "I03",
+      "osm": "n1123474657",
+      "kind": "monument",
+      "title": "Памятник Николаю I",
+      "confidence": "B",
+      "sources": "MAY S",
+      "decision": "Точка композиционной оси. Для пьедестала и направления конной фигуры нужен вид с площади.",
+      "reference_wgs84": [
+        30.3084347,
+        59.932104
+      ],
+      "reference_local_ne_cm": [
+        -57822.89,
+        -21506.876
+      ],
+      "reference_ue_xy_cm": [
+        -50691.63,
+        -40372.324
+      ],
+      "modern_bbox_en_m": null,
+      "modern_area_m2": null,
+      "modern_levels": null,
+      "modern_height": "16.3",
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I04": {
+      "id": "I04",
+      "osm": "r3299061",
+      "kind": "bridge",
+      "title": "Синий мост",
+      "confidence": "B",
+      "sources": "BLUE",
+      "decision": "Чугунный свод, расширенный до 97,3 м в 1842–1843 гг. Каменное мощение. Современный абрис требует замены.",
+      "reference_wgs84": [
+        30.3089246,
+        59.93166385
+      ],
+      "reference_local_ne_cm": [
+        -62726.8,
+        -18767.883
+      ],
+      "reference_ue_xy_cm": [
+        -55595.54,
+        -37633.331
+      ],
+      "modern_bbox_en_m": [
+        93.2,
+        54.7
+      ],
+      "modern_area_m2": 1535.9,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I05": {
+      "id": "I05",
+      "osm": "r1027343",
+      "kind": "landmark",
+      "title": "Гороховая, 2 · здание ВЧК",
+      "confidence": "B",
+      "sources": "CHEKA S",
+      "decision": "Один угловой корпус с Адмиралтейским проспектом. Функция на конец декабря. Двор, надписи и входы уточнить.",
+      "reference_wgs84": [
+        30.3111643,
+        59.93646375
+      ],
+      "reference_local_ne_cm": [
+        -9250.977,
+        -6243.689
+      ],
+      "reference_ue_xy_cm": [
+        -2119.718,
+        -25109.138
+      ],
+      "modern_bbox_en_m": [
+        80.0,
+        74.8
+      ],
+      "modern_area_m2": 2290.8,
+      "modern_levels": "4",
+      "modern_height": null,
+      "modern_address": "Гороховая улица 2/6",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I06": {
+      "id": "I06",
+      "osm": "w23076273",
+      "kind": "park",
+      "title": "Исаакиевский сквер",
+      "confidence": "C",
+      "sources": "S M",
+      "decision": "Граница для сверки. Поздние дорожки и посадки не копировать.",
+      "reference_wgs84": [
+        30.3073322,
+        59.93306005
+      ],
+      "reference_local_ne_cm": [
+        -47171.019,
+        -27670.631
+      ],
+      "reference_ue_xy_cm": [
+        -40039.759,
+        -46536.079
+      ],
+      "modern_bbox_en_m": [
+        94.7,
+        133.7
+      ],
+      "modern_area_m2": 7363.6,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I07": {
+      "id": "I07",
+      "osm": "r3077276",
+      "kind": "building",
+      "title": "Дом Лобанова-Ростовского",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Проверить портик и изменения двора, не переносить гостиничную надстройку без проверки.",
+      "reference_wgs84": [
+        30.3075696,
+        59.934905
+      ],
+      "reference_local_ne_cm": [
+        -26616.313,
+        -26341.801
+      ],
+      "reference_ue_xy_cm": [
+        -19485.053,
+        -45207.249
+      ],
+      "modern_bbox_en_m": [
+        80.5,
+        148.1
+      ],
+      "modern_area_m2": 5455.2,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "Вознесенский проспект 1",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I08": {
+      "id": "I08",
+      "osm": "r3107676",
+      "kind": "building",
+      "title": "Гостиница «Астория»",
+      "confidence": "C",
+      "sources": "MAY",
+      "decision": "Сопоставить высоту угла и завершение кровли с дореволюционными видами.",
+      "reference_wgs84": [
+        30.30917195,
+        59.93302675
+      ],
+      "reference_local_ne_cm": [
+        -47542.644,
+        -17384.111
+      ],
+      "reference_ue_xy_cm": [
+        -40411.384,
+        -36249.559
+      ],
+      "modern_bbox_en_m": [
+        62.4,
+        74.1
+      ],
+      "modern_area_m2": 2595.3,
+      "modern_levels": "7",
+      "modern_height": null,
+      "modern_address": "Большая Морская улица 39",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I09": {
+      "id": "I09",
+      "osm": "w49861780",
+      "kind": "building",
+      "title": "«Англетер» · участок",
+      "confidence": "C",
+      "sources": "S ANG",
+      "decision": "Современная наружная линия только ориентир. Нужен предшествующий корпус.",
+      "reference_wgs84": [
+        30.3093911,
+        59.9336765
+      ],
+      "reference_local_ne_cm": [
+        -40303.759,
+        -16158.467
+      ],
+      "reference_ue_xy_cm": [
+        -33172.5,
+        -35023.916
+      ],
+      "modern_bbox_en_m": [
+        85.4,
+        79.1
+      ],
+      "modern_area_m2": 1933.4,
+      "modern_levels": "4",
+      "modern_height": null,
+      "modern_address": "Малая Морская улица 24",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I10": {
+      "id": "I10",
+      "osm": "r1101399",
+      "kind": "building",
+      "title": "Бывшее германское посольство",
+      "confidence": "C",
+      "sources": "GER",
+      "decision": "Проверить границы корпуса. Исключить снятую в 1914 г. венчающую группу.",
+      "reference_wgs84": [
+        30.30650885,
+        59.932425
+      ],
+      "reference_local_ne_cm": [
+        -54245.81,
+        -32274.819
+      ],
+      "reference_ue_xy_cm": [
+        -47114.551,
+        -51140.267
+      ],
+      "modern_bbox_en_m": [
+        62.5,
+        68.9
+      ],
+      "modern_area_m2": 2148.8,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "Исаакиевская площадь 11",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I11": {
+      "id": "I11",
+      "osm": "r11284410",
+      "kind": "building",
+      "title": "Конногвардейский манеж",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Уточнить состав комплекса и портик. Не объединять манеж с казармами в один объём.",
+      "reference_wgs84": [
+        30.3024519,
+        59.9339876
+      ],
+      "reference_local_ne_cm": [
+        -36834.031,
+        -54956.166
+      ],
+      "reference_ue_xy_cm": [
+        -29702.771,
+        -73821.614
+      ],
+      "modern_bbox_en_m": [
+        136.3,
+        98.4
+      ],
+      "modern_area_m2": 4494.7,
+      "modern_levels": "2",
+      "modern_height": null,
+      "modern_address": "Исаакиевская площадь 1/2",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I12": {
+      "id": "I12",
+      "osm": "r5552481",
+      "kind": "bridge",
+      "title": "Красный мост",
+      "confidence": "B",
+      "sources": "RED",
+      "decision": "Продолжение Гороховой через Мойку. Чугунная версия, без поздней замены пролёта.",
+      "reference_wgs84": [
+        30.3153079,
+        59.932985
+      ],
+      "reference_local_ne_cm": [
+        -48007.807,
+        16923.691
+      ],
+      "reference_ue_xy_cm": [
+        -40876.547,
+        -1941.757
+      ],
+      "modern_bbox_en_m": [
+        29.1,
+        26.6
+      ],
+      "modern_area_m2": 391.3,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I13": {
+      "id": "I13",
+      "osm": "r1026244",
+      "kind": "building",
+      "title": "Гороховая, 1",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Противоположный угол у Адмиралтейства. Проверить нумерацию и фотографию.",
+      "reference_wgs84": [
+        30.30987895,
+        59.9359629
+      ],
+      "reference_local_ne_cm": [
+        -14830.817,
+        -13429.893
+      ],
+      "reference_ue_xy_cm": [
+        -7699.557,
+        -32295.341
+      ],
+      "modern_bbox_en_m": [
+        73.9,
+        69.4
+      ],
+      "modern_area_m2": 2000.7,
+      "modern_levels": "4",
+      "modern_height": null,
+      "modern_address": "Гороховая улица 1",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I14": {
+      "id": "I14",
+      "osm": "r1026240",
+      "kind": "building",
+      "title": "Гороховая, 3",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Сверить надстройки и высоту брандмауэра с архивом.",
+      "reference_wgs84": [
+        30.31016745,
+        59.93565495
+      ],
+      "reference_local_ne_cm": [
+        -18261.779,
+        -11817.063
+      ],
+      "reference_ue_xy_cm": [
+        -11130.52,
+        -30682.511
+      ],
+      "modern_bbox_en_m": [
+        75.4,
+        76.4
+      ],
+      "modern_area_m2": 1657.4,
+      "modern_levels": "6",
+      "modern_height": null,
+      "modern_address": "Гороховая улица 3",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I15": {
+      "id": "I15",
+      "osm": "r1027335",
+      "kind": "building",
+      "title": "Гороховая, 4",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Проверить границу с домом 2 и двор.",
+      "reference_wgs84": [
+        30.31153755,
+        59.9362122
+      ],
+      "reference_local_ne_cm": [
+        -12053.556,
+        -4156.994
+      ],
+      "reference_ue_xy_cm": [
+        -4922.296,
+        -23022.442
+      ],
+      "modern_bbox_en_m": [
+        72.5,
+        64.3
+      ],
+      "modern_area_m2": 1450.1,
+      "modern_levels": "5",
+      "modern_height": null,
+      "modern_address": "Гороховая улица 4",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I16": {
+      "id": "I16",
+      "osm": "r1027338",
+      "kind": "building",
+      "title": "Гороховая, 6",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Проверить угол и конфигурацию флигелей.",
+      "reference_wgs84": [
+        30.311682,
+        59.9359407
+      ],
+      "reference_local_ne_cm": [
+        -15078.378,
+        -3349.439
+      ],
+      "reference_ue_xy_cm": [
+        -7947.118,
+        -22214.887
+      ],
+      "modern_bbox_en_m": [
+        54.4,
+        51.0
+      ],
+      "modern_area_m2": 1132.8,
+      "modern_levels": "5",
+      "modern_height": null,
+      "modern_address": "Гороховая улица 6",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I17": {
+      "id": "I17",
+      "osm": "r1026241",
+      "kind": "building",
+      "title": "Гороховая, 5",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Уточнить фасад по Гоголя и дворовый проезд.",
+      "reference_wgs84": [
+        30.3106968,
+        59.93556735
+      ],
+      "reference_local_ne_cm": [
+        -19237.824,
+        -8857.579
+      ],
+      "reference_ue_xy_cm": [
+        -12106.564,
+        -27723.027
+      ],
+      "modern_bbox_en_m": [
+        52.5,
+        50.9
+      ],
+      "modern_area_m2": 962.7,
+      "modern_levels": "5",
+      "modern_height": null,
+      "modern_address": "Гороховая улица 5",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I18": {
+      "id": "I18",
+      "osm": "r1069798",
+      "kind": "building",
+      "title": "Морская, 44 · участок",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Сверить историческую нумерацию и ведомственное здание.",
+      "reference_wgs84": [
+        30.30702905,
+        59.9317813
+      ],
+      "reference_local_ne_cm": [
+        -61417.587,
+        -29366.754
+      ],
+      "reference_ue_xy_cm": [
+        -54286.327,
+        -48232.202
+      ],
+      "modern_bbox_en_m": [
+        61.5,
+        69.6
+      ],
+      "modern_area_m2": 1984.3,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "Большая Морская улица 44",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I19": {
+      "id": "I19",
+      "osm": "r1258397",
+      "kind": "building",
+      "title": "Гоголя, 18 · участок",
+      "confidence": "C",
+      "sources": "S GOG",
+      "decision": "Контроль фасадной линии. Современная этажность не подтверждает историческую.",
+      "reference_wgs84": [
+        30.3103952,
+        59.93423165
+      ],
+      "reference_local_ne_cm": [
+        -34118.971,
+        -10544.202
+      ],
+      "reference_ue_xy_cm": [
+        -26987.711,
+        -29409.65
+      ],
+      "modern_bbox_en_m": [
+        65.8,
+        72.2
+      ],
+      "modern_area_m2": 1553.5,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "Малая Морская улица 18",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "I20": {
+      "id": "I20",
+      "osm": "r1025989",
+      "kind": "building",
+      "title": "Вознесенский, 2 · участок",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Сверить угол и состояние кровли по фото.",
+      "reference_wgs84": [
+        30.309182,
+        59.9356311
+      ],
+      "reference_local_ne_cm": [
+        -18527.278,
+        -17326.561
+      ],
+      "reference_ue_xy_cm": [
+        -11396.018,
+        -36192.009
+      ],
+      "modern_bbox_en_m": [
+        56.0,
+        67.0
+      ],
+      "modern_area_m2": 1716.5,
+      "modern_levels": "5",
+      "modern_height": null,
+      "modern_address": "Вознесенский проспект 2",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C01": {
+      "id": "C01",
+      "osm": "w28966446",
+      "kind": "landmark",
+      "title": "Спас на Крови",
+      "confidence": "B",
+      "sources": "SPAS S",
+      "decision": "Девять глав, шатёр, три апсиды, кокошники и колокольня у воды. Ось смещена относительно канала.",
+      "reference_wgs84": [
+        30.3288445,
+        59.94009065
+      ],
+      "reference_local_ne_cm": [
+        31168.295,
+        92590.825
+      ],
+      "reference_ue_xy_cm": [
+        38299.554,
+        73725.377
+      ],
+      "modern_bbox_en_m": [
+        58.8,
+        41.1
+      ],
+      "modern_area_m2": 1600.2,
+      "modern_levels": null,
+      "modern_height": "81",
+      "modern_address": "набережная канала Грибоедова 2б литА",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C02": {
+      "id": "C02",
+      "osm": "r1502547",
+      "kind": "landmark",
+      "title": "Михайловский дворец",
+      "confidence": "B",
+      "sources": "ROSSI M",
+      "decision": "Центральный портик, курдонёр, ограда, флигели и садовая лоджия. Уточнить границы соседних корпусов.",
+      "reference_wgs84": [
+        30.3323082,
+        59.93871545
+      ],
+      "reference_local_ne_cm": [
+        15852.37,
+        111957.84
+      ],
+      "reference_ue_xy_cm": [
+        22983.63,
+        93092.391
+      ],
+      "modern_bbox_en_m": [
+        120.8,
+        76.6
+      ],
+      "modern_area_m2": 5692.4,
+      "modern_levels": "2",
+      "modern_height": null,
+      "modern_address": "Инженерная улица 2-4 литД",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C03": {
+      "id": "C03",
+      "osm": "r2614476",
+      "kind": "park",
+      "title": "Михайловский сад",
+      "confidence": "B",
+      "sources": "GARD M RAIL",
+      "decision": "Сопоставить пейзажные дорожки, пруд, мостик, решётку и подход к Мойке. Контур парка современный.",
+      "reference_wgs84": [
+        30.3326266,
+        59.9398334
+      ],
+      "reference_local_ne_cm": [
+        28308.134,
+        113733.969
+      ],
+      "reference_ue_xy_cm": [
+        35439.393,
+        94868.52
+      ],
+      "modern_bbox_en_m": [
+        439.4,
+        334.2
+      ],
+      "modern_area_m2": 93469.7,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C04": {
+      "id": "C04",
+      "osm": "w28670794",
+      "kind": "park",
+      "title": "Михайловская площадь · сквер",
+      "confidence": "B",
+      "sources": "S M ART",
+      "decision": "Восстановить овальную композицию сквера, без памятника Пушкину.",
+      "reference_wgs84": [
+        30.33163305,
+        59.9372541
+      ],
+      "reference_local_ne_cm": [
+        -429.832,
+        108188.296
+      ],
+      "reference_ue_xy_cm": [
+        6701.428,
+        89322.848
+      ],
+      "modern_bbox_en_m": [
+        180.2,
+        129.5
+      ],
+      "modern_area_m2": 17719.8,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C05": {
+      "id": "C05",
+      "osm": "w30353982",
+      "kind": "building",
+      "title": "Садовый павильон у Мойки",
+      "confidence": "B",
+      "sources": "PAV GPLAN",
+      "decision": "Пристань и колоннада. Использовать фото 1905 года. Без бюста 2003 года.",
+      "reference_wgs84": [
+        30.33391705,
+        59.9408557
+      ],
+      "reference_local_ne_cm": [
+        39699.995,
+        120944.028
+      ],
+      "reference_ue_xy_cm": [
+        46831.255,
+        102078.58
+      ],
+      "modern_bbox_en_m": [
+        25.5,
+        17.1
+      ],
+      "modern_area_m2": 277.3,
+      "modern_levels": "1",
+      "modern_height": "8",
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C06": {
+      "id": "C06",
+      "osm": "r15746145",
+      "kind": "building",
+      "title": "Ризница храма",
+      "confidence": "C",
+      "sources": "SPAS",
+      "decision": "Проверить дату и привязку к ограде сада.",
+      "reference_wgs84": [
+        30.3292084,
+        59.9408886
+      ],
+      "reference_local_ne_cm": [
+        40058.872,
+        94622.784
+      ],
+      "reference_ue_xy_cm": [
+        47190.131,
+        75757.336
+      ],
+      "modern_bbox_en_m": [
+        19.5,
+        19.7
+      ],
+      "modern_area_m2": 272.8,
+      "modern_levels": "2",
+      "modern_height": null,
+      "modern_address": "набережная канала Грибоедова 2а литЛ",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C07": {
+      "id": "C07",
+      "osm": "r2614477",
+      "kind": "hold",
+      "title": "Выставочный корпус Бенуа",
+      "confidence": "C",
+      "sources": "BEN",
+      "decision": "Стройка начата в 1914, завершена в 1919. До подтверждения стадии не строить завершённый корпус.",
+      "reference_wgs84": [
+        30.3290828,
+        59.9386703
+      ],
+      "reference_local_ne_cm": [
+        15344.333,
+        93926.959
+      ],
+      "reference_ue_xy_cm": [
+        22475.593,
+        75061.511
+      ],
+      "modern_bbox_en_m": [
+        115.4,
+        99.5
+      ],
+      "modern_area_m2": 6483.4,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "Инженерная улица 2-4 литА",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C08": {
+      "id": "C08",
+      "osm": "r1502548",
+      "kind": "building",
+      "title": "Михайловский театр",
+      "confidence": "C",
+      "sources": "ART M",
+      "decision": "Сверить фасад и объём сценической коробки.",
+      "reference_wgs84": [
+        30.3287536,
+        59.93794225
+      ],
+      "reference_local_ne_cm": [
+        7232.576,
+        92088.643
+      ],
+      "reference_ue_xy_cm": [
+        14363.835,
+        73223.194
+      ],
+      "modern_bbox_en_m": [
+        110.9,
+        63.2
+      ],
+      "modern_area_m2": 4081.7,
+      "modern_levels": "4",
+      "modern_height": null,
+      "modern_address": "площадь Искусств 1",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C09": {
+      "id": "C09",
+      "osm": "r1027900",
+      "kind": "building",
+      "title": "Михайловская площадь, 3 · участок",
+      "confidence": "C",
+      "sources": "ART",
+      "decision": "Проверить адрес и подчинение ансамблю Росси.",
+      "reference_wgs84": [
+        30.3289736,
+        59.9375783
+      ],
+      "reference_local_ne_cm": [
+        3178.072,
+        93319.563
+      ],
+      "reference_ue_xy_cm": [
+        10309.332,
+        74454.115
+      ],
+      "modern_bbox_en_m": [
+        69.0,
+        51.1
+      ],
+      "modern_area_m2": 1685.1,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "площадь Искусств 3",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C10": {
+      "id": "C10",
+      "osm": "r1027903",
+      "kind": "building",
+      "title": "Инженерная, 5 · участок",
+      "confidence": "C",
+      "sources": "M",
+      "decision": "Уточнить угловой корпус и ритм окон.",
+      "reference_wgs84": [
+        30.3354759,
+        59.9369687
+      ],
+      "reference_local_ne_cm": [
+        -3602.604,
+        129673.105
+      ],
+      "reference_ue_xy_cm": [
+        3528.655,
+        110807.657
+      ],
+      "modern_bbox_en_m": [
+        76.4,
+        88.1
+      ],
+      "modern_area_m2": 3142.1,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "Инженерная улица 5",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C11": {
+      "id": "C11",
+      "osm": "r5528223",
+      "kind": "bridge",
+      "title": "Мост Храма Воскресения Господня",
+      "confidence": "B",
+      "sources": "TEMPLE",
+      "decision": "Деревянное перекрытие 1912 года 20,1 × 117 м. Текущий короткий настил не воспроизводить.",
+      "reference_wgs84": [
+        30.32851345,
+        59.9407101
+      ],
+      "reference_local_ne_cm": [
+        38069.207,
+        90738.535
+      ],
+      "reference_ue_xy_cm": [
+        45200.467,
+        71873.087
+      ],
+      "modern_bbox_en_m": [
+        24.8,
+        38.5
+      ],
+      "modern_area_m2": 642.8,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C12": {
+      "id": "C12",
+      "osm": "r5537127",
+      "kind": "bridge",
+      "title": "Итальянский мост",
+      "confidence": "B",
+      "sources": "ITAL",
+      "decision": "Только пешком. Деревянная балочно-подкосная переправа 1911–1912 годов.",
+      "reference_wgs84": [
+        30.3271308,
+        59.9372651
+      ],
+      "reference_local_ne_cm": [
+        -313.782,
+        83018.157
+      ],
+      "reference_ue_xy_cm": [
+        6817.478,
+        64152.709
+      ],
+      "modern_bbox_en_m": [
+        17.3,
+        7.1
+      ],
+      "modern_area_m2": 65.9,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C13": {
+      "id": "C13",
+      "osm": "r5528221",
+      "kind": "bridge",
+      "title": "Театральный мост",
+      "confidence": "B",
+      "sources": "TRI",
+      "decision": "Связать со второй ветвью и ложной аркой. Единый узел сопряжения тротуаров.",
+      "reference_wgs84": [
+        30.3288338,
+        59.94154975
+      ],
+      "reference_local_ne_cm": [
+        47424.299,
+        92526.947
+      ],
+      "reference_ue_xy_cm": [
+        54555.559,
+        73661.499
+      ],
+      "modern_bbox_en_m": [
+        19.6,
+        24.3
+      ],
+      "modern_area_m2": 231.7,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C14": {
+      "id": "C14",
+      "osm": "r5528222",
+      "kind": "bridge",
+      "title": "Мало-Конюшенный мост",
+      "confidence": "B",
+      "sources": "TRI",
+      "decision": "Вторая ветвь у истока канала, не дублировать общую опору.",
+      "reference_wgs84": [
+        30.32893265,
+        59.9417239
+      ],
+      "reference_local_ne_cm": [
+        49364.665,
+        93079.014
+      ],
+      "reference_ue_xy_cm": [
+        56495.925,
+        74213.566
+      ],
+      "modern_bbox_en_m": [
+        17.7,
+        26.8
+      ],
+      "modern_area_m2": 319.0,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C15": {
+      "id": "C15",
+      "osm": "r5519281",
+      "kind": "hold",
+      "title": "Створ современного 2-го Садового моста",
+      "confidence": "C",
+      "sources": "SECOND",
+      "decision": "Старый мост был недолговечным, новый с 1933 года. Не принимать как проезд 1917 года.",
+      "reference_wgs84": [
+        30.3301995,
+        59.94148635
+      ],
+      "reference_local_ne_cm": [
+        46719.939,
+        100161.182
+      ],
+      "reference_ue_xy_cm": [
+        53851.199,
+        81295.734
+      ],
+      "modern_bbox_en_m": [
+        25.9,
+        34.0
+      ],
+      "modern_area_m2": 611.4,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "C16": {
+      "id": "C16",
+      "osm": "n477027518",
+      "kind": "exclude",
+      "title": "Памятник Пушкину на площади",
+      "confidence": "C",
+      "sources": "ART PUSH",
+      "decision": "Позднейший объект. Исключить.",
+      "reference_wgs84": [
+        30.3316215,
+        59.9372583
+      ],
+      "reference_local_ne_cm": [
+        -383.058,
+        108123.712
+      ],
+      "reference_ue_xy_cm": [
+        6748.202,
+        89258.264
+      ],
+      "modern_bbox_en_m": null,
+      "modern_area_m2": null,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D01": {
+      "id": "D01",
+      "osm": "r238571",
+      "kind": "landmark",
+      "title": "Инженерный (Михайловский) замок",
+      "confidence": "B",
+      "sources": "CASTLE CAN S",
+      "decision": "Восьмиугольный двор, шпиль церкви, северная терраса и южные ворота. Не копировать воссозданный ров.",
+      "reference_wgs84": [
+        30.3377162,
+        59.9403819
+      ],
+      "reference_local_ne_cm": [
+        34428.879,
+        142183.139
+      ],
+      "reference_ue_xy_cm": [
+        41560.139,
+        123317.691
+      ],
+      "modern_bbox_en_m": [
+        134.1,
+        131.4
+      ],
+      "modern_area_m2": 8279.6,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "Садовая улица 2",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D02": {
+      "id": "D02",
+      "osm": "r15745625",
+      "kind": "park",
+      "title": "Марсово поле",
+      "confidence": "B",
+      "sources": "MARS S",
+      "decision": "Открытое поле. Показать участок захоронений, не проводить через него дороги. Современную сеть аллей исключить.",
+      "reference_wgs84": [
+        30.3316629,
+        59.94358655
+      ],
+      "reference_local_ne_cm": [
+        70120.846,
+        108334.519
+      ],
+      "reference_ue_xy_cm": [
+        77252.106,
+        89469.071
+      ],
+      "modern_bbox_en_m": [
+        382.5,
+        482.8
+      ],
+      "modern_area_m2": 107734.5,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D03": {
+      "id": "D03",
+      "osm": "r2653740",
+      "kind": "park",
+      "title": "Летний сад",
+      "confidence": "B",
+      "sources": "SUM M CHAP REST",
+      "decision": "Продольные аллеи, поперечные связи, ограды и часовня со стороны Невы. Проверить входы по фотографиям.",
+      "reference_wgs84": [
+        30.33509625,
+        59.94458535
+      ],
+      "reference_local_ne_cm": [
+        81254.726,
+        127521.383
+      ],
+      "reference_ue_xy_cm": [
+        88385.985,
+        108655.935
+      ],
+      "modern_bbox_en_m": [
+        308.8,
+        679.6
+      ],
+      "modern_area_m2": 116333.1,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D04": {
+      "id": "D04",
+      "osm": "w10233289",
+      "kind": "water",
+      "title": "Карпиев пруд",
+      "confidence": "B",
+      "sources": "M SUM",
+      "decision": "Проверить очертания, подход к южной ограде и берег.",
+      "reference_wgs84": [
+        30.33639185,
+        59.94231885
+      ],
+      "reference_local_ne_cm": [
+        56005.917,
+        134772.115
+      ],
+      "reference_ue_xy_cm": [
+        63137.177,
+        115906.667
+      ],
+      "modern_bbox_en_m": [
+        73.4,
+        70.9
+      ],
+      "modern_area_m2": 3407.2,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D05": {
+      "id": "D05",
+      "osm": "r2653741",
+      "kind": "water",
+      "title": "Лебяжья канавка",
+      "confidence": "B",
+      "sources": "S M",
+      "decision": "Обе кромки, от Невы до Мойки. Мосты принадлежат этому сектору.",
+      "reference_wgs84": [
+        30.33405355,
+        59.94414545
+      ],
+      "reference_local_ne_cm": [
+        76351.778,
+        121695.002
+      ],
+      "reference_ue_xy_cm": [
+        83483.038,
+        102829.554
+      ],
+      "modern_bbox_en_m": [
+        227.6,
+        628.3
+      ],
+      "modern_area_m2": 7030.4,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D06": {
+      "id": "D06",
+      "osm": "w41230751",
+      "kind": "building",
+      "title": "Летний дворец Петра I",
+      "confidence": "B",
+      "sources": "SUM",
+      "decision": "Угол Фонтанки и Невы. Проверить окружение и урез воды.",
+      "reference_wgs84": [
+        30.3360899,
+        59.947232
+      ],
+      "reference_local_ne_cm": [
+        110743.369,
+        133064.614
+      ],
+      "reference_ue_xy_cm": [
+        117874.629,
+        114199.166
+      ],
+      "modern_bbox_en_m": [
+        28.9,
+        21.8
+      ],
+      "modern_area_m2": 417.0,
+      "modern_levels": "2",
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D07": {
+      "id": "D07",
+      "osm": "w159079287",
+      "kind": "building",
+      "title": "Кофейный домик",
+      "confidence": "C",
+      "sources": "SUM COFFEE",
+      "decision": "Проверить фасады и примыкание аллей.",
+      "reference_wgs84": [
+        30.33693435,
+        59.9459011
+      ],
+      "reference_local_ne_cm": [
+        95917.357,
+        137789.669
+      ],
+      "reference_ue_xy_cm": [
+        103048.617,
+        118924.221
+      ],
+      "modern_bbox_en_m": [
+        18.2,
+        24.1
+      ],
+      "modern_area_m2": 282.1,
+      "modern_levels": "1",
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D08": {
+      "id": "D08",
+      "osm": "w159079293",
+      "kind": "building",
+      "title": "Чайный домик",
+      "confidence": "C",
+      "sources": "SUM COFFEE",
+      "decision": "Уточнить крыльцо и силуэт.",
+      "reference_wgs84": [
+        30.33567895,
+        59.9463394
+      ],
+      "reference_local_ne_cm": [
+        100797.971,
+        130771.378
+      ],
+      "reference_ue_xy_cm": [
+        107929.23,
+        111905.93
+      ],
+      "modern_bbox_en_m": [
+        17.7,
+        19.4
+      ],
+      "modern_area_m2": 211.1,
+      "modern_levels": "1",
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D09": {
+      "id": "D09",
+      "osm": "n1711793873",
+      "kind": "monument",
+      "title": "Памятник И. А. Крылову",
+      "confidence": "C",
+      "sources": "SUM",
+      "decision": "Проверить точку и ориентацию по фотографии.",
+      "reference_wgs84": [
+        30.3350195,
+        59.9462137
+      ],
+      "reference_local_ne_cm": [
+        99396.245,
+        127086.171
+      ],
+      "reference_ue_xy_cm": [
+        106527.505,
+        108220.723
+      ],
+      "modern_bbox_en_m": null,
+      "modern_area_m2": null,
+      "modern_levels": null,
+      "modern_height": "6.5",
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D10": {
+      "id": "D10",
+      "osm": "n1041154862",
+      "kind": "monument",
+      "title": "Памятник Петру I у замка",
+      "confidence": "C",
+      "sources": "CASTLE",
+      "decision": "Проверить расстояние до портала и границы плаца.",
+      "reference_wgs84": [
+        30.3385424,
+        59.9392151
+      ],
+      "reference_local_ne_cm": [
+        21431.217,
+        146806.784
+      ],
+      "reference_ue_xy_cm": [
+        28562.477,
+        127941.336
+      ],
+      "modern_bbox_en_m": null,
+      "modern_area_m2": null,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D11": {
+      "id": "D11",
+      "osm": "w28691665",
+      "kind": "building",
+      "title": "Западный павильон замка",
+      "confidence": "B",
+      "sources": "ENG",
+      "decision": "Согласовать створ въезда и ось памятника.",
+      "reference_wgs84": [
+        30.33861405,
+        59.93811125
+      ],
+      "reference_local_ne_cm": [
+        9133.247,
+        147212.216
+      ],
+      "reference_ue_xy_cm": [
+        16264.507,
+        128346.768
+      ],
+      "modern_bbox_en_m": [
+        32.1,
+        31.0
+      ],
+      "modern_area_m2": 657.5,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "Инженерная улица 8",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D12": {
+      "id": "D12",
+      "osm": "w28691666",
+      "kind": "building",
+      "title": "Восточный павильон замка",
+      "confidence": "B",
+      "sources": "ENG",
+      "decision": "Проверить парность и различия фасадов.",
+      "reference_wgs84": [
+        30.33983265,
+        59.93833855
+      ],
+      "reference_local_ne_cm": [
+        11668.397,
+        154023.646
+      ],
+      "reference_ue_xy_cm": [
+        18799.656,
+        135158.198
+      ],
+      "modern_bbox_en_m": [
+        32.1,
+        31.0
+      ],
+      "modern_area_m2": 657.5,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "Инженерная улица 10",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D13": {
+      "id": "D13",
+      "osm": "r7033586",
+      "kind": "building",
+      "title": "Казармы Павловского полка",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Уточнить портики и длину фронта на западной границе поля.",
+      "reference_wgs84": [
+        30.3275757,
+        59.943778
+      ],
+      "reference_local_ne_cm": [
+        72247.833,
+        85488.633
+      ],
+      "reference_ue_xy_cm": [
+        79379.092,
+        66623.185
+      ],
+      "modern_bbox_en_m": [
+        163.5,
+        166.2
+      ],
+      "modern_area_m2": 9533.1,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "Марсово поле 1",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D14": {
+      "id": "D14",
+      "osm": "r7033585",
+      "kind": "building",
+      "title": "Дом Адамини",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Проверить угловую часть на Мойке и первоначальную кровлю.",
+      "reference_wgs84": [
+        30.32913965,
+        59.9422071
+      ],
+      "reference_local_ne_cm": [
+        54748.352,
+        94234.734
+      ],
+      "reference_ue_xy_cm": [
+        61879.612,
+        75369.286
+      ],
+      "modern_bbox_en_m": [
+        91.9,
+        65.4
+      ],
+      "modern_area_m2": 2820.3,
+      "modern_levels": "3",
+      "modern_height": null,
+      "modern_address": "набережная реки Мойки 1/8",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D15": {
+      "id": "D15",
+      "osm": "r5518584",
+      "kind": "bridge",
+      "title": "1-й Садовый мост",
+      "confidence": "B",
+      "sources": "FIRST",
+      "decision": "Стальной пролёт начала XX века и оформление к 1913 году. Основной переход от Садовой.",
+      "reference_wgs84": [
+        30.335436,
+        59.9410571
+      ],
+      "reference_local_ne_cm": [
+        41946.69,
+        129434.107
+      ],
+      "reference_ue_xy_cm": [
+        49077.95,
+        110568.659
+      ],
+      "modern_bbox_en_m": [
+        27.5,
+        28.1
+      ],
+      "modern_area_m2": 472.6,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D16": {
+      "id": "D16",
+      "osm": "r5517943",
+      "kind": "bridge",
+      "title": "1-й Инженерный мост",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Уточнить конструкцию и узел у истока Мойки.",
+      "reference_wgs84": [
+        30.3377815,
+        59.9417775
+      ],
+      "reference_local_ne_cm": [
+        49977.577,
+        142542.179
+      ],
+      "reference_ue_xy_cm": [
+        57108.837,
+        123676.731
+      ],
+      "modern_bbox_en_m": [
+        21.4,
+        25.5
+      ],
+      "modern_area_m2": 221.8,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D17": {
+      "id": "D17",
+      "osm": "r5517944",
+      "kind": "bridge",
+      "title": "Пантелеймоновский мост",
+      "confidence": "B",
+      "sources": "PANT",
+      "decision": "Металлическая арка 1908 года, оформление 1914 года. Не использовать цепной предшественник.",
+      "reference_wgs84": [
+        30.33829845,
+        59.9421319
+      ],
+      "reference_local_ne_cm": [
+        53927.118,
+        145430.275
+      ],
+      "reference_ue_xy_cm": [
+        61058.377,
+        126564.827
+      ],
+      "modern_bbox_en_m": [
+        49.3,
+        34.8
+      ],
+      "modern_area_m2": 1041.6,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D18": {
+      "id": "D18",
+      "osm": "r3808095",
+      "kind": "bridge",
+      "title": "Верхний Лебяжий мост",
+      "confidence": "B",
+      "sources": "UP",
+      "decision": "Северная связь по набережной Невы. Сверить высоту над водой.",
+      "reference_wgs84": [
+        30.3321567,
+        59.94687595
+      ],
+      "reference_local_ne_cm": [
+        106769.314,
+        111083.609
+      ],
+      "reference_ue_xy_cm": [
+        113900.574,
+        92218.161
+      ],
+      "modern_bbox_en_m": [
+        15.3,
+        20.0
+      ],
+      "modern_area_m2": 182.9,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D19": {
+      "id": "D19",
+      "osm": "r5518585",
+      "kind": "bridge",
+      "title": "Нижний Лебяжий мост",
+      "confidence": "B",
+      "sources": "LOW",
+      "decision": "Кирпичный свод до реконструкции 1924–1925 годов. Не переносить железобетонную конструкцию.",
+      "reference_wgs84": [
+        30.3359406,
+        59.9414303
+      ],
+      "reference_local_ne_cm": [
+        46105.557,
+        132253.296
+      ],
+      "reference_ue_xy_cm": [
+        53236.816,
+        113387.848
+      ],
+      "modern_bbox_en_m": [
+        16.4,
+        23.4
+      ],
+      "modern_area_m2": 214.0,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D20": {
+      "id": "D20",
+      "osm": "r3808074",
+      "kind": "bridge",
+      "title": "Прачечный мост",
+      "confidence": "C",
+      "sources": "S WASH",
+      "decision": "Связь через Фонтанку у Летнего дворца. Уточнить продольный профиль.",
+      "reference_wgs84": [
+        30.336458,
+        59.9478287
+      ],
+      "reference_local_ne_cm": [
+        117392.032,
+        135119.454
+      ],
+      "reference_ue_xy_cm": [
+        124523.292,
+        116254.006
+      ],
+      "modern_bbox_en_m": [
+        38.3,
+        29.4
+      ],
+      "modern_area_m2": 548.4,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D21": {
+      "id": "D21",
+      "osm": "w89083040",
+      "kind": "hold",
+      "title": "Место захоронений на Марсовом поле",
+      "confidence": "C",
+      "sources": "MARS",
+      "decision": "Только ориентир для исключения проезда. Не переносить готовый мемориал 1919 года и огонь 1957 года.",
+      "reference_wgs84": [
+        30.33185205,
+        59.94357375
+      ],
+      "reference_local_ne_cm": [
+        69978.55,
+        109391.815
+      ],
+      "reference_ue_xy_cm": [
+        77109.81,
+        90526.366
+      ],
+      "modern_bbox_en_m": [
+        68.1,
+        68.5
+      ],
+      "modern_area_m2": 2789.1,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D22": {
+      "id": "D22",
+      "osm": "r4162600",
+      "kind": "exclude",
+      "title": "Менажерийный пруд",
+      "confidence": "B",
+      "sources": "POND",
+      "decision": "Засыпан в 1786, восстановлен в 2011 году. В 1917 водной поверхности здесь нет.",
+      "reference_wgs84": [
+        30.3347301,
+        59.94662685
+      ],
+      "reference_local_ne_cm": [
+        103998.654,
+        125467.137
+      ],
+      "reference_ue_xy_cm": [
+        111129.914,
+        106601.689
+      ],
+      "modern_bbox_en_m": [
+        24.6,
+        30.7
+      ],
+      "modern_area_m2": 559.5,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    },
+    "D23": {
+      "id": "D23",
+      "osm": "n334791500",
+      "kind": "monument",
+      "title": "Памятник Суворову",
+      "confidence": "C",
+      "sources": "S",
+      "decision": "Проверить постановку у северной стороны поля.",
+      "reference_wgs84": [
+        30.3298771,
+        59.9459016
+      ],
+      "reference_local_ne_cm": [
+        95910.341,
+        98345.939
+      ],
+      "reference_ue_xy_cm": [
+        103041.601,
+        79480.491
+      ],
+      "modern_bbox_en_m": null,
+      "modern_area_m2": null,
+      "modern_levels": null,
+      "modern_height": null,
+      "modern_address": "",
+      "historical_height_m": null,
+      "historical_levels": null,
+      "elevation_m": null
+    }
+  },
+  "corridors": [
+    {
+      "id": "I-A",
+      "title": "Гоголя → собор → Синий мост",
+      "length_m": 1015.7,
+      "via": [
+        "улица Гоголя",
+        "Исаакиевская площадь",
+        "Морская улица",
+        "Синий мост"
+      ],
+      "nodes": [
+        1633724391,
+        13474317006,
+        13474317007,
+        1633724386,
+        1633724377,
+        2382723985,
+        7815373967,
+        1616979523,
+        2423332661,
+        2423332659,
+        2423332645,
+        1616979459,
+        2423332624,
+        2423332622,
+        2423332596,
+        7660554096,
+        1616979519,
+        1616979517,
+        1616979513,
+        2407104674,
+        1459039699,
+        2407104661,
+        2407104655,
+        2407104646,
+        2407104645,
+        1459039680,
+        2407104630,
+        2407041799,
+        1617196646,
+        7389507534,
+        2277495095,
+        2277495091,
+        7193433008,
+        1616979504,
+        7570676952,
+        1616979501,
+        1616979500,
+        1605127310,
+        1605127275,
+        1629523121,
+        7193433009,
+        1629523064,
+        6770457754,
+        7570676949,
+        6770457753,
+        6770457755,
+        1614688670,
+        6770457756,
+        6770457752,
+        6770457757,
+        1613010379,
+        1605127223,
+        1605127183,
+        10310620757,
+        2513631836,
+        5284691947,
+        5284691950,
+        1605127128
+      ]
+    },
+    {
+      "id": "I-B",
+      "title": "Гороховая → Красный мост",
+      "length_m": 529.2,
+      "via": [
+        "Гороховая улица",
+        "Морская улица",
+        "Красный мост"
+      ],
+      "nodes": [
+        1633724379,
+        1633724383,
+        1633724380,
+        1633724378,
+        1584815352,
+        1584815344,
+        12422642877,
+        7660554097,
+        10759959439,
+        2423332671,
+        3451431678,
+        2423332639,
+        2423332614,
+        1583040374,
+        2423332584,
+        2423332575,
+        1617196661,
+        1616979517,
+        2277270529,
+        2277216509,
+        13318950564,
+        2423332522,
+        2423332500,
+        2423332475,
+        2407126708,
+        2277216507,
+        2277216505,
+        2277216504,
+        2277216502,
+        14307658062,
+        2407190268,
+        2277216500,
+        2277216498,
+        3768477388,
+        1607464394,
+        2277216496
+      ]
+    },
+    {
+      "id": "I-C",
+      "title": "Морская → площадь",
+      "length_m": 684.1,
+      "via": [
+        "Морская улица"
+      ],
+      "nodes": [
+        1570574425,
+        13443095191,
+        2260516739,
+        13251471252,
+        13203015933,
+        13443121103,
+        13443095199,
+        3281020514,
+        10210727516,
+        1452489437,
+        2423332555,
+        1613010431,
+        2423332543,
+        2423332513,
+        2423332486,
+        2423332482,
+        2423332464,
+        2423332455,
+        5685174251,
+        1613515770,
+        2277216505,
+        2277216504,
+        1613515757,
+        7660554094,
+        2407150303,
+        2407181817,
+        2407150295,
+        2407150293,
+        2407181811,
+        2407150283,
+        2407150272,
+        2407181762,
+        1411725487,
+        1614688691,
+        1614688685,
+        1614688670
+      ]
+    },
+    {
+      "id": "I-D",
+      "title": "Вознесенский → площадь",
+      "length_m": 380.7,
+      "via": [
+        "Вознесенский проспект"
+      ],
+      "nodes": [
+        1629416098,
+        1629416097,
+        12683984871,
+        12683984872,
+        1633044326,
+        4418839168,
+        4418839175,
+        4418839177,
+        1629443054,
+        7389507529,
+        2277495095,
+        2277495093,
+        1629523173,
+        10310587370,
+        8732430809,
+        1629415954,
+        1614688670
+      ]
+    },
+    {
+      "id": "C-A",
+      "title": "Михайловская → Инженерная",
+      "length_m": 634.5,
+      "via": [
+        "Михайловская улица",
+        "Михайловская площадь",
+        "Инженерная улица"
+      ],
+      "nodes": [
+        1570463146,
+        1600974897,
+        11274289166,
+        3907632028,
+        3165417110,
+        21742666,
+        3531783054,
+        260395508,
+        3149576561,
+        3149576566,
+        3149576568,
+        3149576570,
+        3149576571,
+        3149576575,
+        3149576578,
+        3149576580,
+        3142726936,
+        3149576586,
+        3149576588,
+        3149576591,
+        3149576594,
+        3149576597,
+        3149576601,
+        3149576605,
+        3149576619,
+        3149577533,
+        260395811,
+        307373,
+        12165872997,
+        12165872985,
+        3149576595,
+        3142731507,
+        3842539492,
+        10769614561,
+        9951048949
+      ]
+    },
+    {
+      "id": "C-B",
+      "title": "Казанский мост → Спас → Трёхмостье",
+      "length_m": 890.9,
+      "via": [
+        "Казанский мост",
+        "Невский проспект",
+        "наб. Екатерининского канала",
+        "Царицынский проезд",
+        "мост Храма Воскресения Господня",
+        "Театральный мост"
+      ],
+      "nodes": [
+        1570574413,
+        11395665827,
+        7875870646,
+        1570574411,
+        1570463147,
+        1600974967,
+        9296451191,
+        4233515388,
+        4233516893,
+        4233516898,
+        13401547018,
+        307372,
+        3759323424,
+        12163191230,
+        307399,
+        1126272449,
+        4499299611,
+        1399229414,
+        3407156657,
+        1399229432,
+        332660,
+        1180439338,
+        1180439323,
+        332661,
+        1180439165,
+        315079965,
+        12992456848,
+        990169160,
+        315080069,
+        6643852834,
+        332662,
+        1180439199,
+        1399229435,
+        1180439086,
+        332663,
+        1591433172,
+        10240355596,
+        10240355597,
+        10240355601,
+        1591433271,
+        10240355600,
+        10240355598,
+        10240355599,
+        4580318560,
+        1591433310,
+        9296451194,
+        2316027410,
+        3128781298,
+        7039207,
+        3128781299,
+        7875870629,
+        4424410394
+      ]
+    },
+    {
+      "id": "D-A",
+      "title": "Садовая → замок → Марсово поле",
+      "length_m": 844.1,
+      "via": [
+        "Садовая улица",
+        "Итальянская улица",
+        "1-й Садовый мост",
+        "набережная реки Мойки"
+      ],
+      "nodes": [
+        9950956454,
+        13401675162,
+        1572442026,
+        9950956447,
+        9951048980,
+        5083898388,
+        5083898389,
+        9951048948,
+        9951048947,
+        10769614516,
+        13337991216,
+        1572442023,
+        9951048946,
+        9951048949,
+        10769614513,
+        13070400401,
+        9951048950,
+        9951048951,
+        9951048952,
+        9951048953,
+        9951048954,
+        9951048955,
+        9951048956,
+        9951048957,
+        9951048959,
+        12156681374,
+        12156681371,
+        9951048960,
+        9951048961,
+        9951048940,
+        10769614541,
+        9951048962,
+        10316801542,
+        10316801543,
+        9951048964,
+        6770620364,
+        7874851934
+      ]
+    },
+    {
+      "id": "D-B",
+      "title": "Нижний Лебяжий → Фонтанка",
+      "length_m": 182.9,
+      "via": [
+        "Нижний Лебяжий мост",
+        "набережная реки Мойки",
+        "Пантелеймоновский мост"
+      ],
+      "nodes": [
+        7874851934,
+        7874851933,
+        6770620361,
+        1423179651,
+        6770620360,
+        6770620359,
+        6770620358,
+        6770620357
+      ]
+    },
+    {
+      "id": "D-C",
+      "title": "Верхний Лебяжий → Прачечный",
+      "length_m": 287.3,
+      "via": [
+        "Верхний Лебяжий мост",
+        "Дворцовая набережная",
+        "Прачечный мост"
+      ],
+      "nodes": [
+        5297495251,
+        5297495245,
+        7507188805,
+        7507188804,
+        5297495250,
+        7507188803,
+        7507188806,
+        5297495246,
+        5297495249
+      ]
+    },
+    {
+      "id": "D-D",
+      "title": "Марсово поле → Нева",
+      "length_m": 727.7,
+      "via": [
+        "набережная реки Мойки",
+        "набережная Лебяжьей канавки",
+        "Миллионная улица",
+        "Дворцовая набережная"
+      ],
+      "nodes": [
+        7874851934,
+        6770620364,
+        9951048964,
+        9951048942,
+        2078615369,
+        1572442142,
+        1572442146,
+        1572442150,
+        1572442154,
+        1572442158,
+        1572442025,
+        9926737864,
+        1572442221,
+        1572442235,
+        1572442254,
+        1572442266,
+        1572442272,
+        1572442275,
+        1572442028,
+        1572442276,
+        10184721843,
+        10739058767,
+        10739058766,
+        10739058765,
+        1311234027,
+        10739049895,
+        2078615636,
+        21725403,
+        5297495244,
+        5297495251
+      ]
+    },
+    {
+      "id": "I-E",
+      "title": "Невский → Адмиралтейский → Вознесенский",
+      "length_m": 302.0,
+      "via": [
+        "Адмиралтейский проспект",
+        "Гороховая улица"
+      ],
+      "nodes": [
+        1631189113,
+        1631189109,
+        13318950563,
+        1600844758,
+        12422642879,
+        13296209255,
+        9328144861,
+        1584815352,
+        1633724378,
+        1633724380,
+        1633724383,
+        1633724379,
+        1584815347,
+        1629416098
+      ]
+    },
+    {
+      "id": "LINK",
+      "title": "Невский · принятая связка",
+      "length_m": 1367.0,
+      "via": [
+        "Адмиралтейский проспект",
+        "Невский проспект",
+        "Казанский мост"
+      ],
+      "nodes": [
+        1631189113,
+        1631189109,
+        1631189108,
+        1631189092,
+        1631189085,
+        1631189080,
+        1631189066,
+        1631189058,
+        1631189045,
+        1631189034,
+        1631189020,
+        1631188999,
+        1631188976,
+        1631188972,
+        1631188967,
+        1631188965,
+        1631188964,
+        1631188962,
+        1631188951,
+        13296209253,
+        1600873503,
+        4600280529,
+        1570574316,
+        12508927654,
+        1600873499,
+        1633724391,
+        2277270541,
+        13203015932,
+        13251471253,
+        1600873493,
+        1570574425,
+        10837315979,
+        1570574423,
+        3759211540,
+        3759211548,
+        1570574422,
+        1997401550,
+        13528416322,
+        2413896610,
+        1600974985,
+        1589052074,
+        2413896609,
+        2413896607,
+        5529305142,
+        1587451461,
+        5752703189,
+        1570574331,
+        10267710681,
+        11274284243,
+        1600974954,
+        1570574413,
+        11395665827,
+        7875870646,
+        1570574411,
+        1600974922,
+        12538675512,
+        5529305140,
+        12538675511,
+        11274289164,
+        1570574409,
+        1570463146,
+        11306262248,
+        5529305135,
+        2262764949,
+        2262764945,
+        5102035651,
+        9950956448,
+        5083898393,
+        5083898392,
+        9950956454
+      ]
+    }
+  ]
+}

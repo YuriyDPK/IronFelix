@@ -4,11 +4,12 @@ import time, os, math, traceback
 import unreal as u
 from pathlib import Path
 
+isaac = os.getenv("NEV_SECTOR") == "isaac"
 palace = os.getenv("NEV_SECTOR") == "palace"
 start_yaw = -76.7 if palace else 103.3
 east = os.getenv("NEV_SECTOR") == "east"
 out = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "Palace/Renders" if palace else "East/Renders" if east else "Nevsky/Renders"
+    "Isaac/Renders" if isaac else "Palace/Renders" if palace else "East/Renders" if east else "Nevsky/Renders"
 )
 out.mkdir(parents=True, exist_ok=True)
 levels = u.get_editor_subsystem(u.LevelEditorSubsystem)
@@ -49,6 +50,20 @@ if palace:
         ("PIE_Canal", (212, -549), -140, 8),
         ("PIE_Fountain", (-107, 108), -140, 11),
         ("PIE_Through", (259, -137), -139, 9),
+    ]
+if isaac:
+    shots = [
+        ("PIE_Player", None, 0, 0),
+        ("PIE_Square", (-50, 661), -131, 9),
+        ("PIE_Cathedral", (-128, 413), 174, 18),
+        ("PIE_Horse", (-102, 627), -30, 11),
+        ("PIE_Mariinsky", (-73, 643), 42, 6),
+        ("PIE_Blue", (-149, 710), -26, 3),
+        ("PIE_Red", (251, 409), 40, 4),
+        ("PIE_Cheka", (-96, 118), -13, 11),
+        ("PIE_Gorokh", (-65, 143), 40, 4),
+        ("PIE_Aerial", (287, 904, 46000), -126, -38),
+        ("PIE_Map", (-60, 422, 107000), -90, -89),
     ]
 index = 0
 
@@ -139,6 +154,37 @@ def nav(game):
                 False,
             )
             print("PAL_TRACE", a, b, bool(hit) == want)
+    if isaac:
+        import json
+        for tag in ("IronFelix_Nevsky", "IronFelix_NevskyEast", "IronFelix_NevskyPalace", "IronFelix_Isaac"):
+            residents = u.GameplayStatics.get_all_actors_with_tag(game, u.Name(tag))
+            print("ISAAC_RESIDENT", tag, len(residents))
+        root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
+        paths = json.loads((root / "Docs/Historical/Expansion_register.json").read_text())
+        data = json.loads((root / "Scripts/Petrograd/Nevsky/expansion/survey.geojson").read_text())
+        import sys
+        sys.path.insert(0, str(root / "Scripts/Petrograd/Nevsky"))
+        from plan import drawing
+        points = {n: drawing(p) for f in data["features"] if f["properties"]["layer"] == "road"
+                  for n,p in zip(f["properties"]["nodes"],f["geometry"]["coordinates"])}
+        for path in paths["corridors"]:
+            if not path["id"].startswith("I"):
+                continue
+            route = [points[n] for n in path["nodes"]]
+            checkpoints.extend(route)
+            for a,b in zip(route,route[1:]):
+                hit = u.SystemLibrary.sphere_trace_single(
+                    game, point(*a, 119), point(*b, 119), 105.,
+                    u.TraceTypeQuery.TRACE_TYPE_QUERY1, False, [], u.DrawDebugTrace.NONE, False)
+                if hit:
+                    print("ISAAC_OBSTRUCTION", path["id"], a, b, str(hit)[:180])
+            print("ISAAC_ROUTE", path["id"], len(route))
+        checkpoints.extend([(-39, 653), (275,428), (-102,627), (-128,413)])
+        for p in [(99,139.28067808179887),(-12,269),(-12,430),(-39,653),(275,428)]:
+            hit = u.SystemLibrary.sphere_trace_single(
+                game, point(*p,180), point(*p,-60),34.,
+                u.TraceTypeQuery.TRACE_TYPE_QUERY1,False,[],u.DrawDebugTrace.NONE,False)
+            print("ISAAC_SEAM",p,bool(hit))
     for pos in checkpoints + [
         (20, 26),
         (427, 26),
@@ -228,7 +274,7 @@ def tick(dt):
             cmd("Slate.bAllowThrottling 0")
             if os.getenv("NEV_TARGET") == "sandbox":
                 assert levels.load_level(
-                    "/Game/Maps/Petrograd/Tests/Palace_Sandbox"
+                    "/Game/Maps/Petrograd/Tests/Isaac_Sandbox" if isaac else "/Game/Maps/Petrograd/Tests/Palace_Sandbox"
                     if palace
                     else (
                         "/Game/Maps/Petrograd/Tests/East_Sandbox"
@@ -260,7 +306,7 @@ def tick(dt):
                 camera = pawn.get_component_by_class(u.CameraComponent)
                 camera.set_absolute(True, True, False)
                 camera.set_world_location_and_rotation(
-                    point(*xy, 167), u.Rotator(pitch=pitch, yaw=103.3 + yaw), False, True
+                    point(*xy) if len(xy) == 3 else point(*xy, 167), u.Rotator(pitch=pitch, yaw=103.3 + yaw), False, True
                 )
             go("shoot")
         elif stage == "shoot" and t > 3:

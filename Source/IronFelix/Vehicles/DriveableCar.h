@@ -30,6 +30,7 @@ class IRONFELIX_API ADriveableCar : public APawn, public IInteractable
 public:
 	ADriveableCar();
 	virtual void Tick(float DeltaSeconds) override;
+	virtual FText GetInteractionName_Implementation() const override { return FText::FromString(TEXT("Руссо-Балт С24")); }
 	virtual bool CanInteract_Implementation(AActor* Interactor) const override;
 	virtual FText GetInteractionPrompt_Implementation(AActor* Interactor) const override;
 	virtual void Interact_Implementation(AActor* Interactor) override;

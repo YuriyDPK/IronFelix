@@ -106,7 +106,15 @@ void UVehicleSuspension::Simulate(float Dt, float Throttle, float Steering, bool
 		const FVector Along = FVector::VectorPlaneProject(Heading,Normal).GetSafeNormal();
 		const FVector Side = Normal.Cross(Along);
 		const double Slip = Side.Dot(Linear + Omega.Cross(Hit.ImpactPoint-Center));
-		const FVector Grip = (Along*Drive - Side*(Slip*Gain)).GetClampedToMaxSize(C.Grip*Load/Mass);
+		// Normalize braking into the original tire friction circle, then restore the
+		// longitudinal axis. More brake authority must not increase cornering grip.
+		const double BrakeScale = bStop ? C.BrakingGrip / FMath::Max(.01f, C.Grip) : 1.;
+		const FVector Demand = Along * (Drive / FMath::Max(.01, BrakeScale)) - Side * (Slip * Gain);
+		FVector Grip = Demand.GetClampedToMaxSize(C.Grip * Load / Mass);
+		if (bStop)
+		{
+			Grip += Along * (Grip.Dot(Along) * (BrakeScale - 1.));
+		}
 		Hull->AddForceAtLocation(Normal*Load + Grip*Mass,Hit.ImpactPoint);
 	}
 

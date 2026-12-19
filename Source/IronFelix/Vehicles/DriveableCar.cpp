@@ -1,4 +1,5 @@
 #include "DriveableCar.h"
+#include "../UI/CityInterface.h"
 
 #include "Camera/CameraComponent.h"
 #include "Components/PoseableMeshComponent.h"
@@ -62,7 +63,7 @@ ADriveableCar::ADriveableCar()
 	Boom->bDoCollisionTest = true;
 	Boom->ProbeSize = 14.f;
 	Boom->bEnableCameraRotationLag = true;
-	Boom->CameraRotationLagSpeed = 7.f;
+	Boom->CameraRotationLagSpeed = 18.f;
 	Camera = CreateDefaultSubobject<UCameraComponent>(TEXT("ChaseCamera"));
 	Camera->SetupAttachment(Boom, USpringArmComponent::SocketName);
 	Camera->FieldOfView = 80.f;
@@ -167,7 +168,6 @@ void ADriveableCar::Interact_Implementation(AActor* Interactor)
 	Driver->GetCharacterMovement()->StopMovementImmediately();
 	Driver->DisableInput(PC);
 	PC->SetIgnoreMoveInput(true);
-	PC->SetIgnoreLookInput(true);
 	Advance(ECarPhase::Approach);
 }
 
@@ -176,7 +176,6 @@ void ADriveableCar::CancelEntry()
 	if (auto* PC = Cast<APlayerController>(Driver->GetController()))
 	{
 		PC->SetIgnoreMoveInput(false);
-		PC->SetIgnoreLookInput(false);
 		Driver->EnableInput(PC);
 	}
 	DriverDoor->SetFraction(0);
@@ -251,7 +250,7 @@ void ADriveableCar::FinishExit()
 	Character->GetCharacterMovement()->SetMovementMode(MOVE_Walking);
 	Driver = nullptr;
 	PC->Possess(Character);
-	PC->SetControlRotation(FRotator(-8,Character->GetActorRotation().Yaw,0));
+	PC->SetControlRotation(FRotator(Orbit.Pitch, GetActorRotation().Yaw + Orbit.Yaw, 0));
 	Advance(ECarPhase::Parked);
 }
 
@@ -274,13 +273,16 @@ void ADriveableCar::PlayTransition(float Dt)
 				CancelEntry(); return;
 			}
 			PC->SetIgnoreMoveInput(false);
-			PC->SetIgnoreLookInput(false);
 			Driver->EnableInput(PC);
 			Driver->SetActorEnableCollision(false);
 			Driver->SetActorHiddenInGame(true);
 			Driver->AttachToActor(this,FAttachmentTransformRules::SnapToTargetNotIncludingScale);
+			const FRotator View = PC->GetControlRotation();
 			PC->Possess(this);
 			Orbit = FVehicleOrbit();
+			Orbit.Yaw = FRotator::NormalizeAxis(View.Yaw - GetActorRotation().Yaw);
+			Orbit.Pitch = FMath::Clamp(FRotator::NormalizeAxis(View.Pitch), VehicleSetup->PitchMin, VehicleSetup->PitchMax);
+			Boom->SetWorldRotation(FRotator(Orbit.Pitch, View.Yaw, 0));
 			bExitReady = false;
 			Transfer(0);
 			Occupant->SetVisibility(true);
@@ -343,8 +345,24 @@ void ADriveableCar::Tick(float DeltaSeconds)
 	{
 		bExitReady |= !PC->IsInputKeyDown(EKeys::E);
 		float X=0, Y=0;
-		PC->GetInputMouseDelta(X,Y);
-		Orbit.Update(*Boom,FVector2D(X,Y),*VehicleSetup,DeltaSeconds);
+		if (!PC->IsLookInputIgnored()) PC->GetInputMouseDelta(X,Y);
+		const auto& Options = GetWorld()->GetSubsystem<UCityInterface>()->Settings.Current;
+		Orbit.Update(*Boom, FVector2D(X,Y), *VehicleSetup, DeltaSeconds, Options.CarGain,
+			Options.bFlipCar, State == ECarPhase::Driving);
+	}
+	else if (auto* Walker = Cast<APlayerController>(Driver->GetController()))
+	{
+		// The character input stack is disabled to keep jump and locomotion off during approach.
+		// Read only the mouse, then carry this heading across the possession change.
+		float X = 0, Y = 0;
+		if (!Walker->IsLookInputIgnored()) Walker->GetInputMouseDelta(X,Y);
+		const auto& Options = GetWorld()->GetSubsystem<UCityInterface>()->Settings.Current;
+		FRotator View = Walker->GetControlRotation();
+		View.Yaw += X * VehicleSetup->Sensitivity * Options.CarGain;
+		View.Pitch = FMath::Clamp(FRotator::NormalizeAxis(View.Pitch) +
+			(VehicleSetup->bInvertMouseY != Options.bFlipCar ? Y : -Y) * VehicleSetup->Sensitivity * Options.CarGain,
+			-62.f, 18.f);
+		Walker->SetControlRotation(View);
 	}
 	Elapsed += DeltaSeconds;
 	if (State!=ECarPhase::Driving) { PlayTransition(DeltaSeconds); }

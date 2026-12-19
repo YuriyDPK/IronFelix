@@ -10,6 +10,7 @@
 #include "InputMappingContext.h"
 #include "Interactable.h"
 #include "InteractionPromptWidget.h"
+#include "../UI/CityInterface.h"
 #include "InteractionTrace.h"
 
 UInteractionComponent::UInteractionComponent()
@@ -92,7 +93,10 @@ void UInteractionComponent::SetupLocalPlayer(APlayerController* PlayerController
 	BoundInputComponent = InputComponent;
 	BoundInputSubsystem = Subsystem;
 
-	PromptWidget = CreateWidget<UInteractionPromptWidget>(PlayerController);
+	if (!GetWorld()->GetSubsystem<UCityInterface>()->Screen)
+	{
+		PromptWidget = CreateWidget<UInteractionPromptWidget>(PlayerController);
+	}
 	if (PromptWidget)
 	{
 		PromptWidget->AddToPlayerScreen();
@@ -141,7 +145,8 @@ void UInteractionComponent::SetInteractionTarget(AActor* NewTarget)
 	}
 	if (PromptWidget)
 	{
-		PromptWidget->SetPrompt(Prompt);
+		if (GetWorld()->GetSubsystem<UCityInterface>()->Screen) { PromptWidget->RemoveFromParent(); PromptWidget=nullptr; }
+		else PromptWidget->SetPrompt(Prompt);
 	}
 	if (bTargetChanged)
 	{

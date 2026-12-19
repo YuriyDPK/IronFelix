@@ -16,6 +16,7 @@ class IRONFELIX_API AInteractionTestActor : public AActor, public IInteractable
 public:
 	AInteractionTestActor();
 
+	virtual FText GetInteractionName_Implementation() const override { return FText::FromString(TEXT("Поворотный блок")); }
 	virtual bool CanInteract_Implementation(AActor* Interactor) const override;
 	virtual FText GetInteractionPrompt_Implementation(AActor* Interactor) const override;
 	virtual void Interact_Implementation(AActor* Interactor) override;

@@ -2,6 +2,7 @@
 
 #include "InteractionComponent.h"
 #include "InteractionPromptWidget.h"
+#include "../UI/IronScreen.h"
 #include "InteractionTestActor.h"
 #include "Editor.h"
 #include "EngineUtils.h"
@@ -78,7 +79,12 @@ bool FInteractionPIETest::RunTest(const FString& Parameters)
 		TestNotNull(TEXT("Trace detects the placed actor in PIE"), Target);
 		const FObjectPropertyBase* WidgetProperty = FindFProperty<FObjectPropertyBase>(UInteractionComponent::StaticClass(), TEXT("PromptWidget"));
 		UInteractionPromptWidget* Widget = WidgetProperty ? Cast<UInteractionPromptWidget>(WidgetProperty->GetObjectPropertyValue_InContainer(Component)) : nullptr;
-		if (TestNotNull(TEXT("Prompt widget is created"), Widget))
+		auto* UI = Component->GetWorld()->GetSubsystem<UCityInterface>();
+		if (UI && UI->Screen)
+		{
+			TestTrue(TEXT("HUD receives the prompt"), UI->Screen->IsInViewport() && !UI->Prompt.IsEmpty() && !Widget);
+		}
+		else if (TestNotNull(TEXT("Prompt widget is created"), Widget))
 		{
 			TestEqual(TEXT("Prompt is visible for the detected target"), Widget->GetVisibility(), ESlateVisibility::HitTestInvisible);
 		}

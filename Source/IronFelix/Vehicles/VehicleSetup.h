@@ -28,7 +28,10 @@ public:
 	UPROPERTY(EditAnywhere, Category="Chassis")
 	float Acceleration = 540.f;
 	UPROPERTY(EditAnywhere, Category="Chassis")
-	float Braking = 860.f;
+	float Braking = 1220.f;
+	/** Longitudinal tire grip during active braking. Lateral grip stays unchanged. */
+	UPROPERTY(EditAnywhere, Category="Chassis", meta=(ClampMin="0.1"))
+	float BrakingGrip = 1.32f;
 	UPROPERTY(EditAnywhere, Category="Chassis")
 	FVector HalfExtents = FVector(193,74,73);
 	UPROPERTY(EditAnywhere, Category="Suspension")
@@ -73,7 +76,9 @@ public:
 	UPROPERTY(EditAnywhere, Category="Driver", meta=(ClampMin="0.3"))
 	float TransferSeconds = 1.32f;
 	UPROPERTY(EditAnywhere, Category="Camera")
-	float Sensitivity = .22f;
+	float Sensitivity = .72f;
+	UPROPERTY(EditAnywhere, Category="Camera")
+	bool bInvertMouseY = true;
 	UPROPERTY(EditAnywhere, Category="Camera")
 	float PitchMin = -62.f;
 	UPROPERTY(EditAnywhere, Category="Camera")

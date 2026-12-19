@@ -1,0 +1,297 @@
+#include "CityInterface.h"
+#include "Containers/Ticker.h"
+#include "GameFramework/Character.h"
+#include "IronScreen.h"
+#include "../Vehicles/DriveableCar.h"
+#include "../Vehicles/VehicleSuspension.h"
+#include "../Interaction/InteractionComponent.h"
+#include "../Interaction/Interactable.h"
+#include "EnhancedPlayerInput.h"
+#include "InputModifiers.h"
+#include "Components/InputComponent.h"
+#include "Engine/World.h"
+#include "GameFramework/PlayerController.h"
+#include "GameFramework/SpringArmComponent.h"
+#include "Kismet/GameplayStatics.h"
+#include "Kismet/KismetSystemLibrary.h"
+#include "TimerManager.h"
+
+void UCityInterface::OnWorldBeginPlay(UWorld& World)
+{
+	Super::OnWorldBeginPlay(World);
+	bTitle=World.GetMapName().EndsWith(TEXT("IronFelix_Menu"));
+	if ((!bTitle && !World.GetMapName().EndsWith(TEXT("Petrograd_Blockout"))) ||
+		World.GetNetMode()==NM_DedicatedServer || FParse::Param(FCommandLine::Get(),TEXT("NoCityUI"))) return;
+	World.GetTimerManager().SetTimerForNextTick(this,&UCityInterface::Start);
+}
+
+void UCityInterface::Start()
+{
+	auto* PC=GetWorld()->GetFirstPlayerController();
+	if (!PC || !PC->IsLocalController()) return;
+	Player=PC;
+	Settings.Load();
+	if (!bTitle) Map.Load();
+	auto* Class=LoadClass<UIronScreen>(nullptr,TEXT("/Game/Interface/WBP_IronScreen.WBP_IronScreen_C"));
+	Screen=CreateWidget<UIronScreen>(PC,Class?Class:UIronScreen::StaticClass());
+	if (!Screen) return;
+	Screen->UI=this;
+	Screen->Prepare();
+	Screen->AddToViewport(15);
+	Keys=NewObject<UInputComponent>(PC);
+	Keys->RegisterComponent();
+	Keys->Priority=100;
+	Keys->BindKey(EKeys::Escape,IE_Pressed,this,&UCityInterface::TogglePause);
+	Keys->BindKey(EKeys::P,IE_Pressed,this,&UCityInterface::TogglePause);
+	Keys->BindKey(EKeys::M,IE_Pressed,this,&UCityInterface::ToggleMap);
+	Keys->BindKey(EKeys::F10,IE_Pressed,this,&UCityInterface::Hide);
+	PC->PushInputComponent(Keys);
+	PC->OnPossessedPawnChanged.AddDynamic(this,&UCityInterface::OnPawn);
+	OnPawn(nullptr,PC->GetPawn());
+	Change(bTitle?ECityPage::Title:ECityPage::HUD);
+	if (!bTitle)
+	{
+		Refresh();
+		GetWorld()->GetTimerManager().SetTimer(RefreshTimer,this,&UCityInterface::Refresh,1.f/30,true);
+	}
+#if WITH_EDITOR && WITH_DEV_AUTOMATION_TESTS
+	extern void StartCityReview(UCityInterface*);
+	StartCityReview(this);
+#endif
+	UE_LOG(LogTemp,Display,TEXT("CITY_UI %s %s points=%d"),*GetWorld()->GetMapName(),*Screen->GetClass()->GetName(),Map.Points.Num());
+}
+
+void UCityInterface::Deinitialize()
+{
+	if (GetWorld()) GetWorld()->GetTimerManager().ClearTimer(RefreshTimer);
+	if (Player.IsValid())
+	{
+		Player->OnPossessedPawnChanged.RemoveDynamic(this,&UCityInterface::OnPawn);
+		if (Keys) Player->PopInputComponent(Keys);
+	}
+	if (Interaction.IsValid()) Interaction->OnInteractionTargetChanged.RemoveDynamic(this,&UCityInterface::OnTarget);
+	if (Settings.Deadline) Settings.Cancel();
+	if (Screen) Screen->RemoveFromParent();
+	Super::Deinitialize();
+}
+
+void UCityInterface::TuneLook()
+{
+	auto* PC=Player.Get();
+	if (!PC || !PC->GetCharacter()) return;
+	auto* Input=Cast<UEnhancedPlayerInput>(PC->PlayerInput);
+	auto* Look=FindObject<UInputAction>(nullptr,TEXT("/Game/Input/Actions/IA_MouseLook.IA_MouseLook"));
+	const auto* Instance=(Input && Look)?Input->FindActionInstanceData(Look):nullptr;
+	if (!Instance) return;
+	for (const auto& Mod: Instance->GetModifiers())
+	{
+		if (auto* Scalar=Cast<UInputModifierScalar>(Mod))
+		{
+			const float Gain=Settings.Current.FootGain;
+			const FVector Desired(Gain,Settings.Current.bFlipFoot?-Gain:Gain,1);
+			if (Scalar->Scalar!=Desired)
+			{
+				Scalar->Scalar=Desired;
+				UE_LOG(LogTemp,Display,TEXT("CITY_LOOK gain %.2f"),Gain);
+			}
+		}
+	}
+}
+
+void UCityInterface::OnPawn(APawn* Previous,APawn* Next)
+{
+	if (Interaction.IsValid()) Interaction->OnInteractionTargetChanged.RemoveDynamic(this,&UCityInterface::OnTarget);
+	Interaction=Next?Next->FindComponentByClass<UInteractionComponent>():nullptr;
+	if (Interaction.IsValid()) Interaction->OnInteractionTargetChanged.AddDynamic(this,&UCityInterface::OnTarget);
+	OnTarget(Interaction.IsValid()?Interaction->GetInteractionTarget():nullptr);
+	bInVehicle=IsValid(Cast<ADriveableCar>(Next));
+	if (Next && !bInVehicle)
+	{
+		if (auto* Arm=Next->FindComponentByClass<USpringArmComponent>()) Arm->CameraRotationLagSpeed=24.f;
+		GetWorld()->GetTimerManager().SetTimerForNextTick(this,&UCityInterface::TuneLook);
+	}
+}
+
+void UCityInterface::OnTarget(AActor* Target)
+{
+	bDirtyHUD=true;
+	Prompt.Reset(); ObjectName.Reset();
+	if (!IsValid(Target) || !Interaction.IsValid()) return;
+	Prompt=IInteractable::Execute_GetInteractionPrompt(Target,Interaction->GetOwner()).ToString();
+	if (Prompt==TEXT("Press E to rotate the object")) Prompt=TEXT("Повернуть");
+	Prompt.RemoveFromStart(TEXT("E — "));
+	ObjectName=IInteractable::Execute_GetInteractionName(Target).ToString();
+}
+
+void UCityInterface::Refresh()
+{
+	if (!Player.IsValid() || Page!=ECityPage::HUD) return;
+	APawn* Pawn=Player->GetPawn();
+	if (!Pawn) return;
+	const double Now=FPlatformTime::Seconds();
+	if (Now-LastUpdate<.01) return;
+	const float Dt=FMath::Min(.2,Now-LastUpdate);
+	LastUpdate=Now;
+	Position=FCityMap::ToMap(Pawn->GetActorLocation());
+	const float Angle=Player->PlayerCameraManager?Player->PlayerCameraManager->GetCameraRotation().Yaw:Pawn->GetActorRotation().Yaw;
+	Heading=FRotator::NormalizeAxis(Heading+FMath::FindDeltaAngleDegrees(Heading,Angle)*(1.f-FMath::Exp(-24.f*Dt)));
+	MiniRange=FMath::FInterpTo(MiniRange,(bInVehicle?210.f:116.f)/Settings.Current.Zoom,Dt,5.f);
+	if (auto* Car=Cast<ADriveableCar>(Pawn)) Speed=Car->GetVelocity().Size2D()*.036f;
+	if (Now-LastPlace>.35)
+	{
+		TuneLook();
+		const auto Name=Map.Place(Position);
+		if (Place!=Name) { Place=Name; PlaceAt=Now; }
+		LastPlace=Now;
+	}
+	if (!Screen || bHidden) return;
+	const auto& Options=Settings.Current;
+	bool bRepaint=false;
+	if (Options.bShowFPS && (!SampleAt || Now-SampleAt>=.5))
+	{
+		if (SampleAt)
+		{
+			const int32 FPS=FMath::RoundToInt(double(GFrameCounter-SampleFrame)/(Now-SampleAt));
+			const FString Label=FString::Printf(TEXT("%d FPS"),FPS);
+			bRepaint=FPSLabel!=Label;
+			FPSLabel=Label;
+		}
+		SampleAt=Now;
+		SampleFrame=GFrameCounter;
+	}
+	if (Options.bHUD)
+	{
+		const double Age=Now-PlaceAt;
+		const bool bFade=Age<.35 || (Age>4.3 && Age<5.);
+		const bool bMapMoved=Options.bMap && (!PaintedPosition.Equals(Position,.02)
+			|| FMath::Abs(FMath::FindDeltaAngleDegrees(PaintedHeading,Heading))>.1f
+			|| !FMath::IsNearlyEqual(PaintedRange,MiniRange,.05f));
+		if (bDirtyHUD || bMapMoved || bFading || bFade || (bInVehicle && PaintedSpeed!=FMath::RoundToInt(Speed)))
+		{
+			PaintedPosition=Position;
+			PaintedHeading=Heading;
+			PaintedRange=MiniRange;
+			PaintedSpeed=FMath::RoundToInt(Speed);
+			bDirtyHUD=false;
+			bRepaint=true;
+		}
+		bFading=bFade;
+	}
+	if (bRepaint) Screen->GetCachedWidget()->Invalidate(EInvalidateWidgetReason::Paint);
+}
+
+void UCityInterface::SetObjective(FText Title,FText Detail){bDirtyHUD=true;Objective=Title.ToString();Context=Detail.ToString();}
+void UCityInterface::SetMapMarker(FName Id,FVector Location,FText Name)
+{
+	bDirtyHUD=true;
+	if (Name.IsEmpty()) Markers.Remove(Id);
+	else Markers.Add(Id,FCityPoint{FCityMap::ToMap(Location),Name.ToString(),{},false});
+}
+void UCityInterface::TogglePause(){Action(ECityAction::Pause);}
+void UCityInterface::ToggleMap(){Action(ECityAction::Map);}
+void UCityInterface::Hide(){Action(ECityAction::Hide);}
+
+void UCityInterface::Change(ECityPage Next)
+{
+	auto* PC=Player.Get();
+	if (!PC || !Screen) return;
+	SampleAt=0; FPSLabel.Reset(); bDirtyHUD=true;
+	const bool Game=Next==ECityPage::HUD;
+	Page=Next;
+	ChangedAt=FPlatformTime::Seconds();
+	if (!Game)
+	{
+		const double StartTime=ChangedAt;
+		FTSTicker::GetCoreTicker().AddTicker(FTickerDelegate::CreateWeakLambda(this,[this,StartTime](float)
+		{
+			if(!Player.IsValid() || !Screen || StartTime!=ChangedAt) return false;
+			CheckVideo();
+			Screen->InvalidateLayoutAndVolatility();
+			return Page==ECityPage::Confirm || FPlatformTime::Seconds()-StartTime<.22;
+		}),Next==ECityPage::Confirm?.2f:.033f);
+	}
+	if (!bTitle) UGameplayStatics::SetGamePaused(GetWorld(),!Game);
+	PC->FlushPressedKeys();
+	PC->bShowMouseCursor=!Game;
+	Screen->SetVisibility(Game?ESlateVisibility::HitTestInvisible:ESlateVisibility::Visible);
+	if (Game)
+	{
+		// Discard the cursor warp generated by Slate when recapturing a window.
+		if (!bTitle && !PC->IsLookInputIgnored())
+		{
+			PC->SetIgnoreLookInput(true);
+			FTSTicker::GetCoreTicker().AddTicker(FTickerDelegate::CreateWeakLambda(PC,[PC](float)
+			{
+				PC->SetIgnoreLookInput(false);
+				return false;
+			}),.095f);
+		}
+		if (!bTitle && !GetWorld()->IsPlayInEditor())
+		{
+			int32 Width=0,Height=0;
+			PC->GetViewportSize(Width,Height);
+			if (Width && Height) PC->SetMouseLocation(Width/2,Height/2);
+		}
+		PC->SetInputMode(FInputModeGameOnly());
+		Refresh();
+	}
+	else
+	{
+		PC->SetInputMode(FInputModeUIOnly().SetWidgetToFocus(Screen->TakeWidget()).SetLockMouseToViewportBehavior(EMouseLockMode::DoNotLock));
+		Screen->SetKeyboardFocus();
+	}
+	Screen->InvalidateLayoutAndVolatility();
+}
+void UCityInterface::CheckVideo()
+{
+	if (Page==ECityPage::Confirm && FPlatformTime::Seconds()>=Settings.Deadline) Action(ECityAction::Back);
+}
+
+void UCityInterface::Action(ECityAction Cmd,int Param,int Direction)
+{
+	using A=ECityAction; using P=ECityPage;
+	if (!Player.IsValid()) return;
+	switch (Cmd)
+	{
+	case A::Pause: if (Page==P::HUD) Change(P::Pause); else if (Page==P::Pause) Change(P::HUD); break;
+	case A::Resume: Change(P::HUD); break;
+	case A::Map:
+		if (Page==P::Map){Change(Parent); break;}
+		if (Page!=P::HUD && Page!=P::Pause) break;
+		Parent=Page; Map.Center=Position; Map.Zoom=1.65; Change(P::Map); break;
+	case A::Center: Map.Center=Position; break;
+	case A::Clear: Map.Destination.Reset(); Map.Selection=INDEX_NONE; break;
+	case A::Target: if(Map.Points.IsValidIndex(Map.Selection)) Map.Destination=Map.Points[Map.Selection].Pos; break;
+	case A::Zoom: Map.Magnify(Direction>0?1.32:1./1.32,Map.Center);break;
+	case A::Hide:
+		bHidden=!bHidden; SampleAt=0; FPSLabel.Reset(); bDirtyHUD=true;
+		if (Screen) Screen->InvalidateLayoutAndVolatility();
+		break;
+	case A::Settings: Parent=Page; Settings.Draft=Settings.Current; Settings.Tab=0; Change(P::Settings); break;
+	case A::Tab: Settings.Tab=Param;break;
+	case A::Adjust:
+		if (Settings.Active(Param,GetWorld()->IsPlayInEditor())) Settings.Adjust(Param,Direction);
+		break;
+	case A::Apply:
+		Settings.Apply(GetWorld()->IsPlayInEditor());
+		if (Settings.Deadline) Change(P::Confirm);
+		else {TuneLook();Change(Parent);}
+		break;
+	case A::Accept: Settings.Confirm();TuneLook();Change(Parent);break;
+	case A::Defaults: Settings.Defaults(); break;
+	case A::About: Parent=Page;Change(P::About);break;
+	case A::Controls: Parent=Page;Change(P::Controls);break;
+	case A::Quit: Parent=Page; Change(P::Quit);break;
+	case A::Exit: UKismetSystemLibrary::QuitGame(GetWorld(),Player.Get(),EQuitPreference::Quit,false);break;
+	case A::NewGame: case A::Main:
+		UGameplayStatics::SetGamePaused(GetWorld(),false);
+		UGameplayStatics::OpenLevel(GetWorld(),Cmd==A::Main?TEXT("/Game/Maps/IronFelix_Menu"):TEXT("/Game/Maps/Petrograd/Main/Petrograd_Blockout"));
+		break;
+	case A::Back:
+		if (Page==P::Confirm){Settings.Cancel();Change(P::Settings);}
+		else if (Page==P::Pause) Change(P::HUD);
+		else if (Page!=P::Title && Page!=P::HUD) {if(Page==P::Settings)Settings.Cancel();Change(Parent);}
+		break;
+	default:break;
+	}
+}

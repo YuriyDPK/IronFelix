@@ -3,7 +3,7 @@ GameName=IronFelix
 
 [/Script/EngineSettings.GameMapsSettings]
 EditorStartupMap=/Game/Maps/Petrograd/Main/Petrograd_Blockout.Petrograd_Blockout
-GameDefaultMap=/Game/Maps/Petrograd/Main/Petrograd_Blockout.Petrograd_Blockout
+GameDefaultMap=/Game/Maps/IronFelix_Menu.IronFelix_Menu
 TransitionMap=
 bUseSplitscreen=True
 TwoPlayerSplitscreenLayout=Horizontal
@@ -98,3 +98,6 @@ bReportStats=False
 ConnectionType=USBOnly
 bUseManualIPAddress=False
 ManualIPAddress=
+
+[/Script/NavigationSystem.RecastNavMesh]
+DefaultMaxSearchNodes=8192

@@ -95,8 +95,15 @@ bool FCarPIETest::RunTest(const FString& Parameters)
 			auto* Arm = Car->FindComponentByClass<USpringArmComponent>();
 			const FRotator Heading = Car->GetActorRotation();
 			FVehicleOrbit Orbit;
-			Orbit.Update(*Arm,FVector2D(2100,800),*Car->VehicleSetup,.016f);
-			TestTrue(TEXT("Orbit wraps and clamps"),FMath::IsNearlyEqual(Orbit.Yaw,102.f,.1f) && Orbit.Pitch == Car->VehicleSetup->PitchMin);
+			const UVehicleSetup& Config = *Car->VehicleSetup;
+			TestTrue(TEXT("C24 brake and orbit tuning"), Config.Braking > 860.f && Config.BrakingGrip > Config.Grip &&
+				Config.Sensitivity > .22f && Config.bInvertMouseY);
+			Orbit.Update(*Arm,FVector2D(0,10),Config,.016f);
+			TestTrue(TEXT("Vehicle pitch reversed"), Orbit.Pitch > -14.f);
+			Orbit.Update(*Arm,FVector2D(0,-800),Config,.016f);
+			TestTrue(TEXT("Orbit clamps down"), Orbit.Pitch == Config.PitchMin);
+			Orbit.Update(*Arm,FVector2D(2100,800),Config,.016f);
+			TestTrue(TEXT("Orbit wraps and clamps"),FMath::IsNearlyEqual(Orbit.Yaw,FRotator::NormalizeAxis(2100.f * Config.Sensitivity),.1f) && Orbit.Pitch == Config.PitchMax);
 			for (int32 N=0; N<140; ++N) { Orbit.Update(*Arm,FVector2D::ZeroVector,*Car->VehicleSetup,.05f); }
 			TestTrue(TEXT("Auto return keeps vehicle heading"),FMath::Abs(Orbit.Yaw)<.1f && Heading.Equals(Car->GetActorRotation()));
 			AddInfo(FString::Printf(TEXT("V8 seat %s head %s"),*Car->GetActorLocation().ToString(),

@@ -4,6 +4,8 @@
 
 ## Текущее состояние
 
+После приёмки участка №2 доступны [Руссо-Балт С24](Docs/VEHICLES.md), [увеличенные скорости персонажа](Docs/LOCOMOTION_CAMERA.md) и [оптимизация архитектуры на M4](Docs/PERFORMANCE.md). Машина стоит правее тестового блока. E у борта — сесть, WASD — ехать, пробел — тормоз, E после остановки — выйти.
+
 **Участок №2 · Адмиралтейство, Дворцовая площадь и Эрмитаж.** Участок принят пользователем. [План](Docs/Historical/Palace_plan.svg) · [источники](Docs/Historical/Palace_sources.md) · [галерея](Saved/Palace/Review.html) · [проверка в редакторе](Docs/PETROGRAD_BLOCKOUT.md).
 
 **Итерация №7 · участок №1 принят.** Откройте /Game/Maps/Petrograd/Main/Petrograd_Blockout. [Маршрут](Docs/PETROGRAD_BLOCKOUT.md) · [план](Docs/Historical/East_plan.svg) · [реестр](Docs/Historical/East_1917.md) · [галерея сравнения](Saved/East/Review.html). Галерея хранится локально в Saved.

@@ -20,6 +20,7 @@ void UCharacterLocomotionComponent::BeginPlay()
 	Super::BeginPlay();
 	if (ACharacter* Character = Cast<ACharacter>(GetOwner()))
 	{
+		Character->ReceiveControllerChangedDelegate.AddDynamic(this, &UCharacterLocomotionComponent::OnControllerChanged);
 		if (UCharacterMovementComponent* Movement = Character->GetCharacterMovement())
 		{
 			Movement->MaxAcceleration = Acceleration;
@@ -41,7 +42,23 @@ void UCharacterLocomotionComponent::EndPlay(const EEndPlayReason::Type EndPlayRe
 {
 	if (GetWorld()) { GetWorld()->GetTimerManager().ClearTimer(BindInputTimer); }
 	CleanupInput();
+	if (ACharacter* Character = Cast<ACharacter>(GetOwner()))
+	{
+		Character->ReceiveControllerChangedDelegate.RemoveDynamic(this, &UCharacterLocomotionComponent::OnControllerChanged);
+	}
 	Super::EndPlay(EndPlayReason);
+}
+
+void UCharacterLocomotionComponent::OnControllerChanged(APawn* Pawn, AController* OldController, AController* NewController)
+{
+	GetWorld()->GetTimerManager().ClearTimer(BindInputTimer);
+	CleanupInput();
+	StopSprint();
+	if (NewController && NewController->IsLocalPlayerController())
+	{
+		// On possession the new input component is created after this notification.
+		GetWorld()->GetTimerManager().SetTimer(BindInputTimer, this, &UCharacterLocomotionComponent::TryBindInput, 0.05f, true);
+	}
 }
 
 void UCharacterLocomotionComponent::TryBindInput()

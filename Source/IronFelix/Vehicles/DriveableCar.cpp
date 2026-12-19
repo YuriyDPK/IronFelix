@@ -11,6 +11,7 @@
 #include "Components/InputComponent.h"
 #include "Components/StaticMeshComponent.h"
 #include "Engine/World.h"
+#include "WorldPartition/WorldPartitionSubsystem.h"
 #include "GameFramework/Character.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "GameFramework/PlayerController.h"
@@ -76,6 +77,34 @@ void ADriveableCar::BeginPlay()
 	check(Doors.IsValidIndex(VehicleSetup->DoorIndex));
 	DriverDoor->Bind(Doors[VehicleSetup->DoorIndex], VehicleSetup->OpenAngle);
 	Suspension->Initialize(Hull,Wheels,VehicleSetup);
+	if (auto* WP=GetWorld()->GetSubsystem<UWorldPartitionSubsystem>())
+		WP->RegisterStreamingSourceProvider(this);
+}
+
+void ADriveableCar::EndPlay(const EEndPlayReason::Type Reason)
+{
+	if (auto* WP=GetWorld()->GetSubsystem<UWorldPartitionSubsystem>())
+		WP->UnregisterStreamingSourceProvider(this);
+	Super::EndPlay(Reason);
+}
+
+bool ADriveableCar::GetStreamingSource(FWorldPartitionStreamingSource& Source) const
+{
+	if (State!=ECarPhase::Driving || !IsLocallyControlled() || !VehicleSetup) return false;
+	FVector Travel=Hull->GetPhysicsLinearVelocity();
+	Travel.Z=0;
+	if (Travel.SizeSquared()<FMath::Square(200.)) return false;
+
+	// Supplement the player's 360 degree source. Follow actual travel, including reverse.
+	const FVector Lead=Travel.GetClampedToMaxSize(VehicleSetup->TopSpeedKmh/.036f)*3.;
+	Source=FWorldPartitionStreamingSource(GetFName(),GetActorLocation()+Lead,Travel.Rotation(),
+		EStreamingSourceTargetState::Activated,false,EStreamingSourcePriority::High,false);
+	Source.TargetGrids.Add(TEXT("MainPartition"));
+	Source.bUseVelocityContributionToCellsSorting=true;
+	auto& Cone=Source.Shapes.AddDefaulted_GetRef();
+	Cone.bIsSector=true;
+	Cone.SectorAngle=65.f;
+	return true;
 }
 
 bool ADriveableCar::CanInteract_Implementation(AActor* Interactor) const

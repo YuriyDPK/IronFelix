@@ -5,6 +5,7 @@
 #include "../Interaction/Interactable.h"
 #include "VehicleOrbit.h"
 #include "DriverPose.h"
+#include "WorldPartition/WorldPartitionStreamingSource.h"
 #include "DriveableCar.generated.h"
 
 class UBoxComponent;
@@ -23,7 +24,7 @@ enum class ECarPhase : uint8
 
 /** Single-player touring car. Visual parts are authored in vehicle space, +X forward. */
 UCLASS()
-class IRONFELIX_API ADriveableCar : public APawn, public IInteractable
+class IRONFELIX_API ADriveableCar : public APawn, public IInteractable, public IWorldPartitionStreamingSourceProvider
 {
 	GENERATED_BODY()
 
@@ -40,6 +41,9 @@ public:
 
 	ECarPhase Phase() const { return State; }
 	virtual void BeginPlay() override;
+	virtual void EndPlay(const EEndPlayReason::Type Reason) override;
+	virtual bool GetStreamingSource(FWorldPartitionStreamingSource& Source) const override;
+	virtual const UObject* GetStreamingSourceOwner() const override { return this; }
 
 protected:
 	virtual void SetupPlayerInputComponent(UInputComponent* Input) override;

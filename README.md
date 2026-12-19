@@ -4,7 +4,11 @@
 
 ## Текущее состояние
 
-**Петроград · конец декабря 1917 года по старому стилю.** [Открыть атлас](Docs/Historical/Expansion_1917.html) локально в браузере или посмотреть [обзор](Docs/Historical/Expansion_A.svg) и [исторические поправки](Docs/Historical/Expansion_1917.md). Для проверки этапа B доступны [Исаакиевский сектор](Docs/Historical/Isaac_1917.md) и [галерея на рабочей машине](Saved/Isaac/Review.html).
+**Интерфейс и стриминг приняты.** [Запуск, HUD, настройки и пауза](Docs/UI_SYSTEM.md) · [План Петрограда](Docs/MAP_SYSTEM.md) · [Кадры из игры](Saved/Interface/Review.html). Отдельная игра открывает стартовое меню, редактор открывает Petrograd_Blockout. M открывает план, P или Esc ставит игру на паузу, F10 скрывает HUD. В прежних локальных конфигурациях замените только GameDefaultMap на значение из шаблона, сохранив остальные параметры.
+
+**Петроград · конец декабря 1917 года по старому стилю.** [Открыть атлас](Docs/Historical/Expansion_1917.html) локально в браузере или посмотреть [обзор](Docs/Historical/Expansion_A.svg) и [исторические поправки](Docs/Historical/Expansion_1917.md). Этап B принят. Доступны [Исаакиевский сектор](Docs/Historical/Isaac_1917.md) и [галерея на рабочей машине](Saved/Isaac/Review.html).
+
+**Этап C принят.** [Михайловский сектор и два маршрута от Невского](Docs/Historical/Mikhail_1917.md) · [панорамы, улицы и шесть фотосопоставлений](Saved/Mikhail/Review.html) · [реестр](Docs/Historical/Mikhail_register.json). У Руссо-Балта увеличена чувствительность камеры, изменено направление вертикальной оси и усилено торможение. [Параметры и управление](Docs/VEHICLES.md). Для существующей установки проверьте в локальном `Config/DefaultEngine.ini` параметр `DefaultMaxSearchNodes=8192` секции `[/Script/NavigationSystem.RecastNavMesh]` по [шаблону](Config/DefaultEngine.ini.example). Он нужен для длинных маршрутов от старта.
 
 **Итерация №8 принята.** [Сценарий проверки автомобиля](Docs/VEHICLES.md) · [контрольные кадры на рабочей машине](Saved/V8/Review.html). На основной карте наведитесь на Руссо-Балт и нажмите E. После посадки управляйте WASD, вращайте камеру мышью, тормозите пробелом. После полной остановки нажмите E для выхода.
 
@@ -27,7 +31,7 @@
   ```sh
   '/Users/Shared/Epic Games/UE_5.9/Engine/Binaries/Mac/UnrealEditor' "$(pwd)/IronFelix.uproject"
   ```
-- Стартовая карта редактора и игры: `/Game/Maps/Petrograd/Main/Petrograd_Blockout`; Game Mode: `/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode`. Устаревшие карты и резервные копии сохранены.
+- Редактор открывает `/Game/Maps/Petrograd/Main/Petrograd_Blockout`. Стартовое меню игры находится в `/Game/Maps/IronFelix_Menu`. Город использует Game Mode `/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode`. Устаревшие карты и резервные копии сохранены.
 - Для проверки на Mac дважды щёлкните [PlayM4.command](Scripts/Petrograd/PlayM4.command) в Finder. Скрипт запускает игру с профилем M4 в окне 1280×720 без записи замеров. Требуется собранный IronFelixEditor. Обычный запуск остаётся без принудительного профиля.
 - Git и Git LFS установлены. Локальный репозиторий и LFS настроены; `origin` указывает на репозиторий GitHub IronFelix.
 

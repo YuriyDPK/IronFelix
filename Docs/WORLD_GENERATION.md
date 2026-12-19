@@ -234,3 +234,56 @@ python3 -B "$N/isaac_gallery.py"
 ```
 
 Для одного реестра есть параметр --register-only. Галерея использует локальные исторические фотографии с номерами карточек в Saved/Isaac либо оставляет ссылки на оригиналы. Виды Blender изолируют только B. Виды PIE включают ранее принятые ансамбли. Проверку движения с прогревом описывает [протокол измерений](PERFORMANCE.md).
+
+## Этап C · Екатерининский канал и Михайловская площадь
+
+Сектор mikhail использует те же переменные окружения и порядок команд, что B. Выполнять по одному процессу с закрытым рабочим редактором. В приведённых выше командах для B заменить isaac на mikhail и Isaac на Mikhail. Для проверки геометрии использовать check_mikhail.py. Проверки плана можно запустить из Scripts/Petrograd/Nevsky командами ниже.
+
+```sh
+python3 -B -m unittest test_plan
+PYTHONPATH=. python3 -B -m unittest discover -s expansion
+python3 -B check_mikhail.py
+```
+
+- Снимки Editor в Tests называются Petrograd_BeforeMikhail и Mikhail_Sandbox. Копии содержат внешние пакеты. Для повторного прогона использовать существующий Sandbox. Не перезаписывать резервную карту. NEV_EXTEND=1 разрешает только первую установку при наличии копии, всех 17 + 37 + 20 + 91 акторов предыдущих групп и полного набора C.
+- Сверить Saved/Mikhail/Build/manifest.json и imported.json. Импорт сверяет размеры по исходному LOD0 с точностью 1 см, для сохранённых Nanite-моделей читает вершины через встроенный Geometry Script. Увеличенная область отсечения Nanite не используется для вычисления фактического размера.
+- Акторы имеют тег IronFelix_Mikhail и постоянный NEV_ID_. Для выборочного обновления, например храма, задать NEV_ONLY=C01. Перед ручными правками ставить Nevsky_Manual. Предыдущие ревизии FBX-пакетов и копии карт не включать в публикацию автоматически. Имена актуальных пакетов даёт imported.json.
+- При NEV_LODS=1 для архитектуры от 9000 треугольников используется Nanite с полным исходным и резервным разрешением. Берега, вода и общий ISM деревьев исключены. Повторный запуск на копии должен вывести NEV_APPLY с 0 замен и 0 удалений. На основной карте ожидаются NEV_VERIFIED с 66 объектами и 179 защищёнными. Проверять BuildPaths и итог Map Check.
+- NEV_SECTOR=mikhail и NEV_TARGET=main в inspect_pie.py выбирают основной уровень и 14 видов. NEV_NAV_ONLY=1 пропускает съёмку. Проверять полные пути от старта, соседние узлы обеих цепочек, поверхность, швы и отсутствие MIKHAIL_OBSTRUCTION. Скрипт изменяет только временный мир PIE и завершает свой процесс Editor.
+- Команда python3 -B mikhail_gallery.py --register-only пересобирает реестр из манифеста. Без флага требуется отрендерить сектор через render.py и снять виды Metal PIE. Каталог Saved/Mikhail/Review.html остаётся локальным. Если локальных исторических изображений нет, в нём используются ссылки на карточки.
+
+Для длинных маршрутов синхронизировать параметр DefaultMaxSearchNodes=8192 секции [/Script/NavigationSystem.RecastNavMesh] из Config/DefaultEngine.ini.example в существующий локальный DefaultEngine.ini. Не заменять остальные настройки. Для проверки полного комплекта локальных журналов и CSV выполнить из каталога генератора команду `python3 -B mikhail_report.py MikhailBefore MikhailAfter MikhailCanal`. Она использует MikhailSandbox2, MikhailMain, MikhailPIE и отдельную запись MikhailNavigation с полным набором навигационных проверок.
+
+## Генерация со стримингом
+
+С №9 при открытии основной карты в редакторе может быть видна только часть города. До индексации и после повторного открытия apply_level.py загружает весь список дескрипторов World Partition. Не считайте отсутствие актора среди загруженных признаком удаления. Для осмотра всей сцены в Python редактора на открытой основной карте выполните
+
+```python
+import unreal as u
+wp = u.WorldPartitionBlueprintLibrary
+wp.load_actors([d.guid for d in wp.get_actor_descs()])
+```
+
+Первая установка стриминга выполнена через Scripts/Interface/streaming.py в отдельном сеансе. Скрипт предназначен для перехода с исходного полностью загруженного мира. Сначала используется Streaming_Sandbox. Для основной карты требуется явное CITY_GRID=main и резервная версия. Повторять миграцию при обычном экспорте не нужно. Машина, PAdmiralty, PWinter, EKazan, EColonnade, I01, C01 и C02 сохраняются до переключения сетки. При добавлении нового сектора сверяйте [обновление плана](MAP_SYSTEM.md) и видимость на дальних проездах.
+
+## Сборка HLOD после изменения города
+
+Работайте с закрытым редактором, после полной сборки IronFelixEditor. Не запускайте сборку модуля параллельно с командлетами. Скрипт Nevsky/apply_level.py назначает слои новым акторам основной карты по ключу NEV_ID_. При изменении исторического реестра сначала проверьте список ключей, исключения и контрольное количество в Scripts/Streaming/layers.py. Учитывайте загруженные HLOD при подсчёте акторов, сверяйте именно теги города.
+
+Уже настроенной карте после обновления мешей нужен только построитель. Команды из корня проекта в zsh.
+
+```sh
+UE="/Users/Shared/Epic Games/UE_5.9/Engine/Binaries/Mac"
+P="$PWD/IronFelix.uproject"
+MAP=/Game/Maps/Petrograd/Main/Petrograd_Blockout
+mkdir -p Saved/Streaming
+"$UE/UnrealEditor-Cmd" "$P" "$MAP" -run=WorldPartitionBuilderCommandlet \
+  -Builder=WorldPartitionHLODsBuilder -SetupHLODs -BuildHLODs \
+  -AllowCommandletRendering -SCCProvider=None -unattended -nop4 -NoSound -nosplash
+"$UE/UnrealEditor-Cmd" "$P" -run=pythonscript -script="$PWD/Scripts/Streaming/audit.py" \
+  -EnablePlugins=PythonScriptPlugin -AllowCommandletRendering -unattended -nop4 -NoSound
+```
+
+Запускайте вторую команду после успеха первой. Сверяйте отчёт построителя, предупреждения и число созданных пакетов. Инвентарь и жёсткие зависимости сохраняются в Saved/Streaming. Для повторного Cook нужны исходная карта, внешние акторы и три слоя Content/Environment/Streaming. Не перемещайте эти файлы вручную.
+
+Однократная миграция исходного состояния выполнялась отдельным процессом Editor с Python, как для audit.py, но со скриптом layers.py и переменными CITY_SIZE=128 и CITY_RADIUS=200. Старый скрипт Interface/streaming.py защищён от сброса радиуса основной карты после миграции. Резервную карту не перезаписывать. См. [WORLD_STREAMING](WORLD_STREAMING.md).

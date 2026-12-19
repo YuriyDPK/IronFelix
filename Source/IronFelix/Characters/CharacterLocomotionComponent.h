@@ -20,13 +20,13 @@ public:
 	UCharacterLocomotionComponent();
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Locomotion|Speed", meta=(ClampMin="1.0", Units="cm/s"))
-	float WalkSpeed = 140.0f;
+	float WalkSpeed = 175.0f;
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Locomotion|Speed", meta=(ClampMin="1.0", Units="cm/s"))
-	float RunSpeed = 250.0f;
+	float RunSpeed = 312.5f;
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Locomotion|Speed", meta=(ClampMin="1.0", Units="cm/s"))
-	float SprintSpeed = 425.0f;
+	float SprintSpeed = 531.25f;
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Locomotion|Movement", meta=(ClampMin="1.0"))
 	float Acceleration = 1000.0f;
@@ -60,6 +60,9 @@ protected:
 	virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
 
 private:
+	UFUNCTION()
+	void OnControllerChanged(APawn* Pawn, AController* OldController, AController* NewController);
+
 	void TryBindInput();
 	void ToggleWalk();
 	void StartSprint();

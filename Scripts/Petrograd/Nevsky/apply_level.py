@@ -3,6 +3,7 @@
 if not __debug__:
     raise RuntimeError("Run with Python assertions enabled for the generation checks.")
 
+import runpy
 import hashlib
 import json
 import os
@@ -13,23 +14,50 @@ import unreal as u
 
 base = "/Game/Maps/Petrograd/"
 sector = os.environ.get("NEV_SECTOR", "west")
-assert sector in ("east", "west", "palace", "isaac")
+assert sector in ("east", "west", "palace", "isaac", "mikhail")
+mikhail = sector == "mikhail"
 isaac = sector == "isaac"
 palace = sector == "palace"
 extension = sector != "west"
 target = {
     "sandbox": base
     + (
-        "Tests/Isaac_Sandbox" if isaac else "Tests/Palace_Sandbox"
-        if palace
-        else "Tests/East_Sandbox" if extension else "Tests/Nevsky_Sandbox"
+        "Tests/Mikhail_Sandbox"
+        if mikhail
+        else (
+            "Tests/Isaac_Sandbox"
+            if isaac
+            else (
+                "Tests/Palace_Sandbox"
+                if palace
+                else "Tests/East_Sandbox" if extension else "Tests/Nevsky_Sandbox"
+            )
+        )
     ),
     "main": base + "Main/Petrograd_Blockout",
 }[os.environ["NEV_TARGET"]]
 root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "Isaac/Build" if isaac else "Palace/Build" if palace else "East/Build" if extension else "Nevsky/Build"
+    "Mikhail/Build"
+    if mikhail
+    else (
+        "Isaac/Build"
+        if isaac
+        else "Palace/Build" if palace else "East/Build" if extension else "Nevsky/Build"
+    )
 )
-tag = "IronFelix_Isaac" if isaac else "IronFelix_NevskyPalace" if palace else "IronFelix_NevskyEast" if extension else "IronFelix_Nevsky"
+tag = (
+    "IronFelix_Mikhail"
+    if mikhail
+    else (
+        "IronFelix_Isaac"
+        if isaac
+        else (
+            "IronFelix_NevskyPalace"
+            if palace
+            else "IronFelix_NevskyEast" if extension else "IronFelix_Nevsky"
+        )
+    )
+)
 old = "IronFelix_Petrograd_Generated"
 lock = "Nevsky_Manual"
 levels = u.get_editor_subsystem(u.LevelEditorSubsystem)
@@ -110,7 +138,31 @@ def apply():
     data = json.loads((root / "imported.json").read_text())
     manifest = json.loads((root / "manifest.json").read_text())["assets"]
     assert {k: {x: y for x, y in d.items() if x != "path"} for k, d in data.items()} == manifest
-    if isaac:
+    if mikhail:
+        assert len(data) == 66 and all(k.startswith("C") for k in data)
+        assert {
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "CWater",
+            "CTrees",
+        } <= data.keys()
+        assert not {"C07", "C15", "C16"}.intersection(data)
+        for other, count in (
+            ("IronFelix_Nevsky", 17),
+            ("IronFelix_NevskyEast", 37),
+            ("IronFelix_NevskyPalace", 20),
+            ("IronFelix_Isaac", 91),
+        ):
+            assert sum(other in map(str, a.tags) for a in actors.get_all_level_actors()) == count
+    elif isaac:
         assert all(k.startswith("I") for k in data)
         assert {"I01","I02","I03","I04","I05","I12","IRoad","IMoika"} <= data.keys()
         for other, count in (("IronFelix_Nevsky",17),("IronFelix_NevskyEast",37),("IronFelix_NevskyPalace",20)):
@@ -127,7 +179,16 @@ def apply():
             and not legacy
             and os.getenv("NEV_EXTEND") == "1"
             and lib.does_asset_exist(
-                base + ("Tests/Petrograd_BeforeIsaac" if isaac else "Tests/Petrograd_BeforePalace07" if palace else "Tests/Petrograd_BeforeEast07")
+                base
+                + (
+                    "Tests/Petrograd_BeforeMikhail"
+                    if mikhail
+                    else (
+                        "Tests/Petrograd_BeforeIsaac"
+                        if isaac
+                        else "Tests/Petrograd_BeforePalace07" if palace else "Tests/Petrograd_BeforeEast07"
+                    )
+                )
             )
             and (
                 not palace
@@ -162,7 +223,7 @@ def apply():
         expected[key] = m.get_path_name()
         loc = u.Vector(*info["location"])
         if a:
-            if isaac:
+            if isaac or mikhail:
                 assert (a.get_actor_location()-loc).length()<0.5, "Moved manually, add "+lock
                 assert max(abs(t) for t in (a.get_actor_rotation().roll,a.get_actor_rotation().pitch,a.get_actor_rotation().yaw))<.01, "Rotated manually, add "+lock
                 assert (a.get_actor_scale3d()-u.Vector(1,1,1)).length()<0.001, "Rescaled manually, add "+lock
@@ -172,7 +233,25 @@ def apply():
             if prev == m and ("instances" not in info or instance_revision(info) in map(str, a.tags)):
                 continue
         changes[key] = (m, loc, info["hash"][:12])
-    if extension and os.getenv("NEV_LODS") == "1":
+    if mikhail and os.getenv("NEV_LODS") == "1":
+        meshes = u.get_editor_subsystem(u.StaticMeshEditorSubsystem)
+        for key, (mesh, _, _) in changes.items():
+            if key in ("CEast", "CWest", "CTrees", "CWater") or data[key]["triangles"] < 9000:
+                continue
+            cfg = meshes.get_nanite_settings(mesh)
+            if not cfg.enabled:
+                cfg.enabled = True
+                cfg.keep_percent_triangles = 1.0
+                cfg.trim_relative_error = 0.0
+                cfg.fallback_relative_error = 0.0
+                cfg.fallback_percent_triangles = 1.0
+                cfg.position_precision = 4
+                meshes.set_nanite_settings(mesh, cfg, True)
+                assert lib.save_loaded_asset(mesh, False)
+            assert meshes.get_nanite_settings(mesh).enabled
+            assert meshes.get_convex_collision_count(mesh) == data[key]["hulls"]
+            print("MIKHAIL_CLUSTER", key)
+    elif extension and os.getenv("NEV_LODS") == "1":
         for key in (
             tuple(k for k in data if data[k]["triangles"] > 18000 and k not in ("IRoad","IMoika")) if isaac else (
                 "PWinter",
@@ -191,6 +270,9 @@ def apply():
         ):
             if key in changes:
                 add_distance_lod(changes[key][0], key)
+    rules = None
+    if target == base + "Main/Petrograd_Blockout" and u.EditorAssetLibrary.does_asset_exist("/Game/Environment/Streaming/HLOD_Blocks"):
+        rules = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Streaming/layers.py"))
     with u.ScopedEditorTransaction("Nevsky 1917"):
         for key, (mesh, loc, rev) in changes.items():
             a = rows.get(key)
@@ -199,7 +281,15 @@ def apply():
                     bp if "instances" in data[key] else u.StaticMeshActor, loc, u.Rotator(), False
                 )
                 a.set_actor_label("NEV_" + key)
-                a.set_folder_path("Petrograd/Isaac" if isaac else "Nevsky/Palace" if palace else "Nevsky/East" if extension else "Nevsky")
+                a.set_folder_path(
+                    "Petrograd/Mikhail"
+                    if mikhail
+                    else (
+                        "Petrograd/Isaac"
+                        if isaac
+                        else "Nevsky/Palace" if palace else "Nevsky/East" if extension else "Nevsky"
+                    )
+                )
             a.modify()
             comp = component(a)
             if "instances" in data[key]:
@@ -219,10 +309,18 @@ def apply():
                 u.Name("NEV_HASH_" + rev)
             ]
             if key not in rows:
+                if rules:
+                    name = rules["policy"][rules["category"](key)]
+                    if name:
+                        asset = u.EditorAssetLibrary.load_asset(rules["folder"] + "/HLOD_" + name)
+                        assert asset, name
+                        a.set_editor_property("hlod_layer", asset)
+                    a.set_editor_property("enable_auto_lod_generation", bool(name))
+                    a.set_editor_property("is_spatially_loaded", key not in rules["skyline"])
                 a.tags = list(a.tags) + [u.Name(tag), u.Name("NEV_ID_" + key)]
         for a in legacy:
             assert actors.destroy_actor(a)
-        if extension and not rows:
+        if extension and not rows and not mikhail:
             nav.modify()
             nav.set_actor_location(
                 u.Vector(-3000, 16000, 500) if isaac else u.Vector(8500, 16000, 500) if palace else u.Vector(-20000, 44000, 500), False, False
@@ -251,6 +349,14 @@ def finish():
     cmd("QUIT_EDITOR")
 
 
+def load_generated_world():
+    # A partial editor view would make the generator duplicate unloaded actors.
+    wp = u.WorldPartitionBlueprintLibrary
+    descriptors = wp.get_actor_descs()
+    assert descriptors, "World Partition actor index unavailable"
+    wp.load_actors([a.guid for a in descriptors])
+
+
 def tick(dt):
     try:
         t = time.monotonic() - start
@@ -258,6 +364,7 @@ def tick(dt):
             assert not save.get_dirty_map_packages() and not save.get_dirty_content_packages()
             if editor.get_editor_world().get_path_name().split(".")[0] != target:
                 assert levels.load_level(target)
+            load_generated_world()
             go("apply")
         elif stage == "apply" and t > 4:
             if apply() or os.getenv("NEV_REBUILD"):
@@ -272,6 +379,7 @@ def tick(dt):
             go("reload")
         elif stage == "reload" and t > 5:
             assert levels.load_level(target)
+            load_generated_world()
             go("verify")
         elif stage == "verify" and t > 4:
             rows, legacy, others = index()

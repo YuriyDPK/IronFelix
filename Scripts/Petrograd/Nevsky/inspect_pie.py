@@ -4,12 +4,19 @@ import time, os, math, traceback
 import unreal as u
 from pathlib import Path
 
+mikhail = os.getenv("NEV_SECTOR") == "mikhail"
 isaac = os.getenv("NEV_SECTOR") == "isaac"
 palace = os.getenv("NEV_SECTOR") == "palace"
 start_yaw = -76.7 if palace else 103.3
 east = os.getenv("NEV_SECTOR") == "east"
 out = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "Isaac/Renders" if isaac else "Palace/Renders" if palace else "East/Renders" if east else "Nevsky/Renders"
+    "Mikhail/Renders"
+    if mikhail
+    else (
+        "Isaac/Renders"
+        if isaac
+        else "Palace/Renders" if palace else "East/Renders" if east else "Nevsky/Renders"
+    )
 )
 out.mkdir(parents=True, exist_ok=True)
 levels = u.get_editor_subsystem(u.LevelEditorSubsystem)
@@ -64,6 +71,23 @@ if isaac:
         ("PIE_Gorokh", (-65, 143), 40, 4),
         ("PIE_Aerial", (287, 904, 46000), -126, -38),
         ("PIE_Map", (-60, 422, 107000), -90, -89),
+    ]
+if mikhail:
+    shots = [
+        ("PIE_Player", None, 0, 0),
+        ("PIE_Arrival", None, 0, 0),
+        ("PIE_Mikhail", (1052, 25), -89.5, 4),
+        ("PIE_Museum", (1099, -297), -124, 6),
+        ("PIE_Court", (1053, -336), -90, 10),
+        ("PIE_Canal", (809, -78), -89, 6),
+        ("PIE_Temple", (805, -189), -86, 7),
+        ("PIE_Spas", (797, -424), -69, 21),
+        ("PIE_North", (792, -702), 82, 10),
+        ("PIE_Garden", (1054, -543), 90, 7),
+        ("PIE_Pavilion", (1082, -640), -86, 8),
+        ("PIE_Square", (1054, -175), -90, 4),
+        ("PIE_Aerial", (692, 124, 42200), -61, -37),
+        ("PIE_Map", (984, -343, 86000), -90, -89),
     ]
 index = 0
 
@@ -154,11 +178,18 @@ def nav(game):
                 False,
             )
             print("PAL_TRACE", a, b, bool(hit) == want)
-    if isaac:
+    if isaac or mikhail:
         import json
-        for tag in ("IronFelix_Nevsky", "IronFelix_NevskyEast", "IronFelix_NevskyPalace", "IronFelix_Isaac"):
+        prefix = "MIKHAIL" if mikhail else "ISAAC"
+        for tag in (
+            "IronFelix_Nevsky",
+            "IronFelix_NevskyEast",
+            "IronFelix_NevskyPalace",
+            "IronFelix_Isaac",
+            "IronFelix_Mikhail",
+        ):
             residents = u.GameplayStatics.get_all_actors_with_tag(game, u.Name(tag))
-            print("ISAAC_RESIDENT", tag, len(residents))
+            print(prefix + "_RESIDENT", tag, len(residents))
         root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
         paths = json.loads((root / "Docs/Historical/Expansion_register.json").read_text())
         data = json.loads((root / "Scripts/Petrograd/Nevsky/expansion/survey.geojson").read_text())
@@ -168,23 +199,58 @@ def nav(game):
         points = {n: drawing(p) for f in data["features"] if f["properties"]["layer"] == "road"
                   for n,p in zip(f["properties"]["nodes"],f["geometry"]["coordinates"])}
         for path in paths["corridors"]:
-            if not path["id"].startswith("I"):
+            if not path["id"].startswith("C" if mikhail else "I"):
                 continue
             route = [points[n] for n in path["nodes"]]
             checkpoints.extend(route)
+            complete = 0
             for a,b in zip(route,route[1:]):
+                if mikhail:
+                    leg = u.NavigationSystemV1.find_path_to_location_synchronously(game, point(*a), point(*b))
+                    if leg and leg.is_valid() and not leg.is_partial():
+                        complete += 1
+                    else:
+                        print("MIKHAIL_PARTIAL_LEG", path["id"], a, b)
                 hit = u.SystemLibrary.sphere_trace_single(
                     game, point(*a, 119), point(*b, 119), 105.,
                     u.TraceTypeQuery.TRACE_TYPE_QUERY1, False, [], u.DrawDebugTrace.NONE, False)
                 if hit:
-                    print("ISAAC_OBSTRUCTION", path["id"], a, b, str(hit)[:180])
-            print("ISAAC_ROUTE", path["id"], len(route))
-        checkpoints.extend([(-39, 653), (275,428), (-102,627), (-128,413)])
-        for p in [(99,139.28067808179887),(-12,269),(-12,430),(-39,653),(275,428)]:
+                    print(prefix + "_OBSTRUCTION", path["id"], a, b, str(hit)[:180])
+            print(prefix + "_ROUTE", path["id"], len(route))
+            if mikhail:
+                print("MIKHAIL_LEGS", path["id"], complete)
+        if mikhail:
+            checkpoints.extend(
+                [
+                    (809, -188),
+                    (794, -571),
+                    (793, -675),
+                    (791, -697),
+                    (1053, -342),
+                    (1054, -225),
+                    (1054, -543),
+                    (1082, -640),
+                    (1153, -495),
+                    (1180, -495),
+                    (1208, -495),
+                    (820, -260),
+                ]
+            )
+            seams = [
+                (822, -186.25790613932043),
+                (1052, -186.25790613932043),
+                (794, -572),
+                (1180, -495),
+                (791, -698),
+            ]
+        else:
+            checkpoints.extend([(-39, 653), (275, 428), (-102, 627), (-128, 413)])
+            seams = [(99, 139.28067808179887), (-12, 269), (-12, 430), (-39, 653), (275, 428)]
+        for p in seams:
             hit = u.SystemLibrary.sphere_trace_single(
                 game, point(*p,180), point(*p,-60),34.,
                 u.TraceTypeQuery.TRACE_TYPE_QUERY1,False,[],u.DrawDebugTrace.NONE,False)
-            print("ISAAC_SEAM",p,bool(hit))
+            print(prefix + "_SEAM", p, bool(hit))
     for pos in checkpoints + [
         (20, 26),
         (427, 26),
@@ -274,12 +340,20 @@ def tick(dt):
             cmd("Slate.bAllowThrottling 0")
             if os.getenv("NEV_TARGET") == "sandbox":
                 assert levels.load_level(
-                    "/Game/Maps/Petrograd/Tests/Isaac_Sandbox" if isaac else "/Game/Maps/Petrograd/Tests/Palace_Sandbox"
-                    if palace
+                    "/Game/Maps/Petrograd/Tests/Mikhail_Sandbox"
+                    if mikhail
                     else (
-                        "/Game/Maps/Petrograd/Tests/East_Sandbox"
-                        if east
-                        else "/Game/Maps/Petrograd/Tests/Nevsky_Sandbox"
+                        "/Game/Maps/Petrograd/Tests/Isaac_Sandbox"
+                        if isaac
+                        else (
+                            "/Game/Maps/Petrograd/Tests/Palace_Sandbox"
+                            if palace
+                            else (
+                                "/Game/Maps/Petrograd/Tests/East_Sandbox"
+                                if east
+                                else "/Game/Maps/Petrograd/Tests/Nevsky_Sandbox"
+                            )
+                        )
                     )
                 )
             go("begin")
@@ -296,11 +370,15 @@ def tick(dt):
             pawn.set_actor_rotation(u.Rotator(yaw=start_yaw), False)
             pc.set_control_rotation(u.Rotator(pitch=-6, yaw=start_yaw))
             nav(game)
-            go("view")
+            go("stop" if os.getenv("NEV_NAV_ONLY") == "1" else "view")
         elif stage == "view" and t > 2:
             name, xy, yaw, pitch = shots[index]
             game = editor.get_game_world()
             pc = u.GameplayStatics.get_player_controller(game, 0)
+            if name == "PIE_Arrival":
+                pawn = u.GameplayStatics.get_player_pawn(game, 0)
+                pawn.set_actor_location_and_rotation(point(820, -260, 105), u.Rotator(yaw=11.6), False, True)
+                pc.set_control_rotation(u.Rotator(yaw=11.6, pitch=5))
             if xy:
                 pawn = u.GameplayStatics.get_player_pawn(game, 0)
                 camera = pawn.get_component_by_class(u.CameraComponent)

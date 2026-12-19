@@ -11,7 +11,11 @@ from plan import drawing, load, read_features
 palace = "palace" in sys.argv
 isaac = "isaac" in sys.argv
 east = "east" in sys.argv
-root = HERE.parents[2] / ("Saved/Isaac" if isaac else "Saved/Palace" if palace else "Saved/East" if east else "Saved/Nevsky")
+root = HERE.parents[2] / (
+    "Saved/Mikhail"
+    if "mikhail" in sys.argv
+    else "Saved/Isaac" if isaac else "Saved/Palace" if palace else "Saved/East" if east else "Saved/Nevsky"
+)
 bpy.ops.wm.open_mainfile(filepath=str(root / "Build/Nevsky.blend"))
 scene = bpy.context.scene
 scene.render.engine = "CYCLES"
@@ -175,3 +179,20 @@ if isaac:
             shoot(name,eye,aim,lens,1440,940)
     if len(args)==1 or "Overview" in args:
         shoot("Overview",(-65,458,1010),(-65,458,0),1220,2140,1660,True)
+
+if "mikhail" in args:
+    for name, eye, aim, lens in [
+        ("Temple", (804, -204, 2.1), (820, -515, 35), 66),
+        ("North", (792, -704, 4), (818, -505, 35), 43),
+        ("Domes", (797, -431, 28), (830, -512, 35), 25),
+        ("Museum", (1099, -297, 2), (1036, -387, 10), 36),
+        ("Court", (1053, -323, 1.67), (1053, -385, 11), 19),
+        ("Garden", (1054, -543, 5), (1054, -437, 11), 32),
+        ("Pavilion", (1082, -640, 2), (1084, -665, 4), 29),
+        ("Square", (919, -142, 143), (1054, -307, 1), 30),
+        ("Canal", (785, -635, 88), (824, -426, 13), 24),
+    ]:
+        if len(args) == 1 or name in args:
+            shoot(name, eye, aim, lens, 1420, 918)
+    if len(args) == 1 or "Overview" in args:
+        shoot("Overview", (965, -389, 930), (965, -389, 0), 998, 1930, 1570, True)

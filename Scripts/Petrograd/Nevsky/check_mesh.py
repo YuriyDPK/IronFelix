@@ -8,7 +8,19 @@ import bpy, sys
 
 scene = (
     Path(__file__).resolve().parents[3]
-    / ("Saved/Isaac" if "isaac" in sys.argv else "Saved/Palace" if "palace" in sys.argv else "Saved/East" if "east" in sys.argv else "Saved/Nevsky")
+    / (
+        "Saved/Mikhail"
+        if "mikhail" in sys.argv
+        else (
+            "Saved/Isaac"
+            if "isaac" in sys.argv
+            else (
+                "Saved/Palace"
+                if "palace" in sys.argv
+                else "Saved/East" if "east" in sys.argv else "Saved/Nevsky"
+            )
+        )
+    )
     / "Build/Nevsky.blend"
 )
 bpy.ops.wm.open_mainfile(filepath=str(scene))

@@ -9,11 +9,17 @@ import unreal as u
 
 base = "/Game/Environment/Nevsky"
 sector = os.getenv("NEV_SECTOR", "west")
-assert sector in ("east", "west", "palace", "isaac")
+assert sector in ("east", "west", "palace", "isaac", "mikhail")
 isaac = sector == "isaac"
 east = sector != "west"
 root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "Isaac/Build" if isaac else "Palace/Build" if sector == "palace" else "East/Build" if east else "Nevsky/Build"
+    "Mikhail/Build"
+    if sector == "mikhail"
+    else (
+        "Isaac/Build"
+        if isaac
+        else "Palace/Build" if sector == "palace" else "East/Build" if east else "Nevsky/Build"
+    )
 )
 manifest = json.loads((root / "manifest.json").read_text())
 lib = u.EditorAssetLibrary
@@ -30,6 +36,7 @@ def master():
         return result
     result = tools.create_asset(name, base + "/Materials", u.Material, u.MaterialFactoryNew())
     edit = u.MaterialEditingLibrary
+    result.set_editor_property("used_with_nanite", True)
     color = edit.create_material_expression(result, u.MaterialExpressionScalarParameter, -360, 0)
     color.set_editor_property("parameter_name", "Grey")
     color.set_editor_property("default_value", 0.59)
@@ -100,6 +107,15 @@ def load_mesh(info):
     slots = mesh.get_editor_property("static_materials")
     names = [str(s.get_editor_property("material_slot_name")) for s in slots]
     box = mesh.get_bounding_box()
+    if not new and sector == "mikhail" and mesh.get_editor_property("nanite_settings").enabled:
+        # Nanite can enlarge render bounds. Recheck the actual imported source
+        # vertices without changing the saved mesh or loosening the 1 cm limit.
+        lod = u.GeometryScriptMeshReadLOD(lod_type=u.GeometryScriptLODType.SOURCE_MODEL)
+        source, outcome = u.GeometryScript_AssetUtils.copy_mesh_from_static_mesh(
+            mesh, u.DynamicMesh(), u.GeometryScriptCopyMeshFromAssetOptions(), lod
+        )
+        assert outcome == u.GeometryScriptOutcomePins.SUCCESS, filename
+        box = u.GeometryScript_MeshQueries.get_mesh_bounding_box(source)
     ext = box.max - box.min
     body = mesh.get_editor_property("body_setup")
     hulls = len(body.get_editor_property("agg_geom").get_editor_property("convex_elems"))
@@ -135,4 +151,8 @@ def load_mesh(info):
 for k, info in manifest["assets"].items():
     info["path"] = load_mesh(info)
 (root / "imported.json").write_text(json.dumps(manifest["assets"], indent=2))
+import runpy
+project = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
+if (project / "Saved/Interface/Atlas.json").exists():
+    runpy.run_path(str(project / "Scripts/Interface/prepare.py"))["import_plan"]()
 print("NEV_IMPORT_DONE")

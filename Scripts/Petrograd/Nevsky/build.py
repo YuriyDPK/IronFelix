@@ -19,11 +19,18 @@ from modules import PALETTE, SLATE, BOX
 from architecture import structure
 from street import landscape
 
+mikhail = "mikhail" in sys.argv
 isaac = "isaac" in sys.argv
 palace = "palace" in sys.argv
 east = "east" in sys.argv
 OUT = HERE.parents[2] / (
-    "Saved/Isaac/Build" if isaac else "Saved/Palace/Build" if palace else "Saved/East/Build" if east else "Saved/Nevsky/Build"
+    "Saved/Mikhail/Build"
+    if mikhail
+    else (
+        "Saved/Isaac/Build"
+        if isaac
+        else "Saved/Palace/Build" if palace else "Saved/East/Build" if east else "Saved/Nevsky/Build"
+    )
 )
 OUT.mkdir(exist_ok=True, parents=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -150,7 +157,7 @@ def export(key, batch, origin):
         u, v = (axis + 1) % 3, (axis + 2) % 3
         coords2 = [(verts[i][u], verts[i][v]) for i in face.vertices]
         # Very long strips and thin triangles need a local origin for half precision UVs.
-        if palace or isaac or key in ("04", "15", "Shore"):
+        if palace or mikhail or isaac or key in ("04", "15", "Shore"):
             left, base = map(min, zip(*coords2))
             right, top = map(max, zip(*coords2))
             coords2 = [
@@ -164,23 +171,28 @@ def export(key, batch, origin):
     data.update()
     bpy.context.view_layer.objects.active = asset
     asset.select_set(True)
-    explicit_tangents = isaac or key in {
-        "E19",
-        "E20",
-        "E24",
-        "E25",
-        "E26",
-        "E32",
-        "E33",
-        "E34",
-        "E38",
-        "E48",
-        "E50",
-        "ECanal",
-        "EEast",
-        "EPeter",
-        "EWest",
-    }
+    explicit_tangents = (
+        mikhail
+        or isaac
+        or key
+        in {
+            "E19",
+            "E20",
+            "E24",
+            "E25",
+            "E26",
+            "E32",
+            "E33",
+            "E34",
+            "E38",
+            "E48",
+            "E50",
+            "ECanal",
+            "EEast",
+            "EPeter",
+            "EWest",
+        }
+    )
     if explicit_tangents:
         tri = asset.modifiers.new("FBXTriangles", "TRIANGULATE")
         bpy.ops.object.modifier_apply(modifier=tri.name)
@@ -212,7 +224,7 @@ def export(key, batch, origin):
     asset.location = pos
     dims = [(max(v) - min(v)) * 100 for v in zip(*verts)]
     digest = hashlib.sha256(repr((verts, batch.faces, batch.slots, batch.hulls)).encode()).hexdigest()
-    if palace or isaac or key in ("04", "15", "Shore"):
+    if palace or mikhail or isaac or key in ("04", "15", "Shore"):
         digest = hashlib.sha256((digest + "local_uv").encode()).hexdigest()
     if explicit_tangents:
         digest = hashlib.sha256((digest + "fbx-tspace1").encode()).hexdigest()
@@ -232,7 +244,11 @@ def export(key, batch, origin):
     return info
 
 
-if isaac:
+if mikhail:
+    from mikhail import generate
+
+    manifest = generate(export, roof, slab, xyz)
+elif isaac:
     from isaac import generate
 
     manifest = generate(export, roof, slab, xyz)
@@ -264,3 +280,7 @@ else:
     manifest["Bridge"] = export("Bridge", crossing, (430, 26))
 (OUT / "manifest.json").write_text(json.dumps(dict(assets=manifest, palette=dict(PALETTE)), indent=2))
 bpy.ops.wm.save_as_mainfile(filepath=str(OUT / "Nevsky.blend"))
+
+# Refresh the shared plan once per sector export, outside the game loop.
+import runpy
+runpy.run_path(str(HERE.parents[1] / "Interface" / "atlas.py"))["build"]()

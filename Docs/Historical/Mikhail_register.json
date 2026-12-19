@@ -1,0 +1,1894 @@
+{
+  "epoch": "Конец декабря 1917 года по старому стилю",
+  "map": "/Game/Maps/Petrograd/Main/Petrograd_Blockout",
+  "attribution": "© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+  "sources": "Expansion_register.json",
+  "support": [
+    "CCourt",
+    "CEast",
+    "CTrees",
+    "CWater",
+    "CWest"
+  ],
+  "note": "Параметры модели в метрах. Размеры и опорные точки FBX в см. Уровень уверенности относится к месту, а не ко всем деталям геометрии.",
+  "comparisons": [
+    {
+      "view": "Temple",
+      "photo": "https://russiainphoto.ru/photos/239307/",
+      "subject": "Набережная Екатерининского канала",
+      "credit": "Март – сентябрь 1913",
+      "limits": "Ось канала проходит левее шатра. Колокольня стоит у воды. На модели видна грань широкого настила. Декор, ограды и точка съёмки приблизительны."
+    },
+    {
+      "view": "PIE_Canal",
+      "photo": "https://russiainphoto.ru/photos/146291/",
+      "subject": "С Невского к Спасу",
+      "credit": "1913 · Яков Штейнберг · МАММ / МДФ",
+      "limits": "Сравниваем перспективу берегов и силуэт за мостом. Передний план и людская толпа не воспроизводились."
+    },
+    {
+      "view": "Museum",
+      "photo": "https://russiainphoto.ru/photos/59703/",
+      "subject": "Русский музей со стороны площади",
+      "credit": "1901–1902 · Государственный Русский музей",
+      "limits": "Портик, линия ограды и боковые флигели. В глубине виден храм. Деревья и размещение кулис влияют на видимость куполов."
+    },
+    {
+      "view": "PIE_Mikhail",
+      "photo": "https://russiainphoto.ru/photos/237616/",
+      "subject": "Ось Михайловской улицы",
+      "credit": "1926–1934 · Владимир Пресняков",
+      "limits": "Поздний ракурс для проверки раскрытия площади и масштаба гостиницы. Детали фасадов, вывески и названия улиц на 1917 год по нему не определялись."
+    },
+    {
+      "view": "North",
+      "photo": "https://russiainphoto.ru/photos/237615/",
+      "subject": "Вид от Трёхмостья",
+      "credit": "1926–1934 · Владимир Пресняков",
+      "limits": "Контроль северного силуэта и длины открытого зеркала канала. Поздний снимок не использован как доказательство конструкции деревянного моста."
+    },
+    {
+      "view": "Court",
+      "photo": "https://russiainphoto.ru/photos/237858/",
+      "subject": "Главный вход во дворец",
+      "credit": "1969 · поздний контроль",
+      "limits": "Ширина портика и ритм колонн. Скульптура, капители, рисунок решётки и лестничные детали упрощены."
+    }
+  ],
+  "positions": {
+    "C01": {
+      "title": "Спас на Крови",
+      "osm": "w28966446",
+      "confidence": "B",
+      "sources": "SPAS S",
+      "decision": "Девять глав, шатёр, три апсиды, кокошники и колокольня у воды. Ось смещена относительно канала.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C01",
+      "pivot_ue_cm": [
+        37863.89,
+        73686.94,
+        0
+      ],
+      "model_bounds_cm": [
+        4398.5,
+        5276.94,
+        8120.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 71652
+    },
+    "C02": {
+      "title": "Михайловский дворец",
+      "osm": "r1502547",
+      "confidence": "B",
+      "sources": "ROSSI M",
+      "decision": "Центральный портик, курдонёр, ограда, флигели и садовая лоджия. Уточнить границы соседних корпусов.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C02",
+      "pivot_ue_cm": [
+        23391.26,
+        93180.36,
+        0
+      ],
+      "model_bounds_cm": [
+        8270.11,
+        12177.8,
+        2464.5
+      ],
+      "model_profile": null,
+      "model_openings": 180,
+      "source_triangles": 48415
+    },
+    "C03": {
+      "title": "Михайловский сад",
+      "osm": "r2614476",
+      "confidence": "B",
+      "sources": "GARD M RAIL",
+      "decision": "Сопоставить пейзажные дорожки, пруд, мостик, решётку и подход к Мойке. Контур парка современный.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C03",
+      "pivot_ue_cm": [
+        36633.61,
+        94974.89,
+        0
+      ],
+      "model_bounds_cm": [
+        33467.11,
+        43954.81,
+        502.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 28146
+    },
+    "C04": {
+      "title": "Михайловская площадь · сквер",
+      "osm": "w28670794",
+      "confidence": "B",
+      "sources": "S M ART",
+      "decision": "Восстановить овальную композицию сквера, без памятника Пушкину.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C04",
+      "pivot_ue_cm": [
+        6726.9,
+        89343.82,
+        0
+      ],
+      "model_bounds_cm": [
+        12980.65,
+        18052.72,
+        27.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 1591
+    },
+    "C05": {
+      "title": "Садовый павильон у Мойки",
+      "osm": "w30353982",
+      "confidence": "B",
+      "sources": "PAV GPLAN",
+      "decision": "Пристань и колоннада. Использовать фото 1905 года. Без бюста 2003 года.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C05",
+      "pivot_ue_cm": [
+        46984.58,
+        102045.77,
+        0
+      ],
+      "model_bounds_cm": [
+        1670.93,
+        2638.56,
+        787.5
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 3504
+    },
+    "C06": {
+      "title": "Ризница храма",
+      "osm": "r15746145",
+      "confidence": "C",
+      "sources": "SPAS",
+      "decision": "Проверить дату и привязку к ограде сада.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C06",
+      "pivot_ue_cm": [
+        47182.52,
+        75735.64,
+        0
+      ],
+      "model_bounds_cm": [
+        2024.21,
+        2024.21,
+        2065.6
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 4300
+    },
+    "C07": {
+      "title": "Выставочный корпус Бенуа",
+      "osm": "r2614477",
+      "confidence": "C",
+      "sources": "BEN",
+      "decision": "Стройка начата в 1914, завершена в 1919. До подтверждения стадии не строить завершённый корпус.",
+      "status": "on_hold"
+    },
+    "C08": {
+      "title": "Михайловский театр",
+      "osm": "r1502548",
+      "confidence": "C",
+      "sources": "ART M",
+      "decision": "Сверить фасад и объём сценической коробки.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C08",
+      "pivot_ue_cm": [
+        11441.04,
+        77902.05,
+        0
+      ],
+      "model_bounds_cm": [
+        6370.31,
+        11188.91,
+        2574.0
+      ],
+      "model_profile": {
+        "levels": [
+          5.3,
+          6,
+          5,
+          4
+        ],
+        "style": "gables",
+        "spacing": 4.2,
+        "roof": 2.3
+      },
+      "model_openings": 188,
+      "source_triangles": 12580
+    },
+    "C09": {
+      "title": "Михайловская площадь, 3 · участок",
+      "osm": "r1027900",
+      "confidence": "C",
+      "sources": "ART",
+      "decision": "Проверить адрес и подчинение ансамблю Росси.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C09",
+      "pivot_ue_cm": [
+        8986.23,
+        71844.79,
+        0
+      ],
+      "model_bounds_cm": [
+        5182.37,
+        6986.38,
+        1706.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.8,
+          5.4,
+          4.4
+        ],
+        "style": "order",
+        "spacing": 4.2,
+        "roof": 2.3
+      },
+      "model_openings": 27,
+      "source_triangles": 2814
+    },
+    "C10": {
+      "title": "Инженерная, 5 · участок",
+      "osm": "r1027903",
+      "confidence": "C",
+      "sources": "M",
+      "decision": "Уточнить угловой корпус и ритм окон.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C10",
+      "pivot_ue_cm": [
+        113.36,
+        109241.23,
+        0
+      ],
+      "model_bounds_cm": [
+        8867.43,
+        7740.13,
+        1626.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.8,
+          4.5
+        ],
+        "style": "arched",
+        "spacing": 4.2,
+        "roof": 2.3
+      },
+      "model_openings": 168,
+      "source_triangles": 13346
+    },
+    "C11": {
+      "title": "Мост Храма Воскресения Господня",
+      "osm": "r5528223",
+      "confidence": "B",
+      "sources": "TEMPLE",
+      "decision": "Деревянное перекрытие 1912 года 20,1 × 117 м. Текущий короткий настил не воспроизводить.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C11",
+      "pivot_ue_cm": [
+        43274.3,
+        72400.42,
+        0
+      ],
+      "model_bounds_cm": [
+        11892.46,
+        4073.34,
+        468.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 1779
+    },
+    "C12": {
+      "title": "Итальянский мост",
+      "osm": "r5537127",
+      "confidence": "B",
+      "sources": "ITAL",
+      "decision": "Только пешком. Деревянная балочно-подкосная переправа 1911–1912 годов.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C12",
+      "pivot_ue_cm": [
+        6460.03,
+        64938.26,
+        0
+      ],
+      "model_bounds_cm": [
+        744.32,
+        1752.08,
+        467.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 2114
+    },
+    "C13": {
+      "title": "Театральный мост",
+      "osm": "r5528221",
+      "confidence": "B",
+      "sources": "TRI",
+      "decision": "Связать со второй ветвью и ложной аркой. Единый узел сопряжения тротуаров.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C13",
+      "pivot_ue_cm": [
+        53340.82,
+        74444.38,
+        0
+      ],
+      "model_bounds_cm": [
+        2920.73,
+        3052.29,
+        464.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 1010
+    },
+    "C14": {
+      "title": "Мало-Конюшенный мост",
+      "osm": "r5528222",
+      "confidence": "B",
+      "sources": "TRI",
+      "decision": "Вторая ветвь у истока канала, не дублировать общую опору.",
+      "status": "modelled",
+      "mesh": "SM_Nev_C14",
+      "pivot_ue_cm": [
+        55155.75,
+        74639.57,
+        0
+      ],
+      "model_bounds_cm": [
+        2764.2,
+        1852.13,
+        840.0
+      ],
+      "model_profile": null,
+      "model_openings": 0,
+      "source_triangles": 3241
+    },
+    "C15": {
+      "title": "Створ современного 2-го Садового моста",
+      "osm": "r5519281",
+      "confidence": "C",
+      "sources": "SECOND",
+      "decision": "Старый мост был недолговечным, новый с 1933 года. Не принимать как проезд 1917 года.",
+      "status": "on_hold"
+    },
+    "C16": {
+      "title": "Памятник Пушкину на площади",
+      "osm": "n477027518",
+      "confidence": "C",
+      "sources": "ART PUSH",
+      "decision": "Позднейший объект. Исключить.",
+      "status": "excluded"
+    },
+    "CFr1027898": {
+      "title": "набережная Екатерининского канала 6/2",
+      "osm": "r1027898",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1027898",
+      "pivot_ue_cm": [
+        11203.23,
+        71478.63,
+        0
+      ],
+      "model_bounds_cm": [
+        6928.37,
+        5452.93,
+        2396.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.55,
+        "roof": 2.9
+      },
+      "model_openings": 150,
+      "source_triangles": 10034
+    },
+    "CFr1051889": {
+      "title": "Итальянская улица 11",
+      "osm": "r1051889",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1051889",
+      "pivot_ue_cm": [
+        -2787.7,
+        95941.38,
+        0
+      ],
+      "model_bounds_cm": [
+        8712.86,
+        5268.67,
+        1946.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.03,
+        "roof": 2.6
+      },
+      "model_openings": 72,
+      "source_triangles": 5394
+    },
+    "CFr1057489": {
+      "title": "набережная Екатерининского канала 10",
+      "osm": "r1057489",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1057489",
+      "pivot_ue_cm": [
+        -3950.42,
+        68971.53,
+        0
+      ],
+      "model_bounds_cm": [
+        3175.32,
+        4975.25,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.71,
+        "roof": 1.7
+      },
+      "model_openings": 44,
+      "source_triangles": 3211
+    },
+    "CFr1057491": {
+      "title": "набережная Екатерининского канала 14",
+      "osm": "r1057491",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1057491",
+      "pivot_ue_cm": [
+        -9513.93,
+        70484.05,
+        0
+      ],
+      "model_bounds_cm": [
+        4599.67,
+        7573.21,
+        2366.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.19,
+        "roof": 2.6
+      },
+      "model_openings": 155,
+      "source_triangles": 9663
+    },
+    "CFr1057492": {
+      "title": "набережная Екатерининского канала 12",
+      "osm": "r1057492",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1057492",
+      "pivot_ue_cm": [
+        -3950.42,
+        68971.53,
+        0
+      ],
+      "model_bounds_cm": [
+        3785.02,
+        7422.67,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.03,
+        "roof": 2.3
+      },
+      "model_openings": 60,
+      "source_triangles": 5070
+    },
+    "CFr1057493": {
+      "title": "набережная Екатерининского канала 8/1",
+      "osm": "r1057493",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1057493",
+      "pivot_ue_cm": [
+        -798.37,
+        65147.88,
+        0
+      ],
+      "model_bounds_cm": [
+        6899.28,
+        8332.18,
+        1886.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.87,
+        "roof": 2.0
+      },
+      "model_openings": 160,
+      "source_triangles": 8957
+    },
+    "CFr1410731": {
+      "title": "Конюшенная площадь 2В",
+      "osm": "r1410731",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1410731",
+      "pivot_ue_cm": [
+        28306.78,
+        49283.45,
+        0
+      ],
+      "model_bounds_cm": [
+        16549.27,
+        15981.76,
+        1976.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.19,
+        "roof": 2.9
+      },
+      "model_openings": 416,
+      "source_triangles": 27935
+    },
+    "CFr1453595": {
+      "title": "Малая Конюшенная улица 3",
+      "osm": "r1453595",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1453595",
+      "pivot_ue_cm": [
+        11267.35,
+        54064.78,
+        0
+      ],
+      "model_bounds_cm": [
+        6100.93,
+        9433.6,
+        2276.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.55,
+        "roof": 1.7
+      },
+      "model_openings": 370,
+      "source_triangles": 22632
+    },
+    "CFr1502552": {
+      "title": "Итальянская улица 4",
+      "osm": "r1502552",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1502552",
+      "pivot_ue_cm": [
+        8986.23,
+        71844.79,
+        0
+      ],
+      "model_bounds_cm": [
+        5004.01,
+        6199.68,
+        1556.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 4.35,
+        "roof": 2.9
+      },
+      "model_openings": 66,
+      "source_triangles": 4321
+    },
+    "CFr1502674": {
+      "title": "Итальянская улица 8",
+      "osm": "r1502674",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1502674",
+      "pivot_ue_cm": [
+        588.39,
+        107227.87,
+        0
+      ],
+      "model_bounds_cm": [
+        4271.09,
+        2935.28,
+        1946.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.71,
+        "roof": 2.6
+      },
+      "model_openings": 64,
+      "source_triangles": 4164
+    },
+    "CFr1502675": {
+      "title": "Итальянская улица 6/4",
+      "osm": "r1502675",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr1502675",
+      "pivot_ue_cm": [
+        -1712.43,
+        106708.72,
+        0
+      ],
+      "model_bounds_cm": [
+        5448.47,
+        7356.5,
+        1526.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.87,
+        "roof": 2.6
+      },
+      "model_openings": 120,
+      "source_triangles": 8620
+    },
+    "CFr15746147": {
+      "title": "набережная Екатерининского канала 2А",
+      "osm": "r15746147",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr15746147",
+      "pivot_ue_cm": [
+        48465.07,
+        77302.07,
+        0
+      ],
+      "model_bounds_cm": [
+        2036.86,
+        1976.14,
+        1526.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 4.35,
+        "roof": 2.6
+      },
+      "model_openings": 33,
+      "source_triangles": 1957
+    },
+    "CFr15746148": {
+      "title": "набережная Екатерининского канала 2",
+      "osm": "r15746148",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr15746148",
+      "pivot_ue_cm": [
+        50591.31,
+        79252.39,
+        0
+      ],
+      "model_bounds_cm": [
+        3121.54,
+        4063.88,
+        2336.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.19,
+        "roof": 2.3
+      },
+      "model_openings": 160,
+      "source_triangles": 9199
+    },
+    "CFr3298899": {
+      "title": "Садовая улица 7-9-11",
+      "osm": "r3298899",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr3298899",
+      "pivot_ue_cm": [
+        -6699.37,
+        112613.7,
+        0
+      ],
+      "model_bounds_cm": [
+        9583.88,
+        5710.91,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.19,
+        "roof": 2.0
+      },
+      "model_openings": 285,
+      "source_triangles": 17723
+    },
+    "CFr54363": {
+      "title": "Инженерная улица 2-4 литГ",
+      "osm": "r54363",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr54363",
+      "pivot_ue_cm": [
+        21641.02,
+        87054.11,
+        0
+      ],
+      "model_bounds_cm": [
+        9858.47,
+        8552.53,
+        1666.0
+      ],
+      "model_profile": {
+        "levels": [
+          6,
+          8.5
+        ],
+        "style": "order",
+        "spacing": 3.71,
+        "roof": 2.0
+      },
+      "model_openings": 152,
+      "source_triangles": 12841
+    },
+    "CFr6708701": {
+      "title": "Инженерная улица 4/1 литМ",
+      "osm": "r6708701",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr6708701",
+      "pivot_ue_cm": [
+        10552.46,
+        112072.0,
+        0
+      ],
+      "model_bounds_cm": [
+        8680.05,
+        4410.36,
+        1556.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.87,
+        "roof": 2.9
+      },
+      "model_openings": 186,
+      "source_triangles": 9498
+    },
+    "CFr7034615": {
+      "title": "Чебоксарский переулок 1/6",
+      "osm": "r7034615",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr7034615",
+      "pivot_ue_cm": [
+        10173.98,
+        62738.68,
+        0
+      ],
+      "model_bounds_cm": [
+        5221.65,
+        6588.71,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.03,
+        "roof": 1.7
+      },
+      "model_openings": 136,
+      "source_triangles": 9677
+    },
+    "CFr7034616": {
+      "title": "Малая Конюшенная улица 14",
+      "osm": "r7034616",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr7034616",
+      "pivot_ue_cm": [
+        -5204.93,
+        53436.83,
+        0
+      ],
+      "model_bounds_cm": [
+        3857.94,
+        6359.2,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.19,
+        "roof": 2.0
+      },
+      "model_openings": 125,
+      "source_triangles": 8021
+    },
+    "CFr7034617": {
+      "title": "Конюшенная площадь 2 литД",
+      "osm": "r7034617",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr7034617",
+      "pivot_ue_cm": [
+        45134.06,
+        64276.6,
+        0
+      ],
+      "model_bounds_cm": [
+        5896.38,
+        6515.02,
+        2336.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.55,
+        "roof": 2.3
+      },
+      "model_openings": 290,
+      "source_triangles": 17455
+    },
+    "CFr936199": {
+      "title": "Итальянская улица 17",
+      "osm": "r936199",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFr936199",
+      "pivot_ue_cm": [
+        -14496.81,
+        103529.05,
+        0
+      ],
+      "model_bounds_cm": [
+        10268.06,
+        5587.39,
+        1436.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.19,
+        "roof": 1.7
+      },
+      "model_openings": 117,
+      "source_triangles": 8461
+    },
+    "CFw102270881": {
+      "title": "Малая Конюшенная улица 1-3 литА",
+      "osm": "w102270881",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw102270881",
+      "pivot_ue_cm": [
+        21073.16,
+        56613.17,
+        0
+      ],
+      "model_bounds_cm": [
+        5079.87,
+        8071.55,
+        1916.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.87,
+        "roof": 2.3
+      },
+      "model_openings": 268,
+      "source_triangles": 14043
+    },
+    "CFw102273582": {
+      "title": "Малая Конюшенная улица 1-3 литВ",
+      "osm": "w102273582",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw102273582",
+      "pivot_ue_cm": [
+        11664.76,
+        52402.09,
+        0
+      ],
+      "model_bounds_cm": [
+        8666.85,
+        6944.04,
+        1886.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.71,
+        "roof": 2.0
+      },
+      "model_openings": 368,
+      "source_triangles": 22282
+    },
+    "CFw102277643": {
+      "title": "Малая Конюшенная улица 5",
+      "osm": "w102277643",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw102277643",
+      "pivot_ue_cm": [
+        6992.3,
+        53058.77,
+        0
+      ],
+      "model_bounds_cm": [
+        4549.7,
+        2302.31,
+        2301.73
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.71,
+        "roof": 2.3
+      },
+      "model_openings": 110,
+      "source_triangles": 6318
+    },
+    "CFw102305446": {
+      "title": "Малая Конюшенная улица 2",
+      "osm": "w102305446",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw102305446",
+      "pivot_ue_cm": [
+        16945.73,
+        58353.74,
+        0
+      ],
+      "model_bounds_cm": [
+        7346.83,
+        3740.78,
+        1946.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.87,
+        "roof": 2.6
+      },
+      "model_openings": 168,
+      "source_triangles": 8444
+    },
+    "CFw105506976": {
+      "title": "Итальянская улица 3 литК",
+      "osm": "w105506976",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw105506976",
+      "pivot_ue_cm": [
+        2633.95,
+        73416.75,
+        0
+      ],
+      "model_bounds_cm": [
+        3871.51,
+        4098.03,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.55,
+        "roof": 1.7
+      },
+      "model_openings": 104,
+      "source_triangles": 6782
+    },
+    "CFw105506978": {
+      "title": "Инженерная улица 6А",
+      "osm": "w105506978",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw105506978",
+      "pivot_ue_cm": [
+        16962.99,
+        118020.73,
+        0
+      ],
+      "model_bounds_cm": [
+        2643.62,
+        6078.76,
+        1437.74
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.55,
+        "roof": 2.6
+      },
+      "model_openings": 129,
+      "source_triangles": 9411
+    },
+    "CFw1260440832": {
+      "title": "Итальянская улица 10/5",
+      "osm": "w1260440832",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw1260440832",
+      "pivot_ue_cm": [
+        -2842.78,
+        111284.54,
+        0
+      ],
+      "model_bounds_cm": [
+        4278.16,
+        5068.06,
+        1436.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.03,
+        "roof": 1.7
+      },
+      "model_openings": 90,
+      "source_triangles": 7241
+    },
+    "CFw133054731": {
+      "title": "Малая Конюшенная улица 1-3 литБ",
+      "osm": "w133054731",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw133054731",
+      "pivot_ue_cm": [
+        21442.73,
+        55038.29,
+        0
+      ],
+      "model_bounds_cm": [
+        3474.51,
+        4828.75,
+        1856.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 4.35,
+        "roof": 1.7
+      },
+      "model_openings": 104,
+      "source_triangles": 5521
+    },
+    "CFw133054740": {
+      "title": "набережная Екатерининского канала 7 литП",
+      "osm": "w133054740",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw133054740",
+      "pivot_ue_cm": [
+        24903.41,
+        61569.29,
+        0
+      ],
+      "model_bounds_cm": [
+        881.28,
+        873.4,
+        1752.64
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.19,
+        "roof": 1.7
+      },
+      "model_openings": 28,
+      "source_triangles": 1763
+    },
+    "CFw235984453": {
+      "title": "Инженерная улица 4/1 литЕ",
+      "osm": "w235984453",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw235984453",
+      "pivot_ue_cm": [
+        18922.34,
+        104275.5,
+        0
+      ],
+      "model_bounds_cm": [
+        9771.85,
+        16254.0,
+        1845.5
+      ],
+      "model_profile": {
+        "levels": [
+          6,
+          8.5
+        ],
+        "style": "order",
+        "spacing": 4.35,
+        "roof": 1.7
+      },
+      "model_openings": 252,
+      "source_triangles": 24895
+    },
+    "CFw252518847": {
+      "title": "Михайловская площадь 2",
+      "osm": "w252518847",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw252518847",
+      "pivot_ue_cm": [
+        6888.46,
+        103190.46,
+        0
+      ],
+      "model_bounds_cm": [
+        8701.55,
+        8104.36,
+        1477.03
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.71,
+        "roof": 2.3
+      },
+      "model_openings": 258,
+      "source_triangles": 17362
+    },
+    "CFw28691674": {
+      "title": "Садовая улица 4",
+      "osm": "w28691674",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw28691674",
+      "pivot_ue_cm": [
+        19295.52,
+        119885.93,
+        0
+      ],
+      "model_bounds_cm": [
+        3625.26,
+        4633.8,
+        1496.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 4.35,
+        "roof": 2.3
+      },
+      "model_openings": 120,
+      "source_triangles": 6860
+    },
+    "CFw28966473": {
+      "title": "набережная Екатерининского канала 5 литЕ",
+      "osm": "w28966473",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw28966473",
+      "pivot_ue_cm": [
+        38472.64,
+        68490.22,
+        0
+      ],
+      "model_bounds_cm": [
+        7910.58,
+        3382.11,
+        2366.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.55,
+        "roof": 2.6
+      },
+      "model_openings": 260,
+      "source_triangles": 15331
+    },
+    "CFw28966476": {
+      "title": "набережная Екатерининского канала 7 литЖ",
+      "osm": "w28966476",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw28966476",
+      "pivot_ue_cm": [
+        22840.89,
+        65235.87,
+        0
+      ],
+      "model_bounds_cm": [
+        7975.19,
+        3428.05,
+        1976.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.71,
+        "roof": 2.9
+      },
+      "model_openings": 208,
+      "source_triangles": 11892
+    },
+    "CFw28966479": {
+      "title": "Малая Конюшенная улица 4/2",
+      "osm": "w28966479",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw28966479",
+      "pivot_ue_cm": [
+        11961.07,
+        62943.45,
+        0
+      ],
+      "model_bounds_cm": [
+        10360.51,
+        7609.14,
+        2396.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.87,
+        "roof": 2.9
+      },
+      "model_openings": 450,
+      "source_triangles": 21820
+    },
+    "CFw308977180": {
+      "title": "Инженерная улица 4/1 литА",
+      "osm": "w308977180",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw308977180",
+      "pivot_ue_cm": [
+        15659.49,
+        108698.05,
+        0
+      ],
+      "model_bounds_cm": [
+        1054.27,
+        1322.91,
+        1739.85
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 4.35,
+        "roof": 2.0
+      },
+      "model_openings": 32,
+      "source_triangles": 1744
+    },
+    "CFw308977181": {
+      "title": "Инженерная улица 4/1 литБ",
+      "osm": "w308977181",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw308977181",
+      "pivot_ue_cm": [
+        13916.3,
+        112992.68,
+        0
+      ],
+      "model_bounds_cm": [
+        932.96,
+        796.1,
+        1745.15
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.55,
+        "roof": 2.3
+      },
+      "model_openings": 32,
+      "source_triangles": 2174
+    },
+    "CFw478514017": {
+      "title": "Шведский переулок 2 литВ",
+      "osm": "w478514017",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw478514017",
+      "pivot_ue_cm": [
+        27891.16,
+        48982.21,
+        0
+      ],
+      "model_bounds_cm": [
+        3890.96,
+        13304.39,
+        1404.03
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.03,
+        "roof": 2.6
+      },
+      "model_openings": 114,
+      "source_triangles": 8563
+    },
+    "CFw51133425": {
+      "title": "Малая Конюшенная улица 12",
+      "osm": "w51133425",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw51133425",
+      "pivot_ue_cm": [
+        -640.73,
+        57403.64,
+        0
+      ],
+      "model_bounds_cm": [
+        3284.16,
+        3456.19,
+        1867.88
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 4.35,
+        "roof": 2.0
+      },
+      "model_openings": 60,
+      "source_triangles": 3418
+    },
+    "CFw51133426": {
+      "title": "набережная Екатерининского канала 17",
+      "osm": "w51133426",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw51133426",
+      "pivot_ue_cm": [
+        -3963.64,
+        59733.98,
+        0
+      ],
+      "model_bounds_cm": [
+        3334.24,
+        3681.49,
+        1855.56
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 3.87,
+        "roof": 1.7
+      },
+      "model_openings": 76,
+      "source_triangles": 4148
+    },
+    "CFw60146985": {
+      "title": "Малая Конюшенная улица 7",
+      "osm": "w60146985",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw60146985",
+      "pivot_ue_cm": [
+        -1869.75,
+        50973.48,
+        0
+      ],
+      "model_bounds_cm": [
+        5075.68,
+        2744.26,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.55,
+        "roof": 2.0
+      },
+      "model_openings": 160,
+      "source_triangles": 9789
+    },
+    "CFw60146990": {
+      "title": "набережная Екатерининского канала 15",
+      "osm": "w60146990",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw60146990",
+      "pivot_ue_cm": [
+        1757.36,
+        59866.94,
+        0
+      ],
+      "model_bounds_cm": [
+        3049.23,
+        2910.07,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.03,
+        "roof": 2.0
+      },
+      "model_openings": 50,
+      "source_triangles": 3424
+    },
+    "CFw62295243": {
+      "title": "Михайловская улица 2/9",
+      "osm": "w62295243",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw62295243",
+      "pivot_ue_cm": [
+        -9859.4,
+        87037.41,
+        0
+      ],
+      "model_bounds_cm": [
+        9666.44,
+        5673.28,
+        1496.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "order",
+        "spacing": 3.87,
+        "roof": 2.3
+      },
+      "model_openings": 132,
+      "source_triangles": 10185
+    },
+    "CFw66875027": {
+      "title": "Итальянская улица 13",
+      "osm": "w66875027",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw66875027",
+      "pivot_ue_cm": [
+        -3567.65,
+        99268.1,
+        0
+      ],
+      "model_bounds_cm": [
+        8618.28,
+        5251.81,
+        1556.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 4.19,
+        "roof": 2.9
+      },
+      "model_openings": 48,
+      "source_triangles": 4298
+    },
+    "CFw66875037": {
+      "title": "Итальянская улица 15",
+      "osm": "w66875037",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw66875037",
+      "pivot_ue_cm": [
+        -4329.76,
+        102515.44,
+        0
+      ],
+      "model_bounds_cm": [
+        11050.22,
+        5908.01,
+        2306.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 3.55,
+        "roof": 2.0
+      },
+      "model_openings": 145,
+      "source_triangles": 10135
+    },
+    "CFw71527082": {
+      "title": "набережная Екатерининского канала 13",
+      "osm": "w71527082",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw71527082",
+      "pivot_ue_cm": [
+        1518.05,
+        60908.53,
+        0
+      ],
+      "model_bounds_cm": [
+        5697.25,
+        4198.87,
+        1496.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          3.8
+        ],
+        "style": "plain",
+        "spacing": 4.35,
+        "roof": 2.3
+      },
+      "model_openings": 81,
+      "source_triangles": 4957
+    },
+    "CFw71527665": {
+      "title": "Малая Конюшенная улица 8",
+      "osm": "w71527665",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw71527665",
+      "pivot_ue_cm": [
+        7634.66,
+        56251.4,
+        0
+      ],
+      "model_bounds_cm": [
+        5199.33,
+        2779.31,
+        1976.0
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "arched",
+        "spacing": 4.03,
+        "roof": 2.9
+      },
+      "model_openings": 84,
+      "source_triangles": 5972
+    },
+    "CFw84841245": {
+      "title": "Малая Конюшенная улица 10",
+      "osm": "w84841245",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "modelled",
+      "mesh": "SM_Nev_CFw84841245",
+      "pivot_ue_cm": [
+        2154.72,
+        58065.0,
+        0
+      ],
+      "model_bounds_cm": [
+        3600.63,
+        5323.44,
+        2355.21
+      ],
+      "model_profile": {
+        "levels": [
+          4.5,
+          4.2,
+          4.2,
+          4.2,
+          3.8
+        ],
+        "style": "gables",
+        "spacing": 3.71,
+        "roof": 2.6
+      },
+      "model_openings": 150,
+      "source_triangles": 8765
+    },
+    "CPond": {
+      "title": "Пруд",
+      "osm": "w62802443",
+      "confidence": "C",
+      "note": "Ориентир по современной подоснове. Состояние, адрес и размеры на декабрь 1917 года не подтверждены.",
+      "status": "integrated",
+      "parts": [
+        "CEast",
+        "C03"
+      ]
+    }
+  }
+}

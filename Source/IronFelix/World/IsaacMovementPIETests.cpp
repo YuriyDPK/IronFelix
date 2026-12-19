@@ -23,7 +23,8 @@ bool FIsaacMovementTest::RunTest(const FString &Parameters)
 		AddInfo(TEXT("Opt-in Metal route requires -IsaacBenchmark"));
 		return true;
 	}
-	const bool bSector = FParse::Param(FCommandLine::Get(), TEXT("IsaacStreet"));
+	const bool bCanal = FParse::Param(FCommandLine::Get(), TEXT("MikhailCanal"));
+	const bool bSector = bCanal || FParse::Param(FCommandLine::Get(), TEXT("IsaacStreet"));
 	struct FSample
 	{
 		TWeakObjectPtr<ADriveableCar> Car;
@@ -35,7 +36,7 @@ bool FIsaacMovementTest::RunTest(const FString &Parameters)
 	FAutomationEditorCommonUtils::LoadMap(TEXT("/Game/Maps/Petrograd/Main/Petrograd_Blockout"));
 	ADD_LATENT_AUTOMATION_COMMAND(FStartPIECommand(false));
 	ADD_LATENT_AUTOMATION_COMMAND(FWaitLatentCommand(3.f));
-	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this, Run, bSector]() {
+	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this, Run, bSector, bCanal]() {
 		UWorld *World = GEditor->PlayWorld;
 		auto *PC = World ? World->GetFirstPlayerController() : nullptr;
 		if (!PC || !PC->GetPawn())
@@ -70,12 +71,13 @@ bool FIsaacMovementTest::RunTest(const FString &Parameters)
 			if (bSector)
 			{
 				const double A = FMath::DegreesToRadians(13.3);
-				// Gorokhovaya, 68 m before the Red Bridge.
-				const double X = 222. - 200., Y = 384. - 26.;
+				// Approved road axes on the benchmark road and along the Catherine Canal.
+				const double X = (bCanal ? 820. : 222.) - 200.;
+				const double Y = (bCanal ? -230. : 384.) - 26.;
 				const FVector P(-100 * (sin(A) * X + cos(A) * Y), 100 * (cos(A) * X - sin(A) * Y), 100);
-				if (!Car->SetActorLocationAndRotation(P, FRotator(0, 143.5, 0)))
+				if (!Car->SetActorLocationAndRotation(P, FRotator(0, bCanal ? 11.6 : 143.5, 0)))
 				{
-					AddError(TEXT("Unable to place parked car on Gorokhovaya"));
+					AddError(TEXT("Unable to place parked car on the benchmark road"));
 					return true;
 				}
 			}
@@ -85,7 +87,7 @@ bool FIsaacMovementTest::RunTest(const FString &Parameters)
 			PC->SetControlRotation(Car->GetActorRotation());
 			int32 W, H;
 			PC->GetViewportSize(W, H);
-			UE_LOG(LogTemp, Display, TEXT("ISAAC_PROFILE %d viewport=%dx%d start=%s"), bSector, W, H,
+			UE_LOG(LogTemp, Display, TEXT("ISAAC_PROFILE %d viewport=%dx%d start=%s"), bCanal ? 2 : int32(bSector), W, H,
 			       *Run->Start.ToString());
 			Next();
 			break;
@@ -123,6 +125,8 @@ bool FIsaacMovementTest::RunTest(const FString &Parameters)
 			{
 				Character->TeleportTo(Car->GetActorLocation() + Car->GetActorRightVector() * 204,
 				                      Car->GetActorRotation());
+				// Do not let physical mouse movement divert the automated entry trace.
+				PC->SetIgnoreLookInput(true);
 				PC->SetControlRotation((-Car->GetActorRightVector()).Rotation());
 				Next();
 			}
@@ -138,7 +142,9 @@ bool FIsaacMovementTest::RunTest(const FString &Parameters)
 				auto *Interaction = Character->FindComponentByClass<UInteractionComponent>();
 				if (!Interaction || Interaction->GetInteractionTarget() != Car)
 				{
-					AddError(TEXT("No interaction target"));
+					AddError(FString::Printf(TEXT("No interaction target. Pawn %s, car %s, view %s"),
+						*Character->GetActorLocation().ToString(),*Car->GetActorLocation().ToString(),
+						*PC->GetControlRotation().ToString()));
 					return true;
 				}
 				Key(EKeys::E, true);
@@ -154,6 +160,7 @@ bool FIsaacMovementTest::RunTest(const FString &Parameters)
 					AddError(TEXT("Entry failed"));
 					return true;
 				}
+				PC->SetIgnoreLookInput(false);
 				Run->Start = Car->GetActorLocation();
 				PC->ConsoleCommand(TEXT("csvprofile start"));
 				Key(EKeys::W, true);

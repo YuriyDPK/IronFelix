@@ -1,0 +1,558 @@
+{
+  "C08": {
+    "levels": [
+      5.3,
+      6,
+      5,
+      4
+    ],
+    "style": "gables",
+    "spacing": 4.2,
+    "roof": 2.3
+  },
+  "C09": {
+    "levels": [
+      4.8,
+      5.4,
+      4.4
+    ],
+    "style": "order",
+    "spacing": 4.2,
+    "roof": 2.3
+  },
+  "C10": {
+    "levels": [
+      4.5,
+      4.8,
+      4.5
+    ],
+    "style": "arched",
+    "spacing": 4.2,
+    "roof": 2.3
+  },
+  "CFr1453595": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.55,
+    "roof": 1.7
+  },
+  "CFw102273582": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.71,
+    "roof": 2.0
+  },
+  "CFw102270881": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.87,
+    "roof": 2.3
+  },
+  "CFw478514017": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.03,
+    "roof": 2.6
+  },
+  "CFr1410731": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.19,
+    "roof": 2.9
+  },
+  "CFw133054731": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 4.35,
+    "roof": 1.7
+  },
+  "CFw60146985": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.55,
+    "roof": 2.0
+  },
+  "CFw102277643": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.71,
+    "roof": 2.3
+  },
+  "CFw102305446": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.87,
+    "roof": 2.6
+  },
+  "CFw71527665": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.03,
+    "roof": 2.9
+  },
+  "CFw133054740": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.19,
+    "roof": 1.7
+  },
+  "CFw51133425": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 4.35,
+    "roof": 2.0
+  },
+  "CFr7034617": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.55,
+    "roof": 2.3
+  },
+  "CFw84841245": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.71,
+    "roof": 2.6
+  },
+  "CFw28966479": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.87,
+    "roof": 2.9
+  },
+  "CFr7034615": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.03,
+    "roof": 1.7
+  },
+  "CFr7034616": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.19,
+    "roof": 2.0
+  },
+  "CFw71527082": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 4.35,
+    "roof": 2.3
+  },
+  "CFw28966473": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.55,
+    "roof": 2.6
+  },
+  "CFw28966476": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.71,
+    "roof": 2.9
+  },
+  "CFw51133426": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.87,
+    "roof": 1.7
+  },
+  "CFw60146990": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.03,
+    "roof": 2.0
+  },
+  "CFr15746148": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.19,
+    "roof": 2.3
+  },
+  "CFr15746147": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 4.35,
+    "roof": 2.6
+  },
+  "CFr1027898": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.55,
+    "roof": 2.9
+  },
+  "CFr1057489": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.71,
+    "roof": 1.7
+  },
+  "CFr1057493": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.87,
+    "roof": 2.0
+  },
+  "CFr1057492": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.03,
+    "roof": 2.3
+  },
+  "CFr1057491": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.19,
+    "roof": 2.6
+  },
+  "CFr1502552": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 4.35,
+    "roof": 2.9
+  },
+  "CFw105506976": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.55,
+    "roof": 1.7
+  },
+  "CFr54363": {
+    "levels": [
+      6,
+      8.5
+    ],
+    "style": "order",
+    "spacing": 3.71,
+    "roof": 2.0
+  },
+  "CFw62295243": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.87,
+    "roof": 2.3
+  },
+  "CFr1051889": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.03,
+    "roof": 2.6
+  },
+  "CFw66875027": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.19,
+    "roof": 2.9
+  },
+  "CFw235984453": {
+    "levels": [
+      6,
+      8.5
+    ],
+    "style": "order",
+    "spacing": 4.35,
+    "roof": 1.7
+  },
+  "CFw66875037": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.55,
+    "roof": 2.0
+  },
+  "CFw252518847": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.71,
+    "roof": 2.3
+  },
+  "CFr1502675": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "order",
+    "spacing": 3.87,
+    "roof": 2.6
+  },
+  "CFr936199": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.19,
+    "roof": 1.7
+  },
+  "CFw308977180": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 4.35,
+    "roof": 2.0
+  },
+  "CFw308977181": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.55,
+    "roof": 2.3
+  },
+  "CFr1502674": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 3.71,
+    "roof": 2.6
+  },
+  "CFr6708701": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 3.87,
+    "roof": 2.9
+  },
+  "CFw1260440832": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 4.03,
+    "roof": 1.7
+  },
+  "CFr3298899": {
+    "levels": [
+      4.5,
+      4.2,
+      4.2,
+      4.2,
+      3.8
+    ],
+    "style": "gables",
+    "spacing": 4.19,
+    "roof": 2.0
+  },
+  "CFw28691674": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "plain",
+    "spacing": 4.35,
+    "roof": 2.3
+  },
+  "CFw105506978": {
+    "levels": [
+      4.5,
+      4.2,
+      3.8
+    ],
+    "style": "arched",
+    "spacing": 3.55,
+    "roof": 2.6
+  }
+}

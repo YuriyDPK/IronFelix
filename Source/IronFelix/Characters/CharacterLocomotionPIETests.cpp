@@ -30,7 +30,7 @@ bool FCharacterLocomotionPIETest::RunTest(const FString& Parameters)
 		APlayerController* Controller=Character ? Cast<APlayerController>(Character->GetController()) : nullptr;
 		if (Controller) Controller->InputKey(FInputKeyEventArgs::CreateSimulated(Key,Event,Event==IE_Pressed ? 1.0f : 0.0f));
 	};
-	FAutomationEditorCommonUtils::LoadMap(TEXT("/Game/ThirdPerson/Lvl_ThirdPerson"));
+	FAutomationEditorCommonUtils::LoadMap(TEXT("/Game/Maps/Petrograd/Main/Petrograd_Blockout"));
 	ADD_LATENT_AUTOMATION_COMMAND(FStartPIECommand(false));
 	ADD_LATENT_AUTOMATION_COMMAND(FWaitLatentCommand(2.0f));
 	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this,CharacterInPIE,InputKey]()

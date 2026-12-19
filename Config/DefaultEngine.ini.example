@@ -2,8 +2,8 @@
 GameName=IronFelix
 
 [/Script/EngineSettings.GameMapsSettings]
-EditorStartupMap=/Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson
-GameDefaultMap=/Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson
+EditorStartupMap=/Game/Maps/Petrograd/Main/Petrograd_Blockout.Petrograd_Blockout
+GameDefaultMap=/Game/Maps/Petrograd/Main/Petrograd_Blockout.Petrograd_Blockout
 TransitionMap=
 bUseSplitscreen=True
 TwoPlayerSplitscreenLayout=Horizontal

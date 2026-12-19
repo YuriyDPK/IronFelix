@@ -1,0 +1,39 @@
+{
+  "map": "/Game/Maps/Petrograd/Main/Petrograd_Blockout",
+  "extent_cm": 20000,
+  "floor_height_cm": 350,
+  "buildings": [
+    {
+      "name": "Northwest",
+      "x": -5200,
+      "y": 5200,
+      "width": 5000,
+      "depth": 4800,
+      "floors": 4
+    },
+    {
+      "name": "Northeast",
+      "x": 5200,
+      "y": 5200,
+      "width": 5000,
+      "depth": 4800,
+      "floors": 5
+    },
+    {
+      "name": "Southwest",
+      "x": -5200,
+      "y": -5200,
+      "width": 5000,
+      "depth": 4800,
+      "floors": 3
+    },
+    {
+      "name": "Mission",
+      "x": 5200,
+      "y": -5200,
+      "width": 5000,
+      "depth": 4800,
+      "floors": 4
+    }
+  ]
+}

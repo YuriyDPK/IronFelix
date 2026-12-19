@@ -4,7 +4,7 @@
 
 ## Текущее состояние
 
-Проект основан на Blueprint-шаблоне Third Person. Есть карта, Blueprint-персонаж, Game Mode, Player Controller, входные действия и C++-модуль `IronFelix` с компонентами взаимодействия и передвижения. Историческая локация, диалоги и квест вертикального среза ещё не подтверждены как реализованные. Результаты проверок и их ограничения описаны в [прогрессе](Docs/PROGRESS.md).
+Проект основан на Blueprint-шаблоне Third Person. Есть карта, Blueprint-персонаж, Game Mode, Player Controller, входные действия и C++-модуль `IronFelix` с компонентами взаимодействия и передвижения. Принят черновой квартал Петрограда. Детализация локации, диалоги и квест остаются в планах. Результаты проверок и их ограничения описаны в [прогрессе](Docs/PROGRESS.md).
 
 ## Окружение и открытие
 
@@ -17,10 +17,10 @@
   ```sh
   '/Users/Shared/Epic Games/UE_5.9/Engine/Binaries/Mac/UnrealEditor' "$(pwd)/IronFelix.uproject"
   ```
-- Стартовая карта по настройкам: `/Game/ThirdPerson/Lvl_ThirdPerson`; Game Mode: `/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode`.
+- Стартовая карта редактора и игры: `/Game/Maps/Petrograd/Main/Petrograd_Blockout`; Game Mode: `/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode`. Устаревшие карты и резервные копии сохранены.
 - Git и Git LFS установлены. Локальный репозиторий и LFS настроены; `origin` указывает на репозиторий GitHub IronFelix.
 
-На новой машине установите Git LFS и выполните `git lfs install`; проверьте `git lfs version`, `git status` и `git check-attr filter -- Content/ThirdPerson/Lvl_ThirdPerson.umap`. Перед отправкой проверьте квоты LFS и отсутствие секретов в индексируемых файлах.
+На новой машине установите Git LFS и выполните `git lfs install`; проверьте `git lfs version`, `git status` и `git check-attr filter -- Content/Maps/Petrograd/Main/Petrograd_Blockout.umap`. Перед отправкой проверьте квоты LFS и отсутствие секретов в индексируемых файлах.
 
 Команда локальной сборки Editor target для найденной установки UE 5.9:
 

@@ -21,7 +21,7 @@ bool FInteractionPIETest::RunTest(const FString& Parameters)
 {
 	const TSharedRef<FVector> MoveStart = MakeShared<FVector>(FVector::ZeroVector);
 	const TSharedRef<FVector> JumpStart = MakeShared<FVector>(FVector::ZeroVector);
-	FAutomationEditorCommonUtils::LoadMap(TEXT("/Game/ThirdPerson/Lvl_ThirdPerson"));
+	FAutomationEditorCommonUtils::LoadMap(TEXT("/Game/Maps/Petrograd/Main/Petrograd_Blockout"));
 	ADD_LATENT_AUTOMATION_COMMAND(FStartPIECommand(false));
 	ADD_LATENT_AUTOMATION_COMMAND(FWaitLatentCommand(2.0f));
 	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this]()

@@ -3,11 +3,23 @@
 #include "CoreMinimal.h"
 #include "GameFramework/Pawn.h"
 #include "../Interaction/Interactable.h"
+#include "VehicleOrbit.h"
+#include "DriverPose.h"
 #include "DriveableCar.generated.h"
 
 class UBoxComponent;
 class UCameraComponent;
 class USpringArmComponent;
+
+class UVehicleDoorComponent;
+class UVehicleSuspension;
+class UVehicleSetup;
+class UPoseableMeshComponent;
+
+enum class ECarPhase : uint8
+{
+	Parked, Approach, OpenIn, Sit, CloseIn, Driving, OpenOut, Stand, CloseOut
+};
 
 /** Single-player touring car. Visual parts are authored in vehicle space, +X forward. */
 UCLASS()
@@ -22,27 +34,33 @@ public:
 	virtual FText GetInteractionPrompt_Implementation(AActor* Interactor) const override;
 	virtual void Interact_Implementation(AActor* Interactor) override;
 
-	UPROPERTY(EditAnywhere, Category="Driving", meta=(ClampMin="1", Units="cm/s"))
-	float MaxSpeed = 1450.f;
-	UPROPERTY(EditAnywhere, Category="Driving", meta=(ClampMin="1", Units="cm/s"))
-	float ReverseSpeed = 450.f;
-	UPROPERTY(EditAnywhere, Category="Driving", meta=(ClampMin="1"))
-	float Acceleration = 350.f;
-	UPROPERTY(EditAnywhere, Category="Driving", meta=(ClampMin="1"))
-	float Brake = 900.f;
-	UPROPERTY(EditAnywhere, Category="Driving", meta=(ClampMin="0", ClampMax="40"))
-	float SteeringAngle = 26.f;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Driving")
+	TObjectPtr<UVehicleSetup> VehicleSetup;
+
+	ECarPhase Phase() const { return State; }
+	virtual void BeginPlay() override;
 
 protected:
-	virtual void UnPossessed() override;
 	virtual void SetupPlayerInputComponent(UInputComponent* Input) override;
 
 private:
 	void RequestExit();
-	bool FindExit(FVector& Result) const;
-	bool Step(float Distance, float Turn);
-	void UpdateParts(float Distance);
+	bool FindExit(ACharacter* Character, FVector& Result) const;
+	bool MakeRoute(ACharacter* Character);
+	void Advance(ECarPhase Next);
+	void Approach(float Dt);
+	void CancelEntry();
+	void Transfer(float Alpha);
+	void FinishExit();
+	void Drive(float Dt, APlayerController* PC);
+	void PlayTransition(float Dt);
 
+	UPROPERTY(VisibleAnywhere, Category="Driving")
+	TObjectPtr<UVehicleSuspension> Suspension;
+	UPROPERTY(VisibleAnywhere, Category="Driving")
+	TObjectPtr<UVehicleDoorComponent> DriverDoor;
+	UPROPERTY(VisibleAnywhere, Category="Driving")
+	TObjectPtr<UPoseableMeshComponent> Occupant;
 	UPROPERTY(VisibleAnywhere, Category="Driving")
 	TObjectPtr<UBoxComponent> Hull;
 	UPROPERTY(VisibleAnywhere, Category="Driving")
@@ -60,8 +78,11 @@ private:
 	UPROPERTY(VisibleInstanceOnly, Category="Driving")
 	TObjectPtr<ACharacter> Driver;
 
-	float Speed = 0.f;
-	float TurnInput = 0.f;
-	float WheelRoll = 0.f;
+	ECarPhase State = ECarPhase::Parked;
+	FVehicleOrbit Orbit;
+	FDriverPose Pose;
+	TArray<FVector> Waypoints;
+	FVector Outside;
+	float Elapsed = 0;
 	bool bExitReady = false;
 };

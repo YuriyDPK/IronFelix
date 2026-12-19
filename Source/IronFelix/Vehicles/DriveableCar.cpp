@@ -1,6 +1,10 @@
 #include "DriveableCar.h"
 
 #include "Camera/CameraComponent.h"
+#include "Components/PoseableMeshComponent.h"
+#include "VehicleDoorComponent.h"
+#include "VehicleSetup.h"
+#include "VehicleSuspension.h"
 #include "Components/BoxComponent.h"
 #include "Components/CapsuleComponent.h"
 #include "Components/InputComponent.h"
@@ -40,11 +44,23 @@ ADriveableCar::ADriveableCar()
 		Doors.Add(AddPart(*(FString(TEXT("Door")) + Suffix)));
 	}
 
+	Suspension = CreateDefaultSubobject<UVehicleSuspension>(TEXT("Suspension"));
+	DriverDoor = CreateDefaultSubobject<UVehicleDoorComponent>(TEXT("DriverDoor"));
+	Occupant = CreateDefaultSubobject<UPoseableMeshComponent>(TEXT("Occupant"));
+	Occupant->SetupAttachment(Hull);
+	Occupant->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+	Occupant->SetCanEverAffectNavigation(false);
+	Occupant->SetVisibility(false);
 	Boom = CreateDefaultSubobject<USpringArmComponent>(TEXT("ChaseArm"));
 	Boom->SetupAttachment(Hull);
 	Boom->SetRelativeLocation(FVector(0, 0, 95));
 	Boom->SetRelativeRotation(FRotator(-14, 0, 0));
 	Boom->TargetArmLength = 610.f;
+	Boom->bEnableCameraLag = true;
+	Boom->CameraLagSpeed = 11.f;
+	Boom->CameraLagMaxDistance = 70.f;
+	Boom->bDoCollisionTest = true;
+	Boom->ProbeSize = 14.f;
 	Boom->bEnableCameraRotationLag = true;
 	Boom->CameraRotationLagSpeed = 7.f;
 	Camera = CreateDefaultSubobject<UCameraComponent>(TEXT("ChaseCamera"));
@@ -52,161 +68,285 @@ ADriveableCar::ADriveableCar()
 	Camera->FieldOfView = 80.f;
 }
 
+void ADriveableCar::BeginPlay()
+{
+	Super::BeginPlay();
+	if (!VehicleSetup) { VehicleSetup = NewObject<UVehicleSetup>(this); }
+	check(Doors.IsValidIndex(VehicleSetup->DoorIndex));
+	DriverDoor->Bind(Doors[VehicleSetup->DoorIndex], VehicleSetup->OpenAngle);
+	Suspension->Initialize(Hull,Wheels,VehicleSetup);
+}
+
 bool ADriveableCar::CanInteract_Implementation(AActor* Interactor) const
 {
 	const auto* Character = Cast<ACharacter>(Interactor);
-	return !Driver && !Controller && IsValid(Character) && Character->IsPlayerControlled()
+	return State==ECarPhase::Parked && !Controller && IsValid(Character) && Character->IsPlayerControlled()
 		&& Character->GetCharacterMovement()->IsMovingOnGround();
 }
 
 FText ADriveableCar::GetInteractionPrompt_Implementation(AActor* Interactor) const
 {
-	return NSLOCTEXT("Vehicles", "Enter", "E — сесть в Руссо-Балт");
+	return NSLOCTEXT("Vehicles","EnterVehicle","E — сесть за руль");
+}
+
+bool ADriveableCar::FindExit(ACharacter* Character, FVector& Result) const
+{
+	if (!DriverDoor->IsClear(Character)) { return false; }
+	float Radius, Half;
+	Character->GetCapsuleComponent()->GetScaledCapsuleSize(Radius,Half);
+	FCollisionQueryParams Params(SCENE_QUERY_STAT(CarExit),false,this);
+	Params.AddIgnoredActor(Character);
+	const FVector Point = DriverDoor->StandingPoint();
+	FHitResult Floor;
+	if (!GetWorld()->LineTraceSingleByChannel(Floor,Point,Point-FVector(0,0,150),ECC_Pawn,Params)
+		|| !Character->GetCharacterMovement()->IsWalkable(Floor)) { return false; }
+	Result = Floor.ImpactPoint+FVector(0,0,Half+2);
+	const auto Shape = FCollisionShape::MakeCapsule(Radius,Half-2);
+	const FVector Start(GetActorLocation().X,GetActorLocation().Y,Result.Z);
+	return !GetWorld()->SweepTestByChannel(Start,Result,FQuat::Identity,ECC_Pawn,Shape,Params)
+		&& !GetWorld()->OverlapBlockingTestByChannel(Result,FQuat::Identity,ECC_Pawn,Shape,Params);
+}
+
+bool ADriveableCar::MakeRoute(ACharacter* Character)
+{
+	FVector End;
+	if (!FindExit(Character,End)) { return false; }
+	const FVector Start = Character->GetActorLocation();
+	const FTransform Frame = GetActorTransform();
+	const FVector Here = Frame.InverseTransformPosition(Start);
+	const float Side = DriverDoor->Side();
+	float Radius, Half;
+	Character->GetCapsuleComponent()->GetScaledCapsuleSize(Radius,Half);
+	FCollisionQueryParams Params(SCENE_QUERY_STAT(CarApproach),false,Character);
+	const auto Shape = FCollisionShape::MakeCapsule(Radius-1,Half-10);
+	auto Clear = [&](const FVector& A,const FVector& B)
+	{
+		return !GetWorld()->SweepTestByChannel(A,B,FQuat::Identity,ECC_Pawn,Shape,Params);
+	};
+	Waypoints.Reset();
+	if (!Clear(Start,End))
+	{
+		const FVector Size = Hull->GetScaledBoxExtent();
+		const double Preferred = Here.X>0 ? 1 : -1;
+		for (double Direction : {Preferred,-Preferred})
+		{
+			const double X = Direction*(Size.X+Radius+26);
+			const double Y = Side*(Size.Y+Radius+24);
+			FVector A = Frame.TransformPosition(FVector(X,-Y,0));
+			FVector B = Frame.TransformPosition(FVector(X,Y,0));
+			A.Z = B.Z = End.Z;
+			if (!Clear(B,End)) { continue; }
+			if (Clear(Start,B)) { Waypoints.Add(B); break; }
+			if (Clear(Start,A) && Clear(A,B)) { Waypoints.Add(A); Waypoints.Add(B); break; }
+		}
+		if (Waypoints.IsEmpty()) { return false; }
+	}
+	Waypoints.Add(End);
+	return true;
+}
+
+void ADriveableCar::Advance(ECarPhase Next)
+{
+	Elapsed = 0;
+	State = Next;
+	SetActorTickEnabled(State!=ECarPhase::Parked);
 }
 
 void ADriveableCar::Interact_Implementation(AActor* Interactor)
 {
-	if (!IInteractable::Execute_CanInteract(this, Interactor)) { return; }
+	if (!HasAuthority() || !IInteractable::Execute_CanInteract(this,Interactor)) { return; }
 	auto* Character = CastChecked<ACharacter>(Interactor);
 	auto* PC = Cast<APlayerController>(Character->GetController());
-	if (!PC || !HasAuthority()) { return; }
-	const FRotator Heading = GetActorRotation();
-	PC->Possess(this);
-	if (PC->GetPawn() != this) { return; }
-
+	if (!PC) { return; }
+	if (!MakeRoute(Character))
+	{
+		PC->ClientMessage(TEXT("Нет прохода к водительской двери."));
+		return;
+	}
 	Driver = Character;
 	Driver->GetCharacterMovement()->StopMovementImmediately();
+	Driver->DisableInput(PC);
+	PC->SetIgnoreMoveInput(true);
+	PC->SetIgnoreLookInput(true);
+	Advance(ECarPhase::Approach);
+}
+
+void ADriveableCar::CancelEntry()
+{
+	if (auto* PC = Cast<APlayerController>(Driver->GetController()))
+	{
+		PC->SetIgnoreMoveInput(false);
+		PC->SetIgnoreLookInput(false);
+		Driver->EnableInput(PC);
+	}
+	DriverDoor->SetFraction(0);
+	Driver->GetCharacterMovement()->SetMovementMode(MOVE_Walking);
+	Driver = nullptr;
+	Advance(ECarPhase::Parked);
+}
+
+void ADriveableCar::Approach(float Dt)
+{
+	if (Elapsed > 9.f || !Driver->GetCharacterMovement()->IsMovingOnGround()) { CancelEntry(); return; }
+	const FVector Delta = Waypoints[0]-Driver->GetActorLocation();
+	if (Delta.Size2D()>10)
+	{
+		Driver->AddMovementInput(Delta.GetSafeNormal2D(),FMath::Clamp(float(Delta.Size2D()/80),.18f,.55f),true);
+		return;
+	}
+	Driver->GetCharacterMovement()->StopMovementImmediately();
+	if (Waypoints.Num()>1) { Waypoints.RemoveAt(0); return; }
+	const FRotator Facing(0,GetActorRotation().Yaw-65*DriverDoor->Side(),0);
+	Driver->SetActorRotation(FMath::RInterpConstantTo(Driver->GetActorRotation(),Facing,Dt,360));
+	if (!Driver->GetActorRotation().Equals(Facing,3.f)) { return; }
+	FVector Point;
+	if (!FindExit(Driver,Point)) { CancelEntry(); return; }
+	Outside = GetActorTransform().InverseTransformPosition(Driver->GetActorLocation());
 	Driver->GetCharacterMovement()->DisableMovement();
-	Driver->SetActorEnableCollision(false);
-	Driver->SetActorHiddenInGame(true);
-	Driver->AttachToActor(this, FAttachmentTransformRules::SnapToTargetNotIncludingScale);
-	SetActorRotation(Heading);
-	bExitReady = false;
-	SetActorTickEnabled(true);
+	Advance(ECarPhase::OpenIn);
 }
 
 void ADriveableCar::SetupPlayerInputComponent(UInputComponent* Input)
 {
 	Super::SetupPlayerInputComponent(Input);
-	Input->BindKey(EKeys::E, IE_Pressed, this, &ADriveableCar::RequestExit);
-}
-
-bool ADriveableCar::FindExit(FVector& Result) const
-{
-	float Radius, Half;
-	Driver->GetCapsuleComponent()->GetScaledCapsuleSize(Radius, Half);
-	FCollisionQueryParams Params(SCENE_QUERY_STAT(CarExit), false, this);
-	Params.AddIgnoredActor(Driver);
-	const FVector Centre = GetActorLocation();
-	const auto Shape = FCollisionShape::MakeCapsule(Radius, Half);
-	for (float Side : {1.f, -1.f})
-	{
-		const FVector Point = Centre + Side * GetActorRightVector() * (90.f + Radius);
-		FHitResult Floor;
-		if (!GetWorld()->LineTraceSingleByChannel(Floor, Point, Point - FVector(0, 0, 145), ECC_Pawn, Params)
-			|| !Driver->GetCharacterMovement()->IsWalkable(Floor)) { continue; }
-		Result = Floor.ImpactPoint + FVector(0, 0, Half + 2);
-		if (!GetWorld()->SweepTestByChannel(Centre, Result, FQuat::Identity, ECC_Pawn, Shape, Params)
-			&& !GetWorld()->OverlapBlockingTestByChannel(Result, FQuat::Identity, ECC_Pawn, Shape, Params))
-		{
-			return true;
-		}
-	}
-	return false;
+	Input->BindKey(EKeys::E,IE_Pressed,this,&ADriveableCar::RequestExit);
 }
 
 void ADriveableCar::RequestExit()
 {
 	auto* PC = Cast<APlayerController>(Controller);
-	if (!PC || !IsValid(Driver) || !bExitReady) { return; }
+	if (!PC || !IsValid(Driver) || State!=ECarPhase::Driving || !bExitReady) { return; }
 	FVector Point;
-	if (FMath::Abs(Speed) > 10.f || !FindExit(Point))
+	if (Suspension->Speed()>15 || Suspension->Contacts<3 || !FindExit(Driver,Point))
 	{
-		PC->ClientMessage(TEXT("Остановитесь и оставьте свободное место сбоку для выхода."));
+		PC->ClientMessage(TEXT("Остановитесь и освободите место у двери."));
+		return;
+	}
+	Suspension->SetDriving(false);
+	Steering->SetRelativeRotation(FRotator::ZeroRotator);
+	Outside = GetActorTransform().InverseTransformPosition(Point);
+	Advance(ECarPhase::OpenOut);
+}
+
+void ADriveableCar::Transfer(float Alpha)
+{
+	Pose.Evaluate(*Occupant,*VehicleSetup,Steering->GetRelativeTransform(),Outside,Alpha);
+}
+
+void ADriveableCar::FinishExit()
+{
+	auto* PC = CastChecked<APlayerController>(Controller);
+	FVector Point;
+	if (!FindExit(Driver,Point))
+	{
+		Advance(ECarPhase::Sit);
 		return;
 	}
 	ACharacter* Character = Driver;
 	Character->DetachFromActor(FDetachmentTransformRules::KeepWorldTransform);
-	Character->SetActorLocationAndRotation(Point, GetActorRotation(), false, nullptr, ETeleportType::TeleportPhysics);
+	Character->SetActorLocationAndRotation(Point,FRotator(0,GetActorRotation().Yaw-65*DriverDoor->Side(),0));
 	Character->SetActorEnableCollision(true);
 	Character->SetActorHiddenInGame(false);
+	Occupant->SetVisibility(false);
 	Character->GetCharacterMovement()->SetMovementMode(MOVE_Walking);
 	Driver = nullptr;
 	PC->Possess(Character);
-	PC->SetControlRotation(FRotator(-8, GetActorRotation().Yaw, 0));
+	PC->SetControlRotation(FRotator(-8,Character->GetActorRotation().Yaw,0));
+	Advance(ECarPhase::Parked);
 }
 
-void ADriveableCar::UnPossessed()
+void ADriveableCar::PlayTransition(float Dt)
 {
-	Speed = TurnInput = 0.f;
-	UpdateParts(0);
-	SetActorTickEnabled(false);
-	Super::UnPossessed();
-}
-
-bool ADriveableCar::Step(float Distance, float Turn)
-{
-	// Bicycle model. Limit each substep, including rotation-only corner intrusion.
-	const double Base = FMath::Max(1., Wheels[0]->GetRelativeLocation().X - Wheels[2]->GetRelativeLocation().X);
-	const double Yaw = FMath::RadiansToDegrees(Distance * FMath::Tan(FMath::DegreesToRadians(Turn)) / Base);
-	const FRotator Rotation(0, GetActorRotation().Yaw + Yaw, 0);
-	FVector Next = GetActorLocation() + Rotation.Vector() * Distance;
-	FCollisionQueryParams Params(SCENE_QUERY_STAT(CarRoad), false, this);
-	Params.AddIgnoredActor(Driver);
-	double Height = 0;
-	for (const auto& Wheel : Wheels)
+	const float Door = FMath::Min(1.f,Elapsed/VehicleSetup->DoorSeconds);
+	const float Move = FMath::Min(1.f,Elapsed/VehicleSetup->TransferSeconds);
+	switch (State)
 	{
-		const FVector Hub = Next + Rotation.RotateVector(Wheel->GetRelativeLocation());
-		FHitResult Ground;
-		if (!GetWorld()->LineTraceSingleByChannel(Ground, Hub, Hub - FVector(0, 0, 65), ECC_Vehicle, Params)
-			|| Ground.ImpactNormal.Z < 0.85 || FMath::Abs(Ground.ImpactPoint.Z - (Next.Z - 100)) > 19)
+	case ECarPhase::Approach:
+		Approach(Dt);
+		break;
+	case ECarPhase::OpenIn:
+		DriverDoor->SetFraction(Door);
+		if (Door>=1)
 		{
-			return false;
+			auto* PC = Cast<APlayerController>(Driver->GetController());
+			if (!PC || !DriverDoor->IsClear(Driver) || !Pose.Capture(*Driver->GetMesh(),*Occupant))
+			{
+				CancelEntry(); return;
+			}
+			PC->SetIgnoreMoveInput(false);
+			PC->SetIgnoreLookInput(false);
+			Driver->EnableInput(PC);
+			Driver->SetActorEnableCollision(false);
+			Driver->SetActorHiddenInGame(true);
+			Driver->AttachToActor(this,FAttachmentTransformRules::SnapToTargetNotIncludingScale);
+			PC->Possess(this);
+			Orbit = FVehicleOrbit();
+			bExitReady = false;
+			Transfer(0);
+			Occupant->SetVisibility(true);
+			Advance(ECarPhase::Sit);
 		}
-		Height += Ground.ImpactPoint.Z;
+		break;
+	case ECarPhase::Sit:
+		Transfer(Move);
+		if (Move>=1) { Advance(ECarPhase::CloseIn); }
+		break;
+	case ECarPhase::CloseIn:
+		DriverDoor->SetFraction(1-Door);
+		if (Door>=1) { Suspension->SetDriving(true); Advance(ECarPhase::Driving); }
+		break;
+	case ECarPhase::OpenOut:
+		DriverDoor->SetFraction(Door);
+		Transfer(1);
+		if (Door>=1) { Advance(ECarPhase::Stand); }
+		break;
+	case ECarPhase::Stand:
+		Transfer(1-Move);
+		if (Move>=1) { Advance(ECarPhase::CloseOut); }
+		break;
+	case ECarPhase::CloseOut:
+		DriverDoor->SetFraction(1-Door);
+		if (Door>=1) { FinishExit(); }
+		break;
+	default: break;
 	}
-	Next.Z = Height * 0.25 + 100;
-	const auto Box = FCollisionShape::MakeBox(Hull->GetScaledBoxExtent());
-	if (GetWorld()->OverlapBlockingTestByChannel(Next, Rotation.Quaternion(), ECC_Vehicle, Box, Params)
-		|| GetWorld()->SweepTestByChannel(GetActorLocation(), Next, Rotation.Quaternion(), ECC_Vehicle, Box, Params))
-	{
-		return false;
-	}
-	SetActorLocationAndRotation(Next, Rotation);
-	return true;
 }
 
-void ADriveableCar::UpdateParts(float Distance)
+
+void ADriveableCar::Drive(float Dt, APlayerController* PC)
 {
-	WheelRoll = FMath::UnwindDegrees(WheelRoll - FMath::RadiansToDegrees(Distance / 38.f));
-	const float Angle = TurnInput * SteeringAngle;
-	for (int32 Index = 0; Index < Wheels.Num(); ++Index)
-	{
-		Wheels[Index]->SetRelativeRotation(FRotator(WheelRoll, Index < 2 ? Angle : 0.f, 0.f));
-	}
-	Steering->SetRelativeRotation(FQuat(FVector(-1, 0, 1).GetSafeNormal(), FMath::DegreesToRadians(Angle * 4)));
+	const float Throttle = float(PC->IsInputKeyDown(EKeys::W))-float(PC->IsInputKeyDown(EKeys::S));
+	const float Turn = float(PC->IsInputKeyDown(EKeys::D))-float(PC->IsInputKeyDown(EKeys::A));
+	const float PreviousTurn = Suspension->SteeringFraction();
+	Suspension->Simulate(Dt,Throttle,Turn,PC->IsInputKeyDown(EKeys::SpaceBar));
+	// The seated pose is local to the chassis. Only wheel input changes the IK targets.
+	if (PreviousTurn == Suspension->SteeringFraction()) { return; }
+	const float Rim = VehicleSetup->RimDegrees*Suspension->SteeringFraction();
+	Steering->SetRelativeRotation(FQuat(VehicleSetup->RimAxis.GetSafeNormal(),FMath::DegreesToRadians(Rim)));
+	Transfer(1);
 }
 
 void ADriveableCar::Tick(float DeltaSeconds)
 {
 	Super::Tick(DeltaSeconds);
-	auto* PC = Cast<APlayerController>(Controller);
-	if (!PC || !IsValid(Driver)) { return; }
-	bExitReady |= !PC->IsInputKeyDown(EKeys::E);
-	const float Throttle = float(PC->IsInputKeyDown(EKeys::W)) - float(PC->IsInputKeyDown(EKeys::S));
-	const float Input = float(PC->IsInputKeyDown(EKeys::D)) - float(PC->IsInputKeyDown(EKeys::A));
-	const bool bBrake = PC->IsInputKeyDown(EKeys::SpaceBar) || Throttle * Speed < 0;
-	const float Target = bBrake ? 0.f : Throttle * (Throttle < 0 ? ReverseSpeed : MaxSpeed);
-	const float Dt = FMath::Min(DeltaSeconds, 0.15f);
-	Speed = FMath::FInterpConstantTo(Speed, Target, Dt, bBrake ? Brake : (Throttle == 0 ? 175.f : Acceleration));
-	TurnInput = FMath::FInterpConstantTo(TurnInput, Input, Dt, 3.5f);
-	const int32 Steps = FMath::CeilToInt(FMath::Abs(Speed) * Dt / 15.f);
-	float Travel = 0;
-	for (int32 I = 0; I < Steps; ++I)
+	if (!IsValid(Driver))
 	{
-		const float Distance = Speed * Dt / Steps;
-		if (!Step(Distance, TurnInput * SteeringAngle)) { Speed = 0; break; }
-		Travel += Distance;
+		DriverDoor->SetFraction(0);
+		Occupant->SetVisibility(false);
+		Suspension->SetDriving(false);
+		Driver = nullptr;
+		Advance(ECarPhase::Parked);
+		return;
 	}
-	UpdateParts(Travel);
+	auto* PC = Cast<APlayerController>(Controller);
+	if (PC)
+	{
+		bExitReady |= !PC->IsInputKeyDown(EKeys::E);
+		float X=0, Y=0;
+		PC->GetInputMouseDelta(X,Y);
+		Orbit.Update(*Boom,FVector2D(X,Y),*VehicleSetup,DeltaSeconds);
+	}
+	Elapsed += DeltaSeconds;
+	if (State!=ECarPhase::Driving) { PlayTransition(DeltaSeconds); }
+	else if (PC) { Drive(DeltaSeconds,PC); }
 }

@@ -18,6 +18,7 @@
   '/Users/Shared/Epic Games/UE_5.9/Engine/Binaries/Mac/UnrealEditor' "$(pwd)/IronFelix.uproject"
   ```
 - Стартовая карта редактора и игры: `/Game/Maps/Petrograd/Main/Petrograd_Blockout`; Game Mode: `/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode`. Устаревшие карты и резервные копии сохранены.
+- Для проверки на Mac дважды щёлкните [PlayM4.command](Scripts/Petrograd/PlayM4.command) в Finder. Скрипт запускает игру с профилем M4 в окне 1280×720 без записи замеров. Требуется собранный IronFelixEditor. Обычный запуск остаётся без принудительного профиля.
 - Git и Git LFS установлены. Локальный репозиторий и LFS настроены; `origin` указывает на репозиторий GitHub IronFelix.
 
 На новой машине установите Git LFS и выполните `git lfs install`; проверьте `git lfs version`, `git status` и `git check-attr filter -- Content/Maps/Petrograd/Main/Petrograd_Blockout.umap`. Перед отправкой проверьте квоты LFS и отсутствие секретов в индексируемых файлах.
@@ -32,6 +33,7 @@
 
 ## Документы
 
+- [Производительность и графические профили](Docs/PERFORMANCE.md)
 - [Архитектура](Docs/ARCHITECTURE.md)
 - [Дорожная карта и первая итерация](Docs/ROADMAP.md)
 - [Текущее состояние и аудит](Docs/PROGRESS.md)

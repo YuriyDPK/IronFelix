@@ -1,0 +1,134 @@
+"""Reproducible, untextured daylight survey views of the Blender FBX source."""
+
+import bpy, sys, math
+from pathlib import Path
+from mathutils import Vector
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from plan import drawing, load, read_features
+
+east = "east" in sys.argv
+root = HERE.parents[2] / ("Saved/East" if east else "Saved/Nevsky")
+bpy.ops.wm.open_mainfile(filepath=str(root / "Build/Nevsky.blend"))
+scene = bpy.context.scene
+scene.render.engine = "CYCLES"
+scene.cycles.samples = 6
+scene.cycles.max_bounces = 2
+scene.cycles.use_denoising = True
+scene.render.image_settings.file_format = "PNG"
+scene.render.resolution_percentage = 100
+scene.world = bpy.data.worlds.new("Overcast")
+scene.world.use_nodes = True
+world = scene.world.node_tree
+nodes = world.nodes
+bg = nodes.get("Background")
+bg.inputs[0].default_value = (0.68, 0.78, 0.92, 1)
+bg.inputs[1].default_value = 0.73
+scene.view_settings.exposure = -0.25
+scene.view_settings.view_transform = "AgX"
+scene.view_settings.look = "AgX - Medium High Contrast"
+
+
+def xyz(x, y, z):
+    a = math.radians(13.3)
+    return Vector(
+        (
+            -math.sin(a) * (x - 200) - math.cos(a) * (y - 26),
+            -math.cos(a) * (x - 200) + math.sin(a) * (y - 26),
+            z,
+        )
+    )
+
+
+bpy.ops.object.light_add(type="SUN")
+sun = bpy.context.object
+sun.data.energy = 3.0
+sun.data.color = (1, 0.92, 0.82)
+sun.data.angle = math.radians(6)
+bpy.ops.object.camera_add()
+cam = bpy.context.object
+scene.camera = cam
+save = root / "Renders"
+save.mkdir(exist_ok=True)
+
+
+def shoot(name, eye, aim, lens, width=1550, height=930, ortho=False, flip=False):
+    cam.location = xyz(*eye)
+    cam.rotation_euler = (xyz(*aim) - cam.location).to_track_quat("-Z", "Y").to_euler()
+    if name == "Overview":
+        cam.rotation_euler = (0, 0, math.radians(-103.3))
+    cam.data.type = "ORTHO" if ortho else "PERSP"
+    cam.data.clip_end = 1600
+    cam.data.clip_start = 0.08
+    if ortho:
+        cam.data.ortho_scale = lens
+    else:
+        cam.data.lens = lens
+    sun.rotation_euler = (
+        (xyz(180, 26 if not ortho else (16 if flip else 36), 0) - xyz(240, -22 if not flip else 96, 65))
+        .to_track_quat("-Z", "Y")
+        .to_euler()
+    )
+    scene.render.resolution_x = width
+    scene.render.resolution_y = height
+    scene.render.filepath = str(save / (name + ".png"))
+    print("NEV_VIEW", name, flush=True)
+    bpy.ops.render.render(write_still=True)
+
+
+profiles = load("profiles.json")
+fs = read_features(load("modern.geojson"))
+args = sys.argv[sys.argv.index("--") + 1 :]
+if "views" in args:
+    shoot("Wawelberg", (181, 16, 2.6), (155, 45, 10), 22)
+    shoot("Kotomin", (431, 30, 2.2), (391, 10, 8), 31)
+    shoot("Admiralty", (302, 34, 6.8), (184, 24, 7), 35)
+    shoot("Bridge", (148, 22, 1.67), (316, 27, 15), 23)
+    shoot("Moika", (400, -30, 3), (430, 25, 1.3), 35)
+    shoot("Overview", (208, 17, 460), (208, 17, 0), 541, 2450, 1280, True)
+if "fronts" in args:
+    for key, cfg in profiles.items():
+        even = int(key[:2]) % 2 == 0
+        ring = list(map(drawing, fs["NEV-" + key]["geometry"]["coordinates"][0]))
+        i, j = cfg.get("front", [1, 4])
+        x, y = map(lambda a, b: (a + b) * 0.5, ring[i], ring[j])
+        w = math.dist(ring[i], ring[j])
+        h = sum(cfg.get("storeys", [16])) + cfg.get("roof", 0)
+        eye = (x, y + (20 if even else -20), h / 2)
+        shoot("Nev_" + key, eye, (x, y, h / 2), max(w * 1.14, (h + 5) * 1.8), 1440, 800, True, not even)
+if "compare" in args:
+    # Approximate viewpoints, not calibrated cameras.
+    for key, eye, aim, lens in [
+        ("05", (111, 15, 2), (87, 40, 8.5), 30),
+        ("08", (142, 36, 6), (154, 13, 8), 36),
+        ("10", (158, 36, 2.1), (174, 13, 8), 35),
+        ("11", (156, 15, 2.6), (185, 40, 10), 28),
+        ("13", (322, 16, 2.4), (296, 42, 9), 23),
+        ("15", (416, 15, 2.1), (392, 44, 9), 25),
+        ("16", (322, 37, 2.2), (296, 12, 10), 28),
+        ("18", (309, 28, 2.4), (325, 10, 7.6), 22),
+    ]:
+        shoot("Match_" + key, eye, aim, lens, 1250, 850)
+
+if east:
+    from east_data import survey
+
+    data = survey()
+    for name, eye, aim, lens in [
+        ("Kazan", (761, 18, 3), (750, 145, 27), 24),
+        ("Singer", (830, 38, 3), (778, 2, 15), 27),
+        ("Gostiny", (1297, 26, 3), (1194, 67, 8), 37),
+        ("Stroganov", (455, 11, 3), (494, 45, 7), 24),
+        ("Gallery", (1126, 49, 2), (1178, 66, 8), 30),
+        ("Square", (716, 42, 18), (810, 127, 7), 23),
+        ("Peter", (645, 34, 4), (644, -74, 9), 32),
+        ("Duma", (1087, 27, 3), (1015, 66, 15), 30),
+        ("Canal", (805, -69, 4), (816, 22, 6), 24),
+        ("Mertens", (575, 11, 4), (575, 44, 9), 30),
+        ("Passage", (1258, 47, 3), (1258, 10, 9), 31),
+    ]:
+        if "all" in args or name in args:
+            shoot(name, eye, aim, lens, 1344, 814)
+    if "all" in args or "Overview" in args:
+        shoot("Overview", (884, 108, 790), (884, 108, 0), 955, 2112, 1408, True)

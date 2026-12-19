@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Невский • 1917 | План для согласования</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1550px;background:#f9f6ec;color:#173945;font:16px/1.53 -apple-system,Arial,sans-serif}
+header,main,footer{margin:0 2.7%}header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #c5c6b7;flex-wrap:wrap}
+a{color:#953d27;text-underline-offset:3px}button,select{background:transparent;color:#173945;font:inherit;border:1px solid #8e9c94;border-radius:4px;padding:5px 12px;cursor:pointer}
+nav{display:flex;gap:8px;align-items:center}header label{font-size:14px}.map{overflow:auto}svg{display:block;width:100%;height:auto;min-width:925px}main{border-top:2px solid #173945}
+article{display:grid;grid-template-columns:1fr 1.18fr 1.08fr;gap:3%;padding:20px 0 24px}h2,h3{font:normal 30px Georgia,serif;margin:8px 0 12px}
+h4{letter-spacing:1.5px;text-transform:uppercase;font-size:12px;color:#963c22;margin:0 0 9px}p{margin:0 0 10px}.links{display:flex;gap:14px;flex-wrap:wrap}
+section{border-top:1px solid #bdc5bd;padding:12px 0}.refs{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+figure{margin:0}figure img{display:block;width:100%;height:clamp(170px,26vw,375px);object-fit:contain;background:#e6e3d6;margin-bottom:12px}
+footer{padding:18px 0 30px;border-top:1px solid #bdc5bd;font-size:14px}small{display:block;color:#546a68}
+@media(max-width:820px){article,.refs{display:block}article div,figure{padding-bottom:10px}h2,h3{font-size:24px}}
+@media print{header{display:none}svg{min-width:0}figure,article{break-inside:avoid}}
+</style>
+<header><nav><button id="prev" aria-label="Предыдущий адрес">←</button><select id="choose" aria-label="Адрес"></select><button id="next" aria-label="Следующий адрес">→</button></nav>
+<label><input id="modern" type="checkbox"> Показать школу 1939 года для сверки</label><a href="#references">Исторические виды ↓</a></header>
+<div class="map">@@SVG@@</div>
+<main><article aria-live="polite">
+<div><h4 id="address"></h4><h2 id="name"></h2><p id="note"></p></div>
+<div><h4>Архитектура к 1917 году</h4><p id="features"></p><p id="levels"></p><small id="confidence"></small></div>
+<div><h4>Современная привязка</h4><p id="dims"></p><small id="coords"></small><div class="links" id="links"></div></div>
+</article>
+<section id="references"><h3>Четыре опорных вида</h3>
+<p>Сравните последовательность улиц на двух планах. На фотографиях оба ракурса направлены к Адмиралтейству. Снимки предшествуют перестройкам 1910-х.</p>
+<div class="refs" id="refs"></div></section>
+</main><footer>Геометрия · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · ODbL 1.0. Снимки и фрагменты карт открываются из локального архива при его наличии. Ссылки ведут к источникам. <a href="sources.md">Каталог</a></footer>
+<script>
+const houses=@@ROWS@@, sources=@@SOURCES@@;
+const el=id=>document.getElementById(id);
+function link(url,label){const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
+function show(index){
+ const i=(index+houses.length)%houses.length, r=houses[i], a=r.architecture, m=r.modern;
+ el('choose').selectedIndex=i;
+ document.querySelectorAll('.house').forEach(g=>g.classList.toggle('selected',g.id===r.id));
+ el('address').textContent=r.address;
+ el('name').textContent=r.name;
+ el('note').textContent=r.historical.note;
+ el('features').textContent=a.features;
+ el('levels').textContent=r.id==='NEV-14'?'Застройка не предлагается.':(a.floors?'Этажей по источникам — '+a.floors+'. ':'Этажность уточняется. ')+(a.roof?'Кровля — '+a.roof+'. ':'')+'Высота не измерена.';
+ el('confidence').textContent=r.historical.confidence==='C'?'C · Форма или состояние требуют отдельной сверки.':'B · Есть адресное описание. Дворы и точные размеры требуют сверки.';
+ el('dims').textContent='Хорда вдоль проспекта ≈ '+m.frontage_chord_m+' м. Площадь контура ≈ '+m.area_m2+' м². Этажей в OSM — '+(m.levels||'нет данных')+'.';
+ el('coords').textContent='Ориентир на фасаде · '+r.anchor_lon_lat.slice().reverse().join(', ');
+ el('links').replaceChildren(link(m.osm_url,'OSM'),...r.historical.sources.map(k=>link(sources[k][2],k)));
+}
+houses.forEach((r,i)=>{
+ el('choose').add(new Option(r.address,r.id));
+ const g=el(r.id); g.onclick=()=>show(i);
+ g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();show(i)}};
+});
+el('choose').onchange=e=>show(e.target.selectedIndex);
+el('prev').onclick=()=>show(el('choose').selectedIndex-1);
+el('next').onclick=()=>show(el('choose').selectedIndex+1);
+el('modern').onchange=e=>{
+ const b=e.target.checked;
+ el('NEV-14').querySelector('path').style.fill=b?'#bccac5':'url(#gap)';
+ document.querySelectorAll('svg text').forEach(t=>{if(t.textContent.startsWith('№14 '))t.textContent=b?'№14   /   Школа 1939':'№14   /   Пустырь'});
+};
+for(const [id,file,caption] of [
+ ['S','Suvorin-inspect.jpg','Невский проходит от площади к Полицейскому мосту. По этому масштабу нельзя восстановить двор.'],
+ ['M','Mayak-inspect.jpg','Слева Адмиралтейство, справа Мойка. Видны перекрёстки и угловая нумерация.'],
+ ['F1','start.jpg','Справа вывеска Риккера у №14. Старое здание к 1917 году снесено.'],
+ ['F2','bridge.jpg','Справа угол дома Котомина. Обратите внимание на заполнение нижнего яруса. Мост ещё до расширения.']]){
+ const s=sources[id], figure=document.createElement('figure'), picture=document.createElement('img'), note=document.createElement('p');
+ picture.alt=s[0];picture.onerror=()=>picture.remove();picture.src='../../Saved/Nevsky/'+file;
+ note.textContent=caption; figure.append(picture,link(s[2],s[0]+' · '+s[1]),note);el('refs').append(figure)
+}
+show(houses.findIndex(r=>r.id==='NEV-14'));
+</script></html>

@@ -71,6 +71,7 @@ cube=u.load_asset('/Engine/BasicShapes/Cube.Cube')
 if not cube: raise RuntimeError('Engine cube is unavailable')
 existing={}; manual={}
 for a in actors.get_all_level_actors():
+    if "IronFelix_Nevsky" in map(str,a.tags): raise RuntimeError("Nevsky map detected. Use Nevsky/apply_level.py.")
     label=a.get_actor_label()
     generated=tag in [str(t) for t in a.tags]
     if generated:

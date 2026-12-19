@@ -30,3 +30,7 @@
 Thumbs.db
 *.tmp
 *.log
+
+# Local Python and Blender script caches
+__pycache__/
+*.pyc

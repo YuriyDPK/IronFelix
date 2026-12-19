@@ -1,0 +1,646 @@
+[
+  {
+    "id": "NEV-01",
+    "address": "Невский проспект, 1/4",
+    "name": "Частный коммерческий банк",
+    "anchor_lon_lat": [
+      30.31220075,
+      59.9369346
+    ],
+    "ue_reference_cm": [
+      -4005.233,
+      -449.206,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/1027340",
+      "address": "Невский проспект 1/4",
+      "levels": "5",
+      "area_m2": 2269.3,
+      "holes": 0,
+      "frontage_chord_m": 33.8
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "В 1910–1911 В. П. Цейдлер перестроил угловой дом. Ранний вид до появления банка исключить.",
+      "sources": [
+        "K01",
+        "M01"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": 5,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": "мансарда над основными этажами",
+      "features": "Дуговая ионическая колоннада на углу, крупные витрины. Во дворе остеклённое перекрытие зала.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-02",
+    "address": "Невский проспект, 2",
+    "name": "Вольное экономическое общество / Главный штаб",
+    "anchor_lon_lat": [
+      30.3130529,
+      59.93708175
+    ],
+    "ue_reference_cm": [
+      -2365.792,
+      4314.819,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/way/102253360",
+      "address": "Дворцовая площадь 10",
+      "levels": "4",
+      "area_m2": 1144.9,
+      "holes": 0,
+      "frontage_chord_m": 35.1
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "И. Д. Черник переработал здание в 1845–1846. К концу XIX века со стороны Невского появился дополнительный этаж. В OSM фасадный корпус учтён по Дворцовой площади.",
+      "sources": [
+        "K02",
+        "F1"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": null,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Гранитный цоколь и порталы, пояс меандра, венчающий фриз. Проверить различие этажности двух фасадов.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-03",
+    "address": "Невский проспект, 3",
+    "name": "Дом Шишмарева",
+    "anchor_lon_lat": [
+      30.31275595,
+      59.93687095
+    ],
+    "ue_reference_cm": [
+      -4714.356,
+      2654.71,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/1027336",
+      "address": "Невский проспект 3",
+      "levels": "4",
+      "area_m2": 980.9,
+      "holes": 1,
+      "frontage_chord_m": 29.9
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "Перестройка А. М. Горностаева 1840–1841 годов. В источнике описан пятиугольный двор, геометрию углов нужно сверить.",
+      "sources": [
+        "K03"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": 4,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Узкие фланговые ризалиты по одной оси, справа малый эркер. Сохранить пятиугольное пространство двора.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-04",
+    "address": "Невский проспект, 4",
+    "name": "Дом Гергенса",
+    "anchor_lon_lat": [
+      30.31374925,
+      59.9369978
+    ],
+    "ue_reference_cm": [
+      -3301.023,
+      8207.849,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/way/102253092",
+      "address": "Невский проспект 4",
+      "levels": "5",
+      "area_m2": 1522.3,
+      "holes": 0,
+      "frontage_chord_m": 45.0
+    },
+    "historical": {
+      "confidence": "C",
+      "note": "Здесь объединены два дома. Переделки 1872–1874 затронули ворота и выставочное помещение. Дата появления пятого этажа требует проверки.",
+      "sources": [
+        "K04",
+        "F1"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": null,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Различать два исходных фасада. Учитывать закладку левых ворот. Проверить верхний ярус.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-05",
+    "address": "Невский проспект, 5",
+    "name": "Общество страхования от огня",
+    "anchor_lon_lat": [
+      30.31343215,
+      59.9367934
+    ],
+    "ue_reference_cm": [
+      -5578.304,
+      6435.107,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/1027334",
+      "address": "Невский проспект 5",
+      "levels": "4",
+      "area_m2": 1266.0,
+      "holes": 1,
+      "frontage_chord_m": 47.7
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "Перестройка по проекту А. Р. Гешвенда в 1884–1885 годах. Объём поздней мансарды не подтверждён.",
+      "sources": [
+        "W05"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": null,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Эклектическая композиция после расширения. Ритм простенков и профиль карниза требуют фронтального снимка.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-06",
+    "address": "Невский проспект, 6",
+    "name": "Дом Губкина / Таля",
+    "anchor_lon_lat": [
+      30.31444265,
+      59.93691625
+    ],
+    "ue_reference_cm": [
+      -4209.476,
+      12084.405,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/1453434",
+      "address": "Невский проспект 6",
+      "levels": "5",
+      "area_m2": 1313.2,
+      "holes": 1,
+      "frontage_chord_m": 34.7
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "К 1917 году применим четырёхэтажный вариант. Пятый этаж, показанный в OSM, появился в советский период.",
+      "sources": [
+        "K06",
+        "F1"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": 4,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Позднеклассические сандрики и карниз под исторической линией завершения.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-07-09",
+    "address": "Невский проспект, 7–9/1",
+    "name": "Торговый банк Вавельберга",
+    "anchor_lon_lat": [
+      30.3143493,
+      59.9366893
+    ],
+    "ue_reference_cm": [
+      -6737.97,
+      11562.599,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/way/66233044",
+      "address": "Невский проспект 7-9",
+      "levels": "5",
+      "area_m2": 2055.1,
+      "holes": 0,
+      "frontage_chord_m": 57.4
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "М. М. Перетяткович объединил фронт двух участков в 1911–1912 годах. Для 1917 года это один банк, а не пара домов с ранних фотографий.",
+      "sources": [
+        "K07",
+        "W07",
+        "G07"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": null,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Два яруса аркад вдоль Невского. На углу глухие арки, парные колонны и пилястры. Не считать ярусы этажами.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-08",
+    "address": "Невский проспект, 8",
+    "name": "Дом И. И. Перкина",
+    "anchor_lon_lat": [
+      30.3149176,
+      59.9368608
+    ],
+    "ue_reference_cm": [
+      -4827.155,
+      14739.694,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/20269380",
+      "address": "Невский проспект 8",
+      "levels": "4",
+      "area_m2": 876.5,
+      "holes": 0,
+      "frontage_chord_m": 19.8
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "Четырёхэтажный дом 1760-х. Оформление менялось в 1830-х. В начале XX века здесь работали типография и книжная торговля.",
+      "sources": [
+        "W08",
+        "F1"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": 4,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Узкий фасад с рельефным фризом. Соседний №10 имеет самостоятельный ритм.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-10",
+    "address": "Невский проспект, 10",
+    "name": "Дом П. И. Перкина",
+    "anchor_lon_lat": [
+      30.3152547,
+      59.9368201
+    ],
+    "ue_reference_cm": [
+      -5280.518,
+      16624.316,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/20269374",
+      "address": "Невский проспект 10",
+      "levels": "4",
+      "area_m2": 669.9,
+      "holes": 0,
+      "frontage_chord_m": 18.9
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "Сохранил композицию 1760-х. В 1834 изменён материал кровли. Не переносить подъём кровли при приспособлении под бизнес-центр.",
+      "sources": [
+        "K10",
+        "F1"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": null,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": "железная кровля, профиль не измерен",
+      "features": "Филёнки, рельефные профили и гирлянды. Поздние окна приподнятой кровли исключить.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-11",
+    "address": "Невский проспект, 11/2",
+    "name": "Дом Трейберга",
+    "anchor_lon_lat": [
+      30.31584255,
+      59.9365141
+    ],
+    "ue_reference_cm": [
+      -8689.539,
+      19910.955,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/7087430",
+      "address": "Невский проспект 11/2",
+      "levels": "5",
+      "area_m2": 2319.7,
+      "holes": 2,
+      "frontage_chord_m": 59.5
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "Л. Н. Бенуа в 1898–1900 годах добавил пятый этаж. Мансарда 2005 года для этой сцены исключена.",
+      "sources": [
+        "K11"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": 5,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Пилястры в центральных частях фасадов и высокие витрины двух нижних ярусов.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-12",
+    "address": "Невский проспект, 12",
+    "name": "Банк Юнкера",
+    "anchor_lon_lat": [
+      30.31572355,
+      59.9367648
+    ],
+    "ue_reference_cm": [
+      -5896.495,
+      19245.518,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/20269375",
+      "address": "Невский проспект 12",
+      "levels": "5",
+      "area_m2": 1274.3,
+      "holes": 0,
+      "frontage_chord_m": 34.9
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "В. И. Ван дер Гюхт возвёл новый банк в 1910–1911 годах. Снимки начала 1900-х показывают предыдущее здание.",
+      "sources": [
+        "K12",
+        "P12"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": null,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Четыре каннелированные колонны со скульптурным завершением, тройные окна, витрины.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-13",
+    "address": "Невский проспект, 13/9",
+    "name": "Дом Чаплиных",
+    "anchor_lon_lat": [
+      30.31684185,
+      59.93639125
+    ],
+    "ue_reference_cm": [
+      -10057.883,
+      25497.823,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/419768",
+      "address": "Невский проспект 13/9",
+      "levels": "4",
+      "area_m2": 2030.5,
+      "holes": 1,
+      "frontage_chord_m": 55.5
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "Угловой дом начала XIX века. Братья Чаплины совмещали жильё и торговлю. Проверить угловую часть по виду Большой Морской.",
+      "sources": [
+        "K13",
+        "E13",
+        "F3"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": 4,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Срезанный угол, фронтоны по двум улицам, двухэтажный руст, балконы с решётками, прямые и треугольные сандрики.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-14",
+    "address": "Невский проспект, 14",
+    "name": "Незастроенный участок",
+    "anchor_lon_lat": [
+      30.31632735,
+      59.9366929
+    ],
+    "ue_reference_cm": [
+      -6697.351,
+      22621.198,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/20269372",
+      "address": "Невский проспект 14",
+      "levels": "5",
+      "area_m2": 944.0,
+      "holes": 0,
+      "frontage_chord_m": 34.5
+    },
+    "historical": {
+      "confidence": "C",
+      "note": "Старый дом снесли в 1915 году. Банк В. А. Щуко остался проектом. Школа появилась в 1939 году. Предложение на 1917 год — разрыв фронта. Точные границы участка и состояние ограды неизвестны.",
+      "sources": [
+        "K14",
+        "S14",
+        "T14",
+        "F1"
+      ],
+      "status": "vacant_candidate"
+    },
+    "architecture": {
+      "floors": null,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Без здания. Не воспроизводить ни школу, ни проект банка, ни старый дом Риккера.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-15",
+    "address": "Невский проспект, 15/14/59",
+    "name": "Дом Чичерина / Елисеевых",
+    "anchor_lon_lat": [
+      30.3183793,
+      59.93620515
+    ],
+    "ue_reference_cm": [
+      -12130.554,
+      34093.449,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/7087428",
+      "address": "Большая Морская улица 14",
+      "levels": "4",
+      "area_m2": 6538.4,
+      "holes": 1,
+      "frontage_chord_m": 58.9
+    },
+    "historical": {
+      "confidence": "C",
+      "note": "Лицевой корпус 1768–1771 годов позднее перестраивали. При гостиничной реконструкции XXI века изменены дворовые объёмы. Контур двора и новая мансарда исключены из исторического решения.",
+      "sources": [
+        "K15",
+        "L",
+        "F3"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": 4,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Отдельно разобрать криволинейные участки, колонны, пилоны, круглые окна и примыкание по Мойке.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-16",
+    "address": "Невский проспект, 16/7",
+    "name": "Дом Овцына / Тедески",
+    "anchor_lon_lat": [
+      30.3170041,
+      59.93661785
+    ],
+    "ue_reference_cm": [
+      -7533.242,
+      26404.735,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/relation/7087429",
+      "address": "Большая Морская улица 7",
+      "levels": "5",
+      "area_m2": 1449.8,
+      "holes": 1,
+      "frontage_chord_m": 43.0
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "Л. Ф. Шперер добавил пятый этаж в 1880–1881 годах. Нижние ярусы меняли для торговли в 1905 году. В OSM указан угол Большой Морской, 7.",
+      "sources": [
+        "K16",
+        "F3"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": 5,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Пилястры объединяют третий и четвёртый этажи. Для низа нужна редакция после 1905 года.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  },
+  {
+    "id": "NEV-18",
+    "address": "Невский проспект, 18/12/57",
+    "name": "Дом Котомина",
+    "anchor_lon_lat": [
+      30.31857785,
+      59.9364217
+    ],
+    "ue_reference_cm": [
+      -9717.84,
+      35203.261,
+      0
+    ],
+    "modern": {
+      "osm_url": "https://www.openstreetmap.org/way/102157005",
+      "address": "Невский проспект 18",
+      "levels": "4",
+      "area_m2": 2048.0,
+      "holes": 0,
+      "frontage_chord_m": 82.7
+    },
+    "historical": {
+      "confidence": "B",
+      "note": "В. П. Стасов перестроил дом в 1812–1815 годах. К середине XIX века лоджии заложили, портик убрали. Раскрытые в 1978–1981 лоджии не переносить в 1917 год.",
+      "sources": [
+        "K18",
+        "A18",
+        "F2",
+        "F4"
+      ],
+      "status": "front_candidate"
+    },
+    "architecture": {
+      "floors": 4,
+      "height_m": null,
+      "storey_heights_m": null,
+      "roof": null,
+      "features": "Два крупных яруса, изгиб по Мойке. Учитывать заполненные лоджии и торговый низ, сверить углы по фотографии.",
+      "window_axes": null,
+      "door_locations": null
+    }
+  }
+]

@@ -1,0 +1,44 @@
+"""Audit the source triangles before FBX conversion. Does not change the blend file."""
+
+if not __debug__:
+    raise RuntimeError("Run with Python assertions enabled for the generation checks.")
+
+from pathlib import Path
+import bpy, sys
+
+scene = (
+    Path(__file__).resolve().parents[3]
+    / ("Saved/East" if "east" in sys.argv else "Saved/Nevsky")
+    / "Build/Nevsky.blend"
+)
+bpy.ops.wm.open_mainfile(filepath=str(scene))
+for ob in bpy.context.scene.objects:
+    if ob.type != "MESH":
+        continue
+    data = ob.data
+    data.calc_loop_triangles()
+    uv = data.uv_layers.active.data
+    thin = bad = flat = 0
+    worst = 1.0
+    for tri in data.loop_triangles:
+        a, b, c = [data.vertices[j].co for j in tri.vertices]
+        x, y, z = [uv[j].uv for j in tri.loops]
+        width = 2 * tri.area / max((a - b).length, (a - c).length, (b - c).length, 0.000001)
+        worst = min(worst, width)
+        thin += width < 0.001
+        flat += tri.area < 1.0e-10
+        bad += abs((y - x).cross(z - x)) < 1.0e-9
+    print(
+        "NEV_TRI",
+        ob.name,
+        len(data.loop_triangles),
+        "zero",
+        flat,
+        "uv",
+        bad,
+        "thin",
+        thin,
+        "min_mm",
+        round(worst * 1000, 4),
+    )
+    assert flat == 0 and bad == 0

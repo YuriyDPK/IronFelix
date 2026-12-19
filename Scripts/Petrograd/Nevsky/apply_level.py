@@ -1,0 +1,258 @@
+"""One-shot dedicated Editor process. Never run this script in a working editor."""
+
+if not __debug__:
+    raise RuntimeError("Run with Python assertions enabled for the generation checks.")
+
+import hashlib
+import json
+import os
+import time
+import traceback
+from pathlib import Path
+import unreal as u
+
+base = "/Game/Maps/Petrograd/"
+sector = os.environ.get("NEV_SECTOR", "west")
+assert sector in ("east", "west")
+east = sector == "east"
+target = {
+    "sandbox": base + ("Tests/East_Sandbox" if east else "Tests/Nevsky_Sandbox"),
+    "main": base + "Main/Petrograd_Blockout",
+}[os.environ["NEV_TARGET"]]
+root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
+    "East/Build" if east else "Nevsky/Build"
+)
+tag = "IronFelix_NevskyEast" if east else "IronFelix_Nevsky"
+old = "IronFelix_Petrograd_Generated"
+lock = "Nevsky_Manual"
+levels = u.get_editor_subsystem(u.LevelEditorSubsystem)
+editor = u.get_editor_subsystem(u.UnrealEditorSubsystem)
+actors = u.get_editor_subsystem(u.EditorActorSubsystem)
+save = u.EditorLoadingAndSavingUtils
+lib = u.EditorAssetLibrary
+stage = "init"
+start = time.monotonic()
+
+
+def component(a):
+    if isinstance(a, u.StaticMeshActor):
+        return a.static_mesh_component
+    return a.get_component_by_class(u.InstancedStaticMeshComponent)
+
+
+def instance_revision(info):
+    return "NEV_LAYOUT_" + hashlib.sha256(json.dumps(info["instances"]).encode()).hexdigest()[:14]
+
+
+def instances(comp, items):
+    comp.clear_instances()
+    transforms = []
+    for x, y, z, yaw, scale in items:
+        tm = u.Transform()
+        tm.translation = u.Vector(x, y, z)
+        tm.rotation = u.Rotator(yaw=yaw).quaternion()
+        tm.scale3d = u.Vector(scale, scale, 1)
+        transforms.append(tm)
+    comp.add_instances(transforms, False, False, True)
+    assert comp.get_instance_count() == len(items)
+
+
+def add_distance_lod(mesh, key):
+    if mesh.get_num_lods() != 1:
+        return
+    settings = u.StaticMeshReductionOptions()
+    settings.set_editor_property("auto_compute_lod_screen_size", False)
+    settings.set_editor_property(
+        "reduction_settings",
+        [
+            u.StaticMeshReductionSettings(percent_triangles=1.0, screen_size=1.0),
+            u.StaticMeshReductionSettings(percent_triangles=0.52, screen_size=0.14),
+        ],
+    )
+    subsystem = u.get_editor_subsystem(u.StaticMeshEditorSubsystem)
+    result = subsystem.set_lods_with_notification(mesh, settings, True)
+    print("EAST_LOD", key, result, mesh.get_num_lods())
+    assert result == 2 and lib.save_loaded_asset(mesh, False)
+
+
+def index():
+    rows = {}
+    legacy = []
+    others = {}
+    for a in actors.get_all_level_actors():
+        tags = list(map(str, a.tags))
+        if old in tags:
+            assert tag not in tags and isinstance(a, (u.StaticMeshActor, u.TargetPoint))
+            legacy.append(a)
+        elif tag in tags:
+            (key,) = [s[7:] for s in tags if s.startswith("NEV_ID_")]
+            assert key not in rows and component(a), key
+            rows[key] = a
+        else:
+            p = a.get_actor_location()
+            r = a.get_actor_rotation()
+            others[a.get_path_name()] = (a.get_actor_label(), p.x, p.y, p.z, r.pitch, r.yaw, r.roll)
+    return rows, legacy, others
+
+
+def apply():
+    global original, expected
+    assert editor.get_editor_world().get_path_name().split(".")[0] == target
+    assert not levels.is_in_play_in_editor()
+    assert not save.get_dirty_content_packages() and not save.get_dirty_map_packages()
+    data = json.loads((root / "imported.json").read_text())
+    manifest = json.loads((root / "manifest.json").read_text())["assets"]
+    assert {k: {x: y for x, y in d.items() if x != "path"} for k, d in data.items()} == manifest
+    assert len(data) == (37 if east else 17)
+    rows, legacy, original = index()
+    assert (
+        set(rows) == set(data)
+        and not legacy
+        or (
+            east
+            and not rows
+            and not legacy
+            and os.getenv("NEV_EXTEND") == "1"
+            and lib.does_asset_exist(base + "Tests/Petrograd_BeforeEast07")
+            and sum("IronFelix_Nevsky" in map(str, a.tags) for a in actors.get_all_level_actors()) == 17
+        )
+        or (
+            not east
+            and not rows
+            and len(legacy) == 193
+            and os.getenv("NEV_MIGRATE") == "1"
+            and lib.does_asset_exist(base + "Tests/Petrograd_BeforeNevsky07")
+        )
+    )
+    (nav,) = [a for a in actors.get_all_level_actors() if isinstance(a, u.NavMeshBoundsVolume)]
+    only = os.getenv("NEV_ONLY")
+    assert not only or (only in data and rows)
+    if east:
+        bp = lib.load_blueprint_class("/Game/Environment/Nevsky/BP_NevskyInstances")
+        assert bp
+    changes = {}
+    expected = {}
+    for key, info in data.items():
+        a = rows.get(key)
+        if a and (lock in map(str, a.tags) or only and only != key):
+            expected[key] = component(a).static_mesh.get_path_name()
+            continue
+        m = lib.load_asset(info["path"])
+        assert isinstance(m, u.StaticMesh) and lib.get_metadata_tag(m, "NevskySource") == info["hash"]
+        expected[key] = m.get_path_name()
+        loc = u.Vector(*info["location"])
+        if a:
+            prev = component(a).static_mesh
+            rev = lib.get_metadata_tag(prev, "NevskySource")
+            assert rev and "NEV_HASH_" + rev[:12] in map(str, a.tags), "Manual mesh, add " + lock
+            if prev == m and ("instances" not in info or instance_revision(info) in map(str, a.tags)):
+                continue
+        changes[key] = (m, loc, info["hash"][:12])
+    if east and os.getenv("NEV_LODS") == "1":
+        for key in ("E28", "E35", "EKazan", "E36", "EGallery", "EColonnade"):
+            if key in changes:
+                add_distance_lod(changes[key][0], key)
+    with u.ScopedEditorTransaction("Nevsky 1917"):
+        for key, (mesh, loc, rev) in changes.items():
+            a = rows.get(key)
+            if not a:
+                a = actors.spawn_actor_from_class(
+                    bp if "instances" in data[key] else u.StaticMeshActor, loc, u.Rotator(), False
+                )
+                a.set_actor_label("NEV_" + key)
+                a.set_folder_path("Nevsky/East" if east else "Nevsky")
+            a.modify()
+            comp = component(a)
+            if "instances" in data[key]:
+                a.root_component.set_mobility(u.ComponentMobility.STATIC)
+                comp.set_mobility(u.ComponentMobility.STATIC)
+            comp.modify()
+            comp.set_static_mesh(mesh)
+            assert comp.static_mesh == mesh
+            if "instances" in data[key]:
+                instances(comp, data[key]["instances"])
+                a.tags = [t for t in a.tags if not str(t).startswith("NEV_LAYOUT_")] + [
+                    u.Name(instance_revision(data[key]))
+                ]
+            if not rows:
+                comp.set_collision_profile_name("BlockAll")
+            a.tags = [t for t in a.tags if not str(t).startswith("NEV_HASH_")] + [
+                u.Name("NEV_HASH_" + rev)
+            ]
+            if key not in rows:
+                a.tags = list(a.tags) + [u.Name(tag), u.Name("NEV_ID_" + key)]
+        for a in legacy:
+            assert actors.destroy_actor(a)
+        if east and not rows:
+            nav.modify()
+            nav.set_actor_location(u.Vector(-20000, 44000, 500), False, False)
+            nav.set_actor_scale3d(u.Vector(490, 790, 20))
+            original[nav.get_path_name()] = index()[2][nav.get_path_name()]
+        if legacy:
+            nav.modify()
+            nav.set_actor_scale3d(u.Vector(230, 300, 20))
+    print("NEV_APPLY", target, len(changes), len(legacy), len(original))
+    return bool(changes)
+
+
+def go(s):
+    global start, stage
+    stage = s
+    start = time.monotonic()
+
+
+def cmd(c):
+    u.SystemLibrary.execute_console_command(editor.get_editor_world(), c)
+
+
+def finish():
+    u.unregister_slate_post_tick_callback(handle)
+    cmd("QUIT_EDITOR")
+
+
+def tick(dt):
+    try:
+        t = time.monotonic() - start
+        if stage == "init" and t > 5:
+            assert not save.get_dirty_map_packages() and not save.get_dirty_content_packages()
+            if editor.get_editor_world().get_path_name().split(".")[0] != target:
+                assert levels.load_level(target)
+            go("apply")
+        elif stage == "apply" and t > 4:
+            if apply() or os.getenv("NEV_REBUILD"):
+                go("build")
+            else:
+                go("verify")
+        elif stage == "build" and t > 4:
+            cmd("BuildPaths")
+            go("save")
+        elif stage == "save" and t > 23:
+            assert save.save_dirty_packages(True, True) and levels.save_current_level()
+            go("reload")
+        elif stage == "reload" and t > 5:
+            assert levels.load_level(target)
+            go("verify")
+        elif stage == "verify" and t > 4:
+            rows, legacy, others = index()
+            assert (
+                not legacy
+                and {k: component(a).static_mesh.get_path_name() for k, a in rows.items()} == expected
+            )
+            if east:
+                for k, info in json.loads((root / "imported.json").read_text()).items():
+                    if "instances" in info and lock not in map(str, rows[k].tags):
+                        count = component(rows[k]).get_instance_count()
+                        print("EAST_INSTANCES", k, count)
+                        assert len(info["instances"]) == count
+            diff = [x for x, v in original.items() if others.get(x) != v]
+            assert not diff, diff
+            if os.environ["NEV_TARGET"] == "sandbox":
+                assert not apply(), "Second run proposed duplicate or changed actors"
+            print("NEV_VERIFIED", target, len(rows), len(others))
+            finish()
+    except Exception:
+        u.log_error(traceback.format_exc())
+        finish()
+
+
+handle = u.register_slate_post_tick_callback(tick)

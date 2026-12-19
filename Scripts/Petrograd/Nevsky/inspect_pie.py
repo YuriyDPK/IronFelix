@@ -4,9 +4,11 @@ import time, os, math, traceback
 import unreal as u
 from pathlib import Path
 
+palace = os.getenv("NEV_SECTOR") == "palace"
+start_yaw = -76.7 if palace else 103.3
 east = os.getenv("NEV_SECTOR") == "east"
 out = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "East/Renders" if east else "Nevsky/Renders"
+    "Palace/Renders" if palace else "East/Renders" if east else "Nevsky/Renders"
 )
 out.mkdir(parents=True, exist_ok=True)
 levels = u.get_editor_subsystem(u.LevelEditorSubsystem)
@@ -33,6 +35,20 @@ if east:
         ("PIE_Canal", (806, -58), 83, 7),
         ("PIE_Arcade", (1100, 69), 0, 2),
         ("PIE_West", (979, 29), 181, 5),
+    ]
+if palace:
+    shots = [
+        ("PIE_Player", None, 0, 0),
+        ("PIE_Winter", (92, -181), -102, 6),
+        ("PIE_Admiralty", (-68, 32), -178, 13),
+        ("PIE_Arch", (197, -194), 41, 11),
+        ("PIE_Column", (92, -191), -38, 17),
+        ("PIE_Court", (-4, -358), 40, 8),
+        ("PIE_Gate", (95, -279), -140, 11),
+        ("PIE_Atlas", (212, -463), -130, 10),
+        ("PIE_Canal", (212, -549), -140, 8),
+        ("PIE_Fountain", (-107, 108), -140, 11),
+        ("PIE_Through", (259, -137), -139, 9),
     ]
 index = 0
 
@@ -76,9 +92,53 @@ def nav(game):
             (645, 71),
             (873, -20),
         ]
-        if east
+        if east or palace
         else []
     )
+    if palace:
+        checkpoints += [
+            (-52, 26),
+            (-68, 32),
+            (-164, 33),
+            (-195, 32),
+            (-107, 108),
+            (0, -94),
+            (92, -181),
+            (92, -191),
+            (197, -194),
+            (250, -148),
+            (272, -130),
+            (294, -77),
+            (82, -290),
+            (59, -310),
+            (-4, -358),
+            (-70, -437),
+            (163, -425),
+            (212, -463),
+            (212, -549),
+            (117, -637),
+            (242, -534),
+            (308, -400),
+        ]
+        for a, b, want in [
+            ((197, -194), (267, -134), False),
+            ((92, -181), (90, -205), False),
+            ((82, -290), (45, -321), False),
+            ((100, -278), (20, -346), True),
+            ((108, -212), (148, -235), True),
+            ((-52, 26), (0, 26), False),
+        ]:
+            hit = u.SystemLibrary.line_trace_single(
+                game,
+                point(*a, 125),
+                point(*b, 125),
+                u.TraceTypeQuery.TRACE_TYPE_QUERY1,
+                False,
+                [],
+                u.DrawDebugTrace.NONE,
+                False,
+            )
+            print("PAL_TRACE", a, b, bool(hit) == want)
     for pos in checkpoints + [
         (20, 26),
         (427, 26),
@@ -97,7 +157,7 @@ def nav(game):
             bool(path and path.is_valid() and not path.is_partial()),
             len(path.path_points) if path else -1,
         )
-    if east:
+    if east or palace:
         for a, b, wanted in [
             ((600, 30), (600, 49), True),
             ((737, 14), (737, 0), True),
@@ -116,6 +176,35 @@ def nav(game):
                 False,
             )
             print("EAST_TRACE", a, b, bool(hit) == wanted)
+    if palace:
+        # A zero-radius ray can miss a shared triangle edge. Keep the seam as a path
+        # destination, sweep it with a sphere, then check the faces on both sides.
+        for y in (16, 26, 36):
+            hit = u.SystemLibrary.sphere_trace_single(
+                game,
+                point(-52, y, 180),
+                point(-52, y, -60),
+                34.0,
+                u.TraceTypeQuery.TRACE_TYPE_QUERY1,
+                False,
+                [],
+                u.DrawDebugTrace.NONE,
+                False,
+            )
+            print("PAL_SEAM", y, bool(hit))
+        checkpoints.remove((-52, 26))
+        checkpoints.extend([(x, y) for x in (-52.01, -51.99) for y in (16, 26, 36)])
+        water = u.SystemLibrary.line_trace_single(
+            game,
+            point(215, -549, 200),
+            point(215, -549, -60),
+            u.TraceTypeQuery.TRACE_TYPE_QUERY1,
+            False,
+            [],
+            u.DrawDebugTrace.NONE,
+            False,
+        )
+        print("PAL_CANAL_CLEAR", not bool(water))
     for pos in checkpoints + [(40, 26), (430, 26), (454, 26), (75, 62), (37, 60), (130, 36)]:
         hit = u.SystemLibrary.line_trace_single(
             game,
@@ -139,9 +228,13 @@ def tick(dt):
             cmd("Slate.bAllowThrottling 0")
             if os.getenv("NEV_TARGET") == "sandbox":
                 assert levels.load_level(
-                    "/Game/Maps/Petrograd/Tests/East_Sandbox"
-                    if east
-                    else "/Game/Maps/Petrograd/Tests/Nevsky_Sandbox"
+                    "/Game/Maps/Petrograd/Tests/Palace_Sandbox"
+                    if palace
+                    else (
+                        "/Game/Maps/Petrograd/Tests/East_Sandbox"
+                        if east
+                        else "/Game/Maps/Petrograd/Tests/Nevsky_Sandbox"
+                    )
                 )
             go("begin")
         elif stage == "begin" and t > 4:
@@ -154,8 +247,8 @@ def tick(dt):
             pawn = u.GameplayStatics.get_player_pawn(game, 0)
             print("NEV_PLAYER", pawn.get_class().get_name(), pawn.get_actor_location())
             pawn.disable_input(pc)
-            pawn.set_actor_rotation(u.Rotator(yaw=103.3), False)
-            pc.set_control_rotation(u.Rotator(pitch=-6, yaw=103.3))
+            pawn.set_actor_rotation(u.Rotator(yaw=start_yaw), False)
+            pc.set_control_rotation(u.Rotator(pitch=-6, yaw=start_yaw))
             nav(game)
             go("view")
         elif stage == "view" and t > 2:

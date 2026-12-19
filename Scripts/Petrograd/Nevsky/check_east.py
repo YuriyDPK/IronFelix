@@ -3,7 +3,7 @@
 import math
 from itertools import combinations
 from east_data import load, survey
-from check_geometry import cross, inside, edges
+from plan_geometry import cross, inside, edges
 from architecture import structure
 from plan import drawing, read_features
 from east_landmarks import cathedral, market

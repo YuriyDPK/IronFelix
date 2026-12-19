@@ -4,6 +4,8 @@
 
 ## Текущее состояние
 
+**Участок №2 · Адмиралтейство, Дворцовая площадь и Эрмитаж.** Участок принят пользователем. [План](Docs/Historical/Palace_plan.svg) · [источники](Docs/Historical/Palace_sources.md) · [галерея](Saved/Palace/Review.html) · [проверка в редакторе](Docs/PETROGRAD_BLOCKOUT.md).
+
 **Итерация №7 · участок №1 принят.** Откройте /Game/Maps/Petrograd/Main/Petrograd_Blockout. [Маршрут](Docs/PETROGRAD_BLOCKOUT.md) · [план](Docs/Historical/East_plan.svg) · [реестр](Docs/Historical/East_1917.md) · [галерея сравнения](Saved/East/Review.html). Галерея хранится локально в Saved.
 
 Проект основан на Blueprint-шаблоне Third Person. Есть карта, Blueprint-персонаж, Game Mode, Player Controller, входные действия и C++-модуль `IronFelix` с компонентами взаимодействия и передвижения. План Невского согласован как предварительная основа. Для проверки [архитектурной модели](Docs/Historical/Nevsky_CD.md) используйте основную карту и [локальную галерею](Saved/Nevsky/Review.html). Сборка галереи описана в [руководстве](Docs/WORLD_GENERATION.md). Диалоги и квест остаются в планах. Результаты проверок и их ограничения описаны в [прогрессе](Docs/PROGRESS.md).

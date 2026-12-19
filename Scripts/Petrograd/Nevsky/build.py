@@ -19,8 +19,11 @@ from modules import PALETTE, SLATE, BOX
 from architecture import structure
 from street import landscape
 
+palace = "palace" in sys.argv
 east = "east" in sys.argv
-OUT = HERE.parents[2] / ("Saved/East/Build" if east else "Saved/Nevsky/Build")
+OUT = HERE.parents[2] / (
+    "Saved/Palace/Build" if palace else "Saved/East/Build" if east else "Saved/Nevsky/Build"
+)
 OUT.mkdir(exist_ok=True, parents=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 mats = []
@@ -146,7 +149,7 @@ def export(key, batch, origin):
         u, v = (axis + 1) % 3, (axis + 2) % 3
         coords2 = [(verts[i][u], verts[i][v]) for i in face.vertices]
         # Very long strips and thin triangles need a local origin for half precision UVs.
-        if key in ("04", "15", "Shore"):
+        if palace or key in ("04", "15", "Shore"):
             left, base = map(min, zip(*coords2))
             right, top = map(max, zip(*coords2))
             coords2 = [
@@ -208,7 +211,7 @@ def export(key, batch, origin):
     asset.location = pos
     dims = [(max(v) - min(v)) * 100 for v in zip(*verts)]
     digest = hashlib.sha256(repr((verts, batch.faces, batch.slots, batch.hulls)).encode()).hexdigest()
-    if key in ("04", "15", "Shore"):
+    if palace or key in ("04", "15", "Shore"):
         digest = hashlib.sha256((digest + "local_uv").encode()).hexdigest()
     if explicit_tangents:
         digest = hashlib.sha256((digest + "fbx-tspace1").encode()).hexdigest()
@@ -228,7 +231,11 @@ def export(key, batch, origin):
     return info
 
 
-if east:
+if palace:
+    from palace import generate
+
+    manifest = generate(export, roof, slab, xyz)
+elif east:
     from east import generate
 
     manifest = generate(export, roof, slab, xyz)

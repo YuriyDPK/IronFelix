@@ -116,3 +116,35 @@ python3 "$N/east_gallery.py"
 ```
 
 Результат — Saved/East/Review.html и Docs/Historical/East_1917.md. Исправлять реестр через east.json.
+
+## Участок №2 · сектор palace
+
+Принятая основа — c72e4fd. Перед переносом созданы проверенный архив Saved/Palace/BeforePalace07.zip и карта /Game/Maps/Petrograd/Tests/Petrograd_BeforePalace07. Для повторной генерации использовать Tests/Palace_Sandbox. Действуют правила чистого отдельного сеанса, резервирования и проверки, описанные выше для C–D. Прежде чем продолжить, обновить копии скриптов UE в T.
+
+```sh
+cp "$N"/{apply_level,inspect_pie,measure,import_assets}.py "$T/"
+python3 "$N/palace_data.py"
+python3 "$N/check_palace.py"
+"$B" --background --factory-startup --python-exit-code 1 --python "$N/build.py" -- palace
+"$B" --background --factory-startup --python-exit-code 1 --python "$N/check_mesh.py" -- palace
+NEV_SECTOR=palace "$UE/UnrealEditor-Cmd" "$P" -run=pythonscript -script="$T/import_assets.py" -EnablePlugins=PythonScriptPlugin -unattended -nosplash -nop4 -NoSound
+```
+
+Без аргументов palace_data.py читает сохранённую выборку. Аргумент с XML OSM перезаписывает palace.geojson. При обновлении проверять порядок и количество вершин, особенно на стыках с Мойкой, Невой и Зимней канавкой, вокруг арок и башни. Ручная замена требует тега Nevsky_Manual. NEV_ONLY=PWinter ограничивает обновление дворцом. Зависимые части при таком запуске не перестраиваются. Не менять манифест во время работы Unreal.
+
+После NEV_IMPORT_DONE и проверки сообщений импортёра выполнить обновление копии. При первом переносе на карту с 17 западными и 37 восточными акторами использовалось дополнительное NEV_EXTEND=1. При последующей работе оно не нужно.
+
+```sh
+NEV_SECTOR=palace NEV_LODS=1 NEV_TARGET=sandbox "$UE/UnrealEditor" "$P" "$L" -ExecCmds="py $T/apply_level.py" -EnablePlugins=PythonScriptPlugin -DeviceProfile=IronFelix_M4_Development -unattended -nosplash -nop4 -NoSound
+```
+
+Дождаться NEV_VERIFIED с 20 объектами сектора и сверить второй NEV_APPLY с нулём замен. Для основной карты выполнять отдельно с NEV_TARGET=main. Приёмочная версия имеет 67 ранее существовавших акторов. Объём навигации намеренно расширен. Размещение и поворот остальных акторов проверяются после перезагрузки.
+
+Для проверки с рендерингом использовать описанную выше команду inspect_pie.py с NEV_SECTOR=palace. Проверять маркеры NEV_PATH, NEV_FLOOR, PAL_TRACE, EAST_TRACE, PAL_SEAM и PAL_CANAL_CLEAR. Для measure.py в этом секторе направление старта −76,7°. Перед сравнительным замером на принятой версии использовать тот же поворот без точек съёмки нового сектора. После трёх сопоставимых серий записываются отдельные ракурсы дворца, Адмиралтейства, арки и портика. Время подготовки кадров и автоматические проверки в CSV не включаются.
+
+```sh
+"$B" --background --factory-startup --python-exit-code 1 --python "$N/render.py" -- palace all
+python3 "$N/palace_gallery.py"
+```
+
+Последняя команда создаёт Docs/Historical/Palace_plan.svg, Docs/Historical/Palace_1917.md и локальную Saved/Palace/Review.html. Для сопоставлений нужны доступные локально снимки в Saved/Palace с номером карточки «Истории России в фотографиях» и расширением jpg. Если снимка нет, остаётся ссылка на карточку. Для нового участка сохранять данные и отчёты отдельно от прежних.

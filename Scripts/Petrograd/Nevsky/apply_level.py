@@ -13,16 +13,22 @@ import unreal as u
 
 base = "/Game/Maps/Petrograd/"
 sector = os.environ.get("NEV_SECTOR", "west")
-assert sector in ("east", "west")
-east = sector == "east"
+assert sector in ("east", "west", "palace")
+palace = sector == "palace"
+extension = sector != "west"
 target = {
-    "sandbox": base + ("Tests/East_Sandbox" if east else "Tests/Nevsky_Sandbox"),
+    "sandbox": base
+    + (
+        "Tests/Palace_Sandbox"
+        if palace
+        else "Tests/East_Sandbox" if extension else "Tests/Nevsky_Sandbox"
+    ),
     "main": base + "Main/Petrograd_Blockout",
 }[os.environ["NEV_TARGET"]]
 root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "East/Build" if east else "Nevsky/Build"
+    "Palace/Build" if palace else "East/Build" if extension else "Nevsky/Build"
 )
-tag = "IronFelix_NevskyEast" if east else "IronFelix_Nevsky"
+tag = "IronFelix_NevskyPalace" if palace else "IronFelix_NevskyEast" if extension else "IronFelix_Nevsky"
 old = "IronFelix_Petrograd_Generated"
 lock = "Nevsky_Manual"
 levels = u.get_editor_subsystem(u.LevelEditorSubsystem)
@@ -103,21 +109,28 @@ def apply():
     data = json.loads((root / "imported.json").read_text())
     manifest = json.loads((root / "manifest.json").read_text())["assets"]
     assert {k: {x: y for x, y in d.items() if x != "path"} for k, d in data.items()} == manifest
-    assert len(data) == (37 if east else 17)
+    assert len(data) == (20 if palace else 37 if extension else 17)
     rows, legacy, original = index()
     assert (
         set(rows) == set(data)
         and not legacy
         or (
-            east
+            extension
             and not rows
             and not legacy
             and os.getenv("NEV_EXTEND") == "1"
-            and lib.does_asset_exist(base + "Tests/Petrograd_BeforeEast07")
+            and lib.does_asset_exist(
+                base + ("Tests/Petrograd_BeforePalace07" if palace else "Tests/Petrograd_BeforeEast07")
+            )
+            and (
+                not palace
+                or sum("IronFelix_NevskyEast" in map(str, a.tags) for a in actors.get_all_level_actors())
+                == 37
+            )
             and sum("IronFelix_Nevsky" in map(str, a.tags) for a in actors.get_all_level_actors()) == 17
         )
         or (
-            not east
+            not extension
             and not rows
             and len(legacy) == 193
             and os.getenv("NEV_MIGRATE") == "1"
@@ -127,7 +140,7 @@ def apply():
     (nav,) = [a for a in actors.get_all_level_actors() if isinstance(a, u.NavMeshBoundsVolume)]
     only = os.getenv("NEV_ONLY")
     assert not only or (only in data and rows)
-    if east:
+    if extension:
         bp = lib.load_blueprint_class("/Game/Environment/Nevsky/BP_NevskyInstances")
         assert bp
     changes = {}
@@ -148,8 +161,23 @@ def apply():
             if prev == m and ("instances" not in info or instance_revision(info) in map(str, a.tags)):
                 continue
         changes[key] = (m, loc, info["hash"][:12])
-    if east and os.getenv("NEV_LODS") == "1":
-        for key in ("E28", "E35", "EKazan", "E36", "EGallery", "EColonnade"):
+    if extension and os.getenv("NEV_LODS") == "1":
+        for key in (
+            (
+                "PWinter",
+                "PAdmiralty",
+                "PStaffWest",
+                "PStaffEast",
+                "PStaffReturn",
+                "PNew",
+                "PTheatre",
+                "PSmall",
+                "PGuard",
+                "PTrees",
+            )
+            if palace
+            else ("E28", "E35", "EKazan", "E36", "EGallery", "EColonnade")
+        ):
             if key in changes:
                 add_distance_lod(changes[key][0], key)
     with u.ScopedEditorTransaction("Nevsky 1917"):
@@ -160,7 +188,7 @@ def apply():
                     bp if "instances" in data[key] else u.StaticMeshActor, loc, u.Rotator(), False
                 )
                 a.set_actor_label("NEV_" + key)
-                a.set_folder_path("Nevsky/East" if east else "Nevsky")
+                a.set_folder_path("Nevsky/Palace" if palace else "Nevsky/East" if extension else "Nevsky")
             a.modify()
             comp = component(a)
             if "instances" in data[key]:
@@ -183,10 +211,12 @@ def apply():
                 a.tags = list(a.tags) + [u.Name(tag), u.Name("NEV_ID_" + key)]
         for a in legacy:
             assert actors.destroy_actor(a)
-        if east and not rows:
+        if extension and not rows:
             nav.modify()
-            nav.set_actor_location(u.Vector(-20000, 44000, 500), False, False)
-            nav.set_actor_scale3d(u.Vector(490, 790, 20))
+            nav.set_actor_location(
+                u.Vector(8500, 16000, 500) if palace else u.Vector(-20000, 44000, 500), False, False
+            )
+            nav.set_actor_scale3d(u.Vector(825, 1160, 25) if palace else u.Vector(490, 790, 20))
             original[nav.get_path_name()] = index()[2][nav.get_path_name()]
         if legacy:
             nav.modify()
@@ -238,7 +268,7 @@ def tick(dt):
                 not legacy
                 and {k: component(a).static_mesh.get_path_name() for k, a in rows.items()} == expected
             )
-            if east:
+            if extension:
                 for k, info in json.loads((root / "imported.json").read_text()).items():
                     if "instances" in info and lock not in map(str, rows[k].tags):
                         count = component(rows[k]).get_instance_count()

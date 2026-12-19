@@ -8,9 +8,11 @@ from pathlib import Path
 import unreal as u
 
 base = "/Game/Environment/Nevsky"
-east = os.getenv("NEV_SECTOR") == "east"
+sector = os.getenv("NEV_SECTOR", "west")
+assert sector in ("east", "west", "palace")
+east = sector != "west"
 root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "East/Build" if east else "Nevsky/Build"
+    "Palace/Build" if sector == "palace" else "East/Build" if east else "Nevsky/Build"
 )
 manifest = json.loads((root / "manifest.json").read_text())
 lib = u.EditorAssetLibrary

@@ -4,6 +4,8 @@
 
 ## Текущее состояние
 
+**Принято · Невский до Аничкова моста и Фонтанка.** [Постройки и допущения](Docs/Historical/Continuous.md) · [Результаты](Docs/PROGRESS.md) · [Пакетная генерация](Docs/WORLD_GENERATION.md). Для проверки актуального города используйте [PlayM4.command](Scripts/Petrograd/PlayM4.command) и начните игру из меню. Сборка PlayCityA и её [план](Saved/Continuous/Review.html) относятся к предыдущему участку.
+
 **Северный участок и первые дворы приняты.** [Застройка кварталов и дворы](Docs/Historical/Infill.md) · [Новые ракурсы и измерения](Saved/Infill/Review.html). [Маршрут через замок, Марсово поле и Летний сад](Docs/Historical/North.md) · [Реестр с источниками](Docs/Historical/North_register.geojson) · [Локальная галерея последней проверки](Saved/Castle/Review.html). Для запуска отдельно от рабочего окна редактора на Mac используйте [PlayM4.command](Scripts/Petrograd/PlayM4.command). Требуется установленный Unreal Engine и собранный модуль.
 
 **Южные кварталы приняты.** [План и снимки](Saved/Infill/Quarters.html) · [Что изменилось](Docs/PROGRESS.md) · [Местные ориентиры](Docs/Historical/Infill.md). На этой машине [PlayQuartersM4.command](Saved/Streaming/PlayQuartersM4.command) открывает основную карту в отдельной игре с проверенным профилем M4. Для входа через стартовое меню доступно [приложение](Saved/Streaming/QuartersM4/Mac/IronFelix.app). Двойной щелчок по приложению не передаёт флаг профиля. Оставьте соседние файлы сборки на месте. Содержимое Saved не входит в Git и не обновляется при изменении исходников.

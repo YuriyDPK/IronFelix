@@ -1,0 +1,3060 @@
+{
+ "survey": {
+  "W": 2570,
+  "H": 2220,
+  "west": -745,
+  "north": 1290,
+  "cell_m": 1
+ },
+ "initial_support_m2": 3905531,
+ "by_stage": {
+  "A": {
+   "outlines": 33,
+   "yards": 7,
+   "through_gates": 4,
+   "road_axis_m": 717.0,
+   "additional_roof_m2": 67551
+  },
+  "B": {
+   "outlines": 25,
+   "yards": 17,
+   "through_gates": 16,
+   "road_axis_m": 1565.9,
+   "additional_roof_m2": 87409
+  },
+  "C": {
+   "outlines": 11,
+   "yards": 5,
+   "through_gates": 4,
+   "road_axis_m": 1587.1,
+   "additional_roof_m2": 14882
+  }
+ },
+ "support_m2": 3942191,
+ "pending_counts": {
+  "partial": 94,
+  "edge": 66,
+  "review": 76,
+  "minor": 128,
+  "park_or_water": 11,
+  "late": 2
+ },
+ "modern_footprints_for_review": [
+  {
+   "id": "r1147588",
+   "sector": "S",
+   "address": "Невский проспект 35",
+   "area": 34722,
+   "coverage": 0.685,
+   "reason": "partial"
+  },
+  {
+   "id": "w66462838",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к15",
+   "area": 6560,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r7087428",
+   "sector": "N",
+   "address": "Большая Морская улица 14",
+   "area": 6545,
+   "coverage": 0.794,
+   "reason": "partial"
+  },
+  {
+   "id": "r2614477",
+   "sector": "T",
+   "address": "Инженерная улица 2-4 литА",
+   "area": 6480,
+   "coverage": 0.001,
+   "reason": "partial"
+  },
+  {
+   "id": "r5332919",
+   "sector": "I",
+   "address": "переулок Гривцова 1/64",
+   "area": 5711,
+   "coverage": 0.006,
+   "reason": "partial"
+  },
+  {
+   "id": "w66583072",
+   "sector": "S",
+   "address": "Невский проспект 39 литД",
+   "area": 3989,
+   "coverage": 0.0,
+   "reason": "late"
+  },
+  {
+   "id": "w66331476",
+   "sector": "S",
+   "address": "Гороховая улица 17/56",
+   "area": 3688,
+   "coverage": 0.002,
+   "reason": "partial"
+  },
+  {
+   "id": "r1240293",
+   "sector": "N",
+   "address": "набережная реки Мойки 42",
+   "area": 3441,
+   "coverage": 0.015,
+   "reason": "partial"
+  },
+  {
+   "id": "w222751438",
+   "sector": "S",
+   "address": "набережная реки Фонтанки 49А",
+   "area": 3406,
+   "coverage": 0.0,
+   "reason": "late"
+  },
+  {
+   "id": "r6598561",
+   "sector": "I",
+   "address": "Почтамтская улица 3-5",
+   "area": 3300,
+   "coverage": 0.009,
+   "reason": "partial"
+  },
+  {
+   "id": "r13269832",
+   "sector": "I",
+   "address": "Конногвардейский бульвар 4",
+   "area": 3214,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w84734089",
+   "sector": "P",
+   "address": "Большая Конюшенная улица 2",
+   "area": 3021,
+   "coverage": 0.002,
+   "reason": "partial"
+  },
+  {
+   "id": "w69907659",
+   "sector": "I",
+   "address": "Большая Морская улица 61",
+   "area": 2738,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1374228",
+   "sector": "I",
+   "address": "Английская набережная 4",
+   "area": 2245,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1028490",
+   "sector": "S",
+   "address": "набережная реки Мойки 60",
+   "area": 2220,
+   "coverage": 0.005,
+   "reason": "partial"
+  },
+  {
+   "id": "r1043548",
+   "sector": "S",
+   "address": "Гороховая улица 34",
+   "area": 2158,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w60203063",
+   "sector": "R",
+   "address": "Невский проспект 40-42",
+   "area": 2097,
+   "coverage": 0.058,
+   "reason": "partial"
+  },
+  {
+   "id": "w66647896",
+   "sector": "I",
+   "address": "Вознесенский проспект 16 литБ",
+   "area": 2026,
+   "coverage": 0.003,
+   "reason": "partial"
+  },
+  {
+   "id": "r1060306",
+   "sector": "S",
+   "address": "Спасский переулок 6-8",
+   "area": 1980,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1043273",
+   "sector": "I",
+   "address": "Казанская улица 36",
+   "area": 1886,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w123243367",
+   "sector": "I",
+   "address": "набережная реки Мойки 94",
+   "area": 1842,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w67027950",
+   "sector": "S",
+   "address": "Гороховая улица 35-37",
+   "area": 1783,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1374231",
+   "sector": "I",
+   "address": "Галерная улица 5",
+   "area": 1729,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1102512",
+   "sector": "I",
+   "address": "Почтамтская улица 15 литБ",
+   "area": 1652,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w548984417",
+   "sector": "I",
+   "address": "набережная реки Мойки 75-79 литД",
+   "area": 1641,
+   "coverage": 0.047,
+   "reason": "partial"
+  },
+  {
+   "id": "w84734085",
+   "sector": "N",
+   "address": "Большая Конюшенная улица 8",
+   "area": 1631,
+   "coverage": 0.035,
+   "reason": "partial"
+  },
+  {
+   "id": "w60147557",
+   "sector": "R",
+   "address": "набережная канала Грибоедова 18-20",
+   "area": 1623,
+   "coverage": 0.004,
+   "reason": "partial"
+  },
+  {
+   "id": "w84734090",
+   "sector": "N",
+   "address": "Большая Конюшенная улица 10",
+   "area": 1622,
+   "coverage": 0.014,
+   "reason": "partial"
+  },
+  {
+   "id": "w28966446",
+   "sector": "T",
+   "address": "набережная канала Грибоедова 2б литА",
+   "area": 1603,
+   "coverage": 0.895,
+   "reason": "partial"
+  },
+  {
+   "id": "r1435505",
+   "sector": "P",
+   "address": "Миллионная улица 29",
+   "area": 1593,
+   "coverage": 0.021,
+   "reason": "partial"
+  },
+  {
+   "id": "r1258391",
+   "sector": "I",
+   "address": "Малая Морская улица 14",
+   "area": 1575,
+   "coverage": 0.051,
+   "reason": "partial"
+  },
+  {
+   "id": "r1025988",
+   "sector": "I",
+   "address": "Малая Морская улица 19",
+   "area": 1551,
+   "coverage": 0.018,
+   "reason": "partial"
+  },
+  {
+   "id": "w1482920895",
+   "sector": "S",
+   "address": null,
+   "area": 1503,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66647895",
+   "sector": "I",
+   "address": "Казанская улица 39",
+   "area": 1485,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1069799",
+   "sector": "I",
+   "address": "Большая Морская улица 50",
+   "area": 1472,
+   "coverage": 0.02,
+   "reason": "partial"
+  },
+  {
+   "id": "r3084752",
+   "sector": "I",
+   "address": "Адмиралтейский проезд 1 литЛ",
+   "area": 1467,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r5152774",
+   "sector": "S",
+   "address": "Садовая улица 32/1",
+   "area": 1452,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r7034612",
+   "sector": "P",
+   "address": "Большая Конюшенная улица 4-6-8 литБ",
+   "area": 1448,
+   "coverage": 0.017,
+   "reason": "partial"
+  },
+  {
+   "id": "w66331468",
+   "sector": "I",
+   "address": "переулок Гривцова 4",
+   "area": 1409,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66462824",
+   "sector": "S",
+   "address": "Торговый переулок 2А",
+   "area": 1396,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w66462792",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к2",
+   "area": 1392,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66339287",
+   "sector": "I",
+   "address": "переулок Антоненко 4",
+   "area": 1379,
+   "coverage": 0.015,
+   "reason": "partial"
+  },
+  {
+   "id": "r1083482",
+   "sector": "I",
+   "address": "переулок Пирогова 8",
+   "area": 1372,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1102517",
+   "sector": "I",
+   "address": "Почтамтская улица 11",
+   "area": 1365,
+   "coverage": 0.001,
+   "reason": "partial"
+  },
+  {
+   "id": "w259899296",
+   "sector": "S",
+   "address": "набережная реки Мойки 48-50-52 литГ",
+   "area": 1352,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66067677",
+   "sector": "I",
+   "address": "Вознесенский проспект 6",
+   "area": 1351,
+   "coverage": 0.016,
+   "reason": "partial"
+  },
+  {
+   "id": "r1452272",
+   "sector": "N",
+   "address": "Большая Морская улица 6",
+   "area": 1322,
+   "coverage": 0.015,
+   "reason": "partial"
+  },
+  {
+   "id": "r1043272",
+   "sector": "I",
+   "address": "Казанская улица 35",
+   "area": 1319,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w100439072",
+   "sector": "P",
+   "address": "Миллионная улица 29",
+   "area": 1316,
+   "coverage": 0.026,
+   "reason": "partial"
+  },
+  {
+   "id": "w304476123",
+   "sector": "S",
+   "address": null,
+   "area": 1305,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w106415067",
+   "sector": "S",
+   "address": "Невский проспект 39 литМ",
+   "area": 1242,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66339290",
+   "sector": "I",
+   "address": "переулок Антоненко 3",
+   "area": 1232,
+   "coverage": 0.024,
+   "reason": "partial"
+  },
+  {
+   "id": "w115542092",
+   "sector": "I",
+   "address": "Большая Морская улица 58",
+   "area": 1198,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w28691700",
+   "sector": "K",
+   "address": "набережная реки Фонтанки 1",
+   "area": 1149,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r1102511",
+   "sector": "I",
+   "address": "Почтамтская улица 16-18 литВ",
+   "area": 1144,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w497324213",
+   "sector": "N",
+   "address": "Большая Морская улица 8",
+   "area": 1106,
+   "coverage": 0.013,
+   "reason": "partial"
+  },
+  {
+   "id": "r1101410",
+   "sector": "I",
+   "address": "Почтамтская улица 6",
+   "area": 1080,
+   "coverage": 0.029,
+   "reason": "partial"
+  },
+  {
+   "id": "w69741423",
+   "sector": "I",
+   "address": "Большая Морская улица 47",
+   "area": 1069,
+   "coverage": 0.026,
+   "reason": "partial"
+  },
+  {
+   "id": "w66925458",
+   "sector": "S",
+   "address": "Думская улица 1-3",
+   "area": 1061,
+   "coverage": 0.008,
+   "reason": "partial"
+  },
+  {
+   "id": "r1067877",
+   "sector": "I",
+   "address": "улица Декабристов 5",
+   "area": 1053,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1101406",
+   "sector": "I",
+   "address": "улица Якубовича 4",
+   "area": 1031,
+   "coverage": 0.025,
+   "reason": "partial"
+  },
+  {
+   "id": "w28691706",
+   "sector": "K",
+   "address": "набережная реки Фонтанки 3А",
+   "area": 1023,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w67548550",
+   "sector": "P",
+   "address": "набережная реки Мойки 37",
+   "area": 1013,
+   "coverage": 0.01,
+   "reason": "partial"
+  },
+  {
+   "id": "r1403913",
+   "sector": "I",
+   "address": "Галерная улица 4",
+   "area": 971,
+   "coverage": 0.003,
+   "reason": "partial"
+  },
+  {
+   "id": "w66647867",
+   "sector": "I",
+   "address": "Вознесенский проспект 16 литЖ",
+   "area": 966,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r20269372",
+   "sector": "N",
+   "address": "Невский проспект 14",
+   "area": 941,
+   "coverage": 0.032,
+   "reason": "partial"
+  },
+  {
+   "id": "r1519150",
+   "sector": "S",
+   "address": "Гороховая улица 39",
+   "area": 918,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w67548538",
+   "sector": "P",
+   "address": null,
+   "area": 909,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66647852",
+   "sector": "I",
+   "address": "Вознесенский проспект 20",
+   "area": 902,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w688420967",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к25",
+   "area": 892,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w197658140",
+   "sector": "L",
+   "address": null,
+   "area": 889,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w98329248",
+   "sector": "T",
+   "address": null,
+   "area": 887,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66339289",
+   "sector": "I",
+   "address": "переулок Антоненко 8",
+   "area": 885,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w97805724",
+   "sector": "I",
+   "address": "Галерная улица 12",
+   "area": 861,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w68944056",
+   "sector": "I",
+   "address": "переулок Пирогова 17",
+   "area": 860,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w66691303",
+   "sector": "S",
+   "address": "переулок Гривцова 9",
+   "area": 831,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1403912",
+   "sector": "I",
+   "address": "Конногвардейский бульвар 3",
+   "area": 827,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66462796",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к37",
+   "area": 824,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w134408909",
+   "sector": "I",
+   "address": "улица Декабристов 2",
+   "area": 795,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w66925418",
+   "sector": "S",
+   "address": "набережная канала Грибоедова 18-20 литВ",
+   "area": 768,
+   "coverage": 0.034,
+   "reason": "partial"
+  },
+  {
+   "id": "w66349438",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к26",
+   "area": 760,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w1484008022",
+   "sector": "N",
+   "address": "набережная реки Мойки 48-50-52 литАК",
+   "area": 726,
+   "coverage": 0.014,
+   "reason": "partial"
+  },
+  {
+   "id": "r16659798",
+   "sector": "I",
+   "address": "Галерная улица 10",
+   "area": 718,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w243384461",
+   "sector": "P",
+   "address": "Миллионная улица 38",
+   "area": 703,
+   "coverage": 0.013,
+   "reason": "partial"
+  },
+  {
+   "id": "w60146987",
+   "sector": "N",
+   "address": "Большая Конюшенная улица 12",
+   "area": 702,
+   "coverage": 0.009,
+   "reason": "partial"
+  },
+  {
+   "id": "r1043268",
+   "sector": "I",
+   "address": "Казанская улица 38",
+   "area": 699,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w66696073",
+   "sector": "S",
+   "address": "Садовая улица 29",
+   "area": 667,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w102154757",
+   "sector": "N",
+   "address": "Большая Морская улица 10",
+   "area": 658,
+   "coverage": 0.021,
+   "reason": "partial"
+  },
+  {
+   "id": "w66055173",
+   "sector": "R",
+   "address": "Инженерная улица 9А",
+   "area": 651,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w189092969",
+   "sector": "N",
+   "address": "набережная реки Мойки 48-50-52 литБЕ",
+   "area": 624,
+   "coverage": 0.05,
+   "reason": "partial"
+  },
+  {
+   "id": "w66309886",
+   "sector": "S",
+   "address": "Казанская улица 3 к3 литБ",
+   "area": 614,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w98329247",
+   "sector": "P",
+   "address": null,
+   "area": 613,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r1067887",
+   "sector": "I",
+   "address": "улица Декабристов 7",
+   "area": 612,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1109065",
+   "sector": "I",
+   "address": "переулок Пирогова 19",
+   "area": 606,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w66349436",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к27",
+   "area": 603,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w66925433",
+   "sector": "R",
+   "address": "Невский проспект 32-34 литБ",
+   "area": 600,
+   "coverage": 0.022,
+   "reason": "partial"
+  },
+  {
+   "id": "w66309888",
+   "sector": "N",
+   "address": "набережная реки Мойки 48-50-52 литЕ",
+   "area": 599,
+   "coverage": 0.04,
+   "reason": "partial"
+  },
+  {
+   "id": "w115428587",
+   "sector": "S",
+   "address": "Невский проспект 35 литД",
+   "area": 593,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w69907679",
+   "sector": "I",
+   "address": "улица Якубовича 16",
+   "area": 593,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w52153153",
+   "sector": "S",
+   "address": null,
+   "area": 568,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w67027941",
+   "sector": "S",
+   "address": "Гороховая улица 41",
+   "area": 566,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w106547200",
+   "sector": "S",
+   "address": null,
+   "area": 558,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w30353987",
+   "sector": "P",
+   "address": null,
+   "area": 551,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r1438047",
+   "sector": "P",
+   "address": null,
+   "area": 546,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r3084755",
+   "sector": "I",
+   "address": "Адмиралтейский проезд 1 литК",
+   "area": 546,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w52153139",
+   "sector": "N",
+   "address": "Большая Морская улица 19",
+   "area": 536,
+   "coverage": 0.049,
+   "reason": "partial"
+  },
+  {
+   "id": "w839827850",
+   "sector": "P",
+   "address": null,
+   "area": 512,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w28691817",
+   "sector": "R",
+   "address": "Манежная площадь 4",
+   "area": 509,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66309889",
+   "sector": "S",
+   "address": "Казанская улица 5б литА",
+   "area": 509,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66925417",
+   "sector": "S",
+   "address": "набережная канала Грибоедова 18-20 литМ",
+   "area": 496,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66349459",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к36",
+   "area": 488,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1374233",
+   "sector": "I",
+   "address": "Галерная улица 7",
+   "area": 482,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w66331506",
+   "sector": "S",
+   "address": "набережная реки Мойки 58 к2 литБ",
+   "area": 466,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w97805727",
+   "sector": "I",
+   "address": "Конногвардейский бульвар 11",
+   "area": 447,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w540286076",
+   "sector": "N",
+   "address": "Большая Морская улица 19",
+   "area": 435,
+   "coverage": 0.074,
+   "reason": "partial"
+  },
+  {
+   "id": "w528903599",
+   "sector": "S",
+   "address": null,
+   "area": 432,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r1043274",
+   "sector": "I",
+   "address": "Казанская улица 42",
+   "area": 431,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w1229081785",
+   "sector": "K",
+   "address": null,
+   "area": 431,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w1484008013",
+   "sector": "N",
+   "address": "набережная реки Мойки 48-50-52 литЭ",
+   "area": 428,
+   "coverage": 0.056,
+   "reason": "partial"
+  },
+  {
+   "id": "r3084753",
+   "sector": "P",
+   "address": "Адмиралтейский проезд 1 литИ",
+   "area": 411,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w60203057",
+   "sector": "R",
+   "address": "Садовая улица 13-15/50 литБ",
+   "area": 405,
+   "coverage": 0.042,
+   "reason": "partial"
+  },
+  {
+   "id": "w66349454",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к28",
+   "area": 403,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w101852874",
+   "sector": "N",
+   "address": null,
+   "area": 402,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r18083805",
+   "sector": "S",
+   "address": "набережная канала Грибоедова 30-32 литЧ",
+   "area": 399,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r11533836",
+   "sector": "P",
+   "address": "Адмиралтейский проезд 1 литЕ",
+   "area": 392,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w232231705",
+   "sector": "I",
+   "address": null,
+   "area": 384,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w102048766",
+   "sector": "N",
+   "address": null,
+   "area": 353,
+   "coverage": 0.414,
+   "reason": "partial"
+  },
+  {
+   "id": "r20349197",
+   "sector": "P",
+   "address": null,
+   "area": 352,
+   "coverage": 0.088,
+   "reason": "partial"
+  },
+  {
+   "id": "w102278931",
+   "sector": "N",
+   "address": null,
+   "area": 351,
+   "coverage": 0.014,
+   "reason": "partial"
+  },
+  {
+   "id": "w133054741",
+   "sector": "T",
+   "address": null,
+   "area": 348,
+   "coverage": 0.109,
+   "reason": "partial"
+  },
+  {
+   "id": "w105506969",
+   "sector": "K",
+   "address": "Инженерная улица 4/1 литК",
+   "area": 344,
+   "coverage": 0.049,
+   "reason": "partial"
+  },
+  {
+   "id": "w66647870",
+   "sector": "I",
+   "address": "Казанская улица 40",
+   "area": 343,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w102279862",
+   "sector": "N",
+   "address": null,
+   "area": 341,
+   "coverage": 0.009,
+   "reason": "partial"
+  },
+  {
+   "id": "w283443070",
+   "sector": "P",
+   "address": null,
+   "area": 336,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w102277640",
+   "sector": "N",
+   "address": "Невский проспект 22-24 литЖ",
+   "area": 331,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w1256869004",
+   "sector": "S",
+   "address": null,
+   "area": 331,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w70732360",
+   "sector": "I",
+   "address": "Прачечный переулок 3 литА",
+   "area": 327,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r20737419",
+   "sector": "S",
+   "address": "переулок Гривцова 9 литБ",
+   "area": 299,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w102268983",
+   "sector": "T",
+   "address": null,
+   "area": 297,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w159079348",
+   "sector": "L",
+   "address": null,
+   "area": 290,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r8092295",
+   "sector": "P",
+   "address": null,
+   "area": 288,
+   "coverage": 0.045,
+   "reason": "partial"
+  },
+  {
+   "id": "w66286159",
+   "sector": "R",
+   "address": "Итальянская улица 10/5 литБ",
+   "area": 279,
+   "coverage": 0.086,
+   "reason": "partial"
+  },
+  {
+   "id": "w30353982",
+   "sector": "K",
+   "address": null,
+   "area": 277,
+   "coverage": 0.83,
+   "reason": "partial"
+  },
+  {
+   "id": "w1484008015",
+   "sector": "N",
+   "address": "набережная реки Мойки 48-50-52 литБ",
+   "area": 276,
+   "coverage": 0.04,
+   "reason": "partial"
+  },
+  {
+   "id": "w115428590",
+   "sector": "S",
+   "address": "Невский проспект 35 литБ",
+   "area": 271,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w102156997",
+   "sector": "N",
+   "address": "Большая Морская улица 10 литБ",
+   "area": 268,
+   "coverage": 0.03,
+   "reason": "partial"
+  },
+  {
+   "id": "w244000748",
+   "sector": "R",
+   "address": "Садовая улица 13-15/50 литВ",
+   "area": 256,
+   "coverage": 0.109,
+   "reason": "partial"
+  },
+  {
+   "id": "w52153151",
+   "sector": "I",
+   "address": "Малая Морская улица 10 литБ",
+   "area": 251,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w232349542",
+   "sector": "I",
+   "address": null,
+   "area": 239,
+   "coverage": 0.021,
+   "reason": "partial"
+  },
+  {
+   "id": "w66696077",
+   "sector": "S",
+   "address": null,
+   "area": 234,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66462830",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к45",
+   "area": 224,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w309623036",
+   "sector": "K",
+   "address": "Инженерная улица 4/1 литЗ",
+   "area": 218,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "w143802001",
+   "sector": "I",
+   "address": null,
+   "area": 217,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w233061147",
+   "sector": "S",
+   "address": "набережная реки Мойки 48-50-52 литЛ",
+   "area": 208,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w100548218",
+   "sector": "P",
+   "address": null,
+   "area": 207,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w1221351298",
+   "sector": "I",
+   "address": "Невский проспект 3 литБ",
+   "area": 203,
+   "coverage": 0.128,
+   "reason": "partial"
+  },
+  {
+   "id": "w114777630",
+   "sector": "S",
+   "address": null,
+   "area": 202,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r1067875",
+   "sector": "I",
+   "address": "улица Декабристов 4",
+   "area": 199,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w508887497",
+   "sector": "I",
+   "address": "Вознесенский проспект 2",
+   "area": 198,
+   "coverage": 0.061,
+   "reason": "partial"
+  },
+  {
+   "id": "w309623035",
+   "sector": "K",
+   "address": "Инженерная улица 2-4 литЕ",
+   "area": 193,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "w684995898",
+   "sector": "I",
+   "address": "Сенатская площадь 6",
+   "area": 189,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "w456666788",
+   "sector": "S",
+   "address": null,
+   "area": 188,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w68944054",
+   "sector": "I",
+   "address": "переулок Пирогова 10",
+   "area": 181,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w70732374",
+   "sector": "I",
+   "address": null,
+   "area": 181,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w1484008016",
+   "sector": "N",
+   "address": "набережная реки Мойки 48-50-52 литТ",
+   "area": 179,
+   "coverage": 0.078,
+   "reason": "partial"
+  },
+  {
+   "id": "w66647888",
+   "sector": "I",
+   "address": "Казанская улица 41 литБ",
+   "area": 176,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w69907682",
+   "sector": "I",
+   "address": "Почтамтская улица 17",
+   "area": 176,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r11533837",
+   "sector": "P",
+   "address": "Адмиралтейский проезд 1 литЖ",
+   "area": 175,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "r3084754",
+   "sector": "P",
+   "address": "Адмиралтейский проезд 1 литЗ",
+   "area": 174,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w1158028542",
+   "sector": "R",
+   "address": "Манежная площадь 2 литГ",
+   "area": 165,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w256711796",
+   "sector": "R",
+   "address": "набережная канала Грибоедова 18-20 литБ",
+   "area": 165,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w233061156",
+   "sector": "S",
+   "address": null,
+   "area": 162,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w232170680",
+   "sector": "I",
+   "address": null,
+   "area": 160,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w232360846",
+   "sector": "I",
+   "address": "Большая Морская улица 33 литБ",
+   "area": 160,
+   "coverage": 0.081,
+   "reason": "partial"
+  },
+  {
+   "id": "w164108314",
+   "sector": "S",
+   "address": "Невский проспект 39 литЩ",
+   "area": 158,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w70732379",
+   "sector": "I",
+   "address": null,
+   "area": 158,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1946737",
+   "sector": "S",
+   "address": "Спасский переулок 5",
+   "area": 157,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w549454802",
+   "sector": "P",
+   "address": null,
+   "area": 157,
+   "coverage": 0.089,
+   "reason": "partial"
+  },
+  {
+   "id": "w591842869",
+   "sector": "T",
+   "address": null,
+   "area": 155,
+   "coverage": 0.116,
+   "reason": "partial"
+  },
+  {
+   "id": "w839827851",
+   "sector": "P",
+   "address": "Адмиралтейский проезд 1 литД",
+   "area": 153,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66349442",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к35",
+   "area": 152,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w1229081784",
+   "sector": "T",
+   "address": null,
+   "area": 148,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "w102265045",
+   "sector": "T",
+   "address": null,
+   "area": 146,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w587445527",
+   "sector": "T",
+   "address": null,
+   "area": 143,
+   "coverage": 0.049,
+   "reason": "partial"
+  },
+  {
+   "id": "r15343415",
+   "sector": "I",
+   "address": "Почтамтская улица 16-18 литЯ",
+   "area": 139,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w232346085",
+   "sector": "I",
+   "address": "Большая Морская улица 25 литБ",
+   "area": 136,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w1266416197",
+   "sector": "I",
+   "address": null,
+   "area": 135,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w30353981",
+   "sector": "T",
+   "address": "набережная канала Грибоедова 2в литА",
+   "area": 135,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "w1158028541",
+   "sector": "R",
+   "address": "Манежная площадь 2",
+   "area": 131,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w106415063",
+   "sector": "S",
+   "address": "Невский проспект 39 литЛ",
+   "area": 130,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w456266462",
+   "sector": "S",
+   "address": null,
+   "area": 127,
+   "coverage": 0.008,
+   "reason": "partial"
+  },
+  {
+   "id": "w233061136",
+   "sector": "S",
+   "address": null,
+   "area": 125,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w944738482",
+   "sector": "S",
+   "address": "Невский проспект 39 литН",
+   "area": 124,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w97805723",
+   "sector": "I",
+   "address": "Конногвардейский бульвар 13",
+   "area": 124,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "r1043270",
+   "sector": "I",
+   "address": "Казанская улица 43",
+   "area": 123,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w588867448",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к29",
+   "area": 123,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w647628664",
+   "sector": "I",
+   "address": null,
+   "area": 123,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w446355140",
+   "sector": "P",
+   "address": null,
+   "area": 117,
+   "coverage": 0.017,
+   "reason": "partial"
+  },
+  {
+   "id": "w311015868",
+   "sector": "L",
+   "address": null,
+   "area": 116,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w232346083",
+   "sector": "I",
+   "address": "Большая Морская улица 29 литБ",
+   "area": 114,
+   "coverage": 0.158,
+   "reason": "partial"
+  },
+  {
+   "id": "w127645396",
+   "sector": "T",
+   "address": null,
+   "area": 110,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "w143685548",
+   "sector": "S",
+   "address": "переулок Гривцова 18",
+   "area": 109,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w115428582",
+   "sector": "S",
+   "address": "Невский проспект 35 литГ",
+   "area": 108,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w231590737",
+   "sector": "I",
+   "address": null,
+   "area": 107,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w232202861",
+   "sector": "I",
+   "address": "переулок Пирогова 7 литЯ",
+   "area": 107,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w1484008019",
+   "sector": "S",
+   "address": null,
+   "area": 106,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w159039424",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к60",
+   "area": 105,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w311015903",
+   "sector": "L",
+   "address": null,
+   "area": 105,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w67027944",
+   "sector": "S",
+   "address": "Спасский переулок 3 литБ",
+   "area": 105,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w1484008014",
+   "sector": "N",
+   "address": null,
+   "area": 104,
+   "coverage": 0.058,
+   "reason": "partial"
+  },
+  {
+   "id": "w1314721603",
+   "sector": "K",
+   "address": "Инженерная улица 4/1 литН",
+   "area": 101,
+   "coverage": 0.069,
+   "reason": "partial"
+  },
+  {
+   "id": "w52153148",
+   "sector": "S",
+   "address": null,
+   "area": 101,
+   "coverage": 0.0,
+   "reason": "review"
+  },
+  {
+   "id": "w66349434",
+   "sector": "S",
+   "address": "Апраксин переулок 6",
+   "area": 100,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w357241749",
+   "sector": "I",
+   "address": null,
+   "area": 98,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w148613748",
+   "sector": "I",
+   "address": null,
+   "area": 95,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w166121983",
+   "sector": "S",
+   "address": null,
+   "area": 95,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w528903603",
+   "sector": "S",
+   "address": null,
+   "area": 95,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w540286082",
+   "sector": "N",
+   "address": "Большая Морская улица 17",
+   "area": 95,
+   "coverage": 0.032,
+   "reason": "partial"
+  },
+  {
+   "id": "r15343421",
+   "sector": "I",
+   "address": "Большая Морская улица 63",
+   "area": 94,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w304476122",
+   "sector": "S",
+   "address": null,
+   "area": 92,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1216411874",
+   "sector": "S",
+   "address": "набережная канала Грибоедова 30-32 литЛ",
+   "area": 91,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w792528875",
+   "sector": "S",
+   "address": null,
+   "area": 90,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1158028535",
+   "sector": "R",
+   "address": null,
+   "area": 89,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w540304682",
+   "sector": "S",
+   "address": null,
+   "area": 87,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1178548562",
+   "sector": "S",
+   "address": "переулок Крылова 5 литВ",
+   "area": 85,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w233051448",
+   "sector": "N",
+   "address": null,
+   "area": 83,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w690385447",
+   "sector": "P",
+   "address": null,
+   "area": 83,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w99315192",
+   "sector": "P",
+   "address": null,
+   "area": 83,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1461251910",
+   "sector": "P",
+   "address": "Миллионная улица 27 литВ",
+   "area": 82,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1463774402",
+   "sector": "P",
+   "address": null,
+   "area": 82,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1087298189",
+   "sector": "P",
+   "address": "Большая Конюшенная улица 11 литМ",
+   "area": 81,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1303981206",
+   "sector": "S",
+   "address": null,
+   "area": 78,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w837410298",
+   "sector": "N",
+   "address": null,
+   "area": 78,
+   "coverage": 0.115,
+   "reason": "partial"
+  },
+  {
+   "id": "w102214828",
+   "sector": "N",
+   "address": null,
+   "area": 77,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w690751842",
+   "sector": "R",
+   "address": "Невский проспект 32-34 литЖ",
+   "area": 77,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w99315196",
+   "sector": "P",
+   "address": "Миллионная улица 10 литР",
+   "area": 76,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w232327305",
+   "sector": "I",
+   "address": "Исаакиевская площадь 11 литВ",
+   "area": 72,
+   "coverage": 0.139,
+   "reason": "partial"
+  },
+  {
+   "id": "w232457517",
+   "sector": "S",
+   "address": "Садовая улица 21А",
+   "area": 72,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w66462845",
+   "sector": "S",
+   "address": "Садовая улица 28-30 к46",
+   "area": 72,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w528903597",
+   "sector": "S",
+   "address": "набережная реки Мойки 48-50-52 литЦ",
+   "area": 68,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1216411867",
+   "sector": "S",
+   "address": null,
+   "area": 65,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "r13331165",
+   "sector": "I",
+   "address": null,
+   "area": 61,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w593820921",
+   "sector": "K",
+   "address": null,
+   "area": 61,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w965448489",
+   "sector": "I",
+   "address": "переулок Гривцова 3 литЯ",
+   "area": 61,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1484008012",
+   "sector": "N",
+   "address": "набережная реки Мойки 48-50-52 литАЛ",
+   "area": 60,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w171562379",
+   "sector": "I",
+   "address": "Большая Морская улица 47",
+   "area": 60,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w508887494",
+   "sector": "I",
+   "address": "Вознесенский проспект 2",
+   "area": 60,
+   "coverage": 0.083,
+   "reason": "partial"
+  },
+  {
+   "id": "w549454806",
+   "sector": "P",
+   "address": null,
+   "area": 60,
+   "coverage": 0.083,
+   "reason": "partial"
+  },
+  {
+   "id": "w683621059",
+   "sector": "P",
+   "address": "набережная реки Мойки 10 литГ",
+   "area": 60,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w106415069",
+   "sector": "S",
+   "address": "улица Зодчего Росси 1-3 литГ",
+   "area": 59,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w458921327",
+   "sector": "S",
+   "address": "Караванная улица 24-26 литБ",
+   "area": 59,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w647666688",
+   "sector": "I",
+   "address": null,
+   "area": 59,
+   "coverage": 0.068,
+   "reason": "partial"
+  },
+  {
+   "id": "w1155807645",
+   "sector": "P",
+   "address": "набережная реки Мойки 22 литБ",
+   "area": 56,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1164105847",
+   "sector": "T",
+   "address": "набережная канала Грибоедова 2Б литГ",
+   "area": 56,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w184496243",
+   "sector": "P",
+   "address": null,
+   "area": 56,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1089906891",
+   "sector": "L",
+   "address": null,
+   "area": 55,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1317729255",
+   "sector": "S",
+   "address": "набережная канала Грибоедова 30-32 литГ",
+   "area": 55,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1490419498",
+   "sector": "N",
+   "address": null,
+   "area": 53,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w635547761",
+   "sector": "S",
+   "address": "набережная канала Грибоедова 30/32",
+   "area": 53,
+   "coverage": 0.019,
+   "reason": "partial"
+  },
+  {
+   "id": "w142612927",
+   "sector": "S",
+   "address": "Казанская улица 3 литВ",
+   "area": 52,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1541361690",
+   "sector": "R",
+   "address": null,
+   "area": 50,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1230807517",
+   "sector": "P",
+   "address": null,
+   "area": 49,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w693924347",
+   "sector": "P",
+   "address": "набережная реки Мойки 22 литЗ",
+   "area": 49,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w232346081",
+   "sector": "I",
+   "address": "Малая Морская улица 14 к2 литЯ",
+   "area": 48,
+   "coverage": 0.083,
+   "reason": "partial"
+  },
+  {
+   "id": "w549454801",
+   "sector": "P",
+   "address": null,
+   "area": 48,
+   "coverage": 0.125,
+   "reason": "partial"
+  },
+  {
+   "id": "w1483768156",
+   "sector": "N",
+   "address": "Невский проспект 18 литБ",
+   "area": 47,
+   "coverage": 0.085,
+   "reason": "partial"
+  },
+  {
+   "id": "r15343422",
+   "sector": "I",
+   "address": "Почтамтская улица 14 литЯ",
+   "area": 46,
+   "coverage": 0.022,
+   "reason": "partial"
+  },
+  {
+   "id": "w1461291024",
+   "sector": "R",
+   "address": null,
+   "area": 46,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w232365288",
+   "sector": "I",
+   "address": "Большая Морская улица 32 литБ",
+   "area": 46,
+   "coverage": 0.065,
+   "reason": "partial"
+  },
+  {
+   "id": "r8092312",
+   "sector": "P",
+   "address": null,
+   "area": 45,
+   "coverage": 0.044,
+   "reason": "partial"
+  },
+  {
+   "id": "w233061158",
+   "sector": "S",
+   "address": "Казанская улица 7 соор1",
+   "area": 45,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w77006478",
+   "sector": "S",
+   "address": "Казанская улица 6 литТ",
+   "area": 45,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1484008020",
+   "sector": "S",
+   "address": "набережная реки Мойки 48-50-52 литО",
+   "area": 44,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w446355118",
+   "sector": "I",
+   "address": null,
+   "area": 43,
+   "coverage": 0.023,
+   "reason": "partial"
+  },
+  {
+   "id": "r17322439",
+   "sector": "P",
+   "address": null,
+   "area": 42,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w325624132",
+   "sector": "P",
+   "address": null,
+   "area": 42,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "r15746223",
+   "sector": "T",
+   "address": null,
+   "area": 40,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w688660632",
+   "sector": "K",
+   "address": null,
+   "area": 40,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1062079754",
+   "sector": "S",
+   "address": "Невский проспект 39 литС",
+   "area": 38,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1155807644",
+   "sector": "P",
+   "address": null,
+   "area": 38,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1227968848",
+   "sector": "R",
+   "address": null,
+   "area": 38,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w523702404",
+   "sector": "S",
+   "address": null,
+   "area": 38,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "r8201892",
+   "sector": "P",
+   "address": null,
+   "area": 37,
+   "coverage": 0.216,
+   "reason": "partial"
+  },
+  {
+   "id": "w1256886052",
+   "sector": "K",
+   "address": null,
+   "area": 37,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1099358055",
+   "sector": "S",
+   "address": null,
+   "area": 36,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w216958983",
+   "sector": "R",
+   "address": "Невский проспект 40-42 литЖ",
+   "area": 36,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w244000429",
+   "sector": "R",
+   "address": "Малая Садовая улица 3/54 литГ",
+   "area": 36,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w415486981",
+   "sector": "I",
+   "address": "Адмиралтейский проспект 5",
+   "area": 36,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "w142490933",
+   "sector": "S",
+   "address": "переулок Сергея Тюленина 4/23 литБ",
+   "area": 35,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w115428581",
+   "sector": "S",
+   "address": "Невский проспект 35а литА",
+   "area": 34,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w508887491",
+   "sector": "I",
+   "address": "Вознесенский проспект 4 литГ",
+   "area": 34,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1284284691",
+   "sector": "I",
+   "address": null,
+   "area": 33,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w232235504",
+   "sector": "I",
+   "address": "набережная реки Мойки 80",
+   "area": 33,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w68944004",
+   "sector": "I",
+   "address": "переулок Пирогова 12",
+   "area": 33,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w472977743",
+   "sector": "S",
+   "address": null,
+   "area": 32,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w66647885",
+   "sector": "S",
+   "address": "Гражданская улица 5 литБ",
+   "area": 32,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w864140475",
+   "sector": "P",
+   "address": "набережная реки Мойки 35А",
+   "area": 32,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w232170679",
+   "sector": "I",
+   "address": null,
+   "area": 31,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w357550178",
+   "sector": "S",
+   "address": null,
+   "area": 31,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "r8092328",
+   "sector": "P",
+   "address": null,
+   "area": 30,
+   "coverage": 0.233,
+   "reason": "partial"
+  },
+  {
+   "id": "w1260440831",
+   "sector": "R",
+   "address": "Итальянская улица 10/5 литВ",
+   "area": 30,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w591842876",
+   "sector": "P",
+   "address": null,
+   "area": 30,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "r20737418",
+   "sector": "S",
+   "address": null,
+   "area": 28,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1178548545",
+   "sector": "S",
+   "address": "Садовая улица 26 литЗ",
+   "area": 28,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w533278967",
+   "sector": "N",
+   "address": "Невский проспект 20 литС",
+   "area": 28,
+   "coverage": 0.107,
+   "reason": "partial"
+  },
+  {
+   "id": "r15343417",
+   "sector": "I",
+   "address": "Большая Морская улица 61 литМ",
+   "area": 27,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w233061144",
+   "sector": "S",
+   "address": "набережная реки Мойки 54А",
+   "area": 27,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w232202860",
+   "sector": "I",
+   "address": "переулок Пирогова 7 литВ",
+   "area": 26,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w122228944",
+   "sector": "I",
+   "address": "Конногвардейский бульвар 4 литБ",
+   "area": 25,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1314411900",
+   "sector": "R",
+   "address": "площадь Искусств 2 литВ",
+   "area": 25,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1393599186",
+   "sector": "I",
+   "address": null,
+   "area": 25,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w415486980",
+   "sector": "I",
+   "address": "Адмиралтейский проспект 7",
+   "area": 25,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "r9193889",
+   "sector": "R",
+   "address": "Невский проспект 30 литБ",
+   "area": 24,
+   "coverage": 0.167,
+   "reason": "partial"
+  },
+  {
+   "id": "w1135248156",
+   "sector": "S",
+   "address": null,
+   "area": 24,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1303821969",
+   "sector": "S",
+   "address": null,
+   "area": 24,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "r17336198",
+   "sector": "I",
+   "address": "улица Декабристов 6",
+   "area": 23,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w792490478",
+   "sector": "I",
+   "address": null,
+   "area": 23,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "w125567924",
+   "sector": "I",
+   "address": null,
+   "area": 22,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w197658139",
+   "sector": "M",
+   "address": null,
+   "area": 22,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w631403307",
+   "sector": "R",
+   "address": "Итальянская улица 16/19 литБ",
+   "area": 22,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w584371657",
+   "sector": "S",
+   "address": "Казанская улица 17-19 литЖ",
+   "area": 21,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w792490479",
+   "sector": "I",
+   "address": null,
+   "area": 21,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "w1314665816",
+   "sector": "R",
+   "address": "Итальянская улица 12 литК",
+   "area": 20,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w171562380",
+   "sector": "I",
+   "address": "Большая Морская улица 47",
+   "area": 20,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1133950426",
+   "sector": "I",
+   "address": "Большая Морская улица 61 литЯ",
+   "area": 19,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1463774403",
+   "sector": "P",
+   "address": "набережная реки Мойки 21-23 литВ",
+   "area": 19,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w540304680",
+   "sector": "R",
+   "address": "набережная канала Грибоедова 18-20 литЗ",
+   "area": 19,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "r20269371",
+   "sector": "N",
+   "address": "Дворцовая площадь 10 литБ",
+   "area": 18,
+   "coverage": 0.056,
+   "reason": "partial"
+  },
+  {
+   "id": "w1314665818",
+   "sector": "R",
+   "address": null,
+   "area": 18,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1315144677",
+   "sector": "R",
+   "address": "Караванная улица 14 литД",
+   "area": 18,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1534201859",
+   "sector": "P",
+   "address": null,
+   "area": 18,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1534201860",
+   "sector": "P",
+   "address": null,
+   "area": 18,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w836173564",
+   "sector": "P",
+   "address": null,
+   "area": 17,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w125567923",
+   "sector": "I",
+   "address": null,
+   "area": 16,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1303821968",
+   "sector": "S",
+   "address": null,
+   "area": 16,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w311015902",
+   "sector": "L",
+   "address": null,
+   "area": 16,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "r2614478",
+   "sector": "T",
+   "address": "Инженерная улица 2-4 литК",
+   "area": 15,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1216689591",
+   "sector": "S",
+   "address": null,
+   "area": 15,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1216689589",
+   "sector": "N",
+   "address": null,
+   "area": 14,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "r1043266",
+   "sector": "I",
+   "address": "Гражданская улица 7",
+   "area": 13,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w166121963",
+   "sector": "S",
+   "address": "набережная канала Грибоедова 35 литВ",
+   "area": 13,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1133950438",
+   "sector": "I",
+   "address": null,
+   "area": 10,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1413834987",
+   "sector": "T",
+   "address": null,
+   "area": 10,
+   "coverage": 0.0,
+   "reason": "park_or_water"
+  },
+  {
+   "id": "w1295393119",
+   "sector": "I",
+   "address": null,
+   "area": 8,
+   "coverage": 0.5,
+   "reason": "partial"
+  },
+  {
+   "id": "w1295393121",
+   "sector": "I",
+   "address": null,
+   "area": 8,
+   "coverage": 0.25,
+   "reason": "partial"
+  },
+  {
+   "id": "w1295393123",
+   "sector": "I",
+   "address": null,
+   "area": 8,
+   "coverage": 0.125,
+   "reason": "partial"
+  },
+  {
+   "id": "r13331164",
+   "sector": "I",
+   "address": null,
+   "area": 7,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1086062748",
+   "sector": "M",
+   "address": null,
+   "area": 7,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1135248160",
+   "sector": "S",
+   "address": null,
+   "area": 7,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w171722342",
+   "sector": "I",
+   "address": "Большая Морская улица 49",
+   "area": 7,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w307653068",
+   "sector": "K",
+   "address": null,
+   "area": 7,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1086062766",
+   "sector": "L",
+   "address": null,
+   "area": 6,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1086062770",
+   "sector": "L",
+   "address": null,
+   "area": 6,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1135248147",
+   "sector": "S",
+   "address": null,
+   "area": 6,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w446792171",
+   "sector": "R",
+   "address": null,
+   "area": 6,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w592178587",
+   "sector": "L",
+   "address": null,
+   "area": 6,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w623509603",
+   "sector": "T",
+   "address": null,
+   "area": 6,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w691424563",
+   "sector": "K",
+   "address": null,
+   "area": 6,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1086062753",
+   "sector": "L",
+   "address": null,
+   "area": 5,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1090301743",
+   "sector": "L",
+   "address": null,
+   "area": 5,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1135248153",
+   "sector": "S",
+   "address": null,
+   "area": 5,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1463533626",
+   "sector": "M",
+   "address": null,
+   "area": 5,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w307653069",
+   "sector": "K",
+   "address": null,
+   "area": 5,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w686914677",
+   "sector": "I",
+   "address": null,
+   "area": 5,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w691424564",
+   "sector": "K",
+   "address": null,
+   "area": 5,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "r14322016",
+   "sector": "I",
+   "address": "Почтамтская улица 15",
+   "area": 4,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w1135248146",
+   "sector": "S",
+   "address": null,
+   "area": 4,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1314410258",
+   "sector": "R",
+   "address": null,
+   "area": 4,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1461514419",
+   "sector": "R",
+   "address": null,
+   "area": 4,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w1135248159",
+   "sector": "S",
+   "address": null,
+   "area": 3,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w313995870",
+   "sector": "N",
+   "address": null,
+   "area": 3,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w123243375",
+   "sector": "I",
+   "address": null,
+   "area": 2,
+   "coverage": 0.0,
+   "reason": "edge"
+  },
+  {
+   "id": "w1461291019",
+   "sector": "R",
+   "address": null,
+   "area": 2,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w304476062",
+   "sector": "S",
+   "address": null,
+   "area": 2,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w445053772",
+   "sector": "P",
+   "address": null,
+   "area": 2,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w835763753",
+   "sector": "I",
+   "address": null,
+   "area": 2,
+   "coverage": 0.0,
+   "reason": "minor"
+  },
+  {
+   "id": "w477787329",
+   "sector": "S",
+   "address": "Гороховая улица 41 к2 литЕ",
+   "area": 1,
+   "coverage": 0.0,
+   "reason": "edge"
+  }
+ ]
+}

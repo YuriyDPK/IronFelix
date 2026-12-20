@@ -10,7 +10,7 @@ def configure(data, changed_meshes):
         if (
             key in ("CEast", "CWest", "CTrees", "CWater")
             or key.startswith(("DGround", "DWater", "DApproach"))
-            or (not key.startswith(("FPad", "FStreet", "FBlock")) and data[key]["triangles"] < (4000 if key.startswith("F") else 9000))
+            or (not key.startswith(("FPad", "FStreet", "FBlock", "FExt")) and data[key]["triangles"] < (4000 if key.startswith("F") else 9000))
         ):
             continue
         enable_clusters(meshes, mesh)

@@ -122,7 +122,10 @@ def accents(batch, key, h):
 
 
 def vault(batch, way):
-    line = gate_axis(way)
+    vault_between(batch, gate_axis(way))
+
+
+def vault_between(batch, line):
     a, b = line[0], line[-1]
     w = Wall(batch, point(*a), point(*b))
     for sign in (-1, 1):
@@ -210,7 +213,9 @@ def paving(export, paths, prefix):
         ring = strip(path, width)
         for j, (a, b) in enumerate(zip(path, path[1:])):
             z = 0.024 + 0.002 * (6 if i == 2 else i - 1 if i > 2 else i)
-            if prefix == "FStreetMore":
+            if prefix.startswith("FStreetExt"):
+                z = heights[name] + .025
+            elif prefix == "FStreetMore":
                 z = heights[name]
             corners = [ring[j], ring[j + 1], ring[-j - 2], ring[-j - 1]]
             if prefix == "FStreet":

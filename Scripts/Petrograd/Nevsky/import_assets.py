@@ -25,7 +25,16 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
 )
 if sector=="castle" and os.getenv("NEV_PREVIEW")=="1":
     root = root.parent / "Preview"
+stage = os.getenv("NEV_ADDITION")
+if stage:
+    assert sector == "infill" and stage in ("A","BC")
+    root = root.parents[1] / "Continuous" / stage / "Build"
 manifest = json.loads((root / "manifest.json").read_text())
+if stage:
+    import sys
+    sys.path.insert(0,str(root.parents[3]/"Scripts/Petrograd/Nevsky"))
+    from continuous_install import expected_keys
+    assert manifest["assets"].keys()==expected_keys(stage)
 lib = u.EditorAssetLibrary
 tools = u.AssetToolsHelpers.get_asset_tools()
 u.SystemLibrary.execute_console_command(None, "Interchange.FeatureFlags.Import.FBX 0")
@@ -73,7 +82,7 @@ def material(label, value):
 materials = {name: material(name, v) for name, v in manifest["palette"].items()}
 
 
-def load_mesh(info):
+def prepare_mesh(info):
     filename = info["mesh"]
     folder = base + "/Meshes/" + info["hash"][:12]
     path = folder + "/" + filename
@@ -101,13 +110,25 @@ def load_mesh(info):
         task.save = False
         task.replace_existing = False
         task.options = ui
-        tools.import_asset_tasks([task])
+        return task
+    return None
+
+
+def load_mesh(info,task,pending):
+    filename = info["mesh"]
+    path = base + "/Meshes/" + info["hash"][:12]+"/"+filename
+    new=task is not None
+    if new:
         (mesh,) = task.get_objects()
         assert mesh.get_path_name() == path + "." + filename
     else:
         mesh = lib.load_asset(path)
         assert lib.get_metadata_tag(mesh, "NevskySource") == info["hash"]
     assert isinstance(mesh, u.StaticMesh)
+    # The source, bounds and hulls were checked before the first grouped save.
+    # A hit still requires the live package and matching UE metadata above.
+    if stage and not new and delivered.get(filename) == dict(info,path=path):
+        return path
     slots = mesh.get_editor_property("static_materials")
     names = [str(s.get_editor_property("material_slot_name")) for s in slots]
     box = mesh.get_bounding_box()
@@ -146,15 +167,46 @@ def load_mesh(info):
             if mesh.get_material(i) != materials[k]:
                 mesh.set_material(i, materials[k])
         lib.set_metadata_tag(mesh, "NevskySource", info["hash"])
-        assert lib.save_loaded_asset(mesh, False)
+        if stage and filename.startswith("SM_Nev_F"):
+            # Configure once before the grouped save, preserving full source and fallback.
+            cfg=mesh.get_editor_property("nanite_settings")
+            cfg.enabled=True
+            cfg.keep_percent_triangles=1.0
+            cfg.trim_relative_error=0.0
+            cfg.fallback_relative_error=0.0
+            cfg.fallback_percent_triangles=1.0
+            cfg.position_precision=4
+            mesh.set_editor_property("nanite_settings",cfg)
+        pending.append(mesh)
     if east:
         assert all(mesh.get_material(i) == materials[k] for i, k in enumerate(names))
     return path
 
 
-for k, info in manifest["assets"].items():
-    info["path"] = load_mesh(info)
-(root / "imported.json").write_text(json.dumps(manifest["assets"], indent=2))
+import time
+started=time.monotonic()
+delivered={}
+if stage and (root/"imported.json").is_file():
+    delivered={v["mesh"]:v for v in json.loads((root/"imported.json").read_text()).values()}
+items=list(manifest["assets"].values())
+size=16 if stage else 1
+count=0
+for offset in range(0,len(items),size):
+    chunk=items[offset:offset+size]
+    jobs=[prepare_mesh(info) for info in chunk]
+    tasks=[j for j in jobs if j]
+    if tasks: tools.import_asset_tasks(tasks)
+    pending=[]
+    for info,job in zip(chunk,jobs):
+        info["path"]=load_mesh(info,job,pending)
+    if pending:
+        assert u.get_editor_subsystem(u.EditorAssetSubsystem).save_loaded_assets(pending,False)
+        count+=len(pending)
+    print("CITY_IMPORT_BATCH",offset,len(pending),round(time.monotonic()-started,2))
+print("CITY_IMPORT_TIMING",count,len(items)-count,round(time.monotonic()-started,2))
+temp=root/"imported.tmp"
+temp.write_text(json.dumps(manifest["assets"],indent=2))
+temp.replace(root/"imported.json")
 import runpy
 project = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
 if sector not in ("castle", "infill") and (project / "Saved/Interface/Atlas.json").exists():

@@ -16,7 +16,7 @@ out = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) /
 folder = "/Game/Environment/Streaming"
 skyline = {"PAdmiralty", "PWinter", "EKazan", "EColonnade", "I01", "C01", "C02"}
 roads = {"Shore", "IRoad", "IMoika", "ECanal", "EEast", "EWest", "CEast", "CWest", "CWater", "PQuay"}
-bridges = {"Bridge", "I04", "I12", "C12", "C13", "C14"}
+bridges = {"FExtBBridge", "FExtCBridge", "Bridge", "I04", "I12", "C12", "C13", "C14"}
 parks = {"PGarden", "I06", "C03", "C04", "CCourt"}
 monuments = {
     "07-09",
@@ -44,7 +44,9 @@ monuments = {
 
 
 def category(key):
-    if key in {"FChoir","FGuards","FPost09","FMil27","FKon08D"}:
+    if key in {"FExtBTheatre","FExtBLibrary","FExtBAnichkov","FExtBEliseev","FExtBBeloselsky","FExtCSheremetev","FExtCShuvalov"}:
+        return "monuments"
+    if key in {"FExtASenate","FExtASynod","FExtAArch","FExtAPages","FExtABank","FChoir","FGuards","FPost09","FMil27","FKon08D"}:
         return "monuments"
     if key.startswith(("DGround", "DWater", "DApproach", "FStreet", "FVolynGround", "FPad")):
         return "waterfront"

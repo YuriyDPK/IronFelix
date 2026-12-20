@@ -36,7 +36,12 @@ OUT = HERE.parents[2] / (
         else "Saved/Palace/Build" if palace else "Saved/East/Build" if east else "Saved/Nevsky/Build"
     )
 )
-if castle and "preview" in sys.argv:
+extension = next((v.split("=")[1] for v in sys.argv if v.startswith("extend=")), None)
+if extension:
+    from continuous_plan import BATCHES
+    assert infill and extension in BATCHES
+    OUT = HERE.parents[2] / "Saved/Continuous" / extension / "Build"
+elif castle and "preview" in sys.argv:
     OUT = OUT.parent / "Preview"
 OUT.mkdir(exist_ok=True, parents=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -216,6 +221,9 @@ def export(key, batch, origin):
     if explicit_tangents:
         tri = asset.modifiers.new("FBXTriangles", "TRIANGULATE")
         bpy.ops.object.modifier_apply(modifier=tri.name)
+    if extension:
+        from check_mesh import check_object
+        check_object(asset)
     hulls = []
     for i, hull in enumerate(batch.hulls):
         faces = (
@@ -264,7 +272,13 @@ def export(key, batch, origin):
     return info
 
 
-if infill:
+if extension:
+    from continuous import generate
+    from dev_cache import Cache
+    cache=Cache(OUT,bpy.app.version)
+    manifest = generate(extension,export,roof,slab,xyz,cache)
+    cache.finish()
+elif infill:
     from infill import generate
     manifest = generate(export, roof, slab, xyz)
 elif castle:
@@ -305,9 +319,10 @@ else:
     manifest["Shore"] = export("Shore", ground, (200, 26))
     manifest["Bridge"] = export("Bridge", crossing, (430, 26))
 (OUT / "manifest.json").write_text(json.dumps(dict(assets=manifest, palette=dict(PALETTE)), indent=2))
-bpy.ops.wm.save_as_mainfile(filepath=str(OUT / "Nevsky.blend"))
+if not extension:
+    bpy.ops.wm.save_as_mainfile(filepath=str(OUT / "Nevsky.blend"))
 
 # Refresh the shared plan once per sector export, outside the game loop.
 import runpy
-if "preview" not in sys.argv:
+if not extension and "preview" not in sys.argv:
     runpy.run_path(str(HERE.parents[1] / "Interface" / "atlas.py"))["build"]()

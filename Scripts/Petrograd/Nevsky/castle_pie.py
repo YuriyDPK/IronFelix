@@ -90,6 +90,30 @@ if series == "quarters":
         views.append((title, pos, yaw, pitch, (pos, dest)))
 
 
+if series == "cityA":
+    views = [
+        ("TradingRows", (855,-721), -131, 7, ((855,-721),(794,-776))),
+        ("Vault", (793,-776), 144, 6, ((794,-776),(809,-802))),
+        ("Bank", (831,-722), -38, 6, ((831,-722),(815,-731))),
+        ("Pages", (1032,-570), 139, 6, ((1032,-570),(1088,-525))),
+        ("Synod", (-548,-164), -129, 10, ((-571,-181),(-615,-210))),
+        ("Chernyshev", (930,-624), -55, 5, ((930,-624),(848,-567))),
+        ("AnichkovLane", (1182,-505), 114, 5, ((1138,-483),(1230,-530))),
+        ("Shopping", (931,-714), 136, 6, ((931,-714),(991,-776))),
+    ]
+
+if series == "cityBC":
+    views = [
+        ("Theatre", (1355,-536), -165, 14, ((1315,-559),(1394,-560))),
+        ("Anichkov", (1556,-411), -166, 12, ((1442,-377),(1700,-441))),
+        ("Bridge", (1690,-439), 104, 3, ((1699,-441),(1785,-462))),
+        ("Sheremetev", (1810,-88), 90, 8, ((1764,93),(1802,-88))),
+        ("Simeon", (1685,77), 78, 4, ((1691,79),(1764,93))),
+    ]
+
+if series == "cityBC" and os.getenv("NEV_BANK_ONLY")=="1":
+    views = [item for item in views if item[0] in ("Bridge","Simeon")]
+
 if series == "quarter_turn":
     views = [
         (name, (506, -586), yaw, 7, ((506, -586), (534, -526)))
@@ -98,6 +122,8 @@ if series == "quarter_turn":
 
 
 def settle_seconds():
+    if series == "cityBC":
+        return 8
     if series == "quarter_turn":
         return 17 if view == 0 else 2
     if view < 4:
@@ -147,7 +173,7 @@ def tick(_):
             name, pos, yaw, pitch, _ = views[view]
             world = editor.get_game_world()
             pawn = u.GameplayStatics.get_player_pawn(world, 0)
-            if series in ("infill_after", "quarters"):
+            if series in ("infill_after", "quarters") or series.startswith("city"):
                 # Trace before moving the streaming source. Recast alone does not prove ground support.
                 for check in views[view][4]:
                     hit = u.SystemLibrary.line_trace_single(
@@ -155,6 +181,8 @@ def tick(_):
                         False, [pawn], u.DrawDebugTrace.NONE, False,
                     )
                     print("INFILL_EARLY", name, check, bool(hit))
+                    if series.startswith("city"):
+                        checks.append(bool(hit))
             assert pawn.set_actor_location(point(*pos, 350), False, True)
             camera = pawn.get_component_by_class(u.CameraComponent)
             assert camera
@@ -167,7 +195,7 @@ def tick(_):
                 command('Shot filename="' + str(output / (name + "_turn.png")) + '" -nosuffix')
             go("settle")
         elif stage == "settle" and elapsed > settle_seconds():
-            if view < 4 and series not in ("detail", "quarter_turn"):
+            if view < 4 and series not in ("detail", "quarter_turn", "cityBC"):
                 print("NORTH_SAMPLE", series, views[view][0])
                 command("csvprofile start")
                 go("capture")

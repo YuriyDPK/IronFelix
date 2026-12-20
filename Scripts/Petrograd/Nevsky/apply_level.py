@@ -51,6 +51,10 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
         else "Palace/Build" if palace else "East/Build" if extension else "Nevsky/Build"
     )
 )
+addition = os.getenv("NEV_ADDITION")
+if addition:
+    assert infill and addition in ("A","BC")
+    root = root.parents[1] / "Continuous" / addition / "Full"
 tag = (
     "IronFelix_Infill" if infill else "IronFelix_Castle"
     if castle
@@ -151,7 +155,15 @@ def apply():
         assert all(k.startswith("F") for k in data) and "FVolynGround" in data
         assert {"FGuards","FChoir","FMil27","FPost09","FMoika12"} <= set(data)
         policy = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Streaming/infill_policy.py"))
-        policy["preflight"]()
+        existing=policy["preflight"]()
+        if addition=="BC":
+            patch=json.loads((root/"shore.json").read_text())
+            bank=existing["DGround13_0"]
+            bank_mesh=lib.load_asset(patch["path"])
+            assert bank_mesh and lib.get_metadata_tag(bank_mesh,"NevskySource")==patch["hash"]
+            assert (bank.get_actor_location()-u.Vector(*patch["location"])).length()<.5
+            assert (bank.get_actor_scale3d()-u.Vector(1,1,1)).length()<.001
+            assert max(abs(getattr(bank.get_actor_rotation(),n)) for n in ("yaw","pitch","roll"))<.01
     elif castle:
         assert all(k.startswith("D") for k in data)
         assert {"D01", "D10", "D11", "D12", "D15", "D16", "D17", "DEngineer6", "DKlenovaya2", "DStables", "DFokin", "DCircus", "DApproachEast", "DApproachSouth"} <= data.keys()
@@ -367,14 +379,23 @@ def apply():
             x1,y1 = p.x+scale.x*100,p.y+scale.y*100
             # The survey now reaches 745 m west of the common EN origin.
             west = -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
-            if x1 < 141000 or y1 < 170000 or y0 > west + 0.1:
+            east = 179000 if 'FExtCSheremetev' in data else 170000
+            if x1 < 141000 or y1 < east - 0.1 or y0 > west + 0.1:
                 y0 = min(y0, west)
                 nav.modify()
-                x1,y1 = max(141000,x1),max(170000,y1)
+                x1,y1 = max(141000,x1),max(east,y1)
                 nav.set_actor_location(u.Vector((x0+x1)/2,(y0+y1)/2,p.z),False,False)
                 nav.set_actor_scale3d(u.Vector((x1-x0)/200,(y1-y0)/200,scale.z))
                 original[nav.get_path_name()] = index()[2][nav.get_path_name()]
         support_changes = policy["support"]() if infill else 0
+        if addition=="BC" and bank.static_mesh_component.static_mesh!=bank_mesh:
+            bank.modify()
+            comp=bank.static_mesh_component
+            comp.modify()
+            comp.set_static_mesh(bank_mesh)
+            assert comp.static_mesh==bank_mesh
+            bank.tags=[t for t in bank.tags if not str(t).startswith("NEV_HASH_")]+[u.Name("NEV_HASH_"+patch["hash"][:12])]
+            support_changes+=1
         if extension and not rows and not mikhail and not castle and not infill:
             nav.modify()
             nav.set_actor_location(
@@ -391,6 +412,7 @@ def apply():
 
 def go(s):
     global start, stage
+    print("CITY_STEP_SECONDS",stage,round(time.monotonic()-start,2))
     stage = s
     start = time.monotonic()
 
@@ -417,6 +439,11 @@ def tick(dt):
         t = time.monotonic() - start
         if stage == "init" and t > 5:
             assert not save.get_dirty_map_packages() and not save.get_dirty_content_packages()
+            if addition and os.getenv("NEV_BATCH_IMPORT")=="1":
+                folder=Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))/"Scripts/Petrograd/Nevsky"
+                runpy.run_path(str(folder/"import_assets.py"))
+                from continuous_install import combine
+                combine(addition)
             if editor.get_editor_world().get_path_name().split(".")[0] != target:
                 assert levels.load_level(target)
             load_generated_world()
@@ -467,6 +494,10 @@ def tick(dt):
                 assert not apply(), "Second pass must not change accepted actors or add duplicates"
             if (castle or infill) and os.environ["NEV_TARGET"]=="main" and not os.getenv("NEV_ONLY"):
                 runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Petrograd/Nevsky/castle_import_atlas.py"))
+            if addition:
+                receipt = root / "installed.tmp"
+                receipt.write_text(json.dumps(sorted(rows)))
+                receipt.replace(root / "installed.json")
             print("NEV_VERIFIED", target, len(rows), len(others))
             finish()
     except Exception:

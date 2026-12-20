@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Петроград · Садовая и Галерная — IronFelix</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1380px;padding:4vw;background:#f6f2e7;color:#292b29;font:16px/1.53 -apple-system,system-ui,sans-serif}
+header{display:flex;justify-content:space-between;font-size:12px;font-weight:650;letter-spacing:1.6px;border-bottom:1px solid;padding-bottom:12px;gap:12px}
+h1,h2,h3{font:normal clamp(38px,6.2vw,80px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:28px 0 16px}
+h2{font-size:clamp(28px,4.2vw,44px);margin-top:52px}h3{font-size:23px;margin-top:12px}
+p{max-width:84ch;color:#494940}a{color:#883c25;text-underline-offset:3px}
+nav,.line{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;align-items:center}
+button,select{border:1px solid #999077;background:#fffcf3;color:inherit;padding:9px 13px;font:inherit;border-radius:4px;max-width:100%;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#2c423e;color:white}
+svg{display:block;width:100%;height:clamp(380px,52vw,700px);background:#e1d6b8;touch-action:none;cursor:grab;border:1px solid #aea790}
+svg:active{cursor:grabbing}.lot,.arc{fill:#b4432b77;stroke:#8b2f1e;stroke-width:1.5;fill-rule:evenodd;cursor:pointer}
+.lot:hover,.selected{fill:#fbd88a;stroke:#392720;stroke-width:2}.road,.gate,.arc{fill:none;stroke:#186572;stroke-width:3}.gate{stroke:#ffe487;stroke-width:5}.arc{stroke:#8b2f1e;stroke-width:4}
+circle{fill:#182f2b;stroke:#fff;stroke-width:1.3}text{fill:white;text-anchor:middle;pointer-events:none;font-size:12px}
+svg a:hover circle{fill:#ad4429}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(445px,100%),1fr));gap:22px}
+aside,small{font-size:14px;color:#565143}aside{min-height:44px}article:target{outline:2px solid #913e28;outline-offset:7px}
+img{display:block;width:100%;height:auto}table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;width:100%}td,th{padding:9px;text-align:right;white-space:nowrap;border-bottom:1px solid #cbc2ae}td:first-child,th:first-child{text-align:left}
+footer{border-top:1px solid;margin-top:54px;padding-top:12px}#up{position:fixed;bottom:15px;right:13px;background:#243831;color:white;text-decoration:none;padding:6px 12px;border-radius:4px}
+</style>
+<header id="top"><span>IRONFELIX &nbsp; / &nbsp; ПЕТРОГРАД</span><span>ДЕКАБРЬ 1917</span></header>
+<h1>Садовая и Галерная</h1>
+<p>Архитектурный макет на основной карте. 33 контура корпусов, 7 внутренних дворов, 4 сквозных проезда в торговых рядах и 717 м уличных осей. Высоты и детали фасадов предварительные.</p>
+<nav><button data-view="930,-701,836">Садовая</button><button data-view="-590,-188,455">Сенат и Синод</button><button data-view="430,110,3650">Весь город</button><button id="plus" aria-label="Приблизить">＋</button><button id="minus" aria-label="Отдалить">−</button><a href="#pie">Улица</a> · <a href="#above">Панорамы</a> · <a href="#runs">Замеры</a></nav>
+<svg id="map" xmlns="http://www.w3.org/2000/svg" aria-label="Интерактивная карта">
+<image href="../Interface/T_CityPlan.png" width="@@size@@" height="@@size@@"/>
+@@shapes@@
+</svg>
+<div class="line"><select id="lot" aria-label="Выбрать корпус"></select><span id="info" aria-live="polite"></span> <a id="source" rel="noreferrer" target="_blank">Источник ↗</a></div>
+<aside>Красные контуры — новые корпуса. Бирюзовые линии — улицы. Жёлтые — проезды. Цифры открывают виды с улицы. Масштаб меняется колёсиком, карту можно перетаскивать. Север сверху. © OpenStreetMap contributors · ODbL 1.0</aside>
+<h2 id="pie">С уровня улицы</h2>
+<p>Восемь кадров из PIE с Metal. Камера установлена на высоте 1,8 м. Нажмите на кадр, чтобы открыть его в исходном размере. Архивные ссылки открываются отдельно.</p>
+<div class="grid">@@cards@@</div>
+<h2 id="above">Объёмы и силуэты</h2>
+<p>Изолированный слой новых моделей в Blender. Соседние принятые здания видны в игровых кадрах выше.</p>
+<div class="grid">@@previews@@</div>
+<div id="runs">@@tables@@</div>
+<footer><a href="../../Docs/Historical/Continuous.md">Реестр и допущения</a> · <a href="PIE.json">Показатели четырёх видов PIE</a> · <a href="../Interface/T_CityPlan.png">План 4096 × 4096</a></footer>
+<a id="up" href="#top">↑ План</a>
+<script>
+const data=@@lots@@,svg=document.querySelector('#map'),select=document.querySelector('#lot')
+const bounds=document.querySelectorAll('[data-view]'),lots=[...svg.querySelectorAll('[data-key]')]
+let x=0,y=0,w=800,h,drag
+function draw(){h=w*svg.clientHeight/svg.clientWidth;svg.setAttribute('viewBox',[x-w/2,y-h/2,w,h].join(' '))}
+function go(button){
+  const [e,n,z]=button.dataset.view.split(',').map(Number)
+  const {origin,span,dx,dy}=@@transform@@
+  x=(e-dx-origin[0])*4096/span+2048;y=(-n-dy-origin[1])*4096/span+2048
+  w=Math.max(z,(z>3000?3270:z*.78)*svg.clientWidth/svg.clientHeight)
+  bounds.forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+  draw()
+}
+function zoom(scale,fx=0,fy=0){
+  const old=w;w=Math.min(5600,Math.max(112,w*scale));x+=fx*(old-w);y+=fy*(old-w)
+  draw()
+}
+function pick(key,move){
+  const [title,ref,floors,courts,gates,url]=data[key]
+  select.value=key
+  document.querySelector('#info').textContent=ref+' · основных ярусов '+floors+' · дворов '+courts+' · проездов '+gates
+  document.querySelector('#source').href=url
+  lots.forEach(l=>l.classList.toggle('selected',l.dataset.key===key))
+  if(move){const b=svg.querySelector('.selected').getBBox();x=b.x+b.width/2;y=b.y+b.height/2;w=Math.max(350,b.width*2,b.height*2*svg.clientWidth/svg.clientHeight);draw()}
+}
+for(const [id,entry] of Object.entries(data))select.add(new Option(entry[0]+' · '+id,id))
+select.onchange=()=>pick(select.value,true)
+lots.forEach(l=>l.onclick=()=>pick(l.dataset.key,false))
+bounds.forEach(b=>b.onclick=()=>go(b))
+svg.addEventListener('wheel',e=>{e.preventDefault();const r=svg.getBoundingClientRect();zoom(Math.exp(.002*e.deltaY),(e.clientX-r.left-r.width/2)/r.width,(e.clientY-r.top-r.height/2)/r.width)},{passive:false})
+svg.onpointerdown=e=>{if(e.target.closest('a'))return; drag=[e.clientX,e.clientY,x,y];e.target.setPointerCapture(e.pointerId)}
+svg.onpointermove=e=>{if(drag){x=drag[2]-(e.clientX-drag[0])*w/svg.clientWidth;y=drag[3]-(e.clientY-drag[1])*w/svg.clientWidth;draw()}}
+svg.onpointerup=svg.onpointercancel=()=>drag=null
+document.querySelector('#plus').onclick=()=>zoom(.68)
+document.querySelector('#minus').onclick=()=>zoom(1.47)
+window.addEventListener('resize',draw)
+go(bounds[0]);pick(select.value,false)
+</script></html>

@@ -1,0 +1,165 @@
+"""Incremental offline preparation of the current infill package. Never edits the UE world."""
+
+from concurrent.futures import ThreadPoolExecutor
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import time
+
+from dev_cache import digest
+
+if not __debug__:
+    raise RuntimeError("Enable validation assertions")
+
+HERE = Path(__file__).resolve().parent
+PROJECT = HERE.parents[2]
+SAVED = PROJECT / "Saved"
+WORK = SAVED / "Continuous/BC"
+BUILD = WORK / "Build"
+ATLAS = HERE.parents[1] / "Interface/atlas.py"
+HISTORY = PROJECT / "Docs/Historical"
+BLENDER = Path(os.environ.get("BLENDER", "/Applications/Blender.app/Contents/MacOS/Blender"))
+
+
+def fingerprint(files):
+    inputs = [(str(p), digest(p)) for p in sorted(set(files))]
+    return hashlib.sha256(json.dumps(inputs).encode()).hexdigest()
+
+
+def run(name, inputs, outputs, commands, extra_outputs=lambda: []):
+    stamp = WORK / (name + ".stamp")
+    started = time.monotonic()
+    key = fingerprint(inputs)
+    try:
+        saved = json.loads(stamp.read_text())
+        if saved["inputs"] == key and saved["outputs"] == fingerprint(outputs + extra_outputs()):
+            print("CITY_REUSED", name)
+            return dict(seconds=round(time.monotonic() - started, 3), reused=True)
+    except (FileNotFoundError, ValueError, TypeError, KeyError):
+        pass
+    with (WORK / (name + ".log")).open("w") as stream:
+        for cmd in commands:
+            subprocess.run(
+                cmd,
+                check=True,
+                stdout=stream,
+                stderr=subprocess.STDOUT,
+                cwd=HERE,
+                env=dict(os.environ, NEV_ADDITION="BC", PYTHONDONTWRITEBYTECODE="1"),
+            )
+    if key != fingerprint(inputs):
+        raise RuntimeError(f"Inputs changed during {name}")
+    stamp.write_text(json.dumps(dict(inputs=key, outputs=fingerprint(outputs + extra_outputs()))))
+    result = dict(seconds=round(time.monotonic() - started, 3), reused=False)
+    print("CITY_PREPARED", name, result)
+    return result
+
+
+def fbx_files():
+    rows = json.loads((BUILD / "manifest.json").read_text())["assets"]
+    return [BUILD / (r["mesh"] + ".fbx") for r in rows.values()]
+
+
+def prepare():
+    WORK.mkdir(exist_ok=True, parents=True)
+    # Local historical data and model recipes. No web access during regeneration.
+    inputs = [p for p in HERE.iterdir() if p.suffix in (".geojson", ".json", ".tsv")]
+    inputs += [HERE / "expansion/survey.geojson", HISTORY / "Completion_A.geojson"]
+    inputs += [
+        HERE / (n + ".py")
+        for n in (
+            "geography",
+            "north_plan",
+            "north_surfaces",
+            "north",
+            "castle",
+            "castle_terrain",
+            "plan",
+            "plan_geometry",
+            "modules",
+            "continuous",
+            "continuous_plan",
+            "continuous_landmarks",
+            "infill",
+            "infill_plan",
+            "instances",
+            "isaac",
+            "isaac_landmarks",
+            "palace_forms",
+            "architecture",
+        )
+    ]
+    generated = [BUILD / "manifest.json", BUILD / "cache.json"]
+    plans = [SAVED / "Interface/Atlas.json", SAVED / "Interface/T_CityPlan.png"]
+    py = [sys.executable, "-B"]
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        mesh = pool.submit(
+            run,
+            "geometry",
+            inputs + [HERE / "dev_cache.py", HERE / "build.py", HERE / "check_mesh.py", BLENDER],
+            generated,
+            [
+                [
+                    BLENDER,
+                    "-b",
+                    "-t",
+                    "6",
+                    "--factory-startup",
+                    "--python-exit-code",
+                    "1",
+                    "-P",
+                    HERE / "build.py",
+                    "--",
+                    "infill",
+                    "extend=BC",
+                ]
+            ],
+            fbx_files,
+        )
+        maps = run(
+            "atlas",
+            inputs
+            + [
+                ATLAS,
+                HISTORY / "Expansion_register.json",
+                HERE / "mikhail_data.py",
+                HERE / "isaac_data.py",
+            ],
+            plans,
+            [py + [ATLAS]],
+        )
+        results = dict(geometry=mesh.result(), atlas=maps)
+    masks = [SAVED / "Completion" / (k + ".bin") for k in ("built", "ground", "water", "green")]
+    records = [HISTORY / "Continuous.geojson", HISTORY / "Continuous_audit.json"]
+    results["registry"] = run(
+        "registry",
+        inputs + masks + [HERE / "continuous_audit.py", HERE / "expansion/coverage_grid.py"],
+        records,
+        [py + ["continuous_plan.py"], py + ["continuous_audit.py"]],
+    )
+    delivery = [p for p in (WORK / "Full").glob("*.json")]
+    results["checks"] = run(
+        "checks",
+        inputs
+        + records
+        + masks
+        + plans
+        + generated
+        + delivery
+        + [
+            HERE / "test_continuous.py",
+            HERE / "continuous_install.py",
+            HERE / "dev_cache.py",
+            HERE / "expansion/coverage_grid.py",
+        ],
+        [],
+        [py + ["-m", "unittest", "test_continuous"]],
+    )
+    (WORK / "prepare.json").write_text(json.dumps(results, indent=2))
+
+
+if __name__ == "__main__":
+    prepare()

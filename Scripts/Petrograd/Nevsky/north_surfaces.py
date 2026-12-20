@@ -9,11 +9,11 @@ from north_plan import BRIDGES, TILE, geography, tiles, point, divide, drawing_r
 PAVING, EARTH = 6, 7
 
 
-def bridge(ring, slab, key):
+def bridge(ring, slab, key, sides=None):
     batch = Batch()
     slab(batch, [ring], -0.55, 0.045, PAVING, True)
-    a, b, _ = BRIDGES[key]
-    spans = 3 if key == "D20" else 1
+    a, b, _ = sides or BRIDGES[key]
+    spans = 3 if sides or key == "D20" else 1
     stone = key in ("D18", "D19", "D20")
     for start, end in (a, b):
         w = Wall(batch, ring[start], ring[end])
@@ -48,7 +48,7 @@ def bridge(ring, slab, key):
             x = L * i / spans
             rail(x - 0.42, x + 0.42, -0.22, 0.62, -3.66, 1.38, STONE, True)
             rail(x - 0.5, x + 0.5, -0.3, 0.7, 1.37, 1.55, PLASTER)
-            if not stone:
+            if not stone and not sides:
                 w.ring(x, side * 0.20, 1.54, 4.52, 0.1, 0.063, SLATE, 10)
                 w.ring(x, side * 0.20, 4.52, 5.08, 0.22, 0.33, STONE, 6)
                 w.ring(x, side * 0.20, 5.08, 5.4, 0.36, 0.025, SLATE, 6)
@@ -82,7 +82,7 @@ def quay(w):
         w.block(x - 0.08, x + 0.08, -0.20, 0.20, 0.27, 0.99, STONE)
 
 
-def surfaces(export, slab):
+def surfaces(export, slab, open_simeon=False):
     out = {}
     groups = defaultdict(Batch)
 
@@ -94,6 +94,7 @@ def surfaces(export, slab):
         wet = prefix == "DWater"
         for index, polygon in enumerate(polys):
             for xy, rings in tiles(polygon):
+                if open_simeon and (wet or xy != (13,0)): continue
                 b = cell(prefix, xy)
                 level = (-1.1 if index == 4 else -3.50) if wet else -0.035
                 slab(
@@ -104,12 +105,22 @@ def surfaces(export, slab):
                     RIVER if wet else ROAD,
                     not wet,
                 )
+    if open_simeon:
+        from continuous_plan import DECKS, surveyed
+        deck = surveyed(DECKS['C'][0])
+        mouths = [(deck[:7]),deck[7:]]
     for line in banks:
         for xy, a, b in divide(line):
+            if open_simeon:
+                if xy != (13,0): continue
+                # These segments coincide with the two short sides of the surveyed deck.
+                if any(any(dist(a,p)<.01 for p in side) and any(dist(b,p)<.01 for p in side) for side in mouths):
+                    continue
             quay(Wall(cell("DGround", xy), point(*a), point(*b)))
     for i, (_, line, width) in enumerate(road_axes()):
         for xy, rings in tiles([strip(line, width)]):
             # Streets cross at slightly staggered heights. Sidewalks stop at junctions.
+            if open_simeon and xy != (13,0): continue
             surface = cell("DGround", xy)
             slab(surface, drawing_rings(rings), -0.09, 0.012 + 0.002 * (i % 6), PAVING, False)
         for side in (-1, 1):
@@ -119,6 +130,7 @@ def surfaces(export, slab):
                     continue
                 ends = [tuple(x + (y - x) * t for x, y in zip(a, b)) for t in (6 / L, 1 - 6 / L)]
                 for xy, p, q in divide(ends):
+                    if open_simeon and xy != (13,0): continue
                     w = Wall(cell("DGround", xy), point(*p), point(*q))
                     d = side * width * 0.5
                     w.block(0, w.length, *sorted((d, d + side * 2.15)), -0.12, 0.106, PLASTER, True)
@@ -126,7 +138,7 @@ def surfaces(export, slab):
     # Keep both B approach pivots. These carry the detailed pavement at each abutment.
     from castle import approach_lines
 
-    for i, (name, paths) in enumerate(approach_lines().items()):
+    for i, (name, paths) in enumerate(() if open_simeon else approach_lines().items()):
         batch = Batch()
         _, line, width = road_axes()[i]
         a, b = line[0], line[1]

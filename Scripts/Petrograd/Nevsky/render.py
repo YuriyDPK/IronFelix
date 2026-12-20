@@ -19,6 +19,9 @@ root = HERE.parents[2] / (
     if "mikhail" in sys.argv
     else "Saved/Isaac" if isaac else "Saved/Palace" if palace else "Saved/East" if east else "Saved/Nevsky"
 )
+extension=next((v.split("=")[1] for v in sys.argv if v.startswith("extend=")), None)
+if extension:
+    root=HERE.parents[2] / "Saved/Continuous" / extension
 bpy.ops.wm.open_mainfile(filepath=str(root / ("Preview/Nevsky.blend" if "preview" in sys.argv else "Build/Nevsky.blend")))
 scene = bpy.context.scene
 scene.render.engine = "CYCLES"
@@ -89,7 +92,17 @@ def shoot(name, eye, aim, lens, width=1550, height=930, ortho=False, flip=False)
 profiles = load("profiles.json")
 fs = read_features(load("modern.geojson"))
 args = sys.argv[sys.argv.index("--") + 1 :]
-if "infill" in args:
+if extension:
+    from north_plan import point
+    scene.cycles.samples = 4
+    cam.data.clip_end = 3300
+    shots = {
+        'A': [('Market',(734,-1002,352),(932,-741,0),25), ('Arch',(-517,-146,12),(-590,-192,12),31),
+              ('Bank',(912,-787,36),(802,-690,5),27), ('Rows',(738,-795,5),(839,-710,15),26)]
+    }
+    for label,eye,aim,lens in shots[extension]:
+        shoot(label, (*point(*eye[:2]), eye[2]), (*point(*aim[:2]),aim[2]),lens,1450,879)
+elif "infill" in args:
     from north_plan import point
     for label,eye,aim,lens in [
         ("Infill", (687,-200,534),(544,362,0),30),

@@ -1,6 +1,6 @@
 """North-up map in metres. Only standard library modules, including when run by Blender."""
 from pathlib import Path
-import math, json, struct, sys, zlib
+import math, json, struct, sys, zlib, os
 root=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(root/'Scripts/Petrograd/Nevsky'))
 from geography import load, local
@@ -12,7 +12,7 @@ from castle import circus_footprints, peter_footprint, survey as castle_survey
 
 size=4096
 span=2944
-origin=(250,-90)
+origin=(322,-90)
 angle=math.radians(13.3)
 c,s=math.cos(angle),math.sin(angle)
 def project(point):
@@ -173,6 +173,7 @@ def build(include_castle=True):
     if include_castle:
         from infill_plan import LOTS, LABELS, streets, quarter_roads, walls, gate_axis, tunnels
         for title,path,width in streets() + quarter_roads():
+            if title=='Малая Садовая улица':title='Екатерининская улица'
             line=[en_point(*v) for v in path]
             stroke(line,width/2,street)
             for a,b0 in zip(line,line[1:]):
@@ -189,6 +190,40 @@ def build(include_castle=True):
             for way in tunnels(key):
                 path=gate_axis(way)
                 stroke([en_point(*p) for p in (path[0],path[-1])],1.77,street)
+        from continuous_plan import ADDITIONS, TITLES, STAGES, rings, gates, roads as extensions, gallery, arcade
+        from continuous_plan import DECKS, GARDENS, MONUMENT, PATHS, surveyed, shore
+        upto=os.environ.get('NEV_ADDITION',STAGES[-1])[-1]
+        assert upto in tuple(STAGES)
+        for stage in STAGES[:STAGES.index(upto)+1]:
+            for ring in shore(stage)[1]:poly([en_point(*v) for v in ring],water)
+            if stage=='B':
+                for ref,title in GARDENS.items():
+                    poly([en_point(*v) for v in surveyed(ref)],park)
+                    for path,width in PATHS[ref]:stroke([en_point(*v) for v in path],width/2,street)
+                label(en_point(*MONUMENT),'Памятник Екатерине II')
+            if stage in DECKS:
+                ref,_,_,title,_=DECKS[stage]
+                deck=[en_point(*v) for v in surveyed(ref)]
+                poly(deck,bridge)
+                label(tuple((min(v)+max(v))/2 for v in zip(*deck)),title)
+            for title,path,width in extensions(stage):
+                line=[en_point(*v) for v in path]
+                stroke(line,width/2,street)
+                for a,b0 in zip(line,line[1:]):
+                    roads.append([title,*project(a),*project(b0)])
+            for key in ADDITIONS:
+                if key[4]!=stage:continue
+                outer,*holes=[[en_point(*v) for v in r] for r in rings(key)]
+                poly(outer,monument if key in TITLES else block)
+                stroke(outer+[outer[0]],.54,edge)
+                for hole in holes:poly(hole,court)
+                for path in gates(key):stroke([en_point(*v) for v in path],1.77,street)
+                if key in TITLES:
+                    label(tuple((min(v)+max(v))/2 for v in zip(*outer)),TITLES[key],
+                          'Конец 1917 года. Геометрия и высоты предварительные.')
+            if stage=='A':
+                stroke([en_point(*v) for v in gallery()],3.75,street)
+                stroke([en_point(*v) for v in arcade()],1.3,monument)
     out=root/'Saved/Interface'
     out.mkdir(exist_ok=True,parents=True)
     data=b''.join(b'\0'+row for row in image)

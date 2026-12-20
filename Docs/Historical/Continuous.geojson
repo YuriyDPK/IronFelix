@@ -1,0 +1,9887 @@
+{
+ "type": "FeatureCollection",
+ "attribution": "OpenStreetMap contributors • ODbL 1.0",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "FExtA01a",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3259138,
+       59.9297859
+      ],
+      [
+       30.3258212,
+       59.9298404
+      ],
+      [
+       30.3257348,
+       59.9298913
+      ],
+      [
+       30.3257117,
+       59.9299049
+      ],
+      [
+       30.3256832,
+       59.9299217
+      ],
+      [
+       30.3256618,
+       59.9299343
+      ],
+      [
+       30.3274174,
+       59.9306713
+      ],
+      [
+       30.3292281,
+       59.9314319
+      ],
+      [
+       30.3293787,
+       59.9314958
+      ],
+      [
+       30.3297069,
+       59.9313284
+      ],
+      [
+       30.329898,
+       59.9312309
+      ],
+      [
+       30.3297243,
+       59.931146
+      ],
+      [
+       30.3295132,
+       59.9312451
+      ],
+      [
+       30.3294369,
+       59.931281
+      ],
+      [
+       30.3280671,
+       59.9306856
+      ],
+      [
+       30.3277107,
+       59.9305377
+      ],
+      [
+       30.3276788,
+       59.9305244
+      ],
+      [
+       30.3259138,
+       59.9297859
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r5895956-n1069576039",
+    "levels": [
+     5.2,
+     4.35,
+     3.8
+    ],
+    "style": "hall",
+    "spacing": 4.12,
+    "rise": 3.2,
+    "source": "https://www.gov.spb.ru/gov/otrasl/c_govcontrol/news/305140/",
+    "stage": "A",
+    "title": "Апраксин двор",
+    "gates_en_m": [
+     [
+      [
+       793.0054685491166,
+       -782.4002828493408
+      ],
+      [
+       807.0164760825626,
+       -799.1374305509385
+      ]
+     ],
+     [
+      [
+       877.4418260559642,
+       -711.720272314745
+      ],
+      [
+       891.5071942623238,
+       -728.5248178084382
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA01b",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3254602,
+       59.9298321
+      ],
+      [
+       30.325622,
+       59.929895
+      ],
+      [
+       30.3256468,
+       59.929879
+      ],
+      [
+       30.3258449,
+       59.9297511
+      ],
+      [
+       30.3256831,
+       59.9296882
+      ],
+      [
+       30.3254874,
+       59.9298145
+      ],
+      [
+       30.3254602,
+       59.9298321
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r5895956-n4494609305",
+    "levels": [
+     5.2,
+     4.35,
+     3.8
+    ],
+    "style": "hall",
+    "spacing": 3.65,
+    "rise": 2.85,
+    "source": "https://www.gov.spb.ru/gov/otrasl/c_govcontrol/news/305140/",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к1",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA01c",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3245692,
+       59.9292932
+      ],
+      [
+       30.3244957,
+       59.9293313
+      ],
+      [
+       30.3244318,
+       59.9293645
+      ],
+      [
+       30.3244104,
+       59.9293757
+      ],
+      [
+       30.3244012,
+       59.9293805
+      ],
+      [
+       30.3243861,
+       59.9293883
+      ],
+      [
+       30.3243929,
+       59.9293911
+      ],
+      [
+       30.3253718,
+       59.9297897
+      ],
+      [
+       30.3253924,
+       59.9297772
+      ],
+      [
+       30.3254122,
+       59.9297653
+      ],
+      [
+       30.3254354,
+       59.9297698
+      ],
+      [
+       30.3254464,
+       59.9297719
+      ],
+      [
+       30.3254946,
+       59.929742
+      ],
+      [
+       30.3254684,
+       59.9297313
+      ],
+      [
+       30.3255996,
+       59.929652
+      ],
+      [
+       30.3249033,
+       59.9293532
+      ],
+      [
+       30.3248486,
+       59.9293343
+      ],
+      [
+       30.3247681,
+       59.92938
+      ],
+      [
+       30.3245692,
+       59.9292932
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r5895956-n12046368661",
+    "levels": [
+     5.2,
+     4.35,
+     3.8
+    ],
+    "style": "hall",
+    "spacing": 3.94,
+    "rise": 3.0,
+    "source": "https://www.gov.spb.ru/gov/otrasl/c_govcontrol/news/305140/",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к1",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA05",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3256167,
+       59.9295212
+      ],
+      [
+       30.3260264,
+       59.9292758
+      ],
+      [
+       30.3258552,
+       59.929204
+      ],
+      [
+       30.3254455,
+       59.9294494
+      ],
+      [
+       30.3256167,
+       59.9295212
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w472977742",
+    "levels": [
+     4.8,
+     4.3
+    ],
+    "style": "store",
+    "spacing": 5.85,
+    "rise": 2.45,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к5",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA06",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3256167,
+       59.9295212
+      ],
+      [
+       30.3258278,
+       59.9296097
+      ],
+      [
+       30.325857,
+       59.9295922
+      ],
+      [
+       30.3258958,
+       59.929569
+      ],
+      [
+       30.3262376,
+       59.9293643
+      ],
+      [
+       30.3260264,
+       59.9292758
+      ],
+      [
+       30.3256167,
+       59.9295212
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349470",
+    "levels": [
+     4.6,
+     4.05
+    ],
+    "style": "hall",
+    "spacing": 5.98,
+    "rise": 2.38,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к6",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA07",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3259666,
+       59.9296647
+      ],
+      [
+       30.3261464,
+       59.9297399
+      ],
+      [
+       30.3265515,
+       59.9294965
+      ],
+      [
+       30.3263716,
+       59.9294214
+      ],
+      [
+       30.3260315,
+       59.9296257
+      ],
+      [
+       30.3259928,
+       59.929649
+      ],
+      [
+       30.3259666,
+       59.9296647
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349463",
+    "levels": [
+     4.6,
+     4.05
+    ],
+    "style": "hall",
+    "spacing": 5.9,
+    "rise": 2.5,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к7",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA08",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3261831,
+       59.9297605
+      ],
+      [
+       30.3263485,
+       59.9298281
+      ],
+      [
+       30.3267482,
+       59.9295822
+      ],
+      [
+       30.3265827,
+       59.9295147
+      ],
+      [
+       30.3261831,
+       59.9297605
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349435",
+    "levels": [
+     4.6,
+     4.05
+    ],
+    "style": "order",
+    "spacing": 5.93,
+    "rise": 2.43,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к8",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA09",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3263485,
+       59.9298281
+      ],
+      [
+       30.3265719,
+       59.9299192
+      ],
+      [
+       30.3269715,
+       59.9296734
+      ],
+      [
+       30.3267482,
+       59.9295822
+      ],
+      [
+       30.3263485,
+       59.9298281
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349437",
+    "levels": [
+     4.6,
+     4.05
+    ],
+    "style": "order",
+    "spacing": 5.94,
+    "rise": 2.61,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к9",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA10",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3265719,
+       59.9299192
+      ],
+      [
+       30.3267833,
+       59.9300055
+      ],
+      [
+       30.3271829,
+       59.9297597
+      ],
+      [
+       30.3269715,
+       59.9296734
+      ],
+      [
+       30.3265719,
+       59.9299192
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349441",
+    "levels": [
+     4.6,
+     4.05
+    ],
+    "style": "hall",
+    "spacing": 5.97,
+    "rise": 2.49,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к10",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA11",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.326946,
+       59.9300893
+      ],
+      [
+       30.327115,
+       59.9301618
+      ],
+      [
+       30.3275381,
+       59.9299143
+      ],
+      [
+       30.3273692,
+       59.9298418
+      ],
+      [
+       30.326946,
+       59.9300893
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349465",
+    "levels": [
+     4.6,
+     4.05
+    ],
+    "style": "hall",
+    "spacing": 6.05,
+    "rise": 2.42,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к11",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA12",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3273314,
+       59.9302547
+      ],
+      [
+       30.3277545,
+       59.9300071
+      ],
+      [
+       30.3275809,
+       59.9299326
+      ],
+      [
+       30.3271578,
+       59.9301802
+      ],
+      [
+       30.3273314,
+       59.9302547
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349477",
+    "levels": [
+     4.6,
+     4.05
+    ],
+    "style": "hall",
+    "spacing": 5.92,
+    "rise": 2.41,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к12",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA13",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3275608,
+       59.9303531
+      ],
+      [
+       30.3279839,
+       59.9301056
+      ],
+      [
+       30.3277545,
+       59.9300071
+      ],
+      [
+       30.3273314,
+       59.9302547
+      ],
+      [
+       30.3275608,
+       59.9303531
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349439",
+    "levels": [
+     4.6,
+     4.05
+    ],
+    "style": "hall",
+    "spacing": 5.96,
+    "rise": 2.53,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к13",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA14",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3275608,
+       59.9303531
+      ],
+      [
+       30.3277354,
+       59.9304281
+      ],
+      [
+       30.3281586,
+       59.9301805
+      ],
+      [
+       30.3279839,
+       59.9301056
+      ],
+      [
+       30.3275608,
+       59.9303531
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349453",
+    "levels": [
+     4.6,
+     4.05
+    ],
+    "style": "hall",
+    "spacing": 5.92,
+    "rise": 2.6,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к14",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA17",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3284323,
+       59.9307456
+      ],
+      [
+       30.3297209,
+       59.9301157
+      ],
+      [
+       30.3295323,
+       59.9300257
+      ],
+      [
+       30.3282616,
+       59.9306534
+      ],
+      [
+       30.3284323,
+       59.9307456
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66462821",
+    "levels": [
+     4.76,
+     4.2
+    ],
+    "style": "hall",
+    "spacing": 6.2,
+    "rise": 2.5,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к17",
+    "gates_en_m": [
+     [
+      [
+       929.1132545929324,
+       -774.6977239178627
+      ],
+      [
+       939.156222425908,
+       -764.5456329873731
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA18",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3291327,
+       59.9310265
+      ],
+      [
+       30.3303102,
+       59.930415
+      ],
+      [
+       30.329822,
+       59.930179
+      ],
+      [
+       30.3286445,
+       59.9307905
+      ],
+      [
+       30.3291327,
+       59.9310265
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66462850",
+    "levels": [
+     4.76,
+     4.2
+    ],
+    "style": "hall",
+    "spacing": 5.94,
+    "rise": 2.88,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Пассаж Щукина двора",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA20",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3294784,
+       59.931169
+      ],
+      [
+       30.3306483,
+       59.930577
+      ],
+      [
+       30.330466,
+       59.9304865
+      ],
+      [
+       30.329296,
+       59.9310786
+      ],
+      [
+       30.3294784,
+       59.931169
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66462828",
+    "levels": [
+     4.76,
+     4.2
+    ],
+    "style": "hall",
+    "spacing": 5.81,
+    "rise": 2.66,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к20",
+    "gates_en_m": [
+     [
+      [
+       984.1254749189522,
+       -725.3284121083657
+      ],
+      [
+       994.3191455525155,
+       -715.2485527741292
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA21",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3278876,
+       59.9299262
+      ],
+      [
+       30.3280758,
+       59.9298188
+      ],
+      [
+       30.3284522,
+       59.9299845
+      ],
+      [
+       30.328264,
+       59.9300918
+      ],
+      [
+       30.3278876,
+       59.9299262
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66516791",
+    "levels": [
+     4.9
+    ],
+    "style": "hall",
+    "spacing": 4.53,
+    "rise": 1.98,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к21",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA22",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3277733,
+       59.9298863
+      ],
+      [
+       30.3286736,
+       59.9294437
+      ],
+      [
+       30.3285068,
+       59.929356
+      ],
+      [
+       30.3276012,
+       59.929798
+      ],
+      [
+       30.3277733,
+       59.9298863
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349458",
+    "levels": [
+     4.65,
+     4.16
+    ],
+    "style": "hall",
+    "spacing": 5.65,
+    "rise": 2.9,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к22",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA23",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3275003,
+       59.9297446
+      ],
+      [
+       30.3284021,
+       59.9293016
+      ],
+      [
+       30.3282495,
+       59.9292236
+      ],
+      [
+       30.3273477,
+       59.9296666
+      ],
+      [
+       30.3275003,
+       59.9297446
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349455",
+    "levels": [
+     4.62,
+     4.19
+    ],
+    "style": "hall",
+    "spacing": 5.36,
+    "rise": 2.75,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к23",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA24",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3271334,
+       59.9296244
+      ],
+      [
+       30.3281016,
+       59.9291451
+      ],
+      [
+       30.3279175,
+       59.9290518
+      ],
+      [
+       30.3269494,
+       59.9295311
+      ],
+      [
+       30.3271334,
+       59.9296244
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66349448",
+    "levels": [
+     4.52,
+     4.18
+    ],
+    "style": "arched",
+    "spacing": 4.68,
+    "rise": 2.32,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к24",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA38",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3290977,
+       59.9295015
+      ],
+      [
+       30.3299912,
+       59.9290643
+      ],
+      [
+       30.329773,
+       59.9289524
+      ],
+      [
+       30.3288796,
+       59.9293896
+      ],
+      [
+       30.3290977,
+       59.9295015
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66462831",
+    "levels": [
+     4.71,
+     4.08
+    ],
+    "style": "hall",
+    "spacing": 4.66,
+    "rise": 2.31,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к38",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA39",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3293479,
+       59.9296291
+      ],
+      [
+       30.3302465,
+       59.9291966
+      ],
+      [
+       30.3300731,
+       59.9291061
+      ],
+      [
+       30.3291744,
+       59.9295386
+      ],
+      [
+       30.3293479,
+       59.9296291
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66462809",
+    "levels": [
+     4.78,
+     4.12
+    ],
+    "style": "hall",
+    "spacing": 5.49,
+    "rise": 2.72,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к39",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA40",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3298981,
+       59.9300159
+      ],
+      [
+       30.3307135,
+       59.9296203
+      ],
+      [
+       30.33054,
+       59.9295305
+      ],
+      [
+       30.3297247,
+       59.9299261
+      ],
+      [
+       30.3298981,
+       59.9300159
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66462837",
+    "levels": [
+     4.78,
+     4.22
+    ],
+    "style": "hall",
+    "spacing": 6.36,
+    "rise": 2.64,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к40",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA41",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3304597,
+       59.9300428
+      ],
+      [
+       30.3310296,
+       59.9297607
+      ],
+      [
+       30.3308699,
+       59.9296784
+      ],
+      [
+       30.3302262,
+       59.9300073
+      ],
+      [
+       30.3303281,
+       59.9301632
+      ],
+      [
+       30.3302597,
+       59.9302035
+      ],
+      [
+       30.3305071,
+       59.9303262
+      ],
+      [
+       30.330693,
+       59.9302261
+      ],
+      [
+       30.3305251,
+       59.9301402
+      ],
+      [
+       30.3304597,
+       59.9300428
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66462848",
+    "levels": [
+     4.78,
+     4.22
+    ],
+    "style": "hall",
+    "spacing": 5.21,
+    "rise": 2.67,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к41",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA42",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3307886,
+       59.9301748
+      ],
+      [
+       30.331322,
+       59.9299077
+      ],
+      [
+       30.3311402,
+       59.9298166
+      ],
+      [
+       30.3306495,
+       59.9300623
+      ],
+      [
+       30.3306528,
+       59.9301067
+      ],
+      [
+       30.3307886,
+       59.9301748
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66462803",
+    "levels": [
+     4.85,
+     4.24,
+     3.95,
+     3.67
+    ],
+    "style": "hotel",
+    "spacing": 5.76,
+    "rise": 2.5,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к42",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA43",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3312207,
+       59.9297032
+      ],
+      [
+       30.3318259,
+       59.9293974
+      ],
+      [
+       30.3316163,
+       59.9292933
+      ],
+      [
+       30.3310112,
+       59.929599
+      ],
+      [
+       30.3312207,
+       59.9297032
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66462797",
+    "levels": [
+     4.61,
+     4.27
+    ],
+    "style": "hall",
+    "spacing": 5.95,
+    "rise": 2.39,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к43",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtA44",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3313686,
+       59.9291523
+      ],
+      [
+       30.3315192,
+       59.9292316
+      ],
+      [
+       30.3308802,
+       59.929536
+      ],
+      [
+       30.3307296,
+       59.9294566
+      ],
+      [
+       30.3313686,
+       59.9291523
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66462840",
+    "levels": [
+     4.61,
+     4.27
+    ],
+    "style": "hall",
+    "spacing": 5.69,
+    "rise": 2.7,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/7118?page=59#page=174",
+    "stage": "A",
+    "title": "Садовая улица 28-30 к44",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtABank",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3282879,
+       59.9314709
+      ],
+      [
+       30.3277864,
+       59.9317747
+      ],
+      [
+       30.3277268,
+       59.931808
+      ],
+      [
+       30.3276743,
+       59.9318374
+      ],
+      [
+       30.3273869,
+       59.931953
+      ],
+      [
+       30.327133,
+       59.9320285
+      ],
+      [
+       30.3268079,
+       59.9320806
+      ],
+      [
+       30.3265583,
+       59.9320977
+      ],
+      [
+       30.3265243,
+       59.9321
+      ],
+      [
+       30.3262744,
+       59.9320961
+      ],
+      [
+       30.3260455,
+       59.932075
+      ],
+      [
+       30.3258157,
+       59.932036
+      ],
+      [
+       30.3256019,
+       59.9319799
+      ],
+      [
+       30.3253967,
+       59.9319052
+      ],
+      [
+       30.3252031,
+       59.9318091
+      ],
+      [
+       30.3250668,
+       59.9317129
+      ],
+      [
+       30.3249536,
+       59.9316037
+      ],
+      [
+       30.3248646,
+       59.9314886
+      ],
+      [
+       30.3248209,
+       59.9313643
+      ],
+      [
+       30.3248115,
+       59.9312541
+      ],
+      [
+       30.3248377,
+       59.9311497
+      ],
+      [
+       30.3248837,
+       59.9310403
+      ],
+      [
+       30.3249571,
+       59.9309416
+      ],
+      [
+       30.3250703,
+       59.9308368
+      ],
+      [
+       30.3252102,
+       59.9307411
+      ],
+      [
+       30.3257788,
+       59.9303994
+      ],
+      [
+       30.3257387,
+       59.9303816
+      ],
+      [
+       30.3257055,
+       59.9303669
+      ],
+      [
+       30.3258146,
+       59.9302996
+      ],
+      [
+       30.3258882,
+       59.9303312
+      ],
+      [
+       30.3259047,
+       59.9303227
+      ],
+      [
+       30.3263389,
+       59.9305049
+      ],
+      [
+       30.3263274,
+       59.9305115
+      ],
+      [
+       30.325703,
+       59.9308791
+      ],
+      [
+       30.3262299,
+       59.931098
+      ],
+      [
+       30.3263318,
+       59.9310362
+      ],
+      [
+       30.326533,
+       59.9311229
+      ],
+      [
+       30.3265907,
+       59.9310912
+      ],
+      [
+       30.3266986,
+       59.9311376
+      ],
+      [
+       30.326719,
+       59.9311464
+      ],
+      [
+       30.3268253,
+       59.9311921
+      ],
+      [
+       30.3267744,
+       59.9312236
+      ],
+      [
+       30.3269702,
+       59.9313103
+      ],
+      [
+       30.3268656,
+       59.9313735
+      ],
+      [
+       30.3273716,
+       59.931583
+      ],
+      [
+       30.3279818,
+       59.9312131
+      ],
+      [
+       30.3279923,
+       59.9312073
+      ],
+      [
+       30.3284282,
+       59.9313907
+      ],
+      [
+       30.328416,
+       59.9313977
+      ],
+      [
+       30.3282879,
+       59.9314709
+      ]
+     ],
+     [
+      [
+       30.3262728,
+       59.9312566
+      ],
+      [
+       30.3260932,
+       59.9311793
+      ],
+      [
+       30.3260381,
+       59.9312149
+      ],
+      [
+       30.3255319,
+       59.9310063
+      ],
+      [
+       30.3254644,
+       59.9310674
+      ],
+      [
+       30.325413,
+       59.9311283
+      ],
+      [
+       30.3253833,
+       59.9312239
+      ],
+      [
+       30.3253828,
+       59.9313152
+      ],
+      [
+       30.3254142,
+       59.931413
+      ],
+      [
+       30.3254734,
+       59.9315017
+      ],
+      [
+       30.3255657,
+       59.9315929
+      ],
+      [
+       30.3257147,
+       59.9316768
+      ],
+      [
+       30.3259536,
+       59.9317525
+      ],
+      [
+       30.3262381,
+       59.9318061
+      ],
+      [
+       30.3265356,
+       59.9318123
+      ],
+      [
+       30.3267759,
+       59.9317908
+      ],
+      [
+       30.3269819,
+       59.931752
+      ],
+      [
+       30.3271523,
+       59.9317009
+      ],
+      [
+       30.3272908,
+       59.9316403
+      ],
+      [
+       30.3271741,
+       59.9315926
+      ],
+      [
+       30.3270882,
+       59.9316463
+      ],
+      [
+       30.3266979,
+       59.9314898
+      ],
+      [
+       30.3267462,
+       59.9314601
+      ],
+      [
+       30.3265705,
+       59.9313788
+      ],
+      [
+       30.3265357,
+       59.9313984
+      ],
+      [
+       30.3262433,
+       59.9312747
+      ],
+      [
+       30.3262728,
+       59.9312566
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r349265",
+    "levels": [
+     4.45,
+     5.75,
+     4.3
+    ],
+    "style": "order",
+    "spacing": 3.85,
+    "rise": 2.8,
+    "source": "https://www.culture.ru/institutes/13670/assignacionnyi-bank",
+    "stage": "A",
+    "title": "Государственный банк",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtAPages",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3317817,
+       59.932508
+      ],
+      [
+       30.3318786,
+       59.9324529
+      ],
+      [
+       30.3326414,
+       59.9320089
+      ],
+      [
+       30.3326886,
+       59.9319814
+      ],
+      [
+       30.3329775,
+       59.9318141
+      ],
+      [
+       30.3324691,
+       59.9315958
+      ],
+      [
+       30.3323645,
+       59.931657
+      ],
+      [
+       30.332228,
+       59.9315984
+      ],
+      [
+       30.3323767,
+       59.9315114
+      ],
+      [
+       30.3328023,
+       59.9316941
+      ],
+      [
+       30.3329557,
+       59.9316045
+      ],
+      [
+       30.3328797,
+       59.9315719
+      ],
+      [
+       30.3330949,
+       59.931446
+      ],
+      [
+       30.3331696,
+       59.9314781
+      ],
+      [
+       30.3333271,
+       59.931386
+      ],
+      [
+       30.3331011,
+       59.931289
+      ],
+      [
+       30.332644,
+       59.9315537
+      ],
+      [
+       30.3324529,
+       59.9314717
+      ],
+      [
+       30.3327564,
+       59.9312968
+      ],
+      [
+       30.3324934,
+       59.9311839
+      ],
+      [
+       30.3326789,
+       59.9310812
+      ],
+      [
+       30.3327728,
+       59.9310215
+      ],
+      [
+       30.3327562,
+       59.9310145
+      ],
+      [
+       30.3327795,
+       59.9310056
+      ],
+      [
+       30.3327889,
+       59.9309907
+      ],
+      [
+       30.3327785,
+       59.9309762
+      ],
+      [
+       30.3327537,
+       59.9309677
+      ],
+      [
+       30.3327222,
+       59.9309675
+      ],
+      [
+       30.3326977,
+       59.9309766
+      ],
+      [
+       30.3326918,
+       59.9309856
+      ],
+      [
+       30.3326653,
+       59.9309862
+      ],
+      [
+       30.3326632,
+       59.9309734
+      ],
+      [
+       30.3326454,
+       59.9309541
+      ],
+      [
+       30.3326153,
+       59.9309373
+      ],
+      [
+       30.3325774,
+       59.9309277
+      ],
+      [
+       30.3325381,
+       59.9309257
+      ],
+      [
+       30.3325257,
+       59.930927
+      ],
+      [
+       30.3325234,
+       59.9309045
+      ],
+      [
+       30.3325328,
+       59.9308893
+      ],
+      [
+       30.3325236,
+       59.9308749
+      ],
+      [
+       30.3324979,
+       59.930866
+      ],
+      [
+       30.3324671,
+       59.9308659
+      ],
+      [
+       30.3324418,
+       59.9308755
+      ],
+      [
+       30.3324327,
+       59.9308902
+      ],
+      [
+       30.3324424,
+       59.9309048
+      ],
+      [
+       30.3324466,
+       59.9309064
+      ],
+      [
+       30.3324498,
+       59.9309447
+      ],
+      [
+       30.3324255,
+       59.9309609
+      ],
+      [
+       30.3324118,
+       59.9309826
+      ],
+      [
+       30.3323955,
+       59.9309749
+      ],
+      [
+       30.3322496,
+       59.9310516
+      ],
+      [
+       30.3318816,
+       59.9308925
+      ],
+      [
+       30.3316433,
+       59.9310234
+      ],
+      [
+       30.331577,
+       59.930995
+      ],
+      [
+       30.3314045,
+       59.9310959
+      ],
+      [
+       30.3314741,
+       59.9311258
+      ],
+      [
+       30.3313233,
+       59.9312139
+      ],
+      [
+       30.3312151,
+       59.9311675
+      ],
+      [
+       30.3313363,
+       59.9310966
+      ],
+      [
+       30.3311495,
+       59.9310164
+      ],
+      [
+       30.3309198,
+       59.9311507
+      ],
+      [
+       30.3310288,
+       59.9311975
+      ],
+      [
+       30.3309134,
+       59.931265
+      ],
+      [
+       30.331401,
+       59.9314744
+      ],
+      [
+       30.3313997,
+       59.9314752
+      ],
+      [
+       30.3319509,
+       59.9317118
+      ],
+      [
+       30.3319094,
+       59.9317361
+      ],
+      [
+       30.332149,
+       59.9318389
+      ],
+      [
+       30.3322909,
+       59.931756
+      ],
+      [
+       30.3325627,
+       59.9318727
+      ],
+      [
+       30.3317608,
+       59.9323401
+      ],
+      [
+       30.3317172,
+       59.9323656
+      ],
+      [
+       30.3315891,
+       59.932309
+      ],
+      [
+       30.3314771,
+       59.9323777
+      ],
+      [
+       30.3316621,
+       59.9324568
+      ],
+      [
+       30.3317453,
+       59.9324925
+      ],
+      [
+       30.3317817,
+       59.932508
+      ]
+     ],
+     [
+      [
+       30.3319921,
+       59.9310629
+      ],
+      [
+       30.3321229,
+       59.9311207
+      ],
+      [
+       30.3321036,
+       59.9311306
+      ],
+      [
+       30.3323671,
+       59.931247
+      ],
+      [
+       30.3323887,
+       59.931234
+      ],
+      [
+       30.3324996,
+       59.931283
+      ],
+      [
+       30.3321163,
+       59.9315015
+      ],
+      [
+       30.332041,
+       59.9314683
+      ],
+      [
+       30.3316797,
+       59.9313087
+      ],
+      [
+       30.3316111,
+       59.9312783
+      ],
+      [
+       30.3319921,
+       59.9310629
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r1809856",
+    "levels": [
+     4.9,
+     5.76,
+     4.48
+    ],
+    "style": "palace",
+    "spacing": 3.48,
+    "rise": 3.2,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/8886?page=81#page=72",
+    "stage": "A",
+    "title": "Пажеский корпус",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtASmall",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3277639,
+       59.9330264
+      ],
+      [
+       30.3277299,
+       59.932999
+      ],
+      [
+       30.3270739,
+       59.9324692
+      ],
+      [
+       30.3270455,
+       59.9324463
+      ],
+      [
+       30.3270013,
+       59.9324617
+      ],
+      [
+       30.3259703,
+       59.9328208
+      ],
+      [
+       30.3258181,
+       59.9328738
+      ],
+      [
+       30.3257756,
+       59.9328886
+      ],
+      [
+       30.3257836,
+       59.9329077
+      ],
+      [
+       30.3258024,
+       59.9329526
+      ],
+      [
+       30.3258212,
+       59.9329976
+      ],
+      [
+       30.32584,
+       59.9330425
+      ],
+      [
+       30.3258589,
+       59.9330875
+      ],
+      [
+       30.3258777,
+       59.9331324
+      ],
+      [
+       30.3258906,
+       59.9331637
+      ],
+      [
+       30.3259033,
+       59.933194
+      ],
+      [
+       30.3259203,
+       59.9332349
+      ],
+      [
+       30.3259305,
+       59.9332592
+      ],
+      [
+       30.327361,
+       59.9330806
+      ],
+      [
+       30.3277639,
+       59.9330264
+      ]
+     ],
+     [
+      [
+       30.3261684,
+       59.9331474
+      ],
+      [
+       30.3272809,
+       59.9330034
+      ],
+      [
+       30.3269278,
+       59.9327074
+      ],
+      [
+       30.326184,
+       59.9329595
+      ],
+      [
+       30.3266997,
+       59.9328812
+      ],
+      [
+       30.326784,
+       59.93303
+      ],
+      [
+       30.3261496,
+       59.9331114
+      ],
+      [
+       30.3261593,
+       59.93313
+      ],
+      [
+       30.3261684,
+       59.9331474
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r1390871",
+    "levels": [
+     4.8,
+     4.72
+    ],
+    "style": "hall",
+    "spacing": 4.52,
+    "rise": 2.23,
+    "source": "https://ilovepetersburg.ru/content/malyi-gostinyi-dvor",
+    "stage": "A",
+    "title": "Малый Гостиный двор",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtALine",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3284874,
+       59.9316901
+      ],
+      [
+       30.32818,
+       59.9317974
+      ],
+      [
+       30.3278237,
+       59.9319217
+      ],
+      [
+       30.327168,
+       59.9321512
+      ],
+      [
+       30.3268412,
+       59.9322644
+      ],
+      [
+       30.3263636,
+       59.932431
+      ],
+      [
+       30.3260315,
+       59.9325469
+      ],
+      [
+       30.325882,
+       59.9325634
+      ],
+      [
+       30.3257552,
+       59.9325489
+      ],
+      [
+       30.3256909,
+       59.932527
+      ],
+      [
+       30.3256487,
+       59.9325267
+      ],
+      [
+       30.3256644,
+       59.9325636
+      ],
+      [
+       30.3256716,
+       59.9325804
+      ],
+      [
+       30.325718,
+       59.9326148
+      ],
+      [
+       30.3257665,
+       59.9326262
+      ],
+      [
+       30.3258216,
+       59.9326339
+      ],
+      [
+       30.3258968,
+       59.9326381
+      ],
+      [
+       30.3259858,
+       59.9326343
+      ],
+      [
+       30.3260677,
+       59.9326227
+      ],
+      [
+       30.3271462,
+       59.9322636
+      ],
+      [
+       30.3289054,
+       59.9316529
+      ],
+      [
+       30.328916,
+       59.9316352
+      ],
+      [
+       30.3289274,
+       59.9316159
+      ],
+      [
+       30.3288246,
+       59.9315725
+      ],
+      [
+       30.3284874,
+       59.9316901
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r18083806",
+    "levels": [
+     4.77,
+     4.29,
+     4.1,
+     3.71
+    ],
+    "style": "arched",
+    "spacing": 3.96,
+    "rise": 2.18,
+    "source": "https://base.garant.ru/412984153/",
+    "stage": "A",
+    "title": "набережная канала Грибоедова 28/1",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtASenate",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.2994926,
+       59.9359692
+      ],
+      [
+       30.2995702,
+       59.9359986
+      ],
+      [
+       30.2995912,
+       59.9359856
+      ],
+      [
+       30.2996745,
+       59.936018
+      ],
+      [
+       30.2996574,
+       59.9360289
+      ],
+      [
+       30.2997285,
+       59.9360574
+      ],
+      [
+       30.2997473,
+       59.9360461
+      ],
+      [
+       30.3000654,
+       59.9361671
+      ],
+      [
+       30.3000489,
+       59.9361777
+      ],
+      [
+       30.3001237,
+       59.9362069
+      ],
+      [
+       30.3001421,
+       59.9361963
+      ],
+      [
+       30.3002203,
+       59.9362261
+      ],
+      [
+       30.3002034,
+       59.9362359
+      ],
+      [
+       30.3002632,
+       59.9362595
+      ],
+      [
+       30.3002781,
+       59.9362656
+      ],
+      [
+       30.3002952,
+       59.9362559
+      ],
+      [
+       30.3003915,
+       59.9362792
+      ],
+      [
+       30.3004794,
+       59.9362884
+      ],
+      [
+       30.3005763,
+       59.9362845
+      ],
+      [
+       30.3006708,
+       59.9362706
+      ],
+      [
+       30.3007503,
+       59.9362443
+      ],
+      [
+       30.300814,
+       59.9362081
+      ],
+      [
+       30.3008404,
+       59.9362169
+      ],
+      [
+       30.3008924,
+       59.9361812
+      ],
+      [
+       30.3008638,
+       59.9361712
+      ],
+      [
+       30.3008959,
+       59.9361486
+      ],
+      [
+       30.3009274,
+       59.9361263
+      ],
+      [
+       30.3009542,
+       59.9361348
+      ],
+      [
+       30.301008,
+       59.936097
+      ],
+      [
+       30.3009828,
+       59.9360888
+      ],
+      [
+       30.3012391,
+       59.9359079
+      ],
+      [
+       30.3015361,
+       59.9356981
+      ],
+      [
+       30.3015622,
+       59.9357068
+      ],
+      [
+       30.3015849,
+       59.9356908
+      ],
+      [
+       30.3016177,
+       59.9356677
+      ],
+      [
+       30.3015905,
+       59.9356588
+      ],
+      [
+       30.3016212,
+       59.9356369
+      ],
+      [
+       30.3016492,
+       59.935617
+      ],
+      [
+       30.3016767,
+       59.9356262
+      ],
+      [
+       30.3017309,
+       59.935588
+      ],
+      [
+       30.3017121,
+       59.9355822
+      ],
+      [
+       30.3015894,
+       59.9355454
+      ],
+      [
+       30.3015461,
+       59.9355324
+      ],
+      [
+       30.3015255,
+       59.9355471
+      ],
+      [
+       30.3010845,
+       59.9354147
+      ],
+      [
+       30.3010461,
+       59.9354031
+      ],
+      [
+       30.300524,
+       59.9352465
+      ],
+      [
+       30.3002037,
+       59.9354728
+      ],
+      [
+       30.3001706,
+       59.9354962
+      ],
+      [
+       30.2995122,
+       59.9359556
+      ],
+      [
+       30.2994926,
+       59.9359692
+      ]
+     ],
+     [
+      [
+       30.301181,
+       59.9356367
+      ],
+      [
+       30.3008911,
+       59.9355538
+      ],
+      [
+       30.3007145,
+       59.935682
+      ],
+      [
+       30.3007603,
+       59.9357095
+      ],
+      [
+       30.30078,
+       59.9357392
+      ],
+      [
+       30.3007831,
+       59.9357622
+      ],
+      [
+       30.3007775,
+       59.9357841
+      ],
+      [
+       30.3008175,
+       59.935799
+      ],
+      [
+       30.3009015,
+       59.935739
+      ],
+      [
+       30.3009312,
+       59.9357279
+      ],
+      [
+       30.3009764,
+       59.9357208
+      ],
+      [
+       30.3010629,
+       59.9357234
+      ],
+      [
+       30.301181,
+       59.9356367
+      ]
+     ],
+     [
+      [
+       30.3002003,
+       59.9356469
+      ],
+      [
+       30.3003073,
+       59.9356842
+      ],
+      [
+       30.3004822,
+       59.9355635
+      ],
+      [
+       30.3005773,
+       59.9355964
+      ],
+      [
+       30.3006244,
+       59.9355623
+      ],
+      [
+       30.300682,
+       59.9355822
+      ],
+      [
+       30.3007677,
+       59.93552
+      ],
+      [
+       30.300449,
+       59.9354097
+      ],
+      [
+       30.3003951,
+       59.9354488
+      ],
+      [
+       30.3004482,
+       59.9354671
+      ],
+      [
+       30.3002003,
+       59.9356469
+      ]
+     ],
+     [
+      [
+       30.3002339,
+       59.9360146
+      ],
+      [
+       30.3004399,
+       59.9360864
+      ],
+      [
+       30.3004947,
+       59.9360928
+      ],
+      [
+       30.3005455,
+       59.9360828
+      ],
+      [
+       30.3006164,
+       59.9360327
+      ],
+      [
+       30.3005898,
+       59.936011
+      ],
+      [
+       30.3005762,
+       59.9359861
+      ],
+      [
+       30.3005897,
+       59.9359628
+      ],
+      [
+       30.3006594,
+       59.9359098
+      ],
+      [
+       30.3006118,
+       59.935891
+      ],
+      [
+       30.3005508,
+       59.9359019
+      ],
+      [
+       30.3004805,
+       59.9359069
+      ],
+      [
+       30.3004028,
+       59.9358996
+      ],
+      [
+       30.3002339,
+       59.9360146
+      ]
+     ],
+     [
+      [
+       30.2998186,
+       59.9358662
+      ],
+      [
+       30.3001202,
+       59.9359756
+      ],
+      [
+       30.3002258,
+       59.9359025
+      ],
+      [
+       30.3001628,
+       59.9358796
+      ],
+      [
+       30.3002063,
+       59.9358495
+      ],
+      [
+       30.3001154,
+       59.9358166
+      ],
+      [
+       30.3002812,
+       59.9357018
+      ],
+      [
+       30.3001803,
+       59.9356651
+      ],
+      [
+       30.2999171,
+       59.9358473
+      ],
+      [
+       30.2998704,
+       59.9358304
+      ],
+      [
+       30.2998186,
+       59.9358662
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r1374229",
+    "levels": [
+     4.95,
+     6.1,
+     5.17,
+     3.32
+    ],
+    "style": "palace",
+    "spacing": 4.42,
+    "rise": 2.32,
+    "source": "https://www.prlib.ru/node/1894320",
+    "stage": "A",
+    "title": "Правительствующий сенат",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtASynod",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3025284,
+       59.9350003
+      ],
+      [
+       30.3025521,
+       59.9350079
+      ],
+      [
+       30.3026045,
+       59.9349714
+      ],
+      [
+       30.3025809,
+       59.9349634
+      ],
+      [
+       30.3026143,
+       59.9349405
+      ],
+      [
+       30.3026435,
+       59.9349204
+      ],
+      [
+       30.302666,
+       59.9349284
+      ],
+      [
+       30.3027186,
+       59.9348914
+      ],
+      [
+       30.302624,
+       59.9348631
+      ],
+      [
+       30.3021349,
+       59.934717
+      ],
+      [
+       30.3016625,
+       59.9345758
+      ],
+      [
+       30.3013182,
+       59.9348639
+      ],
+      [
+       30.3008969,
+       59.9352152
+      ],
+      [
+       30.3009375,
+       59.9352275
+      ],
+      [
+       30.3010079,
+       59.9352489
+      ],
+      [
+       30.3011386,
+       59.9352886
+      ],
+      [
+       30.3012692,
+       59.9353282
+      ],
+      [
+       30.3015154,
+       59.935403
+      ],
+      [
+       30.3016607,
+       59.9354469
+      ],
+      [
+       30.301636,
+       59.935465
+      ],
+      [
+       30.3018022,
+       59.9355149
+      ],
+      [
+       30.3018284,
+       59.9355227
+      ],
+      [
+       30.3018846,
+       59.9354826
+      ],
+      [
+       30.3018585,
+       59.935474
+      ],
+      [
+       30.3018908,
+       59.935451
+      ],
+      [
+       30.3019222,
+       59.9354286
+      ],
+      [
+       30.301948,
+       59.9354375
+      ],
+      [
+       30.3019991,
+       59.9354011
+      ],
+      [
+       30.3019718,
+       59.9353918
+      ],
+      [
+       30.3022344,
+       59.9352068
+      ],
+      [
+       30.3025284,
+       59.9350003
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r1604296",
+    "levels": [
+     4.95,
+     6.1,
+     5.17,
+     3.32
+    ],
+    "style": "palace",
+    "spacing": 4.42,
+    "rise": 2.32,
+    "source": "https://www.prlib.ru/node/1894320",
+    "stage": "A",
+    "title": "Святейший синод",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBTheatre",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.335877,
+       59.9319816
+      ],
+      [
+       30.3358961,
+       59.9320218
+      ],
+      [
+       30.3359683,
+       59.9321733
+      ],
+      [
+       30.3360476,
+       59.9321638
+      ],
+      [
+       30.3362069,
+       59.9321448
+      ],
+      [
+       30.336376,
+       59.9321245
+      ],
+      [
+       30.336516,
+       59.9321078
+      ],
+      [
+       30.336651,
+       59.9320916
+      ],
+      [
+       30.3367121,
+       59.9320843
+      ],
+      [
+       30.3366402,
+       59.9319334
+      ],
+      [
+       30.3366208,
+       59.9318926
+      ],
+      [
+       30.3366826,
+       59.9318852
+      ],
+      [
+       30.3367388,
+       59.9318785
+      ],
+      [
+       30.3366047,
+       59.9315972
+      ],
+      [
+       30.3365521,
+       59.9316035
+      ],
+      [
+       30.3364867,
+       59.9316113
+      ],
+      [
+       30.3363919,
+       59.9314124
+      ],
+      [
+       30.3356481,
+       59.9315014
+      ],
+      [
+       30.3357429,
+       59.9317003
+      ],
+      [
+       30.3356839,
+       59.9317074
+      ],
+      [
+       30.3356253,
+       59.9317144
+      ],
+      [
+       30.3357594,
+       59.9319957
+      ],
+      [
+       30.3358144,
+       59.9319891
+      ],
+      [
+       30.335877,
+       59.9319816
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w28893849",
+    "levels": [
+     6.25,
+     8.35,
+     5.4
+    ],
+    "style": "order",
+    "spacing": 5.2,
+    "rise": 3.2,
+    "source": "https://alexandrinsky.ru/o-teatre/istorija-teatra/",
+    "stage": "B",
+    "title": "Александринский театр",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBLibrary",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3347593,
+       59.9337752
+      ],
+      [
+       30.3348631,
+       59.9338198
+      ],
+      [
+       30.3349458,
+       59.9338554
+      ],
+      [
+       30.3349739,
+       59.9338675
+      ],
+      [
+       30.3349872,
+       59.9338598
+      ],
+      [
+       30.3352332,
+       59.9339656
+      ],
+      [
+       30.3352199,
+       59.9339734
+      ],
+      [
+       30.3353154,
+       59.9340145
+      ],
+      [
+       30.3354147,
+       59.9340317
+      ],
+      [
+       30.3355406,
+       59.9340368
+      ],
+      [
+       30.3356286,
+       59.9340256
+      ],
+      [
+       30.3356608,
+       59.9340215
+      ],
+      [
+       30.3356559,
+       59.9340119
+      ],
+      [
+       30.3358082,
+       59.9339925
+      ],
+      [
+       30.3359622,
+       59.9339729
+      ],
+      [
+       30.3359671,
+       59.9339826
+      ],
+      [
+       30.3361501,
+       59.9339593
+      ],
+      [
+       30.3361254,
+       59.9339108
+      ],
+      [
+       30.3360089,
+       59.9336821
+      ],
+      [
+       30.335926,
+       59.9335192
+      ],
+      [
+       30.3359102,
+       59.9334882
+      ],
+      [
+       30.3358941,
+       59.9334567
+      ],
+      [
+       30.3356376,
+       59.932953
+      ],
+      [
+       30.3356027,
+       59.9328844
+      ],
+      [
+       30.335589,
+       59.9328862
+      ],
+      [
+       30.3354065,
+       59.932528
+      ],
+      [
+       30.3354202,
+       59.9325262
+      ],
+      [
+       30.3353895,
+       59.9324658
+      ],
+      [
+       30.3353594,
+       59.9324069
+      ],
+      [
+       30.3348375,
+       59.9324574
+      ],
+      [
+       30.3348069,
+       59.9324604
+      ],
+      [
+       30.3347543,
+       59.9324655
+      ],
+      [
+       30.3348661,
+       59.9326838
+      ],
+      [
+       30.3349094,
+       59.9327684
+      ],
+      [
+       30.3349898,
+       59.9329253
+      ],
+      [
+       30.3350139,
+       59.9329728
+      ],
+      [
+       30.3350679,
+       59.9330819
+      ],
+      [
+       30.3351642,
+       59.9332897
+      ],
+      [
+       30.3353241,
+       59.9333566
+      ],
+      [
+       30.3353396,
+       59.9333474
+      ],
+      [
+       30.3354257,
+       59.9333835
+      ],
+      [
+       30.3353942,
+       59.9334024
+      ],
+      [
+       30.3347593,
+       59.9337752
+      ]
+     ],
+     [
+      [
+       30.3353879,
+       59.9330705
+      ],
+      [
+       30.3354564,
+       59.9332055
+      ],
+      [
+       30.3354881,
+       59.9332015
+      ],
+      [
+       30.335585,
+       59.9333923
+      ],
+      [
+       30.3355539,
+       59.9333962
+      ],
+      [
+       30.3352479,
+       59.9332572
+      ],
+      [
+       30.3351783,
+       59.9330966
+      ],
+      [
+       30.3353879,
+       59.9330705
+      ]
+     ],
+     [
+      [
+       30.3349455,
+       59.9326047
+      ],
+      [
+       30.3351125,
+       59.9325834
+      ],
+      [
+       30.3352614,
+       59.9328769
+      ],
+      [
+       30.3350944,
+       59.9328981
+      ],
+      [
+       30.3349455,
+       59.9326047
+      ]
+     ],
+     [
+      [
+       30.3354923,
+       59.9337763
+      ],
+      [
+       30.3355611,
+       59.9335799
+      ],
+      [
+       30.3355289,
+       59.933584
+      ],
+      [
+       30.3355152,
+       59.9335572
+      ],
+      [
+       30.3354775,
+       59.933562
+      ],
+      [
+       30.335178,
+       59.9337414
+      ],
+      [
+       30.3353548,
+       59.9338155
+      ],
+      [
+       30.3353784,
+       59.9338006
+      ],
+      [
+       30.3354313,
+       59.9337837
+      ],
+      [
+       30.3354923,
+       59.9337763
+      ]
+     ],
+     [
+      [
+       30.3356359,
+       59.9335704
+      ],
+      [
+       30.3355547,
+       59.9337792
+      ],
+      [
+       30.3356119,
+       59.9337921
+      ],
+      [
+       30.3356576,
+       59.9338136
+      ],
+      [
+       30.3356869,
+       59.9338414
+      ],
+      [
+       30.3356916,
+       59.9338564
+      ],
+      [
+       30.3358144,
+       59.9338442
+      ],
+      [
+       30.335673,
+       59.9335656
+      ],
+      [
+       30.3356359,
+       59.9335704
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r419489",
+    "levels": [
+     5.6,
+     6.65,
+     5.3
+    ],
+    "style": "palace",
+    "spacing": 4.12,
+    "rise": 3.05,
+    "source": "https://www.archivistus.ru/product/imperatorskaya-publichnaya-biblioteka-v-sankt-peterburge/",
+    "stage": "B",
+    "title": "Императорская Публичная библиотека",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBAnichkov",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3393521,
+       59.9325964
+      ],
+      [
+       30.3393811,
+       59.9326549
+      ],
+      [
+       30.339254,
+       59.9326707
+      ],
+      [
+       30.3393105,
+       59.932785
+      ],
+      [
+       30.3394292,
+       59.9327703
+      ],
+      [
+       30.3395562,
+       59.9330271
+      ],
+      [
+       30.3396826,
+       59.9332828
+      ],
+      [
+       30.3395761,
+       59.933296
+      ],
+      [
+       30.3396323,
+       59.9334095
+      ],
+      [
+       30.340393,
+       59.9333151
+      ],
+      [
+       30.3403438,
+       59.9332157
+      ],
+      [
+       30.3403368,
+       59.9332016
+      ],
+      [
+       30.3400769,
+       59.9332339
+      ],
+      [
+       30.3399852,
+       59.9330485
+      ],
+      [
+       30.3400791,
+       59.9330369
+      ],
+      [
+       30.3401829,
+       59.933024
+      ],
+      [
+       30.3401443,
+       59.9329459
+      ],
+      [
+       30.3401061,
+       59.9328686
+      ],
+      [
+       30.3400021,
+       59.9328815
+      ],
+      [
+       30.3399084,
+       59.9328931
+      ],
+      [
+       30.3398235,
+       59.9327214
+      ],
+      [
+       30.3400933,
+       59.9326879
+      ],
+      [
+       30.3400893,
+       59.9326798
+      ],
+      [
+       30.3400372,
+       59.9325744
+      ],
+      [
+       30.34001,
+       59.9325779
+      ],
+      [
+       30.3395639,
+       59.9326323
+      ],
+      [
+       30.3395349,
+       59.9325737
+      ],
+      [
+       30.3393521,
+       59.9325964
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r3798383",
+    "levels": [
+     4.9,
+     6.25,
+     4.35
+    ],
+    "style": "palace",
+    "spacing": 3.65,
+    "rise": 3.6,
+    "source": "https://anichkov.ru/uploads/Anichkov_diktant_pravilnye_otvety2023.pdf#page=1",
+    "stage": "B",
+    "title": "Аничков дворец",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBCabinet",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3409812,
+       59.9333652
+      ],
+      [
+       30.3424369,
+       59.9331803
+      ],
+      [
+       30.342149,
+       59.9327753
+      ],
+      [
+       30.3420267,
+       59.9327911
+      ],
+      [
+       30.3418503,
+       59.9328138
+      ],
+      [
+       30.3417916,
+       59.9328214
+      ],
+      [
+       30.3407809,
+       59.9329517
+      ],
+      [
+       30.3409745,
+       59.9333513
+      ],
+      [
+       30.3409812,
+       59.9333652
+      ]
+     ],
+     [
+      [
+       30.3411305,
+       59.9331875
+      ],
+      [
+       30.3410419,
+       59.933014
+      ],
+      [
+       30.3419417,
+       59.9328966
+      ],
+      [
+       30.3420651,
+       59.933064
+      ],
+      [
+       30.3417182,
+       59.9331098
+      ],
+      [
+       30.3416576,
+       59.9329948
+      ],
+      [
+       30.3413202,
+       59.9330394
+      ],
+      [
+       30.3413807,
+       59.9331544
+      ],
+      [
+       30.3411305,
+       59.9331875
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r1517638",
+    "levels": [
+     5.4,
+     6.47
+    ],
+    "style": "order",
+    "spacing": 4.04,
+    "rise": 2.44,
+    "source": "https://plany.by/48795.html",
+    "stage": "B",
+    "title": "Кабинет Его Императорского Величества",
+    "gates_en_m": [
+     [
+      [
+       1643.2885651147699,
+       -496.2157257131509
+      ],
+      [
+       1645.8329643318968,
+       -486.2947982505589
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBWest",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3378347,
+       59.9328961
+      ],
+      [
+       30.3377441,
+       59.932707
+      ],
+      [
+       30.3379959,
+       59.9326786
+      ],
+      [
+       30.3380161,
+       59.9327197
+      ],
+      [
+       30.3380526,
+       59.9327172
+      ],
+      [
+       30.3380757,
+       59.932719
+      ],
+      [
+       30.3381169,
+       59.9327299
+      ],
+      [
+       30.3381483,
+       59.9327536
+      ],
+      [
+       30.3381522,
+       59.9327775
+      ],
+      [
+       30.3381386,
+       59.9327966
+      ],
+      [
+       30.3381121,
+       59.9328115
+      ],
+      [
+       30.3380661,
+       59.9328216
+      ],
+      [
+       30.338088,
+       59.9328663
+      ],
+      [
+       30.3378347,
+       59.9328961
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r6754928",
+    "levels": [
+     7.6
+    ],
+    "style": "order",
+    "spacing": 4.6,
+    "rise": 1.8,
+    "source": "https://www.gov.spb.ru/gov/otrasl/c_govcontrol/news/115797/",
+    "stage": "B",
+    "title": "Невский проспект 39 литЕ",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBEast",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3384459,
+       59.9336604
+      ],
+      [
+       30.3382065,
+       59.9336869
+      ],
+      [
+       30.3381297,
+       59.9335136
+      ],
+      [
+       30.3383687,
+       59.9334869
+      ],
+      [
+       30.3383836,
+       59.9335204
+      ],
+      [
+       30.3384227,
+       59.9335213
+      ],
+      [
+       30.338456,
+       59.9335275
+      ],
+      [
+       30.338489,
+       59.9335406
+      ],
+      [
+       30.3385102,
+       59.9335601
+      ],
+      [
+       30.3385101,
+       59.9335838
+      ],
+      [
+       30.3384945,
+       59.9336044
+      ],
+      [
+       30.3384622,
+       59.9336179
+      ],
+      [
+       30.3384302,
+       59.933625
+      ],
+      [
+       30.3384459,
+       59.9336604
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r6754929",
+    "levels": [
+     7.6
+    ],
+    "style": "order",
+    "spacing": 4.7,
+    "rise": 1.8,
+    "source": "https://www.gov.spb.ru/gov/otrasl/c_govcontrol/news/115797/",
+    "stage": "B",
+    "title": "Невский проспект 39 литГ",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBEliseev",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3383231,
+       59.9340855
+      ],
+      [
+       30.3381764,
+       59.9341039
+      ],
+      [
+       30.3379205,
+       59.9341358
+      ],
+      [
+       30.3375466,
+       59.9341826
+      ],
+      [
+       30.3376527,
+       59.9344018
+      ],
+      [
+       30.3376803,
+       59.9344588
+      ],
+      [
+       30.3377318,
+       59.9345651
+      ],
+      [
+       30.3378177,
+       59.9347424
+      ],
+      [
+       30.3384875,
+       59.9346603
+      ],
+      [
+       30.3385993,
+       59.9346469
+      ],
+      [
+       30.3385746,
+       59.9345962
+      ],
+      [
+       30.338458,
+       59.9343565
+      ],
+      [
+       30.3384116,
+       59.9342627
+      ],
+      [
+       30.3383231,
+       59.9340855
+      ]
+     ],
+     [
+      [
+       30.3379565,
+       59.9344121
+      ],
+      [
+       30.3379634,
+       59.9344263
+      ],
+      [
+       30.3379819,
+       59.9344651
+      ],
+      [
+       30.3380243,
+       59.9345541
+      ],
+      [
+       30.3380498,
+       59.9346076
+      ],
+      [
+       30.3380746,
+       59.9346043
+      ],
+      [
+       30.3380974,
+       59.9346012
+      ],
+      [
+       30.3381047,
+       59.9345676
+      ],
+      [
+       30.3381203,
+       59.9345507
+      ],
+      [
+       30.3381455,
+       59.9345369
+      ],
+      [
+       30.3381778,
+       59.9345276
+      ],
+      [
+       30.3382222,
+       59.9345236
+      ],
+      [
+       30.3382664,
+       59.934528
+      ],
+      [
+       30.3383043,
+       59.9345402
+      ],
+      [
+       30.3383307,
+       59.9345585
+      ],
+      [
+       30.3383488,
+       59.9345767
+      ],
+      [
+       30.338369,
+       59.9345744
+      ],
+      [
+       30.3383904,
+       59.934572
+      ],
+      [
+       30.3383512,
+       59.9344914
+      ],
+      [
+       30.3383125,
+       59.9344119
+      ],
+      [
+       30.3382744,
+       59.9343335
+      ],
+      [
+       30.3382214,
+       59.9343398
+      ],
+      [
+       30.3382382,
+       59.9343785
+      ],
+      [
+       30.3382327,
+       59.9343928
+      ],
+      [
+       30.3382169,
+       59.934405
+      ],
+      [
+       30.3381933,
+       59.9344134
+      ],
+      [
+       30.338165,
+       59.9344168
+      ],
+      [
+       30.3381363,
+       59.9344147
+      ],
+      [
+       30.3381112,
+       59.9344074
+      ],
+      [
+       30.3380933,
+       59.934396
+      ],
+      [
+       30.3380591,
+       59.9344
+      ],
+      [
+       30.3380188,
+       59.9344047
+      ],
+      [
+       30.3379565,
+       59.9344121
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r16655507",
+    "levels": [
+     5.45,
+     7.88,
+     5.17
+    ],
+    "style": "store",
+    "spacing": 4.89,
+    "rise": 3.54,
+    "source": "https://vitroart.ru/articles/SPb_stained_glass/Nevsliy_56/",
+    "stage": "B",
+    "title": "Магазин товарищества братьев Елисеевых",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBUshakov",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.33635,
+       59.9350533
+      ],
+      [
+       30.3365838,
+       59.9350265
+      ],
+      [
+       30.3366118,
+       59.9349976
+      ],
+      [
+       30.3365844,
+       59.9349444
+      ],
+      [
+       30.3365725,
+       59.9349213
+      ],
+      [
+       30.3365433,
+       59.9348647
+      ],
+      [
+       30.3364643,
+       59.9347113
+      ],
+      [
+       30.3363796,
+       59.9345469
+      ],
+      [
+       30.3363608,
+       59.9345105
+      ],
+      [
+       30.3363394,
+       59.9344689
+      ],
+      [
+       30.3364298,
+       59.9344565
+      ],
+      [
+       30.3365124,
+       59.9344451
+      ],
+      [
+       30.3365181,
+       59.9344565
+      ],
+      [
+       30.3365772,
+       59.9345754
+      ],
+      [
+       30.3366225,
+       59.9346701
+      ],
+      [
+       30.3366524,
+       59.9347328
+      ],
+      [
+       30.3366635,
+       59.9347561
+      ],
+      [
+       30.3366786,
+       59.9347877
+      ],
+      [
+       30.336918,
+       59.9347582
+      ],
+      [
+       30.336908,
+       59.9347372
+      ],
+      [
+       30.3368984,
+       59.9347171
+      ],
+      [
+       30.3370814,
+       59.9346931
+      ],
+      [
+       30.3370916,
+       59.9346821
+      ],
+      [
+       30.3370804,
+       59.9346556
+      ],
+      [
+       30.3370999,
+       59.9346529
+      ],
+      [
+       30.3371204,
+       59.9346501
+      ],
+      [
+       30.3371608,
+       59.9347361
+      ],
+      [
+       30.3371739,
+       59.9347624
+      ],
+      [
+       30.3372158,
+       59.9348464
+      ],
+      [
+       30.3372217,
+       59.9348582
+      ],
+      [
+       30.3371972,
+       59.9348614
+      ],
+      [
+       30.3371456,
+       59.9348681
+      ],
+      [
+       30.3371172,
+       59.9348145
+      ],
+      [
+       30.3371021,
+       59.9348093
+      ],
+      [
+       30.3370835,
+       59.9348119
+      ],
+      [
+       30.3369507,
+       59.9348307
+      ],
+      [
+       30.3369649,
+       59.9348606
+      ],
+      [
+       30.3369244,
+       59.9348664
+      ],
+      [
+       30.3369421,
+       59.9349016
+      ],
+      [
+       30.3370304,
+       59.9349003
+      ],
+      [
+       30.3371159,
+       59.9349083
+      ],
+      [
+       30.3371888,
+       59.9349238
+      ],
+      [
+       30.3372493,
+       59.9349161
+      ],
+      [
+       30.3372657,
+       59.9349521
+      ],
+      [
+       30.3373105,
+       59.9349806
+      ],
+      [
+       30.3373396,
+       59.9350182
+      ],
+      [
+       30.337412,
+       59.9350076
+      ],
+      [
+       30.3374208,
+       59.9350253
+      ],
+      [
+       30.337573,
+       59.9350051
+      ],
+      [
+       30.3375654,
+       59.9349892
+      ],
+      [
+       30.3374453,
+       59.9347392
+      ],
+      [
+       30.337427,
+       59.9347027
+      ],
+      [
+       30.3374109,
+       59.9346706
+      ],
+      [
+       30.3372776,
+       59.93439
+      ],
+      [
+       30.3372717,
+       59.9343777
+      ],
+      [
+       30.3372219,
+       59.934274
+      ],
+      [
+       30.3372024,
+       59.9342336
+      ],
+      [
+       30.3371722,
+       59.9342372
+      ],
+      [
+       30.3371026,
+       59.9342454
+      ],
+      [
+       30.3368539,
+       59.9342745
+      ],
+      [
+       30.3367354,
+       59.9342884
+      ],
+      [
+       30.3366203,
+       59.9343019
+      ],
+      [
+       30.3364415,
+       59.9343229
+      ],
+      [
+       30.336373,
+       59.9343309
+      ],
+      [
+       30.3362845,
+       59.9343413
+      ],
+      [
+       30.3361591,
+       59.9343568
+      ],
+      [
+       30.3360289,
+       59.9343712
+      ],
+      [
+       30.3360484,
+       59.9344094
+      ],
+      [
+       30.3360777,
+       59.9344665
+      ],
+      [
+       30.3361106,
+       59.9344622
+      ],
+      [
+       30.3363213,
+       59.9348862
+      ],
+      [
+       30.3362786,
+       59.934892
+      ],
+      [
+       30.33635,
+       59.9350533
+      ]
+     ],
+     [
+      [
+       30.3367754,
+       59.9344458
+      ],
+      [
+       30.3367857,
+       59.9344718
+      ],
+      [
+       30.336845,
+       59.9345919
+      ],
+      [
+       30.3368714,
+       59.9345887
+      ],
+      [
+       30.3370139,
+       59.934571
+      ],
+      [
+       30.3370402,
+       59.9345796
+      ],
+      [
+       30.3370545,
+       59.9346099
+      ],
+      [
+       30.3370769,
+       59.9346073
+      ],
+      [
+       30.3370987,
+       59.9346047
+      ],
+      [
+       30.3370708,
+       59.9345462
+      ],
+      [
+       30.337062,
+       59.9345277
+      ],
+      [
+       30.3370526,
+       59.9345079
+      ],
+      [
+       30.3370203,
+       59.9344402
+      ],
+      [
+       30.3370094,
+       59.9344167
+      ],
+      [
+       30.3369236,
+       59.9344274
+      ],
+      [
+       30.3367754,
+       59.9344458
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r3298895",
+    "levels": [
+     4.9,
+     4.7,
+     4.25,
+     3.98,
+     3.64
+    ],
+    "style": "hotel",
+    "spacing": 3.77,
+    "rise": 2.9,
+    "source": "https://walkspb.ru/istoriya-peterburga/zd/nevskiy54",
+    "stage": "B",
+    "title": "Малая Садовая улица 3/54",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBShuvalov",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3367524,
+       59.9359164
+      ],
+      [
+       30.336666,
+       59.9357296
+      ],
+      [
+       30.33635,
+       59.9350533
+      ],
+      [
+       30.3365838,
+       59.9350265
+      ],
+      [
+       30.3366118,
+       59.9349976
+      ],
+      [
+       30.3366491,
+       59.934974
+      ],
+      [
+       30.3366949,
+       59.9349497
+      ],
+      [
+       30.3367482,
+       59.9349311
+      ],
+      [
+       30.3368049,
+       59.9349191
+      ],
+      [
+       30.3368694,
+       59.9349098
+      ],
+      [
+       30.3369421,
+       59.9349016
+      ],
+      [
+       30.3370304,
+       59.9349003
+      ],
+      [
+       30.3371159,
+       59.9349083
+      ],
+      [
+       30.3371888,
+       59.9349238
+      ],
+      [
+       30.3372657,
+       59.9349521
+      ],
+      [
+       30.3373105,
+       59.9349806
+      ],
+      [
+       30.3373396,
+       59.9350182
+      ],
+      [
+       30.337412,
+       59.9350076
+      ],
+      [
+       30.3374208,
+       59.9350253
+      ],
+      [
+       30.337573,
+       59.9350051
+      ],
+      [
+       30.3376129,
+       59.9350884
+      ],
+      [
+       30.3376555,
+       59.9351773
+      ],
+      [
+       30.3377076,
+       59.9352865
+      ],
+      [
+       30.3377364,
+       59.9353469
+      ],
+      [
+       30.3378806,
+       59.9356489
+      ],
+      [
+       30.3379464,
+       59.9357853
+      ],
+      [
+       30.3378071,
+       59.9358015
+      ],
+      [
+       30.3378039,
+       59.9357949
+      ],
+      [
+       30.3377562,
+       59.9358004
+      ],
+      [
+       30.3377595,
+       59.9358077
+      ],
+      [
+       30.3376283,
+       59.9358228
+      ],
+      [
+       30.337625,
+       59.9358155
+      ],
+      [
+       30.3374749,
+       59.9358329
+      ],
+      [
+       30.3374194,
+       59.9358522
+      ],
+      [
+       30.3373555,
+       59.9358599
+      ],
+      [
+       30.337292,
+       59.9358675
+      ],
+      [
+       30.3372317,
+       59.935861
+      ],
+      [
+       30.3371434,
+       59.9358712
+      ],
+      [
+       30.3370688,
+       59.9358798
+      ],
+      [
+       30.3370726,
+       59.935888
+      ],
+      [
+       30.3369432,
+       59.935903
+      ],
+      [
+       30.3369394,
+       59.9358948
+      ],
+      [
+       30.3368885,
+       59.9359007
+      ],
+      [
+       30.3368917,
+       59.9359082
+      ],
+      [
+       30.3368439,
+       59.935914
+      ],
+      [
+       30.3367998,
+       59.9359194
+      ],
+      [
+       30.3367955,
+       59.9359114
+      ],
+      [
+       30.3367524,
+       59.9359164
+      ]
+     ],
+     [
+      [
+       30.3366769,
+       59.9354453
+      ],
+      [
+       30.336807,
+       59.9357152
+      ],
+      [
+       30.3367159,
+       59.9357244
+      ],
+      [
+       30.3367209,
+       59.9357358
+      ],
+      [
+       30.3367491,
+       59.9357993
+      ],
+      [
+       30.3367898,
+       59.9357947
+      ],
+      [
+       30.3368344,
+       59.9357895
+      ],
+      [
+       30.336825,
+       59.9357633
+      ],
+      [
+       30.3368355,
+       59.9357531
+      ],
+      [
+       30.3368543,
+       59.9357473
+      ],
+      [
+       30.3371513,
+       59.9357132
+      ],
+      [
+       30.3371351,
+       59.9356771
+      ],
+      [
+       30.3373855,
+       59.935648
+      ],
+      [
+       30.3374045,
+       59.9356828
+      ],
+      [
+       30.3375549,
+       59.9356657
+      ],
+      [
+       30.3375726,
+       59.9356636
+      ],
+      [
+       30.3375429,
+       59.9356006
+      ],
+      [
+       30.3375252,
+       59.9356026
+      ],
+      [
+       30.3374436,
+       59.9354294
+      ],
+      [
+       30.3374236,
+       59.9354317
+      ],
+      [
+       30.3373803,
+       59.9353399
+      ],
+      [
+       30.3373355,
+       59.9353459
+      ],
+      [
+       30.3373046,
+       59.93535
+      ],
+      [
+       30.337351,
+       59.9354454
+      ],
+      [
+       30.3367965,
+       59.9355133
+      ],
+      [
+       30.3367569,
+       59.9354353
+      ],
+      [
+       30.336717,
+       59.9354403
+      ],
+      [
+       30.3366769,
+       59.9354453
+      ]
+     ],
+     [
+      [
+       30.3373628,
+       59.9352969
+      ],
+      [
+       30.3373358,
+       59.9352396
+      ],
+      [
+       30.3373262,
+       59.9352193
+      ],
+      [
+       30.3373066,
+       59.9351776
+      ],
+      [
+       30.3372541,
+       59.9351838
+      ],
+      [
+       30.337243,
+       59.9351629
+      ],
+      [
+       30.3371868,
+       59.9350569
+      ],
+      [
+       30.3371776,
+       59.9350396
+      ],
+      [
+       30.3371409,
+       59.935012
+      ],
+      [
+       30.3370902,
+       59.9349943
+      ],
+      [
+       30.3370312,
+       59.9349857
+      ],
+      [
+       30.3369693,
+       59.9349855
+      ],
+      [
+       30.3369823,
+       59.9350109
+      ],
+      [
+       30.3369392,
+       59.9350171
+      ],
+      [
+       30.3368968,
+       59.9350231
+      ],
+      [
+       30.3368818,
+       59.934995
+      ],
+      [
+       30.3368197,
+       59.9350137
+      ],
+      [
+       30.336778,
+       59.9350401
+      ],
+      [
+       30.3367578,
+       59.9350695
+      ],
+      [
+       30.3367544,
+       59.9351001
+      ],
+      [
+       30.3367406,
+       59.9351019
+      ],
+      [
+       30.3367486,
+       59.9351181
+      ],
+      [
+       30.3367871,
+       59.9351963
+      ],
+      [
+       30.336609,
+       59.9352182
+      ],
+      [
+       30.3365825,
+       59.9352215
+      ],
+      [
+       30.3365999,
+       59.9352577
+      ],
+      [
+       30.3365872,
+       59.9352593
+      ],
+      [
+       30.3366556,
+       59.9354012
+      ],
+      [
+       30.3366946,
+       59.9353967
+      ],
+      [
+       30.3367339,
+       59.9353922
+      ],
+      [
+       30.3367174,
+       59.9353581
+      ],
+      [
+       30.3368428,
+       59.9353427
+      ],
+      [
+       30.3369548,
+       59.935329
+      ],
+      [
+       30.3372726,
+       59.9352902
+      ],
+      [
+       30.3372813,
+       59.9353067
+      ],
+      [
+       30.3373136,
+       59.9353028
+      ],
+      [
+       30.3373628,
+       59.9352969
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r3298897",
+    "levels": [
+     4.2,
+     5.9,
+     4.42
+    ],
+    "style": "palace",
+    "spacing": 3.32,
+    "rise": 3.1,
+    "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%A8%D1%83%D0%B2%D0%B0%D0%BB%D0%BE%D0%B2%D0%B0",
+    "stage": "B",
+    "title": "Дворец И. И. Шувалова",
+    "gates_en_m": [
+     [
+      [
+       1373.2541986629217,
+       -153.50384952666076
+      ],
+      [
+       1370.2345028485202,
+       -166.79632535694336
+      ]
+     ],
+     [
+      [
+       1364.9284052827743,
+       -211.13994343594567
+      ],
+      [
+       1366.1789683803834,
+       -206.28195386917005
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBPiccadilly",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3391513,
+       59.9348539
+      ],
+      [
+       30.3397598,
+       59.934782
+      ],
+      [
+       30.3397412,
+       59.9347443
+      ],
+      [
+       30.3397047,
+       59.9346703
+      ],
+      [
+       30.3395938,
+       59.9344454
+      ],
+      [
+       30.3395471,
+       59.934451
+      ],
+      [
+       30.3394747,
+       59.9344596
+      ],
+      [
+       30.3394657,
+       59.9344414
+      ],
+      [
+       30.3394334,
+       59.9343764
+      ],
+      [
+       30.3394155,
+       59.9343573
+      ],
+      [
+       30.3393845,
+       59.9343432
+      ],
+      [
+       30.339345,
+       59.9343361
+      ],
+      [
+       30.339303,
+       59.9343371
+      ],
+      [
+       30.339265,
+       59.934346
+      ],
+      [
+       30.3392509,
+       59.9343538
+      ],
+      [
+       30.3392368,
+       59.9343616
+      ],
+      [
+       30.3392226,
+       59.9343814
+      ],
+      [
+       30.3392246,
+       59.9344024
+      ],
+      [
+       30.3392303,
+       59.9344139
+      ],
+      [
+       30.3391446,
+       59.9344249
+      ],
+      [
+       30.3391616,
+       59.934459
+      ],
+      [
+       30.3391794,
+       59.9344948
+      ],
+      [
+       30.3389904,
+       59.9345173
+      ],
+      [
+       30.3391282,
+       59.9348057
+      ],
+      [
+       30.3391513,
+       59.9348539
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66286146",
+    "levels": [
+     5.45,
+     5.17
+    ],
+    "style": "arched",
+    "spacing": 4.55,
+    "rise": 2.38,
+    "source": "https://www.gov.spb.ru/gov/otrasl/c_govcontrol/news/258951/",
+    "stage": "B",
+    "title": "Кинематограф «Пикадилли»",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBBeloselsky",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3445172,
+       59.9324659
+      ],
+      [
+       30.3445824,
+       59.9324558
+      ],
+      [
+       30.3452066,
+       59.9323592
+      ],
+      [
+       30.345257,
+       59.9324485
+      ],
+      [
+       30.3453284,
+       59.932575
+      ],
+      [
+       30.3453856,
+       59.9326763
+      ],
+      [
+       30.3454588,
+       59.932806
+      ],
+      [
+       30.3454631,
+       59.9328156
+      ],
+      [
+       30.3440592,
+       59.9330009
+      ],
+      [
+       30.3439798,
+       59.9329782
+      ],
+      [
+       30.3436788,
+       59.9325903
+      ],
+      [
+       30.3443242,
+       59.9324958
+      ],
+      [
+       30.344456,
+       59.9324754
+      ],
+      [
+       30.3445172,
+       59.9324659
+      ]
+     ],
+     [
+      [
+       30.3451887,
+       59.9326778
+      ],
+      [
+       30.3451476,
+       59.9325997
+      ],
+      [
+       30.3450813,
+       59.9324739
+      ],
+      [
+       30.3447018,
+       59.9325241
+      ],
+      [
+       30.3448093,
+       59.932728
+      ],
+      [
+       30.3451887,
+       59.9326778
+      ]
+     ],
+     [
+      [
+       30.3444422,
+       59.9325638
+      ],
+      [
+       30.3440755,
+       59.9326147
+      ],
+      [
+       30.3441471,
+       59.9327442
+      ],
+      [
+       30.3443975,
+       59.9327095
+      ],
+      [
+       30.3444166,
+       59.932744
+      ],
+      [
+       30.3445329,
+       59.9327279
+      ],
+      [
+       30.3444422,
+       59.9325638
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r1588865",
+    "levels": [
+     5.12,
+     6.46,
+     4.62
+    ],
+    "style": "palace",
+    "spacing": 3.52,
+    "rise": 3.27,
+    "source": "https://visit-petersburg.ru/leisure/places/tp-196850-dvorets-beloselskikh-belozerskikh/",
+    "stage": "B",
+    "title": "Дворец Белосельских-Белозерских",
+    "gates_en_m": [
+     [
+      [
+       1820.5169574185968,
+       -543.0405401272515
+      ],
+      [
+       1823.3686664746365,
+       -533.7786435847086
+      ]
+     ],
+     [
+      [
+       1780.3730090216777,
+       -530.867535087872
+      ],
+      [
+       1782.8607068086894,
+       -522.3258170452133
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBRossiE",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.336577,
+       59.9297708
+      ],
+      [
+       30.3359573,
+       59.9298445
+      ],
+      [
+       30.3360171,
+       59.9299654
+      ],
+      [
+       30.3364401,
+       59.9299151
+      ],
+      [
+       30.3365833,
+       59.9302156
+      ],
+      [
+       30.3365111,
+       59.9302242
+      ],
+      [
+       30.3364876,
+       59.930175
+      ],
+      [
+       30.3361455,
+       59.9302159
+      ],
+      [
+       30.3361924,
+       59.9303143
+      ],
+      [
+       30.3366067,
+       59.9302647
+      ],
+      [
+       30.3366675,
+       59.9303922
+      ],
+      [
+       30.3361649,
+       59.9304523
+      ],
+      [
+       30.3359408,
+       59.9299821
+      ],
+      [
+       30.3355636,
+       59.9300273
+      ],
+      [
+       30.3356671,
+       59.9302434
+      ],
+      [
+       30.3356937,
+       59.9302974
+      ],
+      [
+       30.3357223,
+       59.9303574
+      ],
+      [
+       30.3361225,
+       59.9312009
+      ],
+      [
+       30.3366257,
+       59.9311383
+      ],
+      [
+       30.336758,
+       59.9311218
+      ],
+      [
+       30.3371039,
+       59.9310788
+      ],
+      [
+       30.337026,
+       59.9309138
+      ],
+      [
+       30.3369866,
+       59.930831
+      ],
+      [
+       30.3368896,
+       59.9306226
+      ],
+      [
+       30.336971,
+       59.9305894
+      ],
+      [
+       30.3368043,
+       59.9302431
+      ],
+      [
+       30.336835,
+       59.9302392
+      ],
+      [
+       30.3368135,
+       59.9301967
+      ],
+      [
+       30.3367837,
+       59.9302001
+      ],
+      [
+       30.3367136,
+       59.9300545
+      ],
+      [
+       30.3367379,
+       59.9300521
+      ],
+      [
+       30.3367401,
+       59.9300519
+      ],
+      [
+       30.3367151,
+       59.9299986
+      ],
+      [
+       30.3366881,
+       59.9300016
+      ],
+      [
+       30.336577,
+       59.9297708
+      ]
+     ],
+     [
+      [
+       30.3367192,
+       59.9305037
+      ],
+      [
+       30.3367393,
+       59.9305463
+      ],
+      [
+       30.3366855,
+       59.9305526
+      ],
+      [
+       30.3367369,
+       59.9306619
+      ],
+      [
+       30.3367906,
+       59.9306556
+      ],
+      [
+       30.3368876,
+       59.930862
+      ],
+      [
+       30.3367942,
+       59.9308741
+      ],
+      [
+       30.336821,
+       59.9309304
+      ],
+      [
+       30.3366985,
+       59.9309457
+      ],
+      [
+       30.3366807,
+       59.9309292
+      ],
+      [
+       30.3366394,
+       59.9309199
+      ],
+      [
+       30.3365984,
+       59.9309196
+      ],
+      [
+       30.3365664,
+       59.9309294
+      ],
+      [
+       30.3365469,
+       59.9309445
+      ],
+      [
+       30.336539,
+       59.9309642
+      ],
+      [
+       30.3364159,
+       59.9309789
+      ],
+      [
+       30.3361868,
+       59.9304983
+      ],
+      [
+       30.3362751,
+       59.9304877
+      ],
+      [
+       30.3363071,
+       59.930555
+      ],
+      [
+       30.3367192,
+       59.9305037
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r6749936",
+    "levels": [
+     5.45,
+     6.21,
+     4.6
+    ],
+    "style": "order",
+    "spacing": 4.15,
+    "rise": 2.7,
+    "source": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/showcoins/?cat_num=5115-0088",
+    "stage": "B",
+    "title": "улица Зодчего Росси 2",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBRossiW",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3338107,
+       59.9294073
+      ],
+      [
+       30.3338003,
+       59.9294022
+      ],
+      [
+       30.3337661,
+       59.9293858
+      ],
+      [
+       30.3336831,
+       59.929346
+      ],
+      [
+       30.3336448,
+       59.9293276
+      ],
+      [
+       30.3336369,
+       59.9293238
+      ],
+      [
+       30.3332388,
+       59.9295269
+      ],
+      [
+       30.3330282,
+       59.9294222
+      ],
+      [
+       30.3334838,
+       59.9291975
+      ],
+      [
+       30.3334517,
+       59.9290524
+      ],
+      [
+       30.3332831,
+       59.929057
+      ],
+      [
+       30.3332585,
+       59.9290577
+      ],
+      [
+       30.3332585,
+       59.9289072
+      ],
+      [
+       30.3332806,
+       59.9289072
+      ],
+      [
+       30.3336287,
+       59.9289072
+      ],
+      [
+       30.3337521,
+       59.9289072
+      ],
+      [
+       30.3337521,
+       59.92909
+      ],
+      [
+       30.3338164,
+       59.9292029
+      ],
+      [
+       30.3338503,
+       59.9292109
+      ],
+      [
+       30.3338593,
+       59.9292152
+      ],
+      [
+       30.3338977,
+       59.9292336
+      ],
+      [
+       30.3339807,
+       59.9292734
+      ],
+      [
+       30.3340149,
+       59.9292898
+      ],
+      [
+       30.3342563,
+       59.9293857
+      ],
+      [
+       30.334546,
+       59.9293749
+      ],
+      [
+       30.3348985,
+       59.9293386
+      ],
+      [
+       30.3348999,
+       59.9293384
+      ],
+      [
+       30.3349108,
+       59.9293373
+      ],
+      [
+       30.3349169,
+       59.9293503
+      ],
+      [
+       30.3351552,
+       59.929863
+      ],
+      [
+       30.3353264,
+       59.9302303
+      ],
+      [
+       30.3353492,
+       59.9302802
+      ],
+      [
+       30.335574,
+       59.9307639
+      ],
+      [
+       30.3357736,
+       59.9311932
+      ],
+      [
+       30.335796,
+       59.9312415
+      ],
+      [
+       30.3353257,
+       59.9313
+      ],
+      [
+       30.3352879,
+       59.9313047
+      ],
+      [
+       30.3351939,
+       59.9313164
+      ],
+      [
+       30.3347803,
+       59.9313678
+      ],
+      [
+       30.3346523,
+       59.931112
+      ],
+      [
+       30.3346314,
+       59.9310703
+      ],
+      [
+       30.3345472,
+       59.9309019
+      ],
+      [
+       30.3344793,
+       59.9307652
+      ],
+      [
+       30.3340772,
+       59.9299312
+      ],
+      [
+       30.3336935,
+       59.9297417
+      ],
+      [
+       30.3340863,
+       59.9295434
+      ],
+      [
+       30.3340188,
+       59.9295103
+      ],
+      [
+       30.3338107,
+       59.9294073
+      ]
+     ],
+     [
+      [
+       30.3341919,
+       59.9295953
+      ],
+      [
+       30.3342135,
+       59.9296064
+      ],
+      [
+       30.3339319,
+       59.9297517
+      ],
+      [
+       30.3342198,
+       59.9298836
+      ],
+      [
+       30.3341901,
+       59.9298958
+      ],
+      [
+       30.3342328,
+       59.9299799
+      ],
+      [
+       30.3346412,
+       59.929932
+      ],
+      [
+       30.3346842,
+       59.9300103
+      ],
+      [
+       30.3343213,
+       59.9300554
+      ],
+      [
+       30.3344439,
+       59.9303174
+      ],
+      [
+       30.3347297,
+       59.9302821
+      ],
+      [
+       30.334765,
+       59.9303513
+      ],
+      [
+       30.3347996,
+       59.9304191
+      ],
+      [
+       30.3345063,
+       59.9304546
+      ],
+      [
+       30.334607,
+       59.9306634
+      ],
+      [
+       30.3349622,
+       59.9306192
+      ],
+      [
+       30.3350288,
+       59.9307529
+      ],
+      [
+       30.3346497,
+       59.9307995
+      ],
+      [
+       30.3347932,
+       59.931102
+      ],
+      [
+       30.3348582,
+       59.9310968
+      ],
+      [
+       30.3348872,
+       59.9311558
+      ],
+      [
+       30.3350407,
+       59.9311388
+      ],
+      [
+       30.3350111,
+       59.9310771
+      ],
+      [
+       30.3352634,
+       59.9310472
+      ],
+      [
+       30.3349109,
+       59.930331
+      ],
+      [
+       30.3347057,
+       59.9299141
+      ],
+      [
+       30.3345245,
+       59.9295362
+      ],
+      [
+       30.3343019,
+       59.9295395
+      ],
+      [
+       30.3341919,
+       59.9295953
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r8222552",
+    "levels": [
+     5.45,
+     6.21,
+     4.6
+    ],
+    "style": "order",
+    "spacing": 4.15,
+    "rise": 2.7,
+    "source": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/showcoins/?cat_num=5115-0088",
+    "stage": "B",
+    "title": "улица Зодчего Росси 1-3",
+    "gates_en_m": [
+     [
+      [
+       1265.3968767717379,
+       -775.5507819232766
+      ],
+      [
+       1289.9073915498632,
+       -781.2020065669846
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCSheremetev",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3448944,
+       59.9359309
+      ],
+      [
+       30.3449317,
+       59.9359267
+      ],
+      [
+       30.3449694,
+       59.9359304
+      ],
+      [
+       30.345001,
+       59.9359415
+      ],
+      [
+       30.3450209,
+       59.935958
+      ],
+      [
+       30.3450299,
+       59.935975
+      ],
+      [
+       30.3451236,
+       59.9359725
+      ],
+      [
+       30.3454652,
+       59.9359497
+      ],
+      [
+       30.3461609,
+       59.9359161
+      ],
+      [
+       30.347012,
+       59.9358616
+      ],
+      [
+       30.3470317,
+       59.9359423
+      ],
+      [
+       30.3470245,
+       59.935943
+      ],
+      [
+       30.3468775,
+       59.9359525
+      ],
+      [
+       30.3458626,
+       59.9360166
+      ],
+      [
+       30.3458671,
+       59.936053
+      ],
+      [
+       30.3458134,
+       59.9360558
+      ],
+      [
+       30.345838,
+       59.9362585
+      ],
+      [
+       30.3455945,
+       59.9362672
+      ],
+      [
+       30.3456193,
+       59.9364768
+      ],
+      [
+       30.3456445,
+       59.9366967
+      ],
+      [
+       30.3459175,
+       59.9366905
+      ],
+      [
+       30.3459255,
+       59.9367702
+      ],
+      [
+       30.3459399,
+       59.936915
+      ],
+      [
+       30.3459841,
+       59.9369134
+      ],
+      [
+       30.3460888,
+       59.9369097
+      ],
+      [
+       30.3460924,
+       59.9369535
+      ],
+      [
+       30.3459876,
+       59.9369571
+      ],
+      [
+       30.3459588,
+       59.9369581
+      ],
+      [
+       30.3459779,
+       59.9371119
+      ],
+      [
+       30.3459946,
+       59.9372194
+      ],
+      [
+       30.3456292,
+       59.9372289
+      ],
+      [
+       30.3456257,
+       59.9371951
+      ],
+      [
+       30.3454484,
+       59.9371982
+      ],
+      [
+       30.3454336,
+       59.9371009
+      ],
+      [
+       30.3455144,
+       59.9370987
+      ],
+      [
+       30.345609,
+       59.9370962
+      ],
+      [
+       30.3456051,
+       59.9370637
+      ],
+      [
+       30.3455109,
+       59.9370666
+      ],
+      [
+       30.3454889,
+       59.9370673
+      ],
+      [
+       30.3453688,
+       59.937071
+      ],
+      [
+       30.3453624,
+       59.9369956
+      ],
+      [
+       30.3453167,
+       59.9369967
+      ],
+      [
+       30.3452088,
+       59.9369994
+      ],
+      [
+       30.3452222,
+       59.9370848
+      ],
+      [
+       30.3447988,
+       59.9370979
+      ],
+      [
+       30.3447874,
+       59.9370222
+      ],
+      [
+       30.3447773,
+       59.936955
+      ],
+      [
+       30.3452347,
+       59.936935
+      ],
+      [
+       30.3453063,
+       59.9369319
+      ],
+      [
+       30.3457022,
+       59.9369163
+      ],
+      [
+       30.3456987,
+       59.9368839
+      ],
+      [
+       30.3455748,
+       59.9368892
+      ],
+      [
+       30.3455479,
+       59.9367068
+      ],
+      [
+       30.3453086,
+       59.9367162
+      ],
+      [
+       30.3452456,
+       59.9362786
+      ],
+      [
+       30.3454876,
+       59.9362686
+      ],
+      [
+       30.3454528,
+       59.9360501
+      ],
+      [
+       30.3454774,
+       59.9360318
+      ],
+      [
+       30.3454787,
+       59.9360118
+      ],
+      [
+       30.3450225,
+       59.9360277
+      ],
+      [
+       30.3450058,
+       59.9360669
+      ],
+      [
+       30.3449935,
+       59.9360958
+      ],
+      [
+       30.3447984,
+       59.9360757
+      ],
+      [
+       30.3448445,
+       59.9359587
+      ],
+      [
+       30.3448636,
+       59.9359422
+      ],
+      [
+       30.3448944,
+       59.9359309
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r3801091",
+    "levels": [
+     4.9,
+     6.1
+    ],
+    "style": "palace",
+    "spacing": 3.67,
+    "rise": 3.0,
+    "source": "https://academy-spb.ru/sheremetevskij-dvorec",
+    "stage": "C",
+    "title": "Шереметевский дворец",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCShuvalov",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3420245,
+       59.9350007
+      ],
+      [
+       30.3419066,
+       59.9347192
+      ],
+      [
+       30.3420741,
+       59.9346983
+      ],
+      [
+       30.3431096,
+       59.9345712
+      ],
+      [
+       30.3431617,
+       59.9347159
+      ],
+      [
+       30.3432659,
+       59.9350054
+      ],
+      [
+       30.343318,
+       59.9351501
+      ],
+      [
+       30.3430271,
+       59.9351851
+      ],
+      [
+       30.3427079,
+       59.9352235
+      ],
+      [
+       30.3426622,
+       59.9351283
+      ],
+      [
+       30.3426016,
+       59.9350019
+      ],
+      [
+       30.3425699,
+       59.9349359
+      ],
+      [
+       30.3420245,
+       59.9350007
+      ]
+     ],
+     [
+      [
+       30.3428342,
+       59.9350789
+      ],
+      [
+       30.3428014,
+       59.9350102
+      ],
+      [
+       30.342928,
+       59.9349951
+      ],
+      [
+       30.3429607,
+       59.9350638
+      ],
+      [
+       30.3428342,
+       59.9350789
+      ]
+     ],
+     [
+      [
+       30.3423581,
+       59.9348676
+      ],
+      [
+       30.342392,
+       59.9348423
+      ],
+      [
+       30.3424508,
+       59.9348358
+      ],
+      [
+       30.342502,
+       59.9348503
+      ],
+      [
+       30.3425131,
+       59.9348733
+      ],
+      [
+       30.3427622,
+       59.9348432
+      ],
+      [
+       30.3426885,
+       59.9346902
+      ],
+      [
+       30.3422725,
+       59.9347405
+      ],
+      [
+       30.3423349,
+       59.9348703
+      ],
+      [
+       30.3423581,
+       59.9348676
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r1484228",
+    "levels": [
+     4.62,
+     6.3
+    ],
+    "style": "palace",
+    "spacing": 3.37,
+    "rise": 2.91,
+    "source": "https://fabergemuseum.ru/o-muzee/shuvalovskiy-dvorets/istoriya-dvortca",
+    "stage": "C",
+    "title": "Дворец Нарышкиных-Шуваловых",
+    "gates_en_m": [
+     [
+      [
+       1696.9405175608063,
+       -247.74486290524723
+      ],
+      [
+       1707.2869644091465,
+       -250.23130890205908
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCPashkov",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3410334,
+       59.9410764
+      ],
+      [
+       30.341324,
+       59.940854
+      ],
+      [
+       30.3413241,
+       59.9408345
+      ],
+      [
+       30.341078,
+       59.940835
+      ],
+      [
+       30.3410513,
+       59.9408491
+      ],
+      [
+       30.3409387,
+       59.9409349
+      ],
+      [
+       30.3409045,
+       59.9409238
+      ],
+      [
+       30.3409854,
+       59.9408613
+      ],
+      [
+       30.3409741,
+       59.9408347
+      ],
+      [
+       30.3407854,
+       59.9407758
+      ],
+      [
+       30.3403224,
+       59.9411352
+      ],
+      [
+       30.3403098,
+       59.941145
+      ],
+      [
+       30.3405367,
+       59.9412218
+      ],
+      [
+       30.3405525,
+       59.9412094
+      ],
+      [
+       30.3405705,
+       59.9411952
+      ],
+      [
+       30.3407333,
+       59.9412481
+      ],
+      [
+       30.3407153,
+       59.9412623
+      ],
+      [
+       30.3406996,
+       59.9412747
+      ],
+      [
+       30.3409532,
+       59.9413591
+      ],
+      [
+       30.3409722,
+       59.9413433
+      ],
+      [
+       30.3411273,
+       59.9412091
+      ],
+      [
+       30.340974,
+       59.9411626
+      ],
+      [
+       30.3409442,
+       59.9411844
+      ],
+      [
+       30.3408633,
+       59.9411573
+      ],
+      [
+       30.3409879,
+       59.9410615
+      ],
+      [
+       30.3410334,
+       59.9410764
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w96702284",
+    "levels": [
+     4.67,
+     6.18,
+     4.04
+    ],
+    "style": "order",
+    "spacing": 3.86,
+    "rise": 2.6,
+    "source": "https://sankt_peterburg.academic.ru/1679/%D0%9F%D0%B0%D1%88%D0%BA%D0%BE%D0%B2%D1%8B%D1%85_%D0%B4%D0%BE%D0%BC",
+    "stage": "C",
+    "title": "Дом Пашковых",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCGolitsyn",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3421895,
+       59.9405221
+      ],
+      [
+       30.342191,
+       59.9404675
+      ],
+      [
+       30.3420391,
+       59.9404692
+      ],
+      [
+       30.3413556,
+       59.940477
+      ],
+      [
+       30.3412587,
+       59.9404452
+      ],
+      [
+       30.341197,
+       59.9404916
+      ],
+      [
+       30.3411599,
+       59.9405195
+      ],
+      [
+       30.341101,
+       59.9405305
+      ],
+      [
+       30.3407854,
+       59.9407758
+      ],
+      [
+       30.3409741,
+       59.9408347
+      ],
+      [
+       30.3410513,
+       59.9408491
+      ],
+      [
+       30.341078,
+       59.940835
+      ],
+      [
+       30.3413241,
+       59.9408345
+      ],
+      [
+       30.3413711,
+       59.9408342
+      ],
+      [
+       30.3420892,
+       59.9408351
+      ],
+      [
+       30.3423755,
+       59.9408338
+      ],
+      [
+       30.3423806,
+       59.9407473
+      ],
+      [
+       30.3424013,
+       59.9405232
+      ],
+      [
+       30.3421895,
+       59.9405221
+      ]
+     ],
+     [
+      [
+       30.3412091,
+       59.9407628
+      ],
+      [
+       30.3412902,
+       59.9406978
+      ],
+      [
+       30.341311,
+       59.9407056
+      ],
+      [
+       30.3413102,
+       59.9407325
+      ],
+      [
+       30.3413668,
+       59.9407494
+      ],
+      [
+       30.3414122,
+       59.9407432
+      ],
+      [
+       30.3415583,
+       59.940637
+      ],
+      [
+       30.3414845,
+       59.9406113
+      ],
+      [
+       30.3413434,
+       59.9405623
+      ],
+      [
+       30.341374,
+       59.9405419
+      ],
+      [
+       30.341419,
+       59.940511
+      ],
+      [
+       30.3416186,
+       59.9405677
+      ],
+      [
+       30.3420475,
+       59.9405658
+      ],
+      [
+       30.3420425,
+       59.9407691
+      ],
+      [
+       30.3419455,
+       59.9407686
+      ],
+      [
+       30.3415462,
+       59.9407678
+      ],
+      [
+       30.3415458,
+       59.9407858
+      ],
+      [
+       30.3412269,
+       59.9407642
+      ],
+      [
+       30.3412091,
+       59.9407628
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r6573519",
+    "levels": [
+     4.8,
+     5.2,
+     4.2
+    ],
+    "style": "arched",
+    "spacing": 3.2,
+    "rise": 2.58,
+    "source": "https://www.gov.spb.ru/gov/otrasl/c_govcontrol/news/312316/",
+    "stage": "C",
+    "title": "Дом Голицына",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBManezh",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3390408,
+       59.937806
+      ],
+      [
+       30.3390571,
+       59.9377823
+      ],
+      [
+       30.3392258,
+       59.9375369
+      ],
+      [
+       30.3393354,
+       59.9373775
+      ],
+      [
+       30.3394918,
+       59.9371501
+      ],
+      [
+       30.3396408,
+       59.9371201
+      ],
+      [
+       30.3397261,
+       59.9369991
+      ],
+      [
+       30.3396484,
+       59.9369222
+      ],
+      [
+       30.3398066,
+       59.9366921
+      ],
+      [
+       30.3400988,
+       59.9362671
+      ],
+      [
+       30.3397478,
+       59.9362065
+      ],
+      [
+       30.3393846,
+       59.9361438
+      ],
+      [
+       30.3391948,
+       59.9364199
+      ],
+      [
+       30.3389327,
+       59.9367971
+      ],
+      [
+       30.3388514,
+       59.9368224
+      ],
+      [
+       30.3389358,
+       59.9367159
+      ],
+      [
+       30.3387497,
+       59.9366831
+      ],
+      [
+       30.3387139,
+       59.9367337
+      ],
+      [
+       30.3386516,
+       59.9367219
+      ],
+      [
+       30.3386644,
+       59.9367033
+      ],
+      [
+       30.3383111,
+       59.9366379
+      ],
+      [
+       30.3382833,
+       59.9366748
+      ],
+      [
+       30.3382462,
+       59.9367235
+      ],
+      [
+       30.338267,
+       59.9367274
+      ],
+      [
+       30.3385747,
+       59.9367859
+      ],
+      [
+       30.3384844,
+       59.9369154
+      ],
+      [
+       30.3387368,
+       59.936959
+      ],
+      [
+       30.338799,
+       59.9370061
+      ],
+      [
+       30.338539,
+       59.9373785
+      ],
+      [
+       30.3383266,
+       59.9376828
+      ],
+      [
+       30.3390408,
+       59.937806
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66055186",
+    "levels": [
+     11.6
+    ],
+    "style": "arched",
+    "spacing": 6.72,
+    "rise": 4.3,
+    "source": "https://sankt_peterburg.academic.ru/1356/%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B0%D0%BD%D0%B5%D0%B6",
+    "stage": "B",
+    "title": "Михайловский манеж",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBStable",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3412994,
+       59.9316423
+      ],
+      [
+       30.3412335,
+       59.9316557
+      ],
+      [
+       30.3408995,
+       59.9317234
+      ],
+      [
+       30.3402197,
+       59.9318077
+      ],
+      [
+       30.3402207,
+       59.9318141
+      ],
+      [
+       30.3404703,
+       59.9322919
+      ],
+      [
+       30.3404841,
+       59.9323221
+      ],
+      [
+       30.3409189,
+       59.932262
+      ],
+      [
+       30.3408609,
+       59.9321648
+      ],
+      [
+       30.3406782,
+       59.9321866
+      ],
+      [
+       30.3405572,
+       59.9319492
+      ],
+      [
+       30.3410111,
+       59.9318877
+      ],
+      [
+       30.3409581,
+       59.9318098
+      ],
+      [
+       30.3411238,
+       59.931781
+      ],
+      [
+       30.3413582,
+       59.9320748
+      ],
+      [
+       30.3412933,
+       59.9320871
+      ],
+      [
+       30.3413094,
+       59.9321073
+      ],
+      [
+       30.3411984,
+       59.9321283
+      ],
+      [
+       30.3412714,
+       59.9322177
+      ],
+      [
+       30.3416712,
+       59.9321376
+      ],
+      [
+       30.3412994,
+       59.9316423
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w28962563",
+    "levels": [
+     4.7,
+     3.8
+    ],
+    "style": "arched",
+    "spacing": 4.86,
+    "rise": 2.45,
+    "source": "https://remfasad.com/objects/29",
+    "stage": "B",
+    "title": "набережная реки Фонтанки 33",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBWingK",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3392885,
+       59.9319679
+      ],
+      [
+       30.3392594,
+       59.9319235
+      ],
+      [
+       30.3392211,
+       59.9319285
+      ],
+      [
+       30.3391838,
+       59.9319335
+      ],
+      [
+       30.3391049,
+       59.9319432
+      ],
+      [
+       30.3391507,
+       59.9320298
+      ],
+      [
+       30.3393034,
+       59.9320726
+      ],
+      [
+       30.3394291,
+       59.9321166
+      ],
+      [
+       30.3395383,
+       59.9321934
+      ],
+      [
+       30.3395656,
+       59.9322416
+      ],
+      [
+       30.3395922,
+       59.9322886
+      ],
+      [
+       30.3395716,
+       59.9324041
+      ],
+      [
+       30.3394926,
+       59.9325022
+      ],
+      [
+       30.3393521,
+       59.9325964
+      ],
+      [
+       30.3395349,
+       59.9325737
+      ],
+      [
+       30.3396081,
+       59.9325656
+      ],
+      [
+       30.3396683,
+       59.9325235
+      ],
+      [
+       30.3397542,
+       59.9324203
+      ],
+      [
+       30.3397799,
+       59.9323084
+      ],
+      [
+       30.3397268,
+       59.932188
+      ],
+      [
+       30.3396521,
+       59.9321118
+      ],
+      [
+       30.3395092,
+       59.9320334
+      ],
+      [
+       30.3394242,
+       59.9320082
+      ],
+      [
+       30.3393466,
+       59.9319851
+      ],
+      [
+       30.3392885,
+       59.9319679
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r14163264",
+    "levels": [
+     4.6,
+     4.15
+    ],
+    "style": "plain",
+    "spacing": 3.45,
+    "rise": 2.37,
+    "source": "https://saintcapybaras.com/Home/GetStateExamination/9460?page=82#page=104",
+    "stage": "B",
+    "title": "Невский проспект 39 литК",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBWingZ",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3405146,
+       59.9313646
+      ],
+      [
+       30.3406666,
+       59.9313007
+      ],
+      [
+       30.340695,
+       59.9312887
+      ],
+      [
+       30.3411135,
+       59.9315274
+      ],
+      [
+       30.3411215,
+       59.931535
+      ],
+      [
+       30.3411203,
+       59.9315428
+      ],
+      [
+       30.3411122,
+       59.9315498
+      ],
+      [
+       30.3410819,
+       59.9315565
+      ],
+      [
+       30.3409614,
+       59.9315834
+      ],
+      [
+       30.3407968,
+       59.931613
+      ],
+      [
+       30.340181,
+       59.9316913
+      ],
+      [
+       30.3401321,
+       59.9315998
+      ],
+      [
+       30.3402554,
+       59.9315789
+      ],
+      [
+       30.3403625,
+       59.9315665
+      ],
+      [
+       30.3405963,
+       59.9315394
+      ],
+      [
+       30.340663,
+       59.9315646
+      ],
+      [
+       30.3407335,
+       59.9315595
+      ],
+      [
+       30.3407932,
+       59.9315278
+      ],
+      [
+       30.3405146,
+       59.9313646
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66583114",
+    "levels": [
+     4.4,
+     4.0
+    ],
+    "style": "plain",
+    "spacing": 3.6,
+    "rise": 2.3,
+    "source": "https://base.garant.ru/22942175/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+    "stage": "B",
+    "title": "Невский проспект 39 литЗ",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBKrylov",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.333152,
+       59.9327799
+      ],
+      [
+       30.3333545,
+       59.9327296
+      ],
+      [
+       30.3337368,
+       59.9326345
+      ],
+      [
+       30.3336962,
+       59.9326167
+      ],
+      [
+       30.3337241,
+       59.9326044
+      ],
+      [
+       30.3337524,
+       59.932592
+      ],
+      [
+       30.3338101,
+       59.9326185
+      ],
+      [
+       30.333921,
+       59.9325911
+      ],
+      [
+       30.3340559,
+       59.9325576
+      ],
+      [
+       30.3339494,
+       59.9324473
+      ],
+      [
+       30.3339243,
+       59.9324211
+      ],
+      [
+       30.3335687,
+       59.9325119
+      ],
+      [
+       30.333633,
+       59.9325403
+      ],
+      [
+       30.3336064,
+       59.9325546
+      ],
+      [
+       30.3335818,
+       59.932568
+      ],
+      [
+       30.3334381,
+       59.9325035
+      ],
+      [
+       30.3334491,
+       59.9324873
+      ],
+      [
+       30.3334606,
+       59.9324711
+      ],
+      [
+       30.3337049,
+       59.9324087
+      ],
+      [
+       30.3337202,
+       59.9323885
+      ],
+      [
+       30.3336551,
+       59.9323167
+      ],
+      [
+       30.3335431,
+       59.9323784
+      ],
+      [
+       30.3333912,
+       59.9324652
+      ],
+      [
+       30.3333329,
+       59.9325027
+      ],
+      [
+       30.3333551,
+       59.9325115
+      ],
+      [
+       30.3333725,
+       59.9325184
+      ],
+      [
+       30.3332428,
+       59.932599
+      ],
+      [
+       30.333206,
+       59.9325842
+      ],
+      [
+       30.3331845,
+       59.9325984
+      ],
+      [
+       30.3331568,
+       59.9326138
+      ],
+      [
+       30.333197,
+       59.9326293
+      ],
+      [
+       30.3331055,
+       59.9326826
+      ],
+      [
+       30.3330774,
+       59.9326684
+      ],
+      [
+       30.3330108,
+       59.9327183
+      ],
+      [
+       30.333152,
+       59.9327799
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66519288",
+    "levels": [
+     4.0,
+     4.4,
+     3.8
+    ],
+    "style": "plain",
+    "spacing": 3.42,
+    "rise": 2.76,
+    "source": "https://sites.google.com/prod/view/spb1703/%D1%83%D0%BB%D0%B8%D1%86%D1%8B/%D1%81%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%8F-%D1%83%D0%BB/%D0%B4%D0%BE%D0%BC-%D0%BA%D1%80%D1%8B%D0%BB%D0%BE%D0%B2%D0%B0",
+    "stage": "B",
+    "title": "переулок Крылова 3",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBPost",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3019775,
+       59.9328445
+      ],
+      [
+       30.3019002,
+       59.9329074
+      ],
+      [
+       30.3018796,
+       59.9329246
+      ],
+      [
+       30.3020022,
+       59.9329619
+      ],
+      [
+       30.3020775,
+       59.9329842
+      ],
+      [
+       30.3020581,
+       59.9330007
+      ],
+      [
+       30.3021783,
+       59.9330362
+      ],
+      [
+       30.3021977,
+       59.9330197
+      ],
+      [
+       30.3023796,
+       59.9330734
+      ],
+      [
+       30.3024864,
+       59.9329836
+      ],
+      [
+       30.3028134,
+       59.9327084
+      ],
+      [
+       30.3028841,
+       59.9326488
+      ],
+      [
+       30.3029627,
+       59.9325827
+      ],
+      [
+       30.303035,
+       59.9325219
+      ],
+      [
+       30.3027649,
+       59.9324416
+      ],
+      [
+       30.3024013,
+       59.9323351
+      ],
+      [
+       30.3020539,
+       59.9322333
+      ],
+      [
+       30.3015458,
+       59.9326668
+      ],
+      [
+       30.3015018,
+       59.9327046
+      ],
+      [
+       30.3017251,
+       59.9327702
+      ],
+      [
+       30.3017713,
+       59.9327834
+      ],
+      [
+       30.3018919,
+       59.9328197
+      ],
+      [
+       30.3019775,
+       59.9328445
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w61650354",
+    "levels": [
+     4.22,
+     5.08
+    ],
+    "style": "arched",
+    "spacing": 3.51,
+    "rise": 2.86,
+    "source": "https://www.academia.edu/82689092/%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B0_%D0%A2_%D0%98_%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B0%D0%BB%D0%B8%D1%82%D1%80%D0%B0_%D0%BF%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_Terra_artis_%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%BE_%D0%B8_%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD_2021_4_%D0%A1_6_18",
+    "stage": "B",
+    "title": "Почтамтская улица 7",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBControl",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3058454,
+       59.9299649
+      ],
+      [
+       30.3056499,
+       59.9299382
+      ],
+      [
+       30.3056987,
+       59.9298578
+      ],
+      [
+       30.3057488,
+       59.9297737
+      ],
+      [
+       30.3062272,
+       59.9298447
+      ],
+      [
+       30.3062175,
+       59.9298731
+      ],
+      [
+       30.3065094,
+       59.9299188
+      ],
+      [
+       30.3066483,
+       59.9299405
+      ],
+      [
+       30.3066779,
+       59.9299181
+      ],
+      [
+       30.3071549,
+       59.9300024
+      ],
+      [
+       30.3073017,
+       59.9298386
+      ],
+      [
+       30.3066331,
+       59.9297233
+      ],
+      [
+       30.3064213,
+       59.9296867
+      ],
+      [
+       30.3058626,
+       59.9295903
+      ],
+      [
+       30.305829,
+       59.9295849
+      ],
+      [
+       30.3058129,
+       59.9296112
+      ],
+      [
+       30.3057232,
+       59.9297689
+      ],
+      [
+       30.3056011,
+       59.9297489
+      ],
+      [
+       30.305535,
+       59.9297677
+      ],
+      [
+       30.3055021,
+       59.9298284
+      ],
+      [
+       30.3054217,
+       59.9299768
+      ],
+      [
+       30.3052919,
+       59.9299588
+      ],
+      [
+       30.3049554,
+       59.9299121
+      ],
+      [
+       30.304909,
+       59.930003
+      ],
+      [
+       30.305056,
+       59.9300244
+      ],
+      [
+       30.3052402,
+       59.9300512
+      ],
+      [
+       30.3053802,
+       59.9300716
+      ],
+      [
+       30.3052545,
+       59.9302933
+      ],
+      [
+       30.3054091,
+       59.930317
+      ],
+      [
+       30.3053984,
+       59.9303408
+      ],
+      [
+       30.3053045,
+       59.9305162
+      ],
+      [
+       30.3055979,
+       59.9305543
+      ],
+      [
+       30.3058913,
+       59.9305924
+      ],
+      [
+       30.3060215,
+       59.9304401
+      ],
+      [
+       30.3060467,
+       59.9304105
+      ],
+      [
+       30.3056384,
+       59.930357
+      ],
+      [
+       30.3058454,
+       59.9299649
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w45574369",
+    "levels": [
+     4.3,
+     5.1,
+     3.8
+    ],
+    "style": "plain",
+    "spacing": 3.63,
+    "rise": 2.68,
+    "source": "https://info.wikireading.ru/41269",
+    "stage": "B",
+    "title": "Государственный контроль",
+    "gates_en_m": [
+     [
+      [
+       -390.8214444191981,
+       -817.213639528023
+      ],
+      [
+       -393.71130547432927,
+       -806.9189479621633
+      ]
+     ],
+     [
+      [
+       -315.8265844119548,
+       -843.4581100206102
+      ],
+      [
+       -322.74177986736686,
+       -821.6766448320056
+      ]
+     ],
+     [
+      [
+       -368.0751581966345,
+       -828.4684916799615
+      ],
+      [
+       -379.0689877114147,
+       -831.7428684009609
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBClinic",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3062094,
+       59.9295466
+      ],
+      [
+       30.3078059,
+       59.929822
+      ],
+      [
+       30.307856,
+       59.9298306
+      ],
+      [
+       30.3081213,
+       59.9298764
+      ],
+      [
+       30.3081456,
+       59.9298646
+      ],
+      [
+       30.3081447,
+       59.9298395
+      ],
+      [
+       30.3081304,
+       59.9294163
+      ],
+      [
+       30.3081202,
+       59.9294021
+      ],
+      [
+       30.3081014,
+       59.9293881
+      ],
+      [
+       30.3080754,
+       59.9293775
+      ],
+      [
+       30.3079859,
+       59.9293568
+      ],
+      [
+       30.3075367,
+       59.9292532
+      ],
+      [
+       30.3067675,
+       59.9290757
+      ],
+      [
+       30.3065765,
+       59.9290316
+      ],
+      [
+       30.3062094,
+       59.9295466
+      ]
+     ],
+     [
+      [
+       30.3073201,
+       59.9296085
+      ],
+      [
+       30.3078178,
+       59.929695
+      ],
+      [
+       30.3078717,
+       59.9297044
+      ],
+      [
+       30.3078797,
+       59.9295011
+      ],
+      [
+       30.3074658,
+       59.929414
+      ],
+      [
+       30.3073375,
+       59.9295852
+      ],
+      [
+       30.3073201,
+       59.9296085
+      ]
+     ],
+     [
+      [
+       30.3063995,
+       59.9294846
+      ],
+      [
+       30.3065842,
+       59.9295164
+      ],
+      [
+       30.3066082,
+       59.9294834
+      ],
+      [
+       30.3071149,
+       59.9295728
+      ],
+      [
+       30.3071313,
+       59.9295499
+      ],
+      [
+       30.3072582,
+       59.9293644
+      ],
+      [
+       30.3067405,
+       59.9292593
+      ],
+      [
+       30.3067672,
+       59.9292225
+      ],
+      [
+       30.3066823,
+       59.9292045
+      ],
+      [
+       30.3066008,
+       59.9291873
+      ],
+      [
+       30.3063995,
+       59.9294846
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r1067885",
+    "levels": [
+     4.0,
+     4.75,
+     4.15
+    ],
+    "style": "arched",
+    "spacing": 3.64,
+    "rise": 2.64,
+    "source": "https://www.medicina-peterburg.ru/meditsinskie-organizatsii-i-uchrezhdeniya/397-gorodskaya-bolnitsa-28-maksimilianovskaya-spb",
+    "stage": "B",
+    "title": "Максимилиановская лечебница",
+    "gates_en_m": [
+     [
+      [
+       -308.31717283825253,
+       -915.6085624112258
+      ],
+      [
+       -313.08029173318596,
+       -901.2584153406275
+      ]
+     ],
+     [
+      [
+       -287.9695878195402,
+       -862.7790648675983
+      ],
+      [
+       -276.4388796076366,
+       -858.8471324457382
+      ]
+     ],
+     [
+      [
+       -249.58038165234748,
+       -846.6161029833372
+      ],
+      [
+       -250.24485363158675,
+       -832.4668494221755
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBLandBank",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3055707,
+       59.9374644
+      ],
+      [
+       30.3058233,
+       59.9375617
+      ],
+      [
+       30.3058613,
+       59.9375763
+      ],
+      [
+       30.3063846,
+       59.9377777
+      ],
+      [
+       30.3064381,
+       59.9377983
+      ],
+      [
+       30.3067373,
+       59.9379115
+      ],
+      [
+       30.3067381,
+       59.9379197
+      ],
+      [
+       30.306739,
+       59.9379279
+      ],
+      [
+       30.3066398,
+       59.9379911
+      ],
+      [
+       30.3066283,
+       59.9379987
+      ],
+      [
+       30.3066045,
+       59.9380144
+      ],
+      [
+       30.3065943,
+       59.9380211
+      ],
+      [
+       30.3061501,
+       59.9383037
+      ],
+      [
+       30.3058662,
+       59.9381962
+      ],
+      [
+       30.3052636,
+       59.9379679
+      ],
+      [
+       30.3049801,
+       59.9378605
+      ],
+      [
+       30.3055707,
+       59.9374644
+      ]
+     ],
+     [
+      [
+       30.306112,
+       59.9380434
+      ],
+      [
+       30.3061169,
+       59.938024
+      ],
+      [
+       30.3060692,
+       59.9380059
+      ],
+      [
+       30.3060329,
+       59.9380134
+      ],
+      [
+       30.305935,
+       59.9379762
+      ],
+      [
+       30.3060993,
+       59.9378676
+      ],
+      [
+       30.3061941,
+       59.9379036
+      ],
+      [
+       30.3062651,
+       59.9379306
+      ],
+      [
+       30.3062857,
+       59.937917
+      ],
+      [
+       30.3063174,
+       59.937929
+      ],
+      [
+       30.3061754,
+       59.9380228
+      ],
+      [
+       30.306183,
+       59.9380506
+      ],
+      [
+       30.3061578,
+       59.9380673
+      ],
+      [
+       30.3061057,
+       59.9380476
+      ],
+      [
+       30.306112,
+       59.9380434
+      ]
+     ],
+     [
+      [
+       30.3054292,
+       59.9378073
+      ],
+      [
+       30.3056886,
+       59.9376331
+      ],
+      [
+       30.3057438,
+       59.9376537
+      ],
+      [
+       30.3058988,
+       59.9377116
+      ],
+      [
+       30.3056422,
+       59.9378839
+      ],
+      [
+       30.3056079,
+       59.9378711
+      ],
+      [
+       30.3056276,
+       59.9378579
+      ],
+      [
+       30.3055695,
+       59.9378361
+      ],
+      [
+       30.3055972,
+       59.9378175
+      ],
+      [
+       30.3055268,
+       59.9377912
+      ],
+      [
+       30.3054765,
+       59.937825
+      ],
+      [
+       30.3054292,
+       59.9378073
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r112183",
+    "levels": [
+     4.76,
+     4.85,
+     4.0,
+     3.61
+    ],
+    "style": "palace",
+    "spacing": 3.34,
+    "rise": 2.7,
+    "source": "https://walkspb.ru/istoriya-peterburga/zd/admiralteyskaya12-14",
+    "stage": "B",
+    "title": "Дворянский земельный банк",
+    "gates_en_m": [
+     [
+      [
+       -329.64235967058164,
+       53.89314899663175
+      ],
+      [
+       -340.2909248341075,
+       67.92078674019695
+      ]
+     ],
+     [
+      [
+       -358.89949127316476,
+       31.45764920385249
+      ],
+      [
+       -365.4674876832086,
+       40.08152093347246
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBDuke",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.307318,
+       59.9382943
+      ],
+      [
+       30.307471,
+       59.9381958
+      ],
+      [
+       30.3078377,
+       59.9383369
+      ],
+      [
+       30.3079058,
+       59.9383632
+      ],
+      [
+       30.3080754,
+       59.9384287
+      ],
+      [
+       30.3079719,
+       59.938496
+      ],
+      [
+       30.3079238,
+       59.9385273
+      ],
+      [
+       30.3077447,
+       59.9384569
+      ],
+      [
+       30.3076952,
+       59.9384904
+      ],
+      [
+       30.3077608,
+       59.9385162
+      ],
+      [
+       30.3076528,
+       59.9385864
+      ],
+      [
+       30.3075855,
+       59.9385625
+      ],
+      [
+       30.3075086,
+       59.9386135
+      ],
+      [
+       30.3076846,
+       59.9386829
+      ],
+      [
+       30.3076288,
+       59.938718
+      ],
+      [
+       30.3074841,
+       59.9388091
+      ],
+      [
+       30.3071888,
+       59.9386972
+      ],
+      [
+       30.3068884,
+       59.9385834
+      ],
+      [
+       30.3071522,
+       59.9384056
+      ],
+      [
+       30.3073514,
+       59.9384768
+      ],
+      [
+       30.307518,
+       59.9383674
+      ],
+      [
+       30.307318,
+       59.9382943
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w33112677",
+    "levels": [
+     4.42,
+     5.67,
+     4.25
+    ],
+    "style": "palace",
+    "spacing": 3.76,
+    "rise": 3.05,
+    "source": "https://walkspb.ru/istoriya-peterburga/zd/admiralteyskaya8",
+    "stage": "B",
+    "title": "Мало-Михайловский дворец",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBPerin",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3289953,
+       59.9338062
+      ],
+      [
+       30.3291131,
+       59.9337696
+      ],
+      [
+       30.3292312,
+       59.9337315
+      ],
+      [
+       30.3290705,
+       59.9336022
+      ],
+      [
+       30.3290538,
+       59.933608
+      ],
+      [
+       30.32846,
+       59.9331257
+      ],
+      [
+       30.3280058,
+       59.9327627
+      ],
+      [
+       30.3280219,
+       59.932756
+      ],
+      [
+       30.3278606,
+       59.9326254
+      ],
+      [
+       30.3278293,
+       59.9326336
+      ],
+      [
+       30.3278039,
+       59.9326169
+      ],
+      [
+       30.3277771,
+       59.9326081
+      ],
+      [
+       30.3277355,
+       59.9326057
+      ],
+      [
+       30.3276877,
+       59.9326114
+      ],
+      [
+       30.327656,
+       59.9326264
+      ],
+      [
+       30.3276401,
+       59.9326468
+      ],
+      [
+       30.3276427,
+       59.9326676
+      ],
+      [
+       30.3276584,
+       59.932687
+      ],
+      [
+       30.3276271,
+       59.9326965
+      ],
+      [
+       30.3277884,
+       59.9328281
+      ],
+      [
+       30.3278097,
+       59.9328205
+      ],
+      [
+       30.3288533,
+       59.9336679
+      ],
+      [
+       30.3288335,
+       59.933675
+      ],
+      [
+       30.3289953,
+       59.9338062
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w53610230",
+    "levels": [
+     4.67,
+     3.89
+    ],
+    "style": "hall",
+    "spacing": 4.08,
+    "rise": 2.17,
+    "source": "https://pastvu.com/p/813024",
+    "stage": "B",
+    "title": "Перинные ряды",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtBService",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3298754,
+       59.9316992
+      ],
+      [
+       30.3300133,
+       59.9316126
+      ],
+      [
+       30.3298998,
+       59.9315624
+      ],
+      [
+       30.3304354,
+       59.9312943
+      ],
+      [
+       30.3305328,
+       59.9312442
+      ],
+      [
+       30.3308562,
+       59.9310746
+      ],
+      [
+       30.3309023,
+       59.9310966
+      ],
+      [
+       30.3310251,
+       59.9310324
+      ],
+      [
+       30.3309762,
+       59.9310102
+      ],
+      [
+       30.3311251,
+       59.9309303
+      ],
+      [
+       30.3311793,
+       59.9309564
+      ],
+      [
+       30.3312955,
+       59.9308948
+      ],
+      [
+       30.3312437,
+       59.9308666
+      ],
+      [
+       30.3318197,
+       59.9305803
+      ],
+      [
+       30.3318813,
+       59.9306109
+      ],
+      [
+       30.3320202,
+       59.9305405
+      ],
+      [
+       30.3319716,
+       59.9305164
+      ],
+      [
+       30.3320315,
+       59.9304862
+      ],
+      [
+       30.3323862,
+       59.9303064
+      ],
+      [
+       30.3324357,
+       59.9303309
+      ],
+      [
+       30.3325636,
+       59.9302661
+      ],
+      [
+       30.3325084,
+       59.9302388
+      ],
+      [
+       30.332967,
+       59.9300064
+      ],
+      [
+       30.3330224,
+       59.9300339
+      ],
+      [
+       30.3331597,
+       59.9299643
+      ],
+      [
+       30.3331044,
+       59.929937
+      ],
+      [
+       30.3334584,
+       59.9297576
+      ],
+      [
+       30.3335027,
+       59.9297796
+      ],
+      [
+       30.3336461,
+       59.9297069
+      ],
+      [
+       30.3335929,
+       59.9296806
+      ],
+      [
+       30.3336879,
+       59.9296324
+      ],
+      [
+       30.3338052,
+       59.929573
+      ],
+      [
+       30.3338506,
+       59.9295955
+      ],
+      [
+       30.3340188,
+       59.9295103
+      ],
+      [
+       30.3338107,
+       59.9294073
+      ],
+      [
+       30.3335266,
+       59.9295512
+      ],
+      [
+       30.3318505,
+       59.9304007
+      ],
+      [
+       30.3316848,
+       59.9304846
+      ],
+      [
+       30.3295593,
+       59.9315615
+      ],
+      [
+       30.3298178,
+       59.931675
+      ],
+      [
+       30.3298754,
+       59.9316992
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w66519293",
+    "levels": [
+     4.7,
+     3.9
+    ],
+    "style": "plain",
+    "spacing": 4.28,
+    "rise": 2.52,
+    "source": "https://www.saintcapybaras.com/Home/GetStateExamination/8886?page=81#page=72",
+    "stage": "B",
+    "title": "Садовая улица 26",
+    "gates_en_m": [
+     [
+      [
+       1104.38350761089,
+       -758.3113159153928
+      ],
+      [
+       1094.2653430533037,
+       -767.8399705070973
+      ]
+     ],
+     [
+      [
+       1188.0184680393215,
+       -862.4548000838668
+      ],
+      [
+       1197.0352116096728,
+       -853.4053145260766
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCLopatin",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3454219,
+       59.933209
+      ],
+      [
+       30.3452464,
+       59.9332321
+      ],
+      [
+       30.3451318,
+       59.9332471
+      ],
+      [
+       30.3451272,
+       59.9332383
+      ],
+      [
+       30.3449973,
+       59.9332554
+      ],
+      [
+       30.3448116,
+       59.9332798
+      ],
+      [
+       30.3446229,
+       59.9333046
+      ],
+      [
+       30.3444917,
+       59.9333219
+      ],
+      [
+       30.3444963,
+       59.9333308
+      ],
+      [
+       30.3443442,
+       59.9333508
+      ],
+      [
+       30.3442395,
+       59.9333646
+      ],
+      [
+       30.3442819,
+       59.9334481
+      ],
+      [
+       30.3443174,
+       59.933518
+      ],
+      [
+       30.3443275,
+       59.933538
+      ],
+      [
+       30.3445751,
+       59.9335079
+      ],
+      [
+       30.3446822,
+       59.9334964
+      ],
+      [
+       30.344688,
+       59.9335104
+      ],
+      [
+       30.3454288,
+       59.9334165
+      ],
+      [
+       30.3454436,
+       59.9334432
+      ],
+      [
+       30.3455329,
+       59.9334313
+      ],
+      [
+       30.3454219,
+       59.933209
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w60198689",
+    "levels": [
+     4.65,
+     4.35,
+     3.98,
+     3.55
+    ],
+    "style": "store",
+    "spacing": 3.42,
+    "rise": 2.71,
+    "source": "https://lsr-pm.ru/upload/iblock/9de/fx39c7xbq3j2t3jdrps5pucvqx3k4n01.pdf#page=5",
+    "stage": "C",
+    "title": "Дом Лопатина",
+    "gates_en_m": [
+     [
+      [
+       1822.999836747227,
+       -447.87322054031563
+      ],
+      [
+       1828.5021988792269,
+       -425.2794257663478
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCLopatinWing",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3443275,
+       59.933538
+      ],
+      [
+       30.3443043,
+       59.9335477
+      ],
+      [
+       30.3442798,
+       59.9335579
+      ],
+      [
+       30.3443259,
+       59.9336761
+      ],
+      [
+       30.3443673,
+       59.933775
+      ],
+      [
+       30.3444557,
+       59.9339866
+      ],
+      [
+       30.3448376,
+       59.9339394
+      ],
+      [
+       30.3459552,
+       59.9338011
+      ],
+      [
+       30.3459393,
+       59.9337533
+      ],
+      [
+       30.3458836,
+       59.9337413
+      ],
+      [
+       30.3447016,
+       59.9338889
+      ],
+      [
+       30.3446618,
+       59.9337553
+      ],
+      [
+       30.3447695,
+       59.9337465
+      ],
+      [
+       30.3448329,
+       59.9337413
+      ],
+      [
+       30.3448688,
+       59.9337792
+      ],
+      [
+       30.3458955,
+       59.9336616
+      ],
+      [
+       30.3459592,
+       59.9336835
+      ],
+      [
+       30.3460109,
+       59.9338051
+      ],
+      [
+       30.3461223,
+       59.9337932
+      ],
+      [
+       30.3460622,
+       59.9336322
+      ],
+      [
+       30.3460393,
+       59.933571
+      ],
+      [
+       30.3456289,
+       59.9336217
+      ],
+      [
+       30.3455329,
+       59.9334313
+      ],
+      [
+       30.3454436,
+       59.9334432
+      ],
+      [
+       30.3454174,
+       59.9334468
+      ],
+      [
+       30.3454896,
+       59.9335838
+      ],
+      [
+       30.3447521,
+       59.9336688
+      ],
+      [
+       30.3446419,
+       59.9336815
+      ],
+      [
+       30.3446274,
+       59.9336437
+      ],
+      [
+       30.3445751,
+       59.9335079
+      ],
+      [
+       30.3443275,
+       59.933538
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w60198691",
+    "levels": [
+     4.38,
+     4.26,
+     3.82,
+     3.61
+    ],
+    "style": "arched",
+    "spacing": 3.39,
+    "rise": 2.64,
+    "source": "https://lsr-pm.ru/upload/iblock/9de/fx39c7xbq3j2t3jdrps5pucvqx3k4n01.pdf#page=5",
+    "stage": "C",
+    "title": "набережная реки Фонтанки 40/68",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCStepanov",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3444557,
+       59.9339866
+      ],
+      [
+       30.3444712,
+       59.9340274
+      ],
+      [
+       30.3445119,
+       59.9341342
+      ],
+      [
+       30.3445255,
+       59.9341699
+      ],
+      [
+       30.3445681,
+       59.9342818
+      ],
+      [
+       30.3449065,
+       59.9342402
+      ],
+      [
+       30.3449732,
+       59.9342321
+      ],
+      [
+       30.3455811,
+       59.934158
+      ],
+      [
+       30.3455678,
+       59.9341255
+      ],
+      [
+       30.3455453,
+       59.9340703
+      ],
+      [
+       30.3451036,
+       59.9341301
+      ],
+      [
+       30.3451155,
+       59.934152
+      ],
+      [
+       30.3447852,
+       59.9341899
+      ],
+      [
+       30.3447613,
+       59.9341441
+      ],
+      [
+       30.3448409,
+       59.9341341
+      ],
+      [
+       30.3448887,
+       59.9341102
+      ],
+      [
+       30.3448807,
+       59.9340823
+      ],
+      [
+       30.344817,
+       59.9340703
+      ],
+      [
+       30.3447454,
+       59.9340743
+      ],
+      [
+       30.3447253,
+       59.9340326
+      ],
+      [
+       30.3447175,
+       59.9340165
+      ],
+      [
+       30.3448091,
+       59.9340205
+      ],
+      [
+       30.3450598,
+       59.9339886
+      ],
+      [
+       30.3450677,
+       59.9340105
+      ],
+      [
+       30.3459592,
+       59.9338929
+      ],
+      [
+       30.3459751,
+       59.933863
+      ],
+      [
+       30.3459552,
+       59.9338011
+      ],
+      [
+       30.3448376,
+       59.9339394
+      ],
+      [
+       30.3444557,
+       59.9339866
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w96123583",
+    "levels": [
+     4.5,
+     4.04,
+     3.68,
+     3.6
+    ],
+    "style": "palace",
+    "spacing": 3.38,
+    "rise": 2.83,
+    "source": "https://petersburg24.ru/place/dohodnyj-dom-stepanova",
+    "stage": "C",
+    "title": "Доходный дом Степанова",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCInstitute",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3454652,
+       59.9359497
+      ],
+      [
+       30.3461609,
+       59.9359161
+      ],
+      [
+       30.346141,
+       59.9358256
+      ],
+      [
+       30.3461335,
+       59.9357917
+      ],
+      [
+       30.3455091,
+       59.9358286
+      ],
+      [
+       30.3454979,
+       59.9357826
+      ],
+      [
+       30.3454772,
+       59.9356971
+      ],
+      [
+       30.345521,
+       59.9356951
+      ],
+      [
+       30.3455091,
+       59.9356512
+      ],
+      [
+       30.3456022,
+       59.9356471
+      ],
+      [
+       30.3457401,
+       59.935641
+      ],
+      [
+       30.3459588,
+       59.9356313
+      ],
+      [
+       30.3460901,
+       59.9356233
+      ],
+      [
+       30.3460702,
+       59.9355415
+      ],
+      [
+       30.3459826,
+       59.9355236
+      ],
+      [
+       30.3456125,
+       59.9355356
+      ],
+      [
+       30.3455528,
+       59.9353462
+      ],
+      [
+       30.3456364,
+       59.9353402
+      ],
+      [
+       30.3457041,
+       59.9353222
+      ],
+      [
+       30.3457279,
+       59.9352903
+      ],
+      [
+       30.3457041,
+       59.9352604
+      ],
+      [
+       30.3456404,
+       59.9352485
+      ],
+      [
+       30.3455966,
+       59.9352704
+      ],
+      [
+       30.345521,
+       59.9352744
+      ],
+      [
+       30.3454414,
+       59.9350391
+      ],
+      [
+       30.3454931,
+       59.9350351
+      ],
+      [
+       30.3454653,
+       59.9349414
+      ],
+      [
+       30.3454096,
+       59.9349494
+      ],
+      [
+       30.3453459,
+       59.9347401
+      ],
+      [
+       30.3454613,
+       59.9347321
+      ],
+      [
+       30.3455409,
+       59.9347082
+      ],
+      [
+       30.3455329,
+       59.9346703
+      ],
+      [
+       30.3454573,
+       59.9346484
+      ],
+      [
+       30.3454016,
+       59.9346703
+      ],
+      [
+       30.345326,
+       59.9346723
+      ],
+      [
+       30.3452629,
+       59.9344411
+      ],
+      [
+       30.3451897,
+       59.934446
+      ],
+      [
+       30.3451783,
+       59.934406
+      ],
+      [
+       30.3450554,
+       59.9344171
+      ],
+      [
+       30.3450435,
+       59.9343872
+      ],
+      [
+       30.3449718,
+       59.9343952
+      ],
+      [
+       30.3449349,
+       59.9343076
+      ],
+      [
+       30.3449065,
+       59.9342402
+      ],
+      [
+       30.3445681,
+       59.9342818
+      ],
+      [
+       30.344592,
+       59.934342
+      ],
+      [
+       30.3446273,
+       59.9344307
+      ],
+      [
+       30.3448302,
+       59.9344148
+      ],
+      [
+       30.3449504,
+       59.9347819
+      ],
+      [
+       30.3449946,
+       59.9349167
+      ],
+      [
+       30.3449536,
+       59.9349203
+      ],
+      [
+       30.3449046,
+       59.9349245
+      ],
+      [
+       30.3449198,
+       59.9349703
+      ],
+      [
+       30.344934,
+       59.9350131
+      ],
+      [
+       30.3449468,
+       59.9350517
+      ],
+      [
+       30.3449604,
+       59.9350927
+      ],
+      [
+       30.3450099,
+       59.9350887
+      ],
+      [
+       30.3450515,
+       59.9350853
+      ],
+      [
+       30.3450957,
+       59.935229
+      ],
+      [
+       30.345207,
+       59.9355917
+      ],
+      [
+       30.3450078,
+       59.935607
+      ],
+      [
+       30.3450714,
+       59.9358079
+      ],
+      [
+       30.3450859,
+       59.9358536
+      ],
+      [
+       30.3451236,
+       59.9359725
+      ],
+      [
+       30.3454652,
+       59.9359497
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r3801087",
+    "levels": [
+     4.2,
+     5.75,
+     4.6
+    ],
+    "style": "order",
+    "spacing": 4.18,
+    "rise": 3.04,
+    "source": "https://base.garant.ru/408225999/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+    "stage": "C",
+    "title": "Екатерининский институт",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCStarov",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3448983,
+       59.9381092
+      ],
+      [
+       30.3441801,
+       59.9379547
+      ],
+      [
+       30.3441356,
+       59.9379372
+      ],
+      [
+       30.3441039,
+       59.9379118
+      ],
+      [
+       30.3442676,
+       59.937437
+      ],
+      [
+       30.3442969,
+       59.9373476
+      ],
+      [
+       30.3446714,
+       59.9373716
+      ],
+      [
+       30.3456619,
+       59.9374374
+      ],
+      [
+       30.3456233,
+       59.9375713
+      ],
+      [
+       30.3455826,
+       59.9377123
+      ],
+      [
+       30.345366,
+       59.9376946
+      ],
+      [
+       30.3453692,
+       59.937683
+      ],
+      [
+       30.3453754,
+       59.9376608
+      ],
+      [
+       30.3454079,
+       59.9375437
+      ],
+      [
+       30.3454208,
+       59.9374972
+      ],
+      [
+       30.3454282,
+       59.9374706
+      ],
+      [
+       30.3453975,
+       59.9374687
+      ],
+      [
+       30.3453901,
+       59.9374951
+      ],
+      [
+       30.3451692,
+       59.9374814
+      ],
+      [
+       30.3451747,
+       59.9374589
+      ],
+      [
+       30.3451593,
+       59.9374579
+      ],
+      [
+       30.3451537,
+       59.9374804
+      ],
+      [
+       30.345142,
+       59.9375193
+      ],
+      [
+       30.3451345,
+       59.9375445
+      ],
+      [
+       30.3451939,
+       59.9375456
+      ],
+      [
+       30.3451799,
+       59.9376561
+      ],
+      [
+       30.345178,
+       59.9376714
+      ],
+      [
+       30.3450518,
+       59.9376725
+      ],
+      [
+       30.3450282,
+       59.9377435
+      ],
+      [
+       30.3448983,
+       59.9381092
+      ]
+     ],
+     [
+      [
+       30.3447966,
+       59.9379277
+      ],
+      [
+       30.3447343,
+       59.9379163
+      ],
+      [
+       30.3444659,
+       59.9378674
+      ],
+      [
+       30.3444588,
+       59.9378587
+      ],
+      [
+       30.3444516,
+       59.93785
+      ],
+      [
+       30.3445329,
+       59.9375997
+      ],
+      [
+       30.3446314,
+       59.9376125
+      ],
+      [
+       30.3446568,
+       59.9375456
+      ],
+      [
+       30.3445615,
+       59.9375377
+      ],
+      [
+       30.3445837,
+       59.9374851
+      ],
+      [
+       30.3444947,
+       59.9374756
+      ],
+      [
+       30.3445073,
+       59.9374521
+      ],
+      [
+       30.344517,
+       59.9374342
+      ],
+      [
+       30.3448317,
+       59.9374541
+      ],
+      [
+       30.3448524,
+       59.9374492
+      ],
+      [
+       30.344861,
+       59.9374249
+      ],
+      [
+       30.3448707,
+       59.9374255
+      ],
+      [
+       30.3448804,
+       59.9374261
+      ],
+      [
+       30.344854,
+       59.9375012
+      ],
+      [
+       30.3448411,
+       59.9375377
+      ],
+      [
+       30.3448348,
+       59.9376586
+      ],
+      [
+       30.3448295,
+       59.9376853
+      ],
+      [
+       30.3448125,
+       59.9377717
+      ],
+      [
+       30.3448411,
+       59.9377924
+      ],
+      [
+       30.3448337,
+       59.9378148
+      ],
+      [
+       30.3447966,
+       59.9379277
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r1386334",
+    "levels": [
+     4.44,
+     4.65,
+     3.8,
+     3.52
+    ],
+    "style": "arched",
+    "spacing": 3.61,
+    "rise": 2.6,
+    "source": "https://photoprogulki.narod.ru/spb_fontanka8a.htm",
+    "stage": "C",
+    "title": "Дом Старова",
+    "gates_en_m": [
+     [
+      [
+       1782.617495154405,
+       48.61778660077892
+      ],
+      [
+       1801.0325947292051,
+       46.755436722313675
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCF30",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3431833,
+       59.9389233
+      ],
+      [
+       30.3439904,
+       59.9389387
+      ],
+      [
+       30.3440569,
+       59.9389389
+      ],
+      [
+       30.3440597,
+       59.9388931
+      ],
+      [
+       30.3440634,
+       59.9388335
+      ],
+      [
+       30.3440648,
+       59.9387966
+      ],
+      [
+       30.3440686,
+       59.938707
+      ],
+      [
+       30.3440743,
+       59.938555
+      ],
+      [
+       30.3437332,
+       59.9385484
+      ],
+      [
+       30.3436801,
+       59.9385475
+      ],
+      [
+       30.3435412,
+       59.9386517
+      ],
+      [
+       30.343395,
+       59.9387632
+      ],
+      [
+       30.3431833,
+       59.9389233
+      ]
+     ],
+     [
+      [
+       30.3435249,
+       59.9388607
+      ],
+      [
+       30.3436716,
+       59.9387288
+      ],
+      [
+       30.3436971,
+       59.9387059
+      ],
+      [
+       30.3437256,
+       59.9386802
+      ],
+      [
+       30.3437986,
+       59.9386803
+      ],
+      [
+       30.3439443,
+       59.9386824
+      ],
+      [
+       30.3439436,
+       59.9387159
+      ],
+      [
+       30.3439406,
+       59.9388715
+      ],
+      [
+       30.3439112,
+       59.9388707
+      ],
+      [
+       30.3435249,
+       59.9388607
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "r1392421",
+    "levels": [
+     4.03,
+     4.65,
+     3.82
+    ],
+    "style": "plain",
+    "spacing": 3.52,
+    "rise": 2.38,
+    "source": "https://www.photoprogulki.narod.ru/spb_fontanka7.htm",
+    "stage": "C",
+    "title": "набережная реки Фонтанки 30",
+    "gates_en_m": [
+     [
+      [
+       1741.5354471001297,
+       160.7394511433072
+      ],
+      [
+       1751.7852691862233,
+       165.70096834409492
+      ]
+     ]
+    ],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FExtCF28",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.3431255,
+       59.9392382
+      ],
+      [
+       30.3432081,
+       59.9391763
+      ],
+      [
+       30.3432495,
+       59.9391763
+      ],
+      [
+       30.3434209,
+       59.9390332
+      ],
+      [
+       30.3434959,
+       59.9389706
+      ],
+      [
+       30.3435592,
+       59.9389718
+      ],
+      [
+       30.3435572,
+       59.9389968
+      ],
+      [
+       30.3435917,
+       59.939014
+      ],
+      [
+       30.34384,
+       59.9390179
+      ],
+      [
+       30.34384,
+       59.9390308
+      ],
+      [
+       30.34384,
+       59.9390452
+      ],
+      [
+       30.3437384,
+       59.9390452
+      ],
+      [
+       30.3437156,
+       59.9390588
+      ],
+      [
+       30.3437127,
+       59.939203
+      ],
+      [
+       30.3436784,
+       59.9392028
+      ],
+      [
+       30.3436789,
+       59.9391756
+      ],
+      [
+       30.3436575,
+       59.9391626
+      ],
+      [
+       30.3433428,
+       59.9391629
+      ],
+      [
+       30.3433173,
+       59.9391785
+      ],
+      [
+       30.3433152,
+       59.9392371
+      ],
+      [
+       30.3436518,
+       59.9392321
+      ],
+      [
+       30.3438676,
+       59.9392288
+      ],
+      [
+       30.3439471,
+       59.9392276
+      ],
+      [
+       30.3439767,
+       59.9392272
+      ],
+      [
+       30.3439804,
+       59.9391378
+      ],
+      [
+       30.3439857,
+       59.9390331
+      ],
+      [
+       30.3439904,
+       59.9389387
+      ],
+      [
+       30.3431833,
+       59.9389233
+      ],
+      [
+       30.3431514,
+       59.9389488
+      ],
+      [
+       30.3430219,
+       59.9390525
+      ],
+      [
+       30.3428049,
+       59.9392264
+      ],
+      [
+       30.3431255,
+       59.9392382
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "ref": "w96696167",
+    "levels": [
+     4.27,
+     4.25,
+     3.97,
+     3.48
+    ],
+    "style": "hotel",
+    "spacing": 3.81,
+    "rise": 2.53,
+    "source": "https://www.photoprogulki.narod.ru/spb_fontanka7.htm",
+    "stage": "C",
+    "title": "набережная реки Фонтанки 28",
+    "gates_en_m": [],
+    "status": "1917 existence reviewed, dimensions provisional",
+    "outline_source": "OSM / Completion_A",
+    "height_type": "model metres"
+   }
+  }
+ ]
+}

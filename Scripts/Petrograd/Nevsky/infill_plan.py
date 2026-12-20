@@ -153,7 +153,10 @@ def passage_ways():
 
 @lru_cache(None)
 def tunnels(key):
-    rings = walls(key)
+    return find_passages(walls(key))
+
+
+def find_passages(rings):
     xs, ys = zip(*rings[0])
     bounds = min(xs) - 0.1, max(xs) + 0.1, min(ys) - 0.1, max(ys) + 0.1
     result = {}

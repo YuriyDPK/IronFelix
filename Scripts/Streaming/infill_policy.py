@@ -1,7 +1,7 @@
 """Streaming changes for the main map only. Keep the driveable surface and its exact collision together."""
 
 from pathlib import Path
-import json
+import json, os
 import unreal as u
 
 GROUND = {"Shore", "IRoad", "EEast", "EWest", "CEast", "CWest", "PQuay", "FVolynGround"}
@@ -34,12 +34,31 @@ def preflight():
     subset = {k: v for k, v in old.items() if v["parts"] and v["parts"][0]["name"].startswith("SM_Nev_")}
     assert len(subset) == 231 and len(north) == 286
     accepted = set(subset) | set(north)
-    new = json.loads((SAVED / "Infill/Build/imported.json").read_text())
+    stage = os.getenv("NEV_ADDITION")
+    base = SAVED / "Infill/Build"
+    if stage:
+        assert stage in ("A", "BC")
+        base = SAVED / "Continuous" / stage / "Full"
+    new = json.loads((base / "imported.json").read_text())
     assert not accepted.intersection(new)
     actual = set(rows)
     assert accepted <= actual <= (accepted | set(new)), "Unknown key or accepted actor missing"
-    if actual not in (accepted, accepted | set(new)):
-        # When extending an existing delivery, require its entire previous key set.
+    if stage:
+        # Apply the same guard on the second pass. A missing base layer must
+        # never be mistaken for an empty world that is safe to repopulate.
+        previous = set(json.loads((base / "previous.json").read_text()))
+        assert len(previous) >= 554 and previous < new.keys()
+        receipt = base / "installed.json"
+        installed = set(json.loads(receipt.read_text())) if receipt.exists() else previous
+        assert previous <= installed <= new.keys(), "Refusing to remove installed actors"
+        assert actual in (accepted | installed, accepted | set(new)), "Partial generation"
+        for k in previous:
+            a = rows[k]
+            if "Nevsky_Manual" in map(str, a.tags):
+                continue
+            comp = a.static_mesh_component
+            assert comp.static_mesh.get_path_name().split(".")[0] == new[k]["path"], k
+    elif actual not in (accepted, accepted | set(new)):
         if any(k.startswith("FBlock") for k in new):
             previous = {k for k in new if not k.startswith(("FBlock", "FPadr", "FStreetMore"))}
             assert len(previous) == 126, "Unexpected layout before quarter extension"
@@ -59,7 +78,11 @@ def preflight():
         )
         if k in north:
             info = north[k]
-            assert comp.static_mesh.get_path_name().split(".")[0] == info["path"], k
+            paths={info["path"]}
+            if stage=="BC" and k=="DGround13_0":
+                assert "Nevsky_Manual" not in map(str,a.tags)
+                paths.add(json.loads((base/"shore.json").read_text())["path"])
+            assert comp.static_mesh.get_path_name().split(".")[0] in paths,k
             loc = info["location"]
             count = len(info.get("instances", [None]))
         else:
@@ -108,6 +131,7 @@ def support(verify=False):
     rows = keys()
     required = GROUND | DECKS | {k for k in rows if k.startswith(("DGround", "DApproach"))}
     assert len(required) == 130 and required <= set(rows)
+    required.update({"FExtBBridge","FExtCBridge"} & rows.keys())
     required.update(k for k in rows if k.startswith("FPad"))
     changed = 0
     for k in sorted(required):

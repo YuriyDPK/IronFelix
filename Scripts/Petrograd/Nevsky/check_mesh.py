@@ -25,10 +25,10 @@ scene = (
     )
     / ("Preview/Nevsky.blend" if "preview" in sys.argv else "Build/Nevsky.blend")
 )
-bpy.ops.wm.open_mainfile(filepath=str(scene))
-for ob in bpy.context.scene.objects:
-    if ob.type != "MESH":
-        continue
+for opt in sys.argv:
+    if opt.startswith("extend="):
+        scene=Path(__file__).resolve().parents[3] / "Saved/Continuous" / opt.split("=")[1] / "Build/Nevsky.blend"
+def check_object(ob):
     data = ob.data
     data.calc_loop_triangles()
     uv = data.uv_layers.active.data
@@ -56,3 +56,8 @@ for ob in bpy.context.scene.objects:
         round(worst * 1000, 4),
     )
     assert flat == 0 and bad == 0
+
+if __name__=="__main__":
+    bpy.ops.wm.open_mainfile(filepath=str(scene))
+    for ob in bpy.context.scene.objects:
+        if ob.type=="MESH":check_object(ob)

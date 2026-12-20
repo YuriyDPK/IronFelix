@@ -40,8 +40,16 @@ def preflight():
     assert accepted <= actual <= (accepted | set(new)), "Unknown key or accepted actor missing"
     if actual not in (accepted, accepted | set(new)):
         # When extending an existing delivery, require its entire previous key set.
-        previous = json.loads((SAVED / "Infill/First/imported.json").read_text())
-        assert actual == accepted | set(previous), "Incomplete previous delivery"
+        if any(k.startswith("FBlock") for k in new):
+            previous = {k for k in new if not k.startswith(("FBlock", "FPadr", "FStreetMore"))}
+            assert len(previous) == 126, "Unexpected layout before quarter extension"
+            for k in previous:
+                a = rows[k]
+                if "Nevsky_Manual" not in map(str, a.tags):
+                    assert a.static_mesh_component.static_mesh.get_path_name().split(".")[0] == new[k]["path"], k
+        else:
+            previous = set(json.loads((SAVED / "Infill/First/imported.json").read_text()))
+        assert actual == accepted | previous, "Incomplete previous delivery"
     for k in accepted:
         a = rows[k]
         comp = (

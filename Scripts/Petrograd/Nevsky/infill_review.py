@@ -36,7 +36,7 @@ PANOS = {
 SAMPLES = list(VIEWS)[:4]
 
 
-def street_plan(cameras):
+def street_plan(cameras, titles=NEW, quarters=False):
     """Use the game atlas transform and the positions actually visited in PIE."""
     sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "Interface"))
     from atlas import en_point, pixel, size
@@ -56,9 +56,14 @@ def street_plan(cameras):
 
     districts = {"K": "Волынский", "Q": "Мойка", "M": "Миллионная", "R": "Садовая",
                  "I": "Почтамт", "S": "Казанская"}
+    if quarters:
+        districts = {"S": "Южная часть", "I": "Исаакиевская", "R": "Садовая",
+                     "P": "Дворцовая", "N": "Конюшенные", "T": "У дворца"}
     corners = {k: [] for k in districts}
     shapes, gates = [], []
     for key, desc in LOTS.items():
+        if key.startswith("FBlock") != quarters:
+            continue
         rings = walls(key)
         corners[desc["district"]].extend(map(pos, rings[0]))
         addr = source()[desc["ref"]]["properties"]["address"]
@@ -81,7 +86,7 @@ def street_plan(cameras):
     <g fill="#8d2418" fill-opacity=".92" fill-rule="evenodd" stroke="#542821" stroke-width=".8">{''.join(shapes)}</g>
     <g stroke="#ffefbc" stroke-width="5" fill="none" pointer-events="none">{''.join(gates)}</g>"""
     for k, (x, y) in markers.items():
-        result += (f'<a href="#view-{k}"><title>{escape(NEW[k])}</title>'
+        result += (f'<a href="#view-{k}"><title>{escape(titles[k])}</title>'
                    f'<circle cx="{x}" cy="{y}" r="16" stroke="#fff4e0" stroke-width="5" fill="#133f43"/></a>')
     return result + """</svg>
     <script>
@@ -153,9 +158,9 @@ def read(tag, extended):
     return result
 
 
-def game_table():
-    report = SAVED / "Streaming/InfillRoadFinal.csv"
-    if not report.exists():
+def game_table(tag="InfillRoadFinal"):
+    report = SAVED / ("Streaming/" + tag + ".csv")
+    if tag == "InfillRoadFinal" and not report.exists():
         report = SAVED / "Streaming/InfillTrip.csv"
     if not report.exists():
         return ""
@@ -164,7 +169,7 @@ def game_table():
     with report.open(encoding="utf-8-sig") as src:
         data = {r["scene"]: r for r in csv.DictReader(src) if r["run"] == "all"}
     assert data.keys() == labels.keys()
-    header = ("Режим", "FPS", "1% low", "Кадр", "p95", "GT", "RT", "GPU", "МиБ", "Пик ожидания")
+    header = ("Режим", "FPS", "1% low", "Кадр", "p95", "Макс.", "GT", "RT", "GPU", "МиБ", "Пик ожидания")
     html = """<h2>Отдельная игра</h2>
     <p>Mac Development, 1280 × 720, 75%, профиль M4. По три повтора каждого режима.
     Время в миллисекундах, память процесса в МиБ. Ожидание учитывается от запроса видимости ячейки.
@@ -172,9 +177,26 @@ def game_table():
     <div style="overflow:auto"><table><tr>""" + "".join(f"<th>{h}</th>" for h in header) + "</tr>"
     for k, label in labels.items():
         row = data[k]
-        values = [float(row[m]) for m in "fps low frame p95 gt rt gpu mb waitmax".split()]
+        values = [float(row[m]) for m in "fps low frame p95 max gt rt gpu mb waitmax".split()]
         html += f"<tr><td>{label}</td>" + "".join(f"<td>{x:.2f}</td>" for x in values) + "</tr>"
     return html + f'</table></div><p><a href="../Streaming/{report.name}">Все заезды и значения</a></p>'
+
+
+HEADER = """<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>IronFelix · Улицы и дворы</title><style>
+body{max-width:1460px;margin:auto;padding:3vw;background:#f2eee5;color:#282924;font:17px/1.5 system-ui}
+h1,h2{font:normal clamp(34px,4.5vw,73px)/1.07 Georgia;letter-spacing:-.03em;margin:28px 0}
+h2{font-size:clamp(28px,3vw,48px);margin-top:58px}nav{display:flex;flex-wrap:wrap;gap:26px;padding:13px 0;border-block:1px solid #ada693}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}figure{margin:0 0 16px}
+figcaption{padding-top:6px}img{display:block;width:100%;border-radius:3px}p{max-width:85ch}
+button{font:inherit;border:1px solid #675d4a;background:none;padding:6px 10px;margin:0 6px 10px 0;cursor:pointer}
+button[aria-pressed=true]{color:white;background:#742e22}#plan{display:block;background:#e1d6b8;max-height:76vh}
+#plan path:hover{fill:#ba5342}#plan circle:hover{fill:#cf7b2c}figure:target{outline:2px solid #963;outline-offset:4px}
+a,b{color:#8f3022}b{font-size:13px;letter-spacing:1px}table{border-collapse:collapse;font:15px system-ui;font-variant-numeric:tabular-nums;width:100%}
+td,th{padding:9px 10px;text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}
+tr:nth-child(even){background:#e5dfd1}th{border-bottom:1px solid #827d6a}@media(max-width:700px){main{grid-template-columns:1fr}}
+</style><b>IRONFELIX　 /　 ПЕТРОГРАД　 /　 КОНЕЦ ДЕКАБРЯ 1917</b>
+"""
 
 
 def page():
@@ -191,21 +213,7 @@ def page():
         back = ' · <a href="#areas">К плану</a>' if ident else ""
         return f'<figure{anchor}><a href="{file}"><img loading="lazy" src="{file}" alt="{escape(title)}"></a><figcaption>{escape(title)}{back}</figcaption></figure>'
 
-    html = """<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>IronFelix · Улицы и дворы</title><style>
-body{max-width:1460px;margin:auto;padding:3vw;background:#f2eee5;color:#282924;font:17px/1.5 system-ui}
-h1,h2{font:normal clamp(34px,4.5vw,73px)/1.07 Georgia;letter-spacing:-.03em;margin:28px 0}
-h2{font-size:clamp(28px,3vw,48px);margin-top:58px}nav{display:flex;flex-wrap:wrap;gap:26px;padding:13px 0;border-block:1px solid #ada693}
-main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}figure{margin:0 0 16px}
-figcaption{padding-top:6px}img{display:block;width:100%;border-radius:3px}p{max-width:85ch}
-button{font:inherit;border:1px solid #675d4a;background:none;padding:6px 10px;margin:0 6px 10px 0;cursor:pointer}
-button[aria-pressed=true]{color:white;background:#742e22}#plan{display:block;background:#e1d6b8;max-height:76vh}
-#plan path:hover{fill:#ba5342}#plan circle:hover{fill:#cf7b2c}figure:target{outline:2px solid #963;outline-offset:4px}
-a,b{color:#8f3022}b{font-size:13px;letter-spacing:1px}table{border-collapse:collapse;font:15px system-ui;font-variant-numeric:tabular-nums;width:100%}
-td,th{padding:9px 10px;text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}
-tr:nth-child(even){background:#e5dfd1}th{border-bottom:1px solid #827d6a}@media(max-width:700px){main{grid-template-columns:1fr}}
-</style><b>IRONFELIX　 /　 ПЕТРОГРАД　 /　 КОНЕЦ ДЕКАБРЯ 1917</b>
-<h1>Улицы и дворы Петрограда</h1>
+    html = HEADER + """<h1>Улицы и дворы Петрограда</h1>
 <p>104 корпуса, 42 двора и 49 проездов. Рабочий архитектурный макет. Историческая точность разнится от участка к участку. Откройте снимок, чтобы увидеть его в полном размере.</p>
 <nav><a href="#areas">План</a><a href="#town">В игре</a><a href="#model">Геометрия</a><a href="#compare">До и после</a><a href="#perf">Apple M4</a>
 <a href="../../Docs/Historical/Infill_register.geojson">Реестр</a></nav>"""

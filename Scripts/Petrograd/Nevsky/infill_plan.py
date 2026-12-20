@@ -41,7 +41,8 @@ LEVELS = {
 def profiles():
     rows = {}
     seen = {ref for _, ref, *_ in HOUSES}
-    for line in (HERE / "infill.tsv").read_text(encoding="utf8").splitlines():
+    files = ("infill.tsv", "quarters.tsv")
+    for line in (line for name in files for line in (HERE / name).read_text(encoding="utf8").splitlines()):
         if line.startswith("#") or not line.strip():
             continue
         key, ref, district, floors, style, spacing, rise = line.split()
@@ -89,12 +90,25 @@ def straight(ring):
 
 
 @lru_cache(None)
+def junctions():
+    seen, shared = set(), set()
+    for lot in LOTS.values():
+        points = {p for ring in outline(lot["ref"]) for p in ring}
+        shared.update(seen & points)
+        seen.update(points)
+    return shared
+
+
+@lru_cache(None)
 def walls(key):
     rings = outline(LOTS[key]["ref"])
     result = []
     for i, loop in enumerate(rings):
         ring = loop if (signed(loop) > 0) == (i == 0) else loop[::-1]
+        # Retain shared survey vertices on both sides of new party walls.
         run = straight(ring)
+        if key.startswith("FBlock"):
+            run = [p for p in ring if p in run or p in junctions()]
         if key == "FSad14" and i == 0:
             # Keep the shared cadastral corner with No. 12 on the party wall.
             common = set(loop).intersection(walls("FSad12")[0])
@@ -216,6 +230,34 @@ def streets():
     ]
 
 
+def quarter_ground():
+    # Clipped OSM outer coastlines, relations 3298110, 3298216 and 3298123.
+    return json.loads((HERE / "quarter_ground.json").read_text())
+
+
+def quarter_roads():
+    result = []
+    for line in (HERE / "quarter_roads.tsv").read_text(encoding="utf8").splitlines():
+        ref, width, title = line.split("\t")
+        road = source()[ref]["properties"]
+        assert road["kind"] == "street" and not road["bridge"] and not road["tunnel"]
+        path = axis(int(ref[1:]))
+        # Clip edge ways to the supported part of the survey, including the road shoulders.
+        for dim, low in ((0, -738), (1, -923)):
+            for idx, neighbour in ((0, 1), (-1, -2)):
+                while len(path) >= 2 and path[idx][dim] < low:
+                    a, b = path[idx], path[neighbour]
+                    if b[dim] <= low:
+                        path.pop(idx)
+                    else:
+                        t = (low - a[dim]) / (b[dim] - a[dim])
+                        path[idx] = tuple(low if i == dim else x + t * (y - x)
+                                          for i, (x, y) in enumerate(zip(a, b)))
+        assert len(path) > 1 and all(x >= -738 and y >= -923 for x, y in path), ref
+        result.append((title, path, int(width)))
+    return result
+
+
 def registry():
     records = []
     for key, cfg in LOTS.items():
@@ -255,6 +297,6 @@ if __name__ == "__main__":
         "yards",
         sum(len(tunnels(k)) for k in LOTS),
         "passages",
-        len(streets()),
+        len(streets() + quarter_roads()),
         "street lines",
     )

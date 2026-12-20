@@ -1,9 +1,9 @@
 """Generate blocks on the existing city ground. Each lot owns its gates, court and roof."""
 
 from collections import defaultdict
-from math import dist, pi, sin, cos
+from math import ceil, dist, pi, sin, cos
 
-from infill_plan import LOTS, walls, streets, tunnels, gate_axis, apron, edge_support
+from infill_plan import LOTS, walls, streets, tunnels, gate_axis, apron, edge_support, quarter_ground, quarter_roads
 from north_plan import point, strip, TILE
 from modules import Wall, Batch, PLASTER, STONE, SLATE, GLASS
 from north import arch, portico
@@ -21,7 +21,8 @@ def shared_height(key, wall):
     # Cull only faces behind a verified, continuous party wall. Preserve the top step.
     samples = [point(*wall.at(wall.length * t, 0.12, 0)[:2]) for t in (0.04, 0.35, 0.65, 0.96)]
     for other, cfg in LOTS.items():
-        if other == key:
+        # Neighbours added later must never change a delivered mesh hash.
+        if other == key or (other.startswith("FBlock") and not key.startswith("FBlock")):
             continue
         r = walls(other)[0]
         if dist(samples[0], r[0]) > 195:
@@ -192,16 +193,40 @@ def generate(export, roof, slab, xyz):
         slab_batch = Batch()
         slab(slab_batch, [drawn(ring)], -0.55, -0.044, EARTH, True)
         result[key] = export(key, slab_batch, point(*ring[0]))
+    for key, ring in quarter_ground().items():
+        bed = Batch()
+        slab(bed, [drawn(ring)], -0.58, -0.052, EARTH, True)
+        result[key] = export(key, bed, point(*ring[0]))
+    result.update(paving(export, streets(), "FStreet"))
+    result.update(paving(export, quarter_roads(), "FStreetMore"))
+    return result
+
+
+def paving(export, paths, prefix):
+    result = {}
     roads = defaultdict(Batch)
-    for i, (_, path, width) in enumerate(streets()):
+    heights = {name: 0.039 + 0.001 * i for i, name in enumerate(sorted(set(p[0] for p in paths)))}
+    for i, (name, path, width) in enumerate(paths):
         ring = strip(path, width)
         for j, (a, b) in enumerate(zip(path, path[1:])):
-            tile = tuple(int((x + y) // (2 * TILE)) for x, y in zip(a, b))
-            road = roads[tile]
             z = 0.024 + 0.002 * (6 if i == 2 else i - 1 if i > 2 else i)
+            if prefix == "FStreetMore":
+                z = heights[name]
             corners = [ring[j], ring[j + 1], ring[-j - 2], ring[-j - 1]]
-            road.face([(*point(*v), z) for v in corners], PAVING)
+            if prefix == "FStreet":
+                tile = tuple(int((x + y) // (2 * TILE)) for x, y in zip(a, b))
+                roads[tile].face([(*point(*v), z) for v in corners], PAVING)
+                continue
+            # Split long spans with matching left/right cuts for cell streaming.
+            n = ceil(dist(a, b) / 64)
+            left, right = corners[0], corners[3]
+            for t in range(1, n + 1):
+                ends = [tuple(x + (y - x) * t / n for x, y in zip(start, end))
+                        for start, end in ((corners[0], corners[1]), (corners[3], corners[2]))]
+                tile = tuple(int((x + y) // (2 * TILE)) for x, y in zip(left, ends[1]))
+                roads[tile].face([(*point(*v), z) for v in (left, *ends, right)], PAVING)
+                left, right = ends
     for (x, y), b in roads.items():
-        key = f"FStreet{x}_{y}".replace("-", "N")
+        key = f"{prefix}{x}_{y}".replace("-", "N")
         result[key] = export(key, b, point(x * TILE, y * TILE))
     return result

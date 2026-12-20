@@ -70,6 +70,41 @@ if series == "infill_after":
         views.append((title, pos, yaw, pitch, (pos, dest)))
 
 
+if series == "quarters":
+    for title, pos, yaw, pitch, dest in [
+        ("KazanSouth", (506, -586), 35, 7, (534, -526)),
+        ("Gorokhovaya", (232, -566), 134, 6, (269, -616)),
+        ("Galernaya", (-700, -261), 70, 5, (-657, -236)),
+        ("PostSouth", (-717, -658), 55, 6, (-662, -626)),
+        ("KazanCourt", (263, -730), 150, 7, (274, -749)),
+        ("SadovayaSouth", (772, -790), 48, 5, (915, -670)),
+        ("Karavannaya", (1624, -256), -162, 6, (1618, -302)),
+        ("KaravanCourt", (1609, -358), -83, 6, (1588, -355)),
+        ("PostGate", (-557, -604), -120, 8, (-579, -617)),
+        ("MoykaSouth", (371, -339), -153, 9, (356, -367)),
+        ("KazanCorner", (178, -804), -29, 9, (204, -790)),
+        ("KaravanGate", (1615, -325), -80, 8, (1584, -320)),
+        ("SadovayaGate", (1218, -415), 140, 7, (1236, -437)),
+        ("SummerArrival", (1295, 1073), 46, 6, (1301, 1082)),
+    ]:
+        views.append((title, pos, yaw, pitch, (pos, dest)))
+
+
+if series == "quarter_turn":
+    views = [
+        (name, (506, -586), yaw, 7, ((506, -586), (534, -526)))
+        for name, yaw in [("Forward", 35), ("Reverse", -145), ("Return", 35)]
+    ]
+
+
+def settle_seconds():
+    if series == "quarter_turn":
+        return 17 if view == 0 else 2
+    if view < 4:
+        return 10
+    return 19 if views[view][0] == "Post" else 8
+
+
 def point(e, n, z=120):
     return u.Vector((n + north_offset) * 100, (e - east_offset) * 100, z)
 
@@ -112,7 +147,7 @@ def tick(_):
             name, pos, yaw, pitch, _ = views[view]
             world = editor.get_game_world()
             pawn = u.GameplayStatics.get_player_pawn(world, 0)
-            if series == "infill_after":
+            if series in ("infill_after", "quarters"):
                 # Trace before moving the streaming source. Recast alone does not prove ground support.
                 for check in views[view][4]:
                     hit = u.SystemLibrary.line_trace_single(
@@ -128,9 +163,11 @@ def tick(_):
                 point(*pos, 180), u.Rotator(yaw=yaw, pitch=pitch), False, True
             )
             print("CASTLE_PIE_MOVE", name, pos)
+            if series == "quarter_turn" and view:
+                command('Shot filename="' + str(output / (name + "_turn.png")) + '" -nosuffix')
             go("settle")
-        elif stage == "settle" and elapsed > (10 if view < 4 else (19 if views[view][0] == "Post" else 8)):
-            if view < 4 and series != "detail":
+        elif stage == "settle" and elapsed > settle_seconds():
+            if view < 4 and series not in ("detail", "quarter_turn"):
                 print("NORTH_SAMPLE", series, views[view][0])
                 command("csvprofile start")
                 go("capture")

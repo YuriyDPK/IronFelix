@@ -361,11 +361,14 @@ def apply():
                 a.tags = list(a.tags) + [u.Name(tag), u.Name("NEV_ID_" + key)]
         for a in legacy:
             assert actors.destroy_actor(a)
-        if castle and not only:
+        if (castle or infill) and not only:
             p, scale = nav.get_actor_location(), nav.get_actor_scale3d()
             x0,y0 = p.x-scale.x*100,p.y-scale.y*100
             x1,y1 = p.x+scale.x*100,p.y+scale.y*100
-            if x1 < 141000 or y1 < 170000:
+            # The survey now reaches 745 m west of the common EN origin.
+            west = -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
+            if x1 < 141000 or y1 < 170000 or y0 > west + 0.1:
+                y0 = min(y0, west)
                 nav.modify()
                 x1,y1 = max(141000,x1),max(170000,y1)
                 nav.set_actor_location(u.Vector((x0+x1)/2,(y0+y1)/2,p.z),False,False)
@@ -424,6 +427,14 @@ def tick(dt):
             else:
                 go("verify")
         elif stage == "build" and t > 4:
+            # A fresh partition can hold AsyncLoadLock until the last mesh finishes.
+            # BuildPaths returns immediately in that case, even with a clean MapCheck.
+            world = editor.get_editor_world()
+            if infill and u.NavigationSystemV1.is_navigation_being_built_or_locked(world):
+                if t > 1800:
+                    raise TimeoutError("Navigation still busy or locked after 30 minutes")
+                return
+            print("NEV_BUILD_PATHS", round(t, 2))
             cmd("BuildPaths")
             go("save")
         elif stage == "save" and t > 23:

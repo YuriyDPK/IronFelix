@@ -171,8 +171,8 @@ def build(include_castle=True):
                 poly(peter_footprint(pos),monument)
                 label(pos,'Памятник Петру I','Площадь перед Инженерным замком.')
     if include_castle:
-        from infill_plan import LOTS, LABELS, streets, walls, gate_axis, tunnels
-        for title,path,width in streets():
+        from infill_plan import LOTS, LABELS, streets, quarter_roads, walls, gate_axis, tunnels
+        for title,path,width in streets() + quarter_roads():
             line=[en_point(*v) for v in path]
             stroke(line,width/2,street)
             for a,b0 in zip(line,line[1:]):

@@ -8,6 +8,7 @@ from continuous import build_lot
 from continuous_install import SAVED
 from continuous_plan import ADDITIONS, rings as previous
 from modules import Wall
+from infill_plan import mouth
 from north_plan import strip, signed, point
 from plan_geometry import edges, inside
 from znamenskaya import expected, detail, church, monument
@@ -16,7 +17,6 @@ from znamenskaya_plan import (
     rings,
     gates,
     passages,
-    mouth,
     blocked,
     ROADS,
     LAND,

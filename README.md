@@ -4,6 +4,8 @@
 
 ## Текущее состояние
 
+**Принято · [Литейная часть и Фонтанка](Docs/Historical/Liteiny.md).** Литейный продлён до Невы. Для следующей территории подготовлен [реестр Шпалерной и Смольного](Docs/Historical/Taurida.md).
+
 **Принято · Невский до Знаменской площади.** [Застройка и ограничения этапа 1](Docs/Historical/Znamenskaya.md) · [Постройки и допущения](Docs/Historical/Continuous.md) · [Результаты](Docs/PROGRESS.md) · [Пакетная генерация](Docs/WORLD_GENERATION.md). Для проверки актуального города используйте [PlayM4.command](Scripts/Petrograd/PlayM4.command) и начните игру из меню. Сборка PlayCityA и её [план](Saved/Continuous/Review.html) относятся к предыдущему участку.
 
 **Северный участок и первые дворы приняты.** [Застройка кварталов и дворы](Docs/Historical/Infill.md) · [Новые ракурсы и измерения](Saved/Infill/Review.html). [Маршрут через замок, Марсово поле и Летний сад](Docs/Historical/North.md) · [Реестр с источниками](Docs/Historical/North_register.geojson) · [Локальная галерея последней проверки](Saved/Castle/Review.html). Для запуска отдельно от рабочего окна редактора на Mac используйте [PlayM4.command](Scripts/Petrograd/PlayM4.command). Требуется установленный Unreal Engine и собранный модуль.

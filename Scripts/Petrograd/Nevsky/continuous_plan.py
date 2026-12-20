@@ -93,7 +93,7 @@ TITLES.update(
     }
 )
 STAGES = "ABC"
-BATCHES = ("A", "BC", "Z")
+BATCHES = ("A", "BC", "Z", "L")
 
 
 def read_lots():

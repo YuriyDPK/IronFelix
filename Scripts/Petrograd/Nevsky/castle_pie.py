@@ -111,6 +111,15 @@ if series == "cityBC":
         ("Simeon", (1685,77), 78, 4, ((1691,79),(1764,93))),
     ]
 
+if series == "cityL":
+    views = [
+        ("Hospital", (2005, -242), 90, 8, ((1991, -513), (2009, 107))),
+        ("Yusupova", (1999, 107), 90, 10, ((1764, 93), (2009, 107))),
+        ("Muruzi", (2021, 640), 141, 12, ((2026, 621), (1489, 547))),
+        ("Transfiguration", (2195, 639), 90, 17, ((2026, 621), (2180, 630))),
+        ("Arsenal", (2049, 1342), -178, 5, ((2038, 1034), (2052, 1405))),
+    ]
+
 if series == "cityZ":
     views = [
         ("Liteyny", (1958, -505), 104, 7, ((1858,-481),(2110,-543))),
@@ -130,7 +139,17 @@ if series == "quarter_turn":
     ]
 
 
+# Retake only missing or premature views. A cold editor may still show the
+# initial viewport while PIE already answers physics and navigation queries.
+retake = set(filter(None, os.getenv("NEV_RECAPTURE", "").split(",")))
+if retake:
+    assert series == "cityL" and retake <= {item[0] for item in views}
+    views = [item for item in views if item[0] in retake]
+
+
 def settle_seconds():
+    if series == "cityL":
+        return 36 if view == 0 else (16 if retake else 8)
     if series in ("cityBC", "cityZ"):
         return 8
     if series == "quarter_turn":
@@ -182,7 +201,7 @@ def tick(_):
             name, pos, yaw, pitch, _ = views[view]
             world = editor.get_game_world()
             pawn = u.GameplayStatics.get_player_pawn(world, 0)
-            if series in ("infill_after", "quarters") or series.startswith("city"):
+            if not retake and (series in ("infill_after", "quarters") or series.startswith("city")):
                 # Trace before moving the streaming source. Recast alone does not prove ground support.
                 for check in views[view][4]:
                     hit = u.SystemLibrary.line_trace_single(
@@ -204,7 +223,7 @@ def tick(_):
                 command('Shot filename="' + str(output / (name + "_turn.png")) + '" -nosuffix')
             go("settle")
         elif stage == "settle" and elapsed > settle_seconds():
-            if view < 4 and series not in ("detail", "quarter_turn", "cityBC", "cityZ"):
+            if view < 4 and series not in ("detail", "quarter_turn", "cityBC", "cityZ", "cityL"):
                 print("NORTH_SAMPLE", series, views[view][0])
                 command("csvprofile start")
                 go("capture")
@@ -217,6 +236,9 @@ def tick(_):
             name, _, _, _, positions = views[view]
             world = editor.get_game_world()
             pawn = u.GameplayStatics.get_player_pawn(world, 0)
+            if retake:
+                go("capture_view")
+                return
             for pos in positions:
                 hit = u.SystemLibrary.line_trace_single(
                     world,
@@ -234,8 +256,11 @@ def tick(_):
                 world, point(*positions[0]), point(*positions[1])
             )
             good = bool(route and route.is_valid() and not route.is_partial())
-            print("CASTLE_PIE_PATH", name, good)
             checks.append(good)
+            print("CASTLE_PIE_PATH", name, good)
+            go("capture_view")
+        elif stage == "capture_view":
+            name = views[view][0]
             command(
                 'Shot filename="'
                 + str(output / (name + "_" + os.getenv("NEV_TARGET", "main") + ".png"))
@@ -247,7 +272,10 @@ def tick(_):
             go("move" if view < len(views) else "stop")
         elif stage == "stop" and elapsed > 1:
             levels.editor_request_end_play()
-            print("CASTLE_PIE_RESULT", len(checks), all(checks))
+            if retake:
+                print("CASTLE_RECAPTURE", sorted(retake))
+            else:
+                print("CASTLE_PIE_RESULT", len(checks), all(checks))
             go("exit")
         elif stage == "exit" and elapsed > 3:
             u.unregister_slate_post_tick_callback(handle)

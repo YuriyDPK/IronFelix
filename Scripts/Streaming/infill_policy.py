@@ -37,7 +37,7 @@ def preflight():
     stage = os.getenv("NEV_ADDITION")
     base = SAVED / "Infill/Build"
     if stage:
-        assert stage in ("A", "BC", "Z")
+        assert stage in ("A", "BC", "Z", "L")
         base = SAVED / "Continuous" / stage / "Full"
     new = json.loads((base / "imported.json").read_text())
     assert not accepted.intersection(new)
@@ -82,7 +82,7 @@ def preflight():
         if k in north:
             info = north[k]
             paths={info["path"]}
-            if stage in ("BC", "Z") and k=="DGround13_0":
+            if stage in ("BC", "Z", "L") and k=="DGround13_0":
                 assert "Nevsky_Manual" not in map(str,a.tags)
                 paths.add(json.loads((base/"shore.json").read_text())["path"])
             assert comp.static_mesh.get_path_name().split(".")[0] in paths,k

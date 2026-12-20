@@ -8,6 +8,9 @@ SAVED = HERE.parents[2] / "Saved"
 
 
 def expected_keys(code):
+    if code == 'L':
+        from liteiny_plan import expected
+        return expected()
     if code == 'Z':
         from znamenskaya import expected
         return expected()

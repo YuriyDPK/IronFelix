@@ -17,8 +17,8 @@ if not __debug__:
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[2]
 SAVED = PROJECT / "Saved"
-STAGE = os.environ.get("NEV_ADDITION", "Z")
-if STAGE not in ("BC", "Z"):
+STAGE = os.environ.get("NEV_ADDITION", "L")
+if STAGE not in ("BC", "Z", "L"):
     raise ValueError(f"No development recipe for {STAGE!r}")
 WORK = SAVED / "Continuous" / STAGE
 BUILD = WORK / "Build"
@@ -95,11 +95,16 @@ def prepare():
             "architecture",
         )
     ]
-    if STAGE == "Z":
-        inputs.append(HERE / "znamenskaya_plan.py")
+    if STAGE in ("Z", "L"):
+        inputs.extend([HERE / "znamenskaya_plan.py", HERE / "parcel_plan.py"])
     else:
         inputs.remove(HERE / "znamenskaya.json")
-    architecture = [HERE / "znamenskaya.py"] if STAGE == "Z" else []
+    architecture = [HERE / "znamenskaya.py"] if STAGE in ("Z", "L") else []
+    if STAGE == "L":
+        inputs.append(HERE / "liteiny_plan.py")
+        architecture.append(HERE / "liteiny.py")
+    else:
+        inputs.remove(HERE / "liteiny.json")
     generated = [BUILD / "manifest.json", BUILD / "cache.json"]
     plans = [SAVED / "Interface/Atlas.json", SAVED / "Interface/T_CityPlan.png"]
     py = [sys.executable, "-B"]
@@ -140,17 +145,20 @@ def prepare():
             [py + [ATLAS]],
         )
         results = dict(geometry=mesh.result(), atlas=maps)
-    if STAGE == "Z":
+    if STAGE in ("Z", "L"):
+        tests = ["test_znamenskaya"] if STAGE == "Z" else [
+            "test_liteiny", "test_znamenskaya.ZnamenskayaTests.test_vaults"
+        ]
         # The previous coverage raster stops at the Fontanka. Test the new
         # survey directly in EN instead of clipping it to that rectangle.
         results["checks"] = run(
             "checks",
-            inputs + architecture + plans + generated + [
+            inputs + architecture + plans + generated + ([HERE / "test_liteiny.py"] if STAGE == "L" else []) + [
                 HERE / "test_znamenskaya.py", HERE / "test_continuous.py",
                 HERE / "continuous_install.py", HERE / "expansion/coverage_grid.py",
             ],
             [],
-            [py + ["-m", "unittest", "test_znamenskaya", "test_continuous.ContinuousTests.test_current_atlas"]],
+            [py + ["-m", "unittest", *tests, "test_continuous.ContinuousTests.test_current_atlas"]],
         )
         (WORK / "prepare.json").write_text(json.dumps(results, indent=2))
         return

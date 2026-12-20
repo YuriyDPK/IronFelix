@@ -53,7 +53,7 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
 )
 addition = os.getenv("NEV_ADDITION")
 if addition:
-    assert infill and addition in ("A","BC","Z")
+    assert infill and addition in ("A","BC","Z","L")
     root = root.parents[1] / "Continuous" / addition / "Full"
 tag = (
     "IronFelix_Infill" if infill else "IronFelix_Castle"
@@ -156,7 +156,7 @@ def apply():
         assert {"FGuards","FChoir","FMil27","FPost09","FMoika12"} <= set(data)
         policy = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Streaming/infill_policy.py"))
         existing=policy["preflight"]()
-        if addition in ("BC","Z"):
+        if addition in ("BC","Z","L"):
             patch=json.loads((root/"shore.json").read_text())
             bank=existing["DGround13_0"]
             bank_mesh=lib.load_asset(patch["path"])
@@ -381,18 +381,19 @@ def apply():
             west = -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
             east = 179000 if 'FExtCSheremetev' in data else 170000
             south = x0
-            if addition == "Z":
+            north = 155000 if addition == "L" else 141000
+            if addition in ("Z", "L"):
                 east, south = 289000, min(x0, -98000)
-            if x1 < 141000 or y1 < east - 0.1 or y0 > west + 0.1 or x0 > south + 0.1:
+            if x1 < north - .1 or y1 < east - 0.1 or y0 > west + 0.1 or x0 > south + 0.1:
                 x0 = south
                 y0 = min(y0, west)
                 nav.modify()
-                x1,y1 = max(141000,x1),max(east,y1)
+                x1,y1 = max(north,x1),max(east,y1)
                 nav.set_actor_location(u.Vector((x0+x1)/2,(y0+y1)/2,p.z),False,False)
                 nav.set_actor_scale3d(u.Vector((x1-x0)/200,(y1-y0)/200,scale.z))
                 original[nav.get_path_name()] = index()[2][nav.get_path_name()]
         support_changes = policy["support"]() if infill else 0
-        if addition in ("BC","Z") and bank.static_mesh_component.static_mesh!=bank_mesh:
+        if addition in ("BC","Z","L") and bank.static_mesh_component.static_mesh!=bank_mesh:
             bank.modify()
             comp=bank.static_mesh_component
             comp.modify()
@@ -462,8 +463,8 @@ def tick(dt):
             # BuildPaths returns immediately in that case, even with a clean MapCheck.
             world = editor.get_editor_world()
             if infill and u.NavigationSystemV1.is_navigation_being_built_or_locked(world):
-                if t > 1800:
-                    raise TimeoutError("Navigation still busy or locked after 30 minutes")
+                if t > (3600 if addition == "L" else 1800):
+                    raise TimeoutError("Navigation still busy or locked after the batch timeout")
                 return
             print("NEV_BUILD_PATHS", round(t, 2))
             cmd("BuildPaths")

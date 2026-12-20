@@ -111,6 +111,15 @@ if series == "cityBC":
         ("Simeon", (1685,77), 78, 4, ((1691,79),(1764,93))),
     ]
 
+if series == "cityZ":
+    views = [
+        ("Liteyny", (1958, -505), 104, 7, ((1858,-481),(2110,-543))),
+        ("Nevsky", (2248, -577), 104, 6, ((2110,-543),(2445,-625))),
+        ("Church", (2693, -686), 3, 17, ((2445,-625),(2726,-695))),
+        ("Square", (2739, -714), 43, 9, ((2726,-695),(2820,-718))),
+        ("Station", (2776, -734), 172, 16, ((2730,-743),(2815,-748))),
+    ]
+
 if series == "cityBC" and os.getenv("NEV_BANK_ONLY")=="1":
     views = [item for item in views if item[0] in ("Bridge","Simeon")]
 
@@ -122,7 +131,7 @@ if series == "quarter_turn":
 
 
 def settle_seconds():
-    if series == "cityBC":
+    if series in ("cityBC", "cityZ"):
         return 8
     if series == "quarter_turn":
         return 17 if view == 0 else 2
@@ -195,7 +204,7 @@ def tick(_):
                 command('Shot filename="' + str(output / (name + "_turn.png")) + '" -nosuffix')
             go("settle")
         elif stage == "settle" and elapsed > settle_seconds():
-            if view < 4 and series not in ("detail", "quarter_turn", "cityBC"):
+            if view < 4 and series not in ("detail", "quarter_turn", "cityBC", "cityZ"):
                 print("NORTH_SAMPLE", series, views[view][0])
                 command("csvprofile start")
                 go("capture")

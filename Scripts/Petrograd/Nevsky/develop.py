@@ -17,7 +17,10 @@ if not __debug__:
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[2]
 SAVED = PROJECT / "Saved"
-WORK = SAVED / "Continuous/BC"
+STAGE = os.environ.get("NEV_ADDITION", "Z")
+if STAGE not in ("BC", "Z"):
+    raise ValueError(f"No development recipe for {STAGE!r}")
+WORK = SAVED / "Continuous" / STAGE
 BUILD = WORK / "Build"
 ATLAS = HERE.parents[1] / "Interface/atlas.py"
 HISTORY = PROJECT / "Docs/Historical"
@@ -48,7 +51,7 @@ def run(name, inputs, outputs, commands, extra_outputs=lambda: []):
                 stdout=stream,
                 stderr=subprocess.STDOUT,
                 cwd=HERE,
-                env=dict(os.environ, NEV_ADDITION="BC", PYTHONDONTWRITEBYTECODE="1"),
+                env=dict(os.environ, NEV_ADDITION=STAGE, PYTHONDONTWRITEBYTECODE="1"),
             )
     if key != fingerprint(inputs):
         raise RuntimeError(f"Inputs changed during {name}")
@@ -92,6 +95,11 @@ def prepare():
             "architecture",
         )
     ]
+    if STAGE == "Z":
+        inputs.append(HERE / "znamenskaya_plan.py")
+    else:
+        inputs.remove(HERE / "znamenskaya.json")
+    architecture = [HERE / "znamenskaya.py"] if STAGE == "Z" else []
     generated = [BUILD / "manifest.json", BUILD / "cache.json"]
     plans = [SAVED / "Interface/Atlas.json", SAVED / "Interface/T_CityPlan.png"]
     py = [sys.executable, "-B"]
@@ -99,7 +107,7 @@ def prepare():
         mesh = pool.submit(
             run,
             "geometry",
-            inputs + [HERE / "dev_cache.py", HERE / "build.py", HERE / "check_mesh.py", BLENDER],
+            inputs + architecture + [HERE / "dev_cache.py", HERE / "build.py", HERE / "check_mesh.py", BLENDER],
             generated,
             [
                 [
@@ -114,7 +122,7 @@ def prepare():
                     HERE / "build.py",
                     "--",
                     "infill",
-                    "extend=BC",
+                    "extend=" + STAGE,
                 ]
             ],
             fbx_files,
@@ -132,6 +140,20 @@ def prepare():
             [py + [ATLAS]],
         )
         results = dict(geometry=mesh.result(), atlas=maps)
+    if STAGE == "Z":
+        # The previous coverage raster stops at the Fontanka. Test the new
+        # survey directly in EN instead of clipping it to that rectangle.
+        results["checks"] = run(
+            "checks",
+            inputs + architecture + plans + generated + [
+                HERE / "test_znamenskaya.py", HERE / "test_continuous.py",
+                HERE / "continuous_install.py", HERE / "expansion/coverage_grid.py",
+            ],
+            [],
+            [py + ["-m", "unittest", "test_znamenskaya", "test_continuous.ContinuousTests.test_current_atlas"]],
+        )
+        (WORK / "prepare.json").write_text(json.dumps(results, indent=2))
+        return
     masks = [SAVED / "Completion" / (k + ".bin") for k in ("built", "ground", "water", "green")]
     records = [HISTORY / "Continuous.geojson", HISTORY / "Continuous_audit.json"]
     results["registry"] = run(

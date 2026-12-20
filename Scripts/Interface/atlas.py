@@ -10,9 +10,9 @@ from isaac_data import survey as south
 from castle_terrain import point as en_point
 from castle import circus_footprints, peter_footprint, survey as castle_survey
 
-size=4096
-span=2944
-origin=(322,-90)
+latest=os.environ.get('NEV_ADDITION','Z')
+# Expand the canvas at constant metres per pixel. The world origin stays fixed.
+size,span,origin=(5632,4048,(982,-90)) if latest=='Z' else (4096,2944,(322,-90))
 angle=math.radians(13.3)
 c,s=math.cos(angle),math.sin(angle)
 def project(point):
@@ -192,7 +192,7 @@ def build(include_castle=True):
                 stroke([en_point(*p) for p in (path[0],path[-1])],1.77,street)
         from continuous_plan import ADDITIONS, TITLES, STAGES, rings, gates, roads as extensions, gallery, arcade
         from continuous_plan import DECKS, GARDENS, MONUMENT, PATHS, surveyed, shore
-        upto=os.environ.get('NEV_ADDITION',STAGES[-1])[-1]
+        upto=STAGES[-1] if latest=='Z' else latest[-1]
         assert upto in tuple(STAGES)
         for stage in STAGES[:STAGES.index(upto)+1]:
             for ring in shore(stage)[1]:poly([en_point(*v) for v in ring],water)
@@ -224,6 +224,32 @@ def build(include_castle=True):
             if stage=='A':
                 stroke([en_point(*v) for v in gallery()],3.75,street)
                 stroke([en_point(*v) for v in arcade()],1.3,monument)
+        if latest=='Z':
+            from znamenskaya_plan import LOTS as parcels, rings as outlines, gates as portals
+            from znamenskaya_plan import CHURCH, MONUMENT as rider, ROADS, SQUARE
+            from north_plan import strip
+            def line_en(path):
+                return [en_point(*p) for p in path]
+            poly(line_en(SQUARE),street)
+            for title,path,width in ROADS:
+                line=line_en(path)
+                stroke(line,width/2,street)
+                for a,b0 in zip(line,line[1:]):
+                    roads.append([title,*project(a),*project(b0)])
+            for key in parcels:
+                outer,*holes=[line_en(r) for r in outlines(key)]
+                poly(outer,monument if key in ('FExtZStation','FExtZHotel','FExtZYusupova') else block)
+                stroke(outer+[outer[0]],.54,edge)
+                for hole in holes:poly(hole,court)
+                for path in portals(key):stroke(line_en(path),1.77,street)
+            for pos,length,width in [(CHURCH,20,31),(rider,5,7)]:
+                e,n=pos
+                poly(line_en(strip([(e-length,n+length*.25),(e+length,n-length*.25)],width)),monument)
+            for pos,title in [(CHURCH,'Знаменская церковь'),(rider,'Памятник Александру III'),
+                              ((2783,-795),'Николаевский вокзал'),((2810,-646),'Большая Северная гостиница'),
+                              ((2131,-511),'Дом Юсуповой'),((1991,-513),'Литейный проспект'),
+                              ((2754,-747),'Знаменская площадь')]:
+                label(en_point(*pos),title,'Декабрь 1917 года. Реконструкция, размеры уточняются.')
     out=root/'Saved/Interface'
     out.mkdir(exist_ok=True,parents=True)
     data=b''.join(b'\0'+row for row in image)

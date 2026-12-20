@@ -8,6 +8,9 @@ SAVED = HERE.parents[2] / "Saved"
 
 
 def expected_keys(code):
+    if code == 'Z':
+        from znamenskaya import expected
+        return expected()
     # Derive the exact paving cells through the same deterministic tiler as Blender.
     from infill import paving
 

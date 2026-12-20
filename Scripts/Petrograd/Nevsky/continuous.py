@@ -167,9 +167,9 @@ def senate_link():
     return batch
 
 
-def build_lot(key,roof,slab):
+def build_lot(key,roof,slab, *, lots=ADDITIONS, rings=rings, gates=gates, detail=detail, party=()):
     batch=Batch()
-    cfg=ADDITIONS[key]
+    cfg=lots[key]
     if key=='FExtA18':
         passage(batch,cfg,roof)
         return batch
@@ -186,6 +186,9 @@ def build_lot(key,roof,slab):
             slab(batch,[r[::-1]],-.08,.012,EARTH,False)
         for i,(a,b) in enumerate(edges(r)):
             w=Wall(batch,a,b)
+            if not j and i in party and not openings[j,i]:
+                front(w,cfg,False,False,'')
+                continue
             lo=0
             for x in sorted(openings[j,i]):
                 segment(Wall(batch,w.at(lo,0,0)[:2],w.at(x-1.77,0,0)[:2]),cfg,j)

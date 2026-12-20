@@ -37,7 +37,7 @@ def preflight():
     stage = os.getenv("NEV_ADDITION")
     base = SAVED / "Infill/Build"
     if stage:
-        assert stage in ("A", "BC")
+        assert stage in ("A", "BC", "Z")
         base = SAVED / "Continuous" / stage / "Full"
     new = json.loads((base / "imported.json").read_text())
     assert not accepted.intersection(new)
@@ -56,7 +56,10 @@ def preflight():
             a = rows[k]
             if "Nevsky_Manual" in map(str, a.tags):
                 continue
-            comp = a.static_mesh_component
+            comp = (a.static_mesh_component if isinstance(a, u.StaticMeshActor)
+                    else a.get_component_by_class(u.InstancedStaticMeshComponent))
+            if "instances" in new[k]:
+                assert comp.get_instance_count() == len(new[k]["instances"]), k
             assert comp.static_mesh.get_path_name().split(".")[0] == new[k]["path"], k
     elif actual not in (accepted, accepted | set(new)):
         if any(k.startswith("FBlock") for k in new):
@@ -79,7 +82,7 @@ def preflight():
         if k in north:
             info = north[k]
             paths={info["path"]}
-            if stage=="BC" and k=="DGround13_0":
+            if stage in ("BC", "Z") and k=="DGround13_0":
                 assert "Nevsky_Manual" not in map(str,a.tags)
                 paths.add(json.loads((base/"shore.json").read_text())["path"])
             assert comp.static_mesh.get_path_name().split(".")[0] in paths,k

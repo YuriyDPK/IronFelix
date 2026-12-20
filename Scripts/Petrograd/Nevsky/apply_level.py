@@ -53,7 +53,7 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
 )
 addition = os.getenv("NEV_ADDITION")
 if addition:
-    assert infill and addition in ("A","BC")
+    assert infill and addition in ("A","BC","Z")
     root = root.parents[1] / "Continuous" / addition / "Full"
 tag = (
     "IronFelix_Infill" if infill else "IronFelix_Castle"
@@ -156,7 +156,7 @@ def apply():
         assert {"FGuards","FChoir","FMil27","FPost09","FMoika12"} <= set(data)
         policy = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Streaming/infill_policy.py"))
         existing=policy["preflight"]()
-        if addition=="BC":
+        if addition in ("BC","Z"):
             patch=json.loads((root/"shore.json").read_text())
             bank=existing["DGround13_0"]
             bank_mesh=lib.load_asset(patch["path"])
@@ -380,7 +380,11 @@ def apply():
             # The survey now reaches 745 m west of the common EN origin.
             west = -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
             east = 179000 if 'FExtCSheremetev' in data else 170000
-            if x1 < 141000 or y1 < east - 0.1 or y0 > west + 0.1:
+            south = x0
+            if addition == "Z":
+                east, south = 289000, min(x0, -98000)
+            if x1 < 141000 or y1 < east - 0.1 or y0 > west + 0.1 or x0 > south + 0.1:
+                x0 = south
                 y0 = min(y0, west)
                 nav.modify()
                 x1,y1 = max(141000,x1),max(east,y1)
@@ -388,7 +392,7 @@ def apply():
                 nav.set_actor_scale3d(u.Vector((x1-x0)/200,(y1-y0)/200,scale.z))
                 original[nav.get_path_name()] = index()[2][nav.get_path_name()]
         support_changes = policy["support"]() if infill else 0
-        if addition=="BC" and bank.static_mesh_component.static_mesh!=bank_mesh:
+        if addition in ("BC","Z") and bank.static_mesh_component.static_mesh!=bank_mesh:
             bank.modify()
             comp=bank.static_mesh_component
             comp.modify()

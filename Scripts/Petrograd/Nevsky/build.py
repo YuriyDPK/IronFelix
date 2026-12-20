@@ -269,11 +269,18 @@ def export(key, batch, origin):
     if explicit_tangents:
         info["tangents"] = True
     print("NEV_EXPORT", key, info["triangles"], len(hulls), batch.apertures, flush=True)
+    if extension == 'Z':
+        data = asset.data
+        bpy.data.objects.remove(asset, do_unlink=True)
+        bpy.data.meshes.remove(data)
     return info
 
 
 if extension:
-    from continuous import generate
+    if extension == 'Z':
+        from znamenskaya import generate
+    else:
+        from continuous import generate
     from dev_cache import Cache
     cache=Cache(OUT,bpy.app.version)
     manifest = generate(extension,export,roof,slab,xyz,cache)

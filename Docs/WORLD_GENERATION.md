@@ -366,28 +366,29 @@ blender -b -t 3 --factory-startup --python-exit-code 1 --python "$D/render.py" -
 
 ## Development Mode для непрерывной застройки
 
-Текущий пакет BC добавляется к 554 элементам Infill и 46 элементам A. Пакеты используют одну систему координат. Сохраняйте локальные манифесты и маски обследования в Saved/Completion, Saved/Castle/Build, Saved/Infill/Build и Saved/Continuous. На другой машине их нужно восстановить из соответствующих исходных генераций. При неполной базе применять карту нельзя.
+Пакет BC добавляет 102 новых ключа к 554 элементам Infill и 46 элементам A. Пакет Z продолжает эту последовательность от Аничкова моста до вокзала, добавляя 199 ключей. Пакеты используют одну систему координат. Сохраняйте локальные манифесты и маски обследования в Saved/Completion, Saved/Castle/Build, Saved/Infill/Build и Saved/Continuous. На другой машине их нужно восстановить из соответствующих исходных генераций. При неполной базе применять карту нельзя.
 
 ### Подготовка
 
-Из корня проекта запустите `python3 -B Scripts/Petrograd/Nevsky/develop.py`. Путь к исполняемому файлу Blender можно передать в BLENDER. Код читает Completion_A.geojson и локальный реестр ссылок. Сетевых обращений нет. Перед добавлением корпуса сверяйте уже доступное описание, отмечайте допущения в [историческом реестре](Historical/Continuous.md).
+Из корня проекта запустите `NEV_ADDITION=Z python3 -B Scripts/Petrograd/Nevsky/develop.py`. Для воспроизведения предыдущего пакета отдельно предусмотрен режим BC. Он не подходит для установки поверх Z. Путь к исполняемому файлу Blender можно передать в BLENDER. Код читает Completion_A.geojson и локальный реестр ссылок. Сетевых обращений нет. Перед добавлением корпуса сверяйте уже доступное описание, отмечайте допущения в [историческом реестре](Historical/Continuous.md).
 
 1. Подготовка геометрии и атласа идёт параллельно. Шаг с совпавшими контрольными суммами входов и результатов пропускается. Для отдельного здания ключ учитывает конфигурацию, контур, ворота, версию Blender и код построителей. Для ячеек улиц и берега учитывается геометрия перед экспортом. Повреждённый или пропавший FBX создаётся заново. Изменение общего построителя может затронуть весь использующий его пакет.
-2. Обновляются только реестр, расчёт покрытия и проверки test_continuous. Итоги и время доступны в Saved/Continuous/BC/prepare.json и Build/timings.json. Для инкрементального пакета используются отдельные FBX. Проверка поверхности и UV выполняется до экспорта в том же процессе. Не используйте старый Nevsky.blend как доказательство состояния карты.
-3. Сравните Build/manifest.json, предыдущую Build/imported.json без поля path, Saved/Interface/Atlas.json и контрольную сумму T_CityPlan.png. Если карта, сетки, код установки и атлас актуальны, редактор не требуется.
+2. Для BC обновляются реестр, расчёт покрытия и проверки test_continuous. Для Z используется локальный [реестр](Historical/Znamenskaya.md). Участок лежит за пределами прежнего растра. Модуль test_znamenskaya проверяет метрические сечения домов, улицы, достижимость дворов, коллизии проходов и атлас. Изменения планировки и геометрии готовьте до начала записи пакетов в редакторе. Если контрольная сумма поставки изменилась во время импорта, установка остановится до изменения карты. Сверьте манифесты и повторите импорт для обновлённых сеток.
+3. Итоги обычного запуска и время доступны в Saved/Continuous/Z/prepare.json и Build/timings.json. Для инкрементального пакета используются отдельные FBX. Проверка поверхности и UV выполняется до экспорта в том же процессе. Не используйте старый Nevsky.blend как доказательство состояния карты.
+4. Сравните Build/manifest.json, предыдущую Build/imported.json без поля path, Saved/Interface/Atlas.json и контрольную сумму T_CityPlan.png. Если карта, сетки, код установки и атлас актуальны, редактор не требуется.
 
 ### Применение пакета
 
 Закройте сеансы, способные записать основную карту. В macOS из корня проекта задайте окружение и запустите выделенный экземпляр редактора. Он закроется после завершения.
 
 ```zsh
-export NEV_TARGET=main NEV_SECTOR=infill NEV_ADDITION=BC NEV_EXTEND=1 NEV_LODS=1 NEV_BATCH_IMPORT=1
+export NEV_TARGET=main NEV_SECTOR=infill NEV_ADDITION=Z NEV_EXTEND=1 NEV_LODS=1 NEV_BATCH_IMPORT=1
 ue="${UE_ROOT:-/Users/Shared/Epic Games/UE_5.9}/Engine/Binaries/Mac"
 level=/Game/Maps/Petrograd/Main/Petrograd_Blockout
 scripts="$PWD/Scripts/Petrograd/Nevsky"
 "$ue/UnrealEditor.app/Contents/MacOS/UnrealEditor" "$PWD/IronFelix.uproject" "$level" \
   -ExecCmds="py '$scripts/apply_level.py'" -NullRHI -EnablePlugins=PythonScriptPlugin \
-  -unattended -NoSound -nop4 -nosplash -abslog="$PWD/Saved/Logs/CityBCMain.log"
+  -unattended -NoSound -nop4 -nosplash -abslog="$PWD/Saved/Logs/CityZMain.log"
 ```
 
 Импорт создаёт уникальные пакеты по хешу и сохраняет их группами до 16. Установка проверяет комплектность, загружает весь список дескрипторов World Partition и сохраняет ручные блокировки. После успешной сверки список установленных ключей сохраняется в Full/installed.json. При следующем расширении исчезновение ключа прерывает установку до записи карты. Ревизия DGround13_0 меняет сетку существующего актора только между проверенными версиями одного берега. Исходная сетка сохраняется. Меняются только два выхода на Симеоновский мост. Дороги над водой опираются на закреплённые настилы. Скрипт проверяет повторный проход и переводит обе карты на единый атлас. Контрольные строки журнала — CITY_IMPORT_TIMING, CITY_STEP_SECONDS, NEV_APPLY, NEV_VERIFIED, CASTLE_ATLAS_DONE. Для изменений проезда проверьте Build total execution time и результат Map Check. Сравните Saved/Interface/Atlas.json с Content/Cartography/Atlas.json.
@@ -397,9 +398,9 @@ scripts="$PWD/Scripts/Petrograd/Nevsky"
 ```zsh
 "$ue/UnrealEditor-Cmd" "$PWD/IronFelix.uproject" "$level" -run=WorldPartitionBuilderCommandlet \
   -Builder=WorldPartitionHLODsBuilder -SetupHLODs -BuildHLODs -AllowCommandletRendering \
-  -SCCProvider=None -unattended -NoSound -nop4 -nosplash -abslog="$PWD/Saved/Logs/CityBCHLOD.log"
+  -SCCProvider=None -unattended -NoSound -nop4 -nosplash -abslog="$PWD/Saved/Logs/CityZHLOD.log"
 ```
 
-Для визуального контроля используйте castle_pie.py с NEV_SERIES=cityBC, Metal, профилем IronFelix_M4_Development и отдельным GameUserSettingsIni. Пять кадров сохраняются в Saved/Castle/cityBC. При изменениях только у выездов с мостов NEV_BANK_ONLY=1 обновляет два соответствующих вида. Просмотрите CASTLE_PIE_RESULT и сами кадры. Проверки подложки и маршрутов Recast дополняются ручной поездкой. Механики, графические профили и C++ при изменении окружения остаются без изменений.
+Для визуального контроля используйте castle_pie.py с NEV_SERIES=cityZ, Metal, профилем IronFelix_M4_Development и отдельным GameUserSettingsIni. Пять кадров сохраняются в Saved/Castle/cityZ. Для отдельной проверки мостов предыдущей поставки используйте NEV_SERIES=cityBC и NEV_BANK_ONLY=1. Просмотрите CASTLE_PIE_RESULT и сами кадры. Проверки подложки и маршрутов Recast дополняются ручной поездкой. Механики, графические профили и C++ при изменении окружения остаются без изменений.
 
 В Validation Mode следуйте AGENTS.md. Полная проверка включает геометрию, UE Automation, навигацию, HLOD, стриминг, игровые механики и сравнение производительности на одной карте. Готовность большого сектора и приёмку пользователем фиксируйте отдельно.

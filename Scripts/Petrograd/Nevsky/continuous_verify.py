@@ -9,7 +9,7 @@ import unreal as u
 
 project = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
 stage = os.environ["NEV_ADDITION"]
-assert stage in ("A", "BC")
+assert stage in ("A", "BC", "Z")
 import sys
 
 sys.path.insert(0, str(project / "Scripts/Petrograd/Nevsky"))

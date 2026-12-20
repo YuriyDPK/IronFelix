@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Петроград · Карта покрытия · Этап A</title>
+<style>
+@STYLE@
+*{box-sizing:border-box}body{margin:0;color:#173c41;background:#f8f6ed;font:15px/1.45 -apple-system,Arial,sans-serif}main,header,footer{max-width:1750px;margin:auto;padding:20px 3%}header{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;border-bottom:1px solid #c8caba}h1,h2,h3,p{margin:0 0 10px}h1,h2{font:normal clamp(27px,3vw,47px) Georgia,serif}h2{font-size:30px}h3{font-size:18px}small,.over{font-size:12px;letter-spacing:1.25px;text-transform:uppercase;font-weight:650;color:#a0422c}a{color:#1e6068}button,input,select{font:inherit;border:1px solid #bcc5be;padding:7px 10px;background:#fffef8;color:inherit;border-radius:4px;max-width:100%}button,select{cursor:pointer}button:hover,button:focus-visible{background:#dde7df}input[type=checkbox]{accent-color:#1d565b}nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}nav label{white-space:nowrap}section{display:grid;grid-template-columns: minmax(0,1fr) minmax(325px,28%);gap:22px;margin-bottom:34px}.mapbox{position:relative;background:#f2efe5;border:1px solid #abb8aa;min-width:0}#map{display:block;width:100%;height:72vh;min-height:510px;touch-action:none;cursor:grab}#map:active{cursor:grabbing}#map path:hover,#map path.pick{stroke:#17293b;stroke-width:3;cursor:pointer;fill-opacity:.82}#map path.pick{stroke:#ed4027;stroke-width:5}#map .building.overlap{pointer-events:all}#map .yard{pointer-events:all}#map .street{pointer-events:stroke}#map #focus{pointer-events:none;fill:none;stroke:#e43818;stroke-width:3}#map .water,#map .park{cursor:default}
+.tools{position:absolute;top:10px;right:10px;display:flex;gap:3px}.tools button{font-weight:bold;min-width:36px}.key{display:flex;gap:8px 17px;flex-wrap:wrap;font-size:13px;border-top:1px solid #c8caba;padding:10px 12px;background:#fffdf6}.key b:before{content:"";display:inline-block;background:var(--ink);width:12px;height:12px;margin-right:6px;vertical-align:-1px}.key b{font-weight:500}aside{min-width:0}#stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;font-size:12px}#stats b{font:normal 32px Georgia;display:block}.sep{border-top:1px solid #bbc5bb;margin-top:12px;padding-top:12px}#search{width:100%;margin-bottom:8px}#results{overflow:auto;max-height:24vh}#results button{display:block;width:100%;text-align:left;background:transparent;border:0;border-bottom:1px solid #d5dad1;border-radius:0;font-size:14px;padding:8px 2px}#results button:hover{background:#e8eadf}.muted{color:#546863;font-size:13px}#card{font-size:14px;overflow-wrap:anywhere}#card p{margin-bottom:6px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin:12px 0 28px}.cards article{border-top:2px solid #355758;padding:12px 0}.photos{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:12px 0 28px}figure{margin:0}figure img{display:block;width:100%;max-height:390px;object-fit:contain;background:#ebe8dd}figcaption{padding:9px 0}#count{display:block;margin:6px 0}footer{border-top:1px solid #abb8aa}details{margin:18px 0}summary{cursor:pointer;font-size:18px;font-weight:650}#places{margin:10px 0 18px;font-size:14px}
+@media(max-width:850px){section,.photos{grid-template-columns:1fr}#map{height:56vh;min-height:350px}.tools{top:3px;right:3px}aside{padding:0 4px}#results{max-height:200px}}
+</style>
+<header><div><div class="over">IronFelix &nbsp; / &nbsp; конец декабря 1917 года &nbsp; · &nbsp; ст. ст.</div><h1>Петроград. Карта покрытия</h1></div><div>Этап A &nbsp; / &nbsp; 01 &nbsp; &nbsp; <a href="Completion_A.svg">Лист для печати</a> &nbsp; <a href="Completion_A.geojson">GeoJSON</a></div></header>
+<main>
+<nav><select id="region" aria-label="Сектор"><option value="">Вся территория</option></select>
+<label><input type="checkbox" checked data-show="layer-building layer-yard">Контуры и дворы</label>
+<label><input type="checkbox" checked data-show="layer-street layer-bridge">Улицы и мосты</label>
+<label><input type="checkbox" checked data-show="layer-park layer-water">Сады и вода</label>
+<label><input type="checkbox" data-show="layer-service layer-passage layer-path">Проезды и дорожки</label>
+<label><input type="checkbox" checked data-show="zones pins">Секторы</label></nav>
+<section><div><div class="mapbox"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="map" viewBox="0 0 2570 2220" aria-label="Север сверху, ширина обследования 2570 м">@MAP@<rect id="focus" x="0" y="0" width="0" height="0"/></svg>
+<div class="tools"><button id="plus" aria-label="Приблизить">+</button><button id="minus" aria-label="Отдалить">−</button><button id="reset">Обзор</button></div>
+<div class="key"><b style="--ink:#184b50">В модели</b><b style="--ink:#c8674b">Совпадение ≤10%</b><b style="--ink:#e3a244">Частичное</b><b style="--ink:#b5cda6">Сад</b><b style="--ink:#70a9bd">Вода</b><b style="--ink:#a796b7">Историческая поправка</b></div></div>
+<p class="muted" id="places">1 &nbsp; Инженерный замок &nbsp; · &nbsp; 2 &nbsp; Марсово поле &nbsp; · &nbsp; 3 &nbsp; Летний сад &nbsp; · &nbsp; 4 &nbsp; Спас на Крови &nbsp; · &nbsp; 5 &nbsp; Исаакиевский собор</p>
+<p>Выберите контур, приблизьте колесом или перетащите карту. Пунктир показывает сегменты с пробелами более 10 м суммарно. Светлая заливка суши сама по себе не подтверждает наличие построек. Север сверху.</p></div>
+<aside><div id="stats"></div><div id="card" class="sep"><h3>Где разрывается город</h3><p>Тёмный слой построен по мешам основной карты. Красные контуры показывают, где нужно проверить застройку на 1917 год. Нажмите на объект для подробностей.</p></div>
+<div class="sep"><input id="search" aria-label="Поиск" placeholder="Адрес, объект, D01 или ID OSM"><select id="kind" aria-label="Категория"><option value="">Все категории</option><option value="gap" selected>Кандидаты на сверку</option><option value="building">Все здания</option><option value="yard">Внутренние кольца</option><option value="passage">Крытые проезды</option><option value="street">Улицы</option><option value="service">Служебные проезды</option><option value="path">Дорожки</option><option value="bridge">Мосты</option><option value="park">Сады</option><option value="water">Акватории</option></select>
+<span id="count" class="muted"></span><div id="results"></div></div></aside></section>
+<div class="over">Сопоставление / 02</div><h2>План города и виды из игры</h2>
+<p>Ниже приведены сохранённые в проекте фрагменты планов и прежние кадры PIE до оптимизации. Ракурсы показывают характер застройки, без совмещения перспектив и обмера высот. Локальные снимки доступны на рабочем компьютере.</p>
+<div class="photos">
+<figure><img loading="lazy" src="../../Saved/Expansion/mi.jpg" alt="Фрагмент плана с Инженерным замком"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Mayak_1917.jpg">План «Маяк»</a> · Сад, замок и открытое поле. Западнее замка видны аллеи сада и дворец.</figcaption></figure>
+<figure><img loading="lazy" src="../../Saved/Mikhail/PIE_Aerial.png" alt="Панорама ансамбля"><figcaption>Михайловский дворец и сад в PIE · Замок за пределами принятой застройки.</figcaption></figure>
+<figure><img loading="lazy" src="../../Saved/Expansion/is.jpg" alt="Адмиралтейство и Исаакиевская площадь на плане"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Suvorin_1917.jpg">План Суворина</a> · Уличные фронты вдоль Мойки и подходы к площади.</figcaption></figure>
+<figure><img loading="lazy" src="../../Saved/Isaac/PIE_Aerial.png" alt="Панорама Исаакиевской площади"><figcaption>Исаакиевский сектор · Основные объёмы и границы заполнения.</figcaption></figure>
+<figure><img loading="lazy" src="../../Saved/Mikhail/PIE_Canal.png" alt="Вид с улицы"><figcaption>Екатерининский канал · Камера на высоте 1,67 м.</figcaption></figure>
+<figure><img loading="lazy" src="../../Saved/Mikhail/PIE_Court.png" alt="Двор Михайловского дворца"><figcaption>Курдонёр дворца · Отдельно проверяем проходы в жилых дворах.</figcaption></figure>
+</div>
+<h2>Проверка подгрузки в редакторе</h2>
+<p>20.12.2026 · Первый столбец показывает HLOD при незагруженных регионах. Второй показывает контрольный рендер Metal с локальной подгрузкой 33 акторов. Сравнение подтверждает наличие поверхности в проекте. Состояние игрового стриминга проверяется в игре отдельно.</p>
+<div class="photos">
+<figure><img loading="lazy" src="../../Saved/Completion/Embankment.png" alt="Канал при незагруженных регионах"><figcaption>Канал · видны фасады, отсутствует опорная поверхность.</figcaption></figure>
+<figure><img loading="lazy" src="../../Saved/Completion/NorthViewLoaded.png" alt="Канал после подгрузки"><figcaption>Канал · после подгрузки видны ограды и переправа.</figcaption></figure>
+<figure><img loading="lazy" src="../../Saved/Completion/Court.png" alt="Двор без основания"><figcaption>Курдонёр · силуэт дворца в окне редактора.</figcaption></figure>
+<figure><img loading="lazy" src="../../Saved/Completion/CourtLoaded.png" alt="Двор с загруженным основанием"><figcaption>Курдонёр · площадь и передний план после подгрузки.</figcaption></figure>
+</div>
+<div class="over">Исторический реестр / 03</div><h2>Поправки к современному плану</h2><div id="notes" class="cards"></div>
+<details><summary>Как читать результаты</summary><p>Контуры привязаны к WGS84. На сетке 1 м сопоставлены крыши и другие части зданий выше 3,5 м. Доля от 65% означает значительное перекрытие. Менее 12 ячеек недостаточно для оценки. У дворов измерена закрытость сверху, у мостов наличие поверхности. Ни одна доля не доказывает проходимость.</p><p>Отбор зданий по четырём островам ограничивает область проверки. Водные объекты и мосты показаны до кромки рамки. Геометрия и адреса OSM современные. Пустое поле в реестре означает отсутствие подтверждения.</p></details>
+</main><footer>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors · ODbL 1.0</a> &nbsp; / &nbsp; <a href="Completion_index.json">Источники и метрики</a> &nbsp; / &nbsp; Petrograd_Blockout · UE 5.9</footer>
+<script type="application/json" id="dataset">@DATA@</script>
+<script>
+const $=id=>document.getElementById(id), db=JSON.parse($('dataset').textContent), svg=$('map'), full=[0,0,2570,2220], region=$('region'),kind=$('kind'),search=$('search');
+const types={building:'Здание',yard:'Двор',passage:'Крытый проезд',service:'Проезд',path:'Дорожка',street:'Улица',bridge:'Мост',water:'Вода',park:'Сад'};
+const entries=Object.entries(db.list).sort((a,b)=>Number(!!b[1].state)-Number(!!a[1].state)||(b[1].cells||b[1].m)-(a[1].cells||a[1].m));
+const paths=new Map(Array.from(svg.querySelectorAll('path[data-key]'),n=>[n.dataset.key,n]));
+function put(root,tag,text,cls){const node=document.createElement(tag);node.textContent=text;if(cls)node.className=cls;root.appendChild(node);return node}
+function title(p){return p.historical_title || p.name || p.address || db.labels[p.ref] || types[p.kind]}
+for(const [k,v] of Object.entries(db.zones))put(region,'option',k+' · '+v[0]).value=k;
+let view=full,previous=null,limit=45;
+function show(v){view=v;svg.setAttribute('viewBox',v.join(' '))}
+function scale(k,x=.5,y=.5){let [a,b,w,h]=view;if(w*k>3000)return show(full);if(w*k<55)return;show([a+w*x*(1-k),b+h*y*(1-k),w*k,h*k])}
+function unpick(){if(previous)previous.classList.remove('pick');previous=null;$('focus').setAttribute('width',0)}
+function pick(id,fly){
+ const p=db.list[id],path=paths.get(id);if(!path)return;
+ unpick();previous=path;path.classList.add('pick');
+ const layer=path.parentNode;
+ for(const el of document.querySelectorAll('input[data-show]'))if(el.dataset.show.split(' ').includes(layer.id)&&!el.checked)el.click();
+ let bb=path.getBBox(),d=Math.max(150,1.45*Math.max(bb.width,bb.height));
+ if(fly&&d<2450)show([bb.x+bb.width/2-d/2,bb.y+bb.height/2-d/2,d,d]);
+ if(d<1500)for(const [a,v] of Object.entries({x:bb.x-5,y:bb.y-5,width:bb.width+10,height:bb.height+10}))$('focus').setAttribute(a,v);
+ const card=$('card');card.replaceChildren();
+ put(card,'small',p.sector+'  /  '+types[p.kind]+'  ·  '+(p.ref||id));put(card,'h3',title(p));
+ if(p.kind=='yard'&&db.list[p.parent])put(card,'p',title(db.list[p.parent]));if(p.address&&title(p)!==p.address)put(card,'p',p.address);
+ if(p.state)put(card,'p',p.state=='small'?'Малый контур':(p.kind=='yard'?'Под проекцией крыши ':p.kind=='bridge'?'Поверхность ':'Совпадение ')+Math.round(100*p.coverage)+'% · '+p.cells+' яч.');
+ if(p.m)put(card,'p','Длина в рамке '+p.m+' м · без поверхности '+p.no_surface_m+' м · максимум подряд '+p.max_break_m+' м');
+ if(p.kind=='building')put(card,'p','Этажность по OSM — '+(p.modern_levels||'нет данных')+' · на 1917 г. — '+(p.historical_levels||'уточнить'));
+ if(p.review=='protect')put(card,'p','Принятый объект · повторно не размещать.'); if(p.review=='late_hint')put(card,'p','Датировка OSM позднее 1917 года. Искать предшественника.'); const seen=Object.keys(p.actors||{});if(seen.length)put(card,'p','Меши · '+seen.slice(0,6).join(', '),'muted');
+ for(const item of db.notes.filter(n=>p.notes.includes(n.id)))put(card,'p',item.id+' · '+item.decision);
+ put(card,'p','UE, см · X '+p.ue_cm[0]+'   Y '+p.ue_cm[1]+' · ориентир','muted');
+ put(card,'a','OSM · '+p.osm).href='https://www.openstreetmap.org/'+(p.osm[0]=='r'?'relation/':'way/')+p.osm.slice(1);
+}
+function list(){
+ const q=search.value.toLowerCase().trim(),rows=entries.filter(([id,p])=>!region.value||region.value==p.sector),r=$('results');
+ $('stats').replaceChildren();for(const [t,n] of [['контуров',rows.filter(([,p])=>p.kind=='building').length],['на сверку',rows.filter(([,p])=>p.kind=='building'&&p.state=='gap').length],['дворов',rows.filter(([,p])=>p.kind=='yard').length]]){
+ const div=put($('stats'),'div','');put(div,'b',n);put(div,'span',t)}
+ const filtered=rows.filter(([id,p])=>(!kind.value||(kind.value=='gap'?p.kind=='building'&&p.state=='gap':kind.value==p.kind))&&(!q||[id,p.ref,p.osm,p.address,p.name,db.labels[p.ref],p.historical_title,...p.notes,...p.notes.map(n=>db.notes.find(a=>a.id===n).title)].join(' ').toLowerCase().includes(q)));
+ $('count').textContent='Найдено '+filtered.length;r.replaceChildren();
+ for(const [id,p] of filtered.slice(0,limit))put(r,'button',p.sector+' · '+title(p)+'  /  '+(p.kind=='building'?'':types[p.kind]+' · ')+id).onclick=()=>pick(id,true);
+ if(filtered.length>limit)put(r,'button','Показать ещё').onclick=()=>{limit+=60;list()}
+}
+function change(){limit=45;list();$('results').scrollTop=0}
+function frame(){unpick();$('card').replaceChildren();put($('card'),'p','Выберите контур на карте или объект в списке.');if(!region.value)show(full);else{const [,a,b,c,d]=db.zones[region.value];show([a+745-20,1290-d-20,c-a+40,d-b+40])}change()}
+region.onchange=frame;search.oninput=()=>{if(kind.value=='gap'&&search.value)kind.value='';change()};kind.onchange=change;
+$('plus').onclick=()=>scale(.65);$('minus').onclick=()=>scale(1/.65);$('reset').onclick=()=>{region.value='';search.value='';kind.value='gap';frame();$('card').replaceChildren();put($('card'),'p','Выберите контур на карте или объект в списке.')};
+for(const el of document.querySelectorAll('input[data-show]'))el.onchange=()=>{for(const id of el.dataset.show.split(' '))$(id).style.display=el.checked?'inline':'none'};
+svg.onwheel=e=>{e.preventDefault();const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());scale(e.deltaY>0?1.18:.85,(p.x-view[0])/view[2],(p.y-view[1])/view[3])};
+let start=null;
+svg.onpointerdown=e=>{start=[e.clientX,e.clientY,...view,e.target.dataset.key];svg.setPointerCapture(e.pointerId)};
+svg.onpointermove=e=>{if(!start)return;let [x,y,a,b,w,h]=start,s=svg.getScreenCTM().a;show([a+(x-e.clientX)/s,b+(y-e.clientY)/s,w,h])};
+svg.onpointerup=e=>{if(start&&start[6]&&Math.hypot(e.clientX-start[0],e.clientY-start[1])<4)pick(start[6],false);start=null};
+svg.onpointercancel=()=>{start=null};
+for(const n of db.notes){let article=put($('notes'),'article','');put(article,'small',n.id+' · Этап '+n.stage+' · '+n.ref);put(article,'h3',n.title);put(article,'p',n.decision);put(article,'a','Источник ↗').href=n.source}
+list()
+</script></html>

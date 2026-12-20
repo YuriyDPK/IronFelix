@@ -9,7 +9,9 @@ import bpy, sys
 scene = (
     Path(__file__).resolve().parents[3]
     / (
-        "Saved/Mikhail"
+        "Saved/Infill" if "infill" in sys.argv else "Saved/Castle"
+        if "castle" in sys.argv
+        else "Saved/Mikhail"
         if "mikhail" in sys.argv
         else (
             "Saved/Isaac"
@@ -21,7 +23,7 @@ scene = (
             )
         )
     )
-    / "Build/Nevsky.blend"
+    / ("Preview/Nevsky.blend" if "preview" in sys.argv else "Build/Nevsky.blend")
 )
 bpy.ops.wm.open_mainfile(filepath=str(scene))
 for ob in bpy.context.scene.objects:

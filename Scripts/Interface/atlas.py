@@ -3,14 +3,16 @@ from pathlib import Path
 import math, json, struct, sys, zlib
 root=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(root/'Scripts/Petrograd/Nevsky'))
-from geography import load
+from geography import load, local
 from plan import drawing
 from mikhail_data import survey as central
 from isaac_data import survey as south
+from castle_terrain import point as en_point
+from castle import circus_footprints, peter_footprint, survey as castle_survey
 
 size=4096
-span=2560
-origin=(200,0)
+span=2944
+origin=(250,-90)
 angle=math.radians(13.3)
 c,s=math.cos(angle),math.sin(angle)
 def project(point):
@@ -23,7 +25,7 @@ def pixel(p):
 def chunk(t,data):
     return struct.pack('>I',len(data))+t+data+struct.pack('>I',zlib.crc32(t+data))
 
-def build():
+def build(include_castle=True):
     paper,water,park,block,court,street,edge,bridge,monument=range(9)
     palette=['e1d6b8','799a9d','9aab87','857d6b','c3b699','f8efd9','545346','c39762','a74b37']
     image=[bytearray(size) for _ in range(size)]
@@ -106,6 +108,87 @@ def build():
                   (-48,668,'Мариинская площадь'),(88,267,'Гороховая улица')]:label((x,y),t)
     for k in ('I04','I12'):
         label(tuple((min(v)+max(v))/2 for v in zip(*i[k][0])),sites[k]['title'])
+    if include_castle:
+        from north_plan import BRIDGES, HOUSES, PASSAGES, axis, outline, survey, geography, road_axes, walks, drawing_rings
+        north=survey()
+        for rings in geography()[1]:
+            poly(drawing_rings(rings)[0],water)
+        for ref in ('D02','D03'):
+            poly(drawing_rings(north[ref])[0],park)
+        poly(drawing_rings(north['D04'])[0],water)
+        for a,b,width in walks():
+            stroke([en_point(*a),en_point(*b)],width/2,street)
+        for title,path,width in road_axes():
+            line=[en_point(*p) for p in path]
+            stroke(line,width/2,street)
+            for a,b0 in zip(line,line[1:]):
+                roads.append([title,*project(a),*project(b0)])
+        for k,r,title,*_ in HOUSES:
+            outer,*holes=drawing_rings(outline(r))
+            poly(outer,block)
+            stroke(outer+[outer[0]],.54,edge)
+            for hole in holes:poly(hole,court)
+            if k in ('D06','D07','D08','D13','D14','DMarble','DMarket','DChurch','DNewMichael','DStieglitz','DCourtStables'):
+                label(tuple((min(v)+max(v))/2 for v in zip(*outer)),title)
+        for paths in PASSAGES.values():
+            for way in paths:
+                stroke([en_point(*p) for p in axis(way)],1.75,street)
+        for ref,at in [('D02',(1094,700)),('D03',(1288,867)),('D04',(1349,556)),('D05',(1226,749)),
+                       ('D09',north['D09']),('D23',north['D23'])]:
+            label(en_point(*at),sites[ref]['title'])
+        b=castle_survey()
+        register=load('../../../Docs/Historical/Castle_B_register.json')['objects']
+        ids={'r1502550':'DEngineer6','w28691689':'DKlenovaya2','w28691685':'DCircus',
+             'w105218767':'DStables','r1025845':'DFokin'}
+        for item in register:
+            if item['id'] not in ids:continue
+            b[ids[item['id']]]=[list(map(drawing,r[:-1])) for r in item['geometry']['coordinates']]
+        for key,title in [('D01','Инженерный замок'),('D11','Западный павильон'),('D12','Восточный павильон'),
+                          ('DEngineer6','Инженерная улица, 6'),('DKlenovaya2','Кленовая улица, 2'),
+                          ('DStables','Михайловские конюшни'),('DFokin','Дом Фокина'),('DCircus','Цирк Чинизелли')]:
+            outer=b[key][0]
+            if key=='DCircus':
+                _,circle,facade=circus_footprints(outer)
+                for part in (circle,facade):
+                    poly(part,monument)
+                    stroke(part+[part[0]],.54,edge)
+            else:
+                poly(outer,monument if key=='D01' else block)
+                stroke(outer+[outer[0]],.54,edge)
+                for hole in b[key][1:]:poly(hole,court)
+            if key in ('D01','DCircus','DStables','DFokin'):
+                label(tuple((min(v)+max(v))/2 for v in zip(*outer)),title,'Объём для исторической сверки.')
+        r=b["D01"]
+        stroke([tuple((x+y)/2 for x,y in zip(r[j][a],r[j][d])) for j,a,d in ((0,36,40),(3,18,20))],2.2,street)
+        for item in features:
+            if item['id'] in BRIDGES:
+                ring=list(map(drawing,item['geometry']['coordinates'][0][:-1]))
+                poly(ring,bridge)
+                label(tuple((min(v)+max(v))/2 for v in zip(*ring)),
+                      BRIDGES[item['id']][2])
+            if item['id']=='D10':
+                pos=drawing(item['geometry']['coordinates'])
+                poly(peter_footprint(pos),monument)
+                label(pos,'Памятник Петру I','Площадь перед Инженерным замком.')
+    if include_castle:
+        from infill_plan import LOTS, LABELS, streets, walls, gate_axis, tunnels
+        for title,path,width in streets():
+            line=[en_point(*v) for v in path]
+            stroke(line,width/2,street)
+            for a,b0 in zip(line,line[1:]):
+                roads.append([title,*project(a),*project(b0)])
+        for key in LOTS:
+            outer,*holes=[[en_point(*v) for v in r] for r in walls(key)]
+            poly(outer,monument if key in LABELS else block)
+            stroke(outer+[outer[0]],.54,edge)
+            for hole in holes:
+                poly(hole,court)
+            if key in LABELS:
+                label(tuple((min(v)+max(v))/2 for v in zip(*outer)),LABELS[key],
+                      'Архитектурный макет. Детали фасада предварительные.')
+            for way in tunnels(key):
+                path=gate_axis(way)
+                stroke([en_point(*p) for p in (path[0],path[-1])],1.77,street)
     out=root/'Saved/Interface'
     out.mkdir(exist_ok=True,parents=True)
     data=b''.join(b'\0'+row for row in image)
@@ -113,4 +196,4 @@ def build():
         chunk(b'PLTE',bytes.fromhex(''.join(palette)))+chunk(b'IDAT',zlib.compress(data))+chunk(b'IEND',b''))
     (out/'Atlas.json').write_text(json.dumps(dict(origin=origin,span=span,points=points,roads=roads,attribution='© OpenStreetMap contributors · ODbL 1.0'),ensure_ascii=False,indent=1)+'\n')
     print('CITY_ATLAS',len(points),len(roads))
-if __name__=='__main__':build()
+if __name__=='__main__':build('--legacy' not in sys.argv)

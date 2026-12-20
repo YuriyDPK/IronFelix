@@ -1,0 +1,5317 @@
+{
+  "origin": [
+    30.3122811,
+    59.9372941
+  ],
+  "extent": [
+    -745,
+    -930,
+    1825,
+    1290
+  ],
+  "attribution": "© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+  "zones": {
+    "K": [
+      "Замок и Инженерная",
+      1190,
+      15,
+      1825,
+      550,
+      "B"
+    ],
+    "L": [
+      "Летний сад и Фонтанка",
+      1190,
+      550,
+      1825,
+      1290,
+      "C"
+    ],
+    "M": [
+      "Марсово поле и Мойка",
+      775,
+      445,
+      1190,
+      1290,
+      "C"
+    ],
+    "P": [
+      "Дворцовая и Миллионная",
+      -745,
+      90,
+      775,
+      1290,
+      "D"
+    ],
+    "I": [
+      "Исаакиевская и Морская",
+      -745,
+      -930,
+      80,
+      90,
+      "D"
+    ],
+    "N": [
+      "Невский и Конюшенные",
+      80,
+      -320,
+      775,
+      90,
+      "D"
+    ],
+    "T": [
+      "Спас и Михайловская площадь",
+      775,
+      15,
+      1190,
+      445,
+      "D"
+    ],
+    "R": [
+      "Садовая и Невский",
+      775,
+      -320,
+      1825,
+      15,
+      "D"
+    ],
+    "S": [
+      "Казанский собор и южная кромка",
+      80,
+      -930,
+      1825,
+      -320,
+      "D"
+    ]
+  },
+  "totals": {
+    "K": {
+      "yard": 5,
+      "building": 31,
+      "gap": 20,
+      "edge_gaps": 0,
+      "addressed_gaps": 16,
+      "park": 7,
+      "water": 3,
+      "bridge": 3,
+      "overlap": 7,
+      "street": 36,
+      "path": 175,
+      "service": 41,
+      "passage": 4,
+      "small": 4
+    },
+    "I": {
+      "yard": 122,
+      "building": 267,
+      "overlap": 66,
+      "gap": 188,
+      "edge_gaps": 36,
+      "addressed_gaps": 167,
+      "park": 13,
+      "small": 10,
+      "path": 462,
+      "street": 188,
+      "service": 456,
+      "passage": 177,
+      "partial": 3
+    },
+    "T": {
+      "yard": 11,
+      "building": 34,
+      "overlap": 16,
+      "gap": 14,
+      "edge_gaps": 0,
+      "addressed_gaps": 7,
+      "park": 1,
+      "street": 15,
+      "path": 68,
+      "service": 20,
+      "passage": 5,
+      "partial": 2,
+      "small": 2
+    },
+    "S": {
+      "yard": 71,
+      "building": 330,
+      "gap": 306,
+      "edge_gaps": 28,
+      "addressed_gaps": 276,
+      "small": 8,
+      "overlap": 16,
+      "park": 4,
+      "street": 127,
+      "path": 584,
+      "service": 464,
+      "passage": 159
+    },
+    "R": {
+      "yard": 44,
+      "building": 113,
+      "overlap": 36,
+      "gap": 71,
+      "edge_gaps": 0,
+      "addressed_gaps": 66,
+      "park": 12,
+      "partial": 2,
+      "path": 282,
+      "street": 53,
+      "service": 130,
+      "passage": 52,
+      "small": 4
+    },
+    "N": {
+      "yard": 38,
+      "building": 93,
+      "overlap": 50,
+      "gap": 39,
+      "edge_gaps": 0,
+      "addressed_gaps": 31,
+      "park": 4,
+      "path": 215,
+      "service": 162,
+      "partial": 3,
+      "street": 52,
+      "passage": 65,
+      "small": 1
+    },
+    "P": {
+      "yard": 56,
+      "building": 159,
+      "overlap": 14,
+      "park": 6,
+      "gap": 141,
+      "edge_gaps": 0,
+      "addressed_gaps": 116,
+      "bridge": 3,
+      "water": 1,
+      "partial": 3,
+      "path": 391,
+      "service": 235,
+      "street": 102,
+      "passage": 80,
+      "small": 1
+    },
+    "M": {
+      "park": 5,
+      "yard": 15,
+      "building": 18,
+      "gap": 16,
+      "edge_gaps": 0,
+      "addressed_gaps": 15,
+      "path": 160,
+      "passage": 11,
+      "service": 24,
+      "street": 56,
+      "small": 2
+    },
+    "L": {
+      "park": 2,
+      "water": 2,
+      "path": 111,
+      "building": 14,
+      "small": 5,
+      "gap": 9,
+      "edge_gaps": 0,
+      "addressed_gaps": 0,
+      "street": 4
+    }
+  },
+  "roads": {
+    "набережная канала Грибоедова": {
+      "segments": 23,
+      "central_m": 3203.5,
+      "central_void_m": 1248.4
+    },
+    "Гороховая улица": {
+      "segments": 21,
+      "central_m": 1859.6,
+      "central_void_m": 595.0
+    },
+    "набережная реки Мойки": {
+      "segments": 46,
+      "central_m": 5199.7,
+      "central_void_m": 2205.4
+    },
+    "Большая Конюшенная улица": {
+      "segments": 10,
+      "central_m": 1199.8,
+      "central_void_m": 0
+    },
+    "набережная Зимней канавки": {
+      "segments": 7,
+      "central_m": 319.2,
+      "central_void_m": 0
+    },
+    "Адмиралтейский проспект": {
+      "segments": 15,
+      "central_m": 1225.1,
+      "central_void_m": 0
+    },
+    "Сенатская площадь": {
+      "segments": 8,
+      "central_m": 547.7,
+      "central_void_m": 0
+    },
+    "Адмиралтейская набережная": {
+      "segments": 8,
+      "central_m": 1279.0,
+      "central_void_m": 0
+    },
+    "Малая Морская улица": {
+      "segments": 18,
+      "central_m": 1328.1,
+      "central_void_m": 0
+    },
+    "Исаакиевская площадь": {
+      "segments": 36,
+      "central_m": 1581.0,
+      "central_void_m": 0
+    },
+    "Малая Конюшенная улица": {
+      "segments": 5,
+      "central_m": 741.9,
+      "central_void_m": 0
+    },
+    "площадь Искусств": {
+      "segments": 3,
+      "central_m": 454.3,
+      "central_void_m": 0
+    },
+    "набережная реки Фонтанки": {
+      "segments": 21,
+      "central_m": 1645.7,
+      "central_void_m": 1645.7
+    },
+    "Дворцовая набережная": {
+      "segments": 28,
+      "central_m": 2694.0,
+      "central_void_m": 1529.6
+    },
+    "Миллионная улица": {
+      "segments": 18,
+      "central_m": 1456.0,
+      "central_void_m": 1074.1
+    },
+    "набережная Лебяжьей канавки": {
+      "segments": 6,
+      "central_m": 1149.9,
+      "central_void_m": 1149.9
+    },
+    "Невский проспект": {
+      "segments": 57,
+      "central_m": 3599.3,
+      "central_void_m": 857.6
+    },
+    "Садовая улица": {
+      "segments": 18,
+      "central_m": 3389.2,
+      "central_void_m": 996.6
+    },
+    "Инженерная улица": {
+      "segments": 8,
+      "central_m": 813.9,
+      "central_void_m": 283.3
+    },
+    "Апраксин переулок": {
+      "segments": 2,
+      "central_m": 74.0,
+      "central_void_m": 74.0
+    },
+    "Мучной переулок": {
+      "segments": 2,
+      "central_m": 231.1,
+      "central_void_m": 231.1
+    },
+    "площадь Островского": {
+      "segments": 10,
+      "central_m": 796.8,
+      "central_void_m": 796.8
+    },
+    "Певческий мост": {
+      "segments": 6,
+      "central_m": 32.7,
+      "central_void_m": 0
+    },
+    "Итальянская улица": {
+      "segments": 7,
+      "central_m": 876.3,
+      "central_void_m": 446.5
+    },
+    "Царицынский проезд": {
+      "segments": 6,
+      "central_m": 349.9,
+      "central_void_m": 48.5
+    },
+    "Банковский переулок": {
+      "segments": 5,
+      "central_m": 216.3,
+      "central_void_m": 216.3
+    },
+    "Суворовская площадь": {
+      "segments": 14,
+      "central_m": 519.1,
+      "central_void_m": 519.1
+    },
+    "переулок Крылова": {
+      "segments": 4,
+      "central_m": 202.3,
+      "central_void_m": 68.7
+    },
+    "улица Якубовича": {
+      "segments": 6,
+      "central_m": 343.1,
+      "central_void_m": 76.8
+    },
+    "площадь Белинского": {
+      "segments": 2,
+      "central_m": 91.9,
+      "central_void_m": 91.9
+    },
+    "Думская улица": {
+      "segments": 1,
+      "central_m": 327.6,
+      "central_void_m": 0
+    },
+    "улица Ломоносова": {
+      "segments": 11,
+      "central_m": 677.4,
+      "central_void_m": 440.7
+    },
+    "Перинная линия": {
+      "segments": 2,
+      "central_m": 285.0,
+      "central_void_m": 0
+    },
+    "Театральный мост": {
+      "segments": 1,
+      "central_m": 0.9,
+      "central_void_m": 0
+    },
+    "Дворцовый проезд": {
+      "segments": 6,
+      "central_m": 418.0,
+      "central_void_m": 0
+    },
+    "Казанская улица": {
+      "segments": 7,
+      "central_m": 1094.3,
+      "central_void_m": 505.2
+    },
+    "Троицкий мост": {
+      "segments": 2,
+      "central_m": 33.6,
+      "central_void_m": 33.6
+    },
+    "Кирпичный переулок": {
+      "segments": 4,
+      "central_m": 267.0,
+      "central_void_m": 0
+    },
+    "Почтамтский переулок": {
+      "segments": 6,
+      "central_m": 378.2,
+      "central_void_m": 66.4
+    },
+    "Большая Морская улица": {
+      "segments": 21,
+      "central_m": 1555.3,
+      "central_void_m": 242.3
+    },
+    "Фонарный переулок": {
+      "segments": 1,
+      "central_m": 181.6,
+      "central_void_m": 181.6
+    },
+    "Конногвардейский бульвар": {
+      "segments": 14,
+      "central_m": 1149.2,
+      "central_void_m": 159.7
+    },
+    "Галерная улица": {
+      "segments": 4,
+      "central_m": 200.6,
+      "central_void_m": 80.8
+    },
+    "Синий мост": {
+      "segments": 3,
+      "central_m": 2.7,
+      "central_void_m": 0
+    },
+    "Почтамтская улица": {
+      "segments": 7,
+      "central_m": 444.5,
+      "central_void_m": 150.2
+    },
+    "Вознесенский проспект": {
+      "segments": 9,
+      "central_m": 910.5,
+      "central_void_m": 190.1
+    },
+    "Дворцовая площадь": {
+      "segments": 6,
+      "central_m": 1031.0,
+      "central_void_m": 0
+    },
+    "переулок Пирогова": {
+      "segments": 1,
+      "central_m": 346.6,
+      "central_void_m": 319.2
+    },
+    "площадь Ломоносова": {
+      "segments": 3,
+      "central_m": 107.7,
+      "central_void_m": 107.7
+    },
+    "улица Зодчего Росси": {
+      "segments": 4,
+      "central_m": 295.4,
+      "central_void_m": 295.4
+    },
+    "Михайловская улица": {
+      "segments": 2,
+      "central_m": 201.9,
+      "central_void_m": 0
+    },
+    "Конюшенный переулок": {
+      "segments": 3,
+      "central_m": 97.7,
+      "central_void_m": 0
+    },
+    "Круглый переулок": {
+      "segments": 1,
+      "central_m": 86.9,
+      "central_void_m": 86.9
+    },
+    "2-й Зимний мост": {
+      "segments": 1,
+      "central_m": 17.5,
+      "central_void_m": 15.6
+    },
+    "Москательный переулок": {
+      "segments": 3,
+      "central_m": 241.3,
+      "central_void_m": 241.3
+    },
+    "Мошков переулок": {
+      "segments": 3,
+      "central_m": 235.9,
+      "central_void_m": 235.9
+    },
+    "Караванная улица": {
+      "segments": 4,
+      "central_m": 498.0,
+      "central_void_m": 498.0
+    },
+    "Черноморский переулок": {
+      "segments": 6,
+      "central_m": 355.2,
+      "central_void_m": 0
+    },
+    "Казанская площадь": {
+      "segments": 1,
+      "central_m": 129.8,
+      "central_void_m": 0
+    },
+    "1-й Зимний мост": {
+      "segments": 1,
+      "central_m": 15.2,
+      "central_void_m": 0
+    },
+    "Казанский мост": {
+      "segments": 1,
+      "central_m": 1.0,
+      "central_void_m": 0
+    },
+    "Спасский переулок": {
+      "segments": 1,
+      "central_m": 96.6,
+      "central_void_m": 96.6
+    },
+    "Каменный мост": {
+      "segments": 1,
+      "central_m": 1.0,
+      "central_void_m": 1.0
+    },
+    "Адмиралтейский проезд": {
+      "segments": 3,
+      "central_m": 620.0,
+      "central_void_m": 0
+    },
+    "Кленовая улица": {
+      "segments": 5,
+      "central_m": 449.0,
+      "central_void_m": 449.0
+    },
+    "Замковая улица": {
+      "segments": 1,
+      "central_m": 203.1,
+      "central_void_m": 121.2
+    },
+    "Аптекарский переулок": {
+      "segments": 2,
+      "central_m": 289.5,
+      "central_void_m": 289.5
+    },
+    "переулок Гривцова": {
+      "segments": 2,
+      "central_m": 392.5,
+      "central_void_m": 96.5
+    },
+    "Азовский переулок": {
+      "segments": 1,
+      "central_m": 68.0,
+      "central_void_m": 0
+    },
+    "Керченский переулок": {
+      "segments": 3,
+      "central_m": 68.5,
+      "central_void_m": 0
+    },
+    "Английская набережная": {
+      "segments": 1,
+      "central_m": 132.5,
+      "central_void_m": 126.5
+    },
+    "переулок Сергея Тюленина": {
+      "segments": 1,
+      "central_m": 148.9,
+      "central_void_m": 0
+    },
+    "Дворцовый мост": {
+      "segments": 4,
+      "central_m": 61.7,
+      "central_void_m": 0
+    },
+    "Большой Конюшенный мост": {
+      "segments": 1,
+      "central_m": 2.0,
+      "central_void_m": 1.0
+    },
+    "Аничков мост": {
+      "segments": 1,
+      "central_m": 1.0,
+      "central_void_m": 1.0
+    },
+    "Красный мост": {
+      "segments": 2,
+      "central_m": 4.9,
+      "central_void_m": 0
+    },
+    "мост Белинского": {
+      "segments": 1,
+      "central_m": 10.7,
+      "central_void_m": 10.7
+    },
+    "Прачечный переулок": {
+      "segments": 1,
+      "central_m": 153.9,
+      "central_void_m": 153.9
+    },
+    "Конюшенная площадь": {
+      "segments": 3,
+      "central_m": 237.4,
+      "central_void_m": 0
+    },
+    "Манежная площадь": {
+      "segments": 1,
+      "central_m": 104.1,
+      "central_void_m": 104.1
+    },
+    "Малая Садовая улица": {
+      "segments": 4,
+      "central_m": 209.0,
+      "central_void_m": 209.0
+    },
+    "Шведский переулок": {
+      "segments": 1,
+      "central_m": 122.3,
+      "central_void_m": 0
+    },
+    "Чебоксарский переулок": {
+      "segments": 2,
+      "central_m": 87.4,
+      "central_void_m": 0
+    },
+    "переулок Антоненко": {
+      "segments": 1,
+      "central_m": 306.9,
+      "central_void_m": 36.4
+    },
+    "2-й Инженерный мост": {
+      "segments": 1,
+      "central_m": 18.0,
+      "central_void_m": 18.0
+    },
+    "Мало-Конюшенный мост": {
+      "segments": 1,
+      "central_m": 8.8,
+      "central_void_m": 0
+    },
+    "Эрмитажный мост": {
+      "segments": 1,
+      "central_m": 14.5,
+      "central_void_m": 0
+    },
+    "Волынский переулок": {
+      "segments": 2,
+      "central_m": 203.9,
+      "central_void_m": 84.1
+    },
+    "улица Декабристов": {
+      "segments": 1,
+      "central_m": 108.7,
+      "central_void_m": 108.7
+    },
+    "Марсово поле": {
+      "segments": 1,
+      "central_m": 376.9,
+      "central_void_m": 376.9
+    },
+    "Большая линия": {
+      "segments": 1,
+      "central_m": 64.7,
+      "central_void_m": 64.7
+    },
+    "Нижний Лебяжий мост": {
+      "segments": 2,
+      "central_m": 3.8,
+      "central_void_m": 3.8
+    },
+    "Мраморный переулок": {
+      "segments": 2,
+      "central_m": 198.6,
+      "central_void_m": 198.6
+    }
+  },
+  "notes": [
+    {
+      "id": "HC01",
+      "ref": "D01",
+      "stage": "B",
+      "rule": "include",
+      "title": "Инженерный замок",
+      "decision": "Проверить внешний контур, восьмиугольный двор, проезды, церковь со шпилем и силуэт кровли. Сверить южную ось с памятником. Современные отверстия не дают поэтажных планов.",
+      "source": "https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Mayak_1917.jpg"
+    },
+    {
+      "id": "HC02",
+      "ref": "D11 D12 D10",
+      "stage": "B",
+      "rule": "include",
+      "title": "Павильоны и памятник Петру I",
+      "decision": "Развести корпуса по разным ключам, сохранить створ проезда с Инженерной. Проверить длины ризалитов и ворот по плану.",
+      "source": "https://www.toponimika.spb.ru/cat/inzhenernaya-ul.html"
+    },
+    {
+      "id": "HC03",
+      "ref": "r15750440 w568786519",
+      "stage": "B",
+      "rule": "exclude",
+      "title": "Воскресенский канал и Трёхчастный мост",
+      "decision": "Канал засыпан к 1882 году. Не открывать современный канал и раскоп перед южным фасадом. Границу оставшегося пруда проверить отдельно.",
+      "source": "https://www.encspb.ru/object/2803998031?dv=2853872336&lc=ru"
+    },
+    {
+      "id": "HC04",
+      "ref": "r15750441",
+      "stage": "B",
+      "rule": "include",
+      "title": "2-й Инженерный мост",
+      "decision": "После засыпки остался мост с закрытым с верховой стороны пролётом. Нужна проверка сопряжения с набережной.",
+      "source": "https://mostotrest-spb.ru/bridges/2-j-inzhenernyj"
+    },
+    {
+      "id": "HC05",
+      "ref": "D15",
+      "stage": "B",
+      "rule": "adapt",
+      "title": "Михайловский мост",
+      "decision": "Нынешний 1-й Садовый. Принять имя 1917 года, металлический пролёт 1906–1907 годов и декор к 1913 году.",
+      "source": "https://mostotrest-spb.ru/bridges/1-j-sadovyj"
+    },
+    {
+      "id": "HC06",
+      "ref": "C15",
+      "stage": "C",
+      "rule": "hold",
+      "title": "Створ 2-го Садового моста",
+      "decision": "Кратковременная конная переправа XIX века не подтверждает переход в 1917 году. Поздний мост исключить. Проезд планировать через Трёхмостье.",
+      "source": "https://mostotrest-spb.ru/bridges/2-j-sadovyj"
+    },
+    {
+      "id": "HC07",
+      "ref": "D16",
+      "stage": "B",
+      "rule": "include",
+      "title": "1-й Инженерный мост",
+      "decision": "Проверить соединение двух берегов Мойки и исторический профиль перед выходом к Фонтанке.",
+      "source": "https://mostotrest-spb.ru/bridges/1-j-inzhenernyj"
+    },
+    {
+      "id": "HC08",
+      "ref": "D17",
+      "stage": "B",
+      "rule": "adapt",
+      "title": "Пантелеймоновский мост",
+      "decision": "Металлическая арка открыта в 1908 году, оформление завершено к 1914 году. Включить в узел Фонтанки. Дальний берег остаётся границей проверки.",
+      "source": "https://mostotrest-spb.ru/bridges/pantelejmonovskij"
+    },
+    {
+      "id": "HC09",
+      "ref": "D02 D21",
+      "stage": "C",
+      "rule": "adapt",
+      "title": "Марсово поле и захоронения",
+      "decision": "Сохранить открытое поле и захоронения. Исключить поздние аллеи, готовый мемориал и вечный огонь. Контуры могил требуют отдельной привязки.",
+      "source": "https://www.prlib.ru/item/679728"
+    },
+    {
+      "id": "HC10",
+      "ref": "D03",
+      "stage": "C",
+      "rule": "include",
+      "title": "Часовня в ограде Летнего сада",
+      "decision": "Утраченный объект на оси бывших центральных ворот со стороны Невы. Точка и габариты требуют обмера по видовому снимку. Привязка только к ансамблю.",
+      "source": "https://virtualrm.spb.ru/rmtour/reshetka-letnego-sada-1.html"
+    },
+    {
+      "id": "HC11",
+      "ref": "D22",
+      "stage": "C",
+      "rule": "exclude",
+      "title": "Менажерийный пруд",
+      "decision": "На срезе 1917 года отсутствует. Не переносить современную водную поверхность и реконструкции боскетов без сверки.",
+      "source": "https://igardens.ru/bosket_managerie_pond/"
+    },
+    {
+      "id": "HC12",
+      "ref": "r3289866",
+      "stage": "D",
+      "rule": "exclude",
+      "title": "2-й Зимний мост",
+      "decision": "В 1917 году переправы в створе набережной Мойки ещё не было. Путь вдоль канавки проверять через 1-й Зимний.",
+      "source": "https://mostotrest-spb.ru/bridges/2-j-zimnij"
+    },
+    {
+      "id": "HC13",
+      "ref": "C07",
+      "stage": "D",
+      "rule": "hold",
+      "title": "Корпус Бенуа",
+      "decision": "Современный контур не заполнять готовым объёмом. Уточнить состояние строительства на конец декабря по делу и фотографиям.",
+      "source": "https://rusmuseum.ru/museums/benois-wing/"
+    },
+    {
+      "id": "HC14",
+      "ref": "r1604351 C03 D03 D04",
+      "stage": "C",
+      "rule": "adapt",
+      "title": "Сады и Карпиев пруд",
+      "decision": "Проверить дорожки, входы, ограды и пруд по отдельному плану. Существующие Александровский и Михайловский сады сохраняются.",
+      "source": "https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Mayak_1917.jpg"
+    },
+    {
+      "id": "HC15",
+      "ref": "D05 D18 D19 D20",
+      "stage": "C",
+      "rule": "adapt",
+      "title": "Лебяжья канавка и выход к Неве",
+      "decision": "Проверить подходы Лебяжьих мостов, продольный профиль канала, стык с Фонтанкой и Прачечным мостом. Детали см. в реестре D18–D20.",
+      "source": "https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Suvorin_1917.jpg"
+    },
+    {
+      "id": "HC16",
+      "ref": "D06 D07 D08 D09",
+      "stage": "C",
+      "rule": "include",
+      "title": "Летний дворец и садовые сооружения",
+      "decision": "Дворец Петра I, Кофейный и Чайный домики, памятник Крылову. Современный хозяйственный двор и оранжерею сверять по отдельным источникам.",
+      "source": "https://www.prlib.ru/collections/1180977"
+    },
+    {
+      "id": "HC17",
+      "ref": "D13 D14 D23",
+      "stage": "C",
+      "rule": "include",
+      "title": "Западная сторона и северная оконечность поля",
+      "decision": "Казармы Павловского полка, дом Адамини и памятник Суворову. Сверить этажность, углы и линию фронта.",
+      "source": "https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Suvorin_1917.jpg"
+    }
+  ],
+  "extracts": {
+    "Nevsky/map": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=30.3110000,59.9340000,30.3237000,59.9390000",
+      "sha256": "8573fc5c4bb730684603541e279125c9bdaab2fe4cba1e401c152e094eceb06e"
+    },
+    "Palace/map": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=30.2925000,59.9340000,30.3240000,59.9455000",
+      "sha256": "346debc33567ed25b08117c05e185b34a38863a19265bb1d46b4ddf7f231c331"
+    },
+    "East/map": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=30.3190000,59.9288000,30.3398000,59.9390000",
+      "sha256": "4d3665370ea83a8a6b0e4bf4c144a104ef83db782b90df73656148dbe16b14d1"
+    },
+    "Expansion/isaac": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=30.2940000,59.9265000,30.3215000,59.9378000",
+      "sha256": "45c7a72abee4c22a6b67bcbee4b8fdcf24859b183ee392e881f00254857b89dc"
+    },
+    "Expansion/mikhail": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=30.3200000,59.9330000,30.3460000,59.9480000",
+      "sha256": "9597b8ca5290e4c4944532ae70311a5ea6cd8ce484bb9a72c29c79d43f8fa4d1"
+    },
+    "Completion/north": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=30.2980000,59.9454000,30.3460000,59.9491000",
+      "sha256": "bc10eaadff42adb890a64795c4f80acec19d47a529e5a1b1cea13ee4bfc717a5"
+    },
+    "Completion/se": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=30.3397000,59.9288000,30.3460000,59.9331000",
+      "sha256": "125ac0e0c9651d96760c0a30738324c92d20f1c3dfbf4707a20229cfbb6d8d43"
+    },
+    "Completion/relations/1028292": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1028292/full",
+      "sha256": "81d5a623f90a3c7142044837e05dd7334a939a21054b02ad062dc3368cdb664c"
+    },
+    "Completion/relations/11088205": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/11088205/full",
+      "sha256": "2b6201adc7b81a95152a7632dbecce775fec38a3fa8478817b0724f117341772"
+    },
+    "Completion/relations/11088208": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/11088208/full",
+      "sha256": "49a38dfb810813ea4cbe2093cf145310db2ece85899d416ecd3264732b602b9b"
+    },
+    "Completion/relations/1114249": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1114249/full",
+      "sha256": "5bdbbfc6999ce58b7596637a4d5f6df8304e50a95b29a171a911cd402cf331dd"
+    },
+    "Completion/relations/11281451": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/11281451/full",
+      "sha256": "91b12314e9e64587cfff1d919a89ba5f04e20c2aa833954deb5def7d1dff22ba"
+    },
+    "Completion/relations/1131627": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1131627/full",
+      "sha256": "707ec1f44948c1c4b87de10718a6815ab8e2e9264c4e3a411c713c138623997e"
+    },
+    "Completion/relations/1201708": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1201708/full",
+      "sha256": "7f983528b2f7f5e2414cd1a4cc0972dc40bfad0676a4fd3f207408f3a48a4e2d"
+    },
+    "Completion/relations/1201709": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1201709/full",
+      "sha256": "6269a08a450c005b4170d1a3b3c4170c466d33945fb37177747e1e8b4ed72b04"
+    },
+    "Completion/relations/1312677": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1312677/full",
+      "sha256": "040ec140a96ef669636b140d23778c55a8e3c1a8f5232eb58ac6e2cb66465aa5"
+    },
+    "Completion/relations/1386554": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1386554/full",
+      "sha256": "68773b74fec51580f43f40cfaa1233962b5842561d431ec400313255cfdf89aa"
+    },
+    "Completion/relations/1397386": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1397386/full",
+      "sha256": "b7e6dd3f9e49142f785a791f23a167b054cac49b59172d087ba959f040bb99a4"
+    },
+    "Completion/relations/1404112": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1404112/full",
+      "sha256": "20d3a7f255d489a18033c5dd97759c74ceb9bf29e6bd4e4cd5cb1bf5abd1736a"
+    },
+    "Completion/relations/1530758": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1530758/full",
+      "sha256": "980ef5fbe70183d6b19e26c901ed98615d50ac58a7df7160685001c9da0b425b"
+    },
+    "Completion/relations/15573272": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/15573272/full",
+      "sha256": "75efa5a062287063bfe70ade10564a4530ce3b26f7c8b2869949e9d7a288ba45"
+    },
+    "Completion/relations/1576202": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1576202/full",
+      "sha256": "bea71563277fa4ea9f9debdc7377baf805abf45af55234269e8a1ba6d4cabfd9"
+    },
+    "Completion/relations/16079438": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/16079438/full",
+      "sha256": "0b2487aac767ef57f82a18b3eaeb11d0a5b3365bb53f3aee7ed52e33ca896c86"
+    },
+    "Completion/relations/1712301": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1712301/full",
+      "sha256": "91078be456c14294c9977d838db215a5f0771d36318c83fdbe90b566e9ed239d"
+    },
+    "Completion/relations/17702030": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/17702030/full",
+      "sha256": "c32fa29d4ef3e63043a5b4dceb58b9e2bba01e51a6ad8cc775301d6f346d700a"
+    },
+    "Completion/relations/2071372": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2071372/full",
+      "sha256": "e23119043dbdce52f1fcbdfe702565ec0b3a14c56c5476f46610d17c07cb8d32"
+    },
+    "Completion/relations/227969": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/227969/full",
+      "sha256": "b4f8135c2950ed35c89ab3d5550ced85a77e2d2cfa6b94d225f9cd6660154e9c"
+    },
+    "Completion/relations/2594690": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2594690/full",
+      "sha256": "1ec469f9d69cac668d54a022a84d3539aeb358c8926a1bd4e4014383db097747"
+    },
+    "Completion/relations/2599821": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2599821/full",
+      "sha256": "1013ca38630053c68053042bf5d9ebc1b51a25680ff43eff4b54a1760e6d53f1"
+    },
+    "Completion/relations/2899641": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2899641/full",
+      "sha256": "a71ec637bbf6ff98fa763bd027b2bf2e2f2e73320c22815c0c6cc04e2af87f64"
+    },
+    "Completion/relations/3019072": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/3019072/full",
+      "sha256": "ecb9fb61dd1d4b8d571aa5b18320792a81cde52cd672bc395067e11b71da98a4"
+    },
+    "Completion/relations/3110157": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/3110157/full",
+      "sha256": "a13dce7a07c807d00537402fde237faccf646fe428f2274dd746ae4366aad6aa"
+    },
+    "Completion/relations/3277181": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/3277181/full",
+      "sha256": "352961f00ca984b1cf1eb04071102ab8616fd0756a372bf471a3cf336e79b242"
+    },
+    "Completion/relations/3298110": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/3298110/full",
+      "sha256": "2a9d91dc7f2bc38cf7da4f99153fa1bfd8d56e330642254402d10a5d3b263b22"
+    },
+    "Completion/relations/3298111": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/3298111/full",
+      "sha256": "85991360be28b9941dbfe49672c73a05a41c3557fce7f7398537daca726222f0"
+    },
+    "Completion/relations/3298123": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/3298123/full",
+      "sha256": "ccec473f6c63d8c7c28a678b1655d111b67590ee8603c88d8c4b0f3e11c9358d"
+    },
+    "Completion/relations/3298216": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/3298216/full",
+      "sha256": "2f95644dd12198303ef2b6f4ad73310f0d40baba5219c7b4ccb70b5350ff04ca"
+    },
+    "Completion/relations/3298305": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/3298305/full",
+      "sha256": "fcf4bb618abfba69f3bfe1ea607e1bd30e5ddcbe77e79357d49db9b583888c9c"
+    },
+    "Completion/relations/3801091": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/3801091/full",
+      "sha256": "b013a247d7d6a5d919cc81071800592827347b6591579e06f85947bc8012d58d"
+    },
+    "Completion/relations/449470": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/449470/full",
+      "sha256": "edf990e0cbfa6888f84d7eb0c9b9ac5b633173965653a47a3d2c7ea4d45702f7"
+    },
+    "Completion/relations/449472": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/449472/full",
+      "sha256": "525d5c155d95830c49b1645943c707e74a75580b2cf68d51f9598fd70b7c7af3"
+    },
+    "Completion/relations/5334869": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/5334869/full",
+      "sha256": "5318cda6a1ac4529c79201ccc1352d0a598088241ea7da0b6f28bdf4111a90b4"
+    },
+    "Completion/relations/5434774": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/5434774/full",
+      "sha256": "1269f0db069b2beb6b4365796f0ad544b1e2493e096e29077a3ebbc0208195d2"
+    },
+    "Completion/relations/5435162": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/5435162/full",
+      "sha256": "12680b7587babf0f6fefb5d8b8265fdf486dd00ed0a2c1781083215d94794f44"
+    },
+    "Completion/relations/5735441": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/5735441/full",
+      "sha256": "2ea5283d4ff4aaf55131a93d90c10bef582761dab17d4efeaad2062762297c2f"
+    },
+    "Completion/relations/6209770": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/6209770/full",
+      "sha256": "c7f07bfed3422b1555c34f2010aff5656a911229b9e77b09d11c8547d57801ce"
+    },
+    "Completion/relations/660806": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/660806/full",
+      "sha256": "f974c920bd974591744c9fa3acc246653d5309ccc6d7fc9b02306a13d07cf769"
+    },
+    "Completion/relations/6793935": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/6793935/full",
+      "sha256": "835024c1ad6345f9ac8663fc816d5a11a53a0bf7e0b0fa288a3e93365c35d4af"
+    },
+    "Completion/relations/7081193": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/7081193/full",
+      "sha256": "2097dc97644e1a51a0aaf8ea66462df8709175a27b2175e4012f3a820124404b"
+    },
+    "Completion/relations/72500": {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/72500/full",
+      "sha256": "8e7955e6fe31d1d7c4502903e8dd14aac822ad0b76eba048b147ebf23bbce3e3"
+    }
+  },
+  "unresolved": {},
+  "actors": {
+    "01": {
+      "index": 1,
+      "mesh": "SM_Nev_01",
+      "hash": "3d07479118b7",
+      "copies": 1,
+      "bounds": [
+        75.07,
+        60.24,
+        24.55
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "02": {
+      "index": 2,
+      "mesh": "SM_Nev_02",
+      "hash": "e60784a79cec",
+      "copies": 1,
+      "bounds": [
+        56.39,
+        63.13,
+        18.5
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "03": {
+      "index": 3,
+      "mesh": "SM_Nev_03",
+      "hash": "ea0d61872f06",
+      "copies": 1,
+      "bounds": [
+        51.43,
+        42.92,
+        18.73
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "04": {
+      "index": 4,
+      "mesh": "SM_Nev_04",
+      "hash": "86f78ee07871",
+      "copies": 1,
+      "bounds": [
+        62.44,
+        57.53,
+        18.65
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "05": {
+      "index": 5,
+      "mesh": "SM_Nev_05",
+      "hash": "c92e71c7868c",
+      "copies": 1,
+      "bounds": [
+        47.77,
+        50.98,
+        20.1
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "06": {
+      "index": 6,
+      "mesh": "SM_Nev_06",
+      "hash": "c61d062b8d49",
+      "copies": 1,
+      "bounds": [
+        65.23,
+        47.74,
+        18.75
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "07-09": {
+      "index": 7,
+      "mesh": "SM_Nev_07_09",
+      "hash": "bbb4024067fc",
+      "copies": 1,
+      "bounds": [
+        55.94,
+        64.62,
+        24.0
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "08": {
+      "index": 8,
+      "mesh": "SM_Nev_08",
+      "hash": "6c26cf24c70c",
+      "copies": 1,
+      "bounds": [
+        61.91,
+        33.0,
+        18.3
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "10": {
+      "index": 9,
+      "mesh": "SM_Nev_10",
+      "hash": "7f074ae007cc",
+      "copies": 1,
+      "bounds": [
+        62.02,
+        32.11,
+        17.54
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "11": {
+      "index": 10,
+      "mesh": "SM_Nev_11",
+      "hash": "4bf570694126",
+      "copies": 1,
+      "bounds": [
+        70.77,
+        72.54,
+        22.65
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 93,
+        "lines": 2
+      }
+    },
+    "12": {
+      "index": 11,
+      "mesh": "SM_Nev_12",
+      "hash": "db7b275699bb",
+      "copies": 1,
+      "bounds": [
+        60.29,
+        41.59,
+        23.9
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 85,
+        "lines": 1
+      }
+    },
+    "13": {
+      "index": 12,
+      "mesh": "SM_Nev_13",
+      "hash": "346cd1d31cac",
+      "copies": 1,
+      "bounds": [
+        59.08,
+        67.52,
+        19.89
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ],
+      "vsm": {
+        "peak": 95,
+        "lines": 3
+      }
+    },
+    "15": {
+      "index": 13,
+      "mesh": "SM_Nev_15",
+      "hash": "8ae1841b4046",
+      "copies": 1,
+      "bounds": [
+        110.29,
+        101.76,
+        20.75
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 73,
+        "lines": 2
+      }
+    },
+    "16": {
+      "index": 14,
+      "mesh": "SM_Nev_16",
+      "hash": "e250ebf4e565",
+      "copies": 1,
+      "bounds": [
+        46.15,
+        46.14,
+        22.75
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "18": {
+      "index": 15,
+      "mesh": "SM_Nev_18",
+      "hash": "a0905fbf62de",
+      "copies": 1,
+      "bounds": [
+        50.58,
+        83.19,
+        17.5
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 94,
+        "lines": 2
+      }
+    },
+    "Shore": {
+      "index": 16,
+      "mesh": "SM_Nev_Shore",
+      "hash": "fa8f8acd03b6",
+      "copies": 1,
+      "bounds": [
+        363.32,
+        568.85,
+        5.1
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 91,
+        "lines": 4
+      }
+    },
+    "Bridge": {
+      "index": 17,
+      "mesh": "SM_Nev_Bridge",
+      "hash": "5dadc9e0c499",
+      "copies": 1,
+      "bounds": [
+        43.26,
+        32.94,
+        5.51
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 77,
+        "lines": 2
+      }
+    },
+    "PWinter": {
+      "index": 18,
+      "mesh": "SM_Nev_PWinter",
+      "hash": "36170ee4b05b",
+      "copies": 1,
+      "bounds": [
+        271.61,
+        281.84,
+        27.15
+      ],
+      "spatial": false,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -1.79,
+        0.0
+      ]
+    },
+    "PAdmiralty": {
+      "index": 19,
+      "mesh": "SM_Nev_PAdmiralty",
+      "hash": "cb81de96f782",
+      "copies": 1,
+      "bounds": [
+        380.66,
+        425.65,
+        73.75
+      ],
+      "spatial": false,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.04,
+        0.05
+      ]
+    },
+    "PStaffWest": {
+      "index": 20,
+      "mesh": "SM_Nev_PStaffWest",
+      "hash": "36ebd3c6b4c9",
+      "copies": 1,
+      "bounds": [
+        116.24,
+        140.74,
+        21.02
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.01,
+        0.08
+      ]
+    },
+    "PStaffReturn": {
+      "index": 21,
+      "mesh": "SM_Nev_PStaffReturn",
+      "hash": "64ed578c1d95",
+      "copies": 1,
+      "bounds": [
+        97.85,
+        143.32,
+        20.98
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.09,
+        -0.03
+      ]
+    },
+    "PStaffEast": {
+      "index": 22,
+      "mesh": "SM_Nev_PStaffEast",
+      "hash": "6c82cd5d77e4",
+      "copies": 1,
+      "bounds": [
+        255.26,
+        112.65,
+        21.18
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.11,
+        0.09
+      ]
+    },
+    "PArch": {
+      "index": 23,
+      "mesh": "SM_Nev_PArch",
+      "hash": "2e54a5171708",
+      "copies": 1,
+      "bounds": [
+        51.67,
+        49.07,
+        35.18
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.14,
+        0.32
+      ]
+    },
+    "PAlexander": {
+      "index": 24,
+      "mesh": "SM_Nev_PAlexander",
+      "hash": "23359f21509e",
+      "copies": 1,
+      "bounds": [
+        29.38,
+        28.52,
+        47.67
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "PGuard": {
+      "index": 25,
+      "mesh": "SM_Nev_PGuard",
+      "hash": "bcab9e3a4a8c",
+      "copies": 1,
+      "bounds": [
+        84.21,
+        124.85,
+        26.31
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.2
+      ]
+    },
+    "PSmall": {
+      "index": 26,
+      "mesh": "SM_Nev_PSmall",
+      "hash": "080769c0f13a",
+      "copies": 1,
+      "bounds": [
+        149.19,
+        122.83,
+        23.78
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.26,
+        -0.2
+      ]
+    },
+    "POld": {
+      "index": 27,
+      "mesh": "SM_Nev_POld",
+      "hash": "086576b74287",
+      "copies": 1,
+      "bounds": [
+        84.02,
+        105.8,
+        18.55
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.03,
+        -0.34
+      ]
+    },
+    "PNew": {
+      "index": 28,
+      "mesh": "SM_Nev_PNew",
+      "hash": "fce90d6d5e9f",
+      "copies": 1,
+      "bounds": [
+        160.4,
+        161.28,
+        20.94
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.1,
+        0.11
+      ]
+    },
+    "PTheatre": {
+      "index": 29,
+      "mesh": "SM_Nev_PTheatre",
+      "hash": "0bc28fc03c60",
+      "copies": 1,
+      "bounds": [
+        82.78,
+        86.0,
+        18.78
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.11
+      ]
+    },
+    "PReserve": {
+      "index": 30,
+      "mesh": "SM_Nev_PReserve",
+      "hash": "e53e5cbb7005",
+      "copies": 1,
+      "bounds": [
+        128.91,
+        97.55,
+        15.38
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.16,
+        0.08
+      ]
+    },
+    "PMillion": {
+      "index": 31,
+      "mesh": "SM_Nev_PMillion",
+      "hash": "cb890affeb4b",
+      "copies": 1,
+      "bounds": [
+        109.42,
+        115.04,
+        18.11
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.28,
+        0.11
+      ]
+    },
+    "PMorskaya": {
+      "index": 32,
+      "mesh": "SM_Nev_PMorskaya",
+      "hash": "a89efe5349a9",
+      "copies": 1,
+      "bounds": [
+        69.05,
+        61.58,
+        20.09
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.05,
+        -0.15
+      ]
+    },
+    "PMorskaya4": {
+      "index": 33,
+      "mesh": "SM_Nev_PMorskaya4",
+      "hash": "4e43a3c99c72",
+      "copies": 1,
+      "bounds": [
+        23.55,
+        82.16,
+        17.47
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.05,
+        -0.18
+      ]
+    },
+    "PMorskaya6": {
+      "index": 34,
+      "mesh": "SM_Nev_PMorskaya6",
+      "hash": "28b23dea5575",
+      "copies": 1,
+      "bounds": [
+        36.07,
+        33.69,
+        19.94
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.02,
+        -0.01
+      ]
+    },
+    "PQuay": {
+      "index": 35,
+      "mesh": "SM_Nev_PQuay",
+      "hash": "4998ceb888c8",
+      "copies": 1,
+      "bounds": [
+        1388.04,
+        1333.8,
+        22.69
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "PGarden": {
+      "index": 36,
+      "mesh": "SM_Nev_PGarden",
+      "hash": "f3f6c66a021f",
+      "copies": 1,
+      "bounds": [
+        668.41,
+        654.03,
+        4.23
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.01,
+        -0.28
+      ]
+    },
+    "PTrees": {
+      "index": 37,
+      "mesh": "SM_Nev_PTrees",
+      "hash": "05fadcc3cc8b",
+      "copies": 422,
+      "bounds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true
+    },
+    "E17": {
+      "index": 38,
+      "mesh": "SM_Nev_E17",
+      "hash": "6a8de955ac2c",
+      "copies": 1,
+      "bounds": [
+        81.8,
+        85.75,
+        16.9
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 75,
+        "lines": 3
+      }
+    },
+    "E19": {
+      "index": 39,
+      "mesh": "SM_Nev_E19",
+      "hash": "2a8cdae2b60c",
+      "copies": 1,
+      "bounds": [
+        56.45,
+        40.72,
+        17.9
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "E21": {
+      "index": 40,
+      "mesh": "SM_Nev_E21",
+      "hash": "ce28fc1a487f",
+      "copies": 1,
+      "bounds": [
+        54.01,
+        43.27,
+        21.4
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "E23": {
+      "index": 41,
+      "mesh": "SM_Nev_E23",
+      "hash": "9efeaad8b3eb",
+      "copies": 1,
+      "bounds": [
+        52.05,
+        43.18,
+        21.75
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ],
+      "vsm": {
+        "peak": 67,
+        "lines": 1
+      }
+    },
+    "E25": {
+      "index": 42,
+      "mesh": "SM_Nev_E25",
+      "hash": "77faeef76695",
+      "copies": 1,
+      "bounds": [
+        53.02,
+        56.35,
+        15.15
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "E20": {
+      "index": 43,
+      "mesh": "SM_Nev_E20",
+      "hash": "5fce7239eb39",
+      "copies": 1,
+      "bounds": [
+        59.48,
+        111.74,
+        26.55
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 87,
+        "lines": 4
+      }
+    },
+    "E22": {
+      "index": 44,
+      "mesh": "SM_Nev_E22",
+      "hash": "bc68905da6af",
+      "copies": 1,
+      "bounds": [
+        88.79,
+        49.42,
+        21.6
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "E24": {
+      "index": 45,
+      "mesh": "SM_Nev_E24",
+      "hash": "005ed814c15c",
+      "copies": 1,
+      "bounds": [
+        82.93,
+        59.83,
+        21.6
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "EPeter": {
+      "index": 46,
+      "mesh": "SM_Nev_EPeter",
+      "hash": "c47117b95c65",
+      "copies": 1,
+      "bounds": [
+        63.87,
+        43.25,
+        23.1
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "E26": {
+      "index": 47,
+      "mesh": "SM_Nev_E26",
+      "hash": "68f7a526da27",
+      "copies": 1,
+      "bounds": [
+        59.69,
+        41.63,
+        23.0
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "E28": {
+      "index": 48,
+      "mesh": "SM_Nev_E28",
+      "hash": "93756f58de55",
+      "copies": 1,
+      "bounds": [
+        60.18,
+        40.83,
+        36.19
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.03
+      ]
+    },
+    "EColonnade": {
+      "index": 49,
+      "mesh": "SM_Nev_EColonnade",
+      "hash": "22a552cb04ef",
+      "copies": 96,
+      "bounds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spatial": false,
+      "nanite": false,
+      "shadow": true
+    },
+    "EKazan": {
+      "index": 50,
+      "mesh": "SM_Nev_EKazan",
+      "hash": "6500a0754c69",
+      "copies": 1,
+      "bounds": [
+        131.18,
+        136.96,
+        71.8
+      ],
+      "spatial": false,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "E27a": {
+      "index": 51,
+      "mesh": "SM_Nev_E27a",
+      "hash": "9cb694a603b9",
+      "copies": 1,
+      "bounds": [
+        38.32,
+        37.93,
+        15.15
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "E27b": {
+      "index": 52,
+      "mesh": "SM_Nev_E27b",
+      "hash": "aaf040fe5b49",
+      "copies": 1,
+      "bounds": [
+        40.37,
+        88.86,
+        18.3
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ],
+      "vsm": {
+        "peak": 78,
+        "lines": 2
+      }
+    },
+    "E29": {
+      "index": 53,
+      "mesh": "SM_Nev_E29",
+      "hash": "ccb73731d007",
+      "copies": 1,
+      "bounds": [
+        21.44,
+        13.84,
+        17.51
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "E31": {
+      "index": 54,
+      "mesh": "SM_Nev_E31",
+      "hash": "d830562fdc37",
+      "copies": 1,
+      "bounds": [
+        29.57,
+        41.4,
+        15.25
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "E33": {
+      "index": 55,
+      "mesh": "SM_Nev_E33",
+      "hash": "b522f6da2375",
+      "copies": 1,
+      "bounds": [
+        93.21,
+        75.02,
+        48.28
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ],
+      "vsm": {
+        "peak": 77,
+        "lines": 2
+      }
+    },
+    "ERows": {
+      "index": 56,
+      "mesh": "SM_Nev_ERows",
+      "hash": "b690f13d42fb",
+      "copies": 1,
+      "bounds": [
+        79.84,
+        56.12,
+        16.65
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "EGallery": {
+      "index": 57,
+      "mesh": "SM_Nev_EGallery",
+      "hash": "3078e40df302",
+      "copies": 177,
+      "bounds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true
+    },
+    "E35": {
+      "index": 58,
+      "mesh": "SM_Nev_E35",
+      "hash": "0b02ef7f880d",
+      "copies": 1,
+      "bounds": [
+        310.37,
+        377.56,
+        22.51
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.04,
+        0.0
+      ],
+      "vsm": {
+        "peak": 77,
+        "lines": 2
+      }
+    },
+    "E30": {
+      "index": 59,
+      "mesh": "SM_Nev_E30",
+      "hash": "10def994fa84",
+      "copies": 1,
+      "bounds": [
+        67.03,
+        79.27,
+        20.78
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 67,
+        "lines": 2
+      }
+    },
+    "E32": {
+      "index": 60,
+      "mesh": "SM_Nev_E32",
+      "hash": "301b132b946c",
+      "copies": 1,
+      "bounds": [
+        111.45,
+        35.73,
+        21.6
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "E34": {
+      "index": 61,
+      "mesh": "SM_Nev_E34",
+      "hash": "1fdf9b7aed02",
+      "copies": 1,
+      "bounds": [
+        188.8,
+        70.4,
+        21.6
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "ECatholic": {
+      "index": 62,
+      "mesh": "SM_Nev_ECatholic",
+      "hash": "ef90ab92228b",
+      "copies": 1,
+      "bounds": [
+        63.2,
+        47.34,
+        32.32
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "E36": {
+      "index": 63,
+      "mesh": "SM_Nev_E36",
+      "hash": "04fc6cbaefa3",
+      "copies": 1,
+      "bounds": [
+        181.13,
+        76.85,
+        28.63
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ],
+      "vsm": {
+        "peak": 68,
+        "lines": 2
+      }
+    },
+    "E38": {
+      "index": 64,
+      "mesh": "SM_Nev_E38",
+      "hash": "56d42d5ce6a9",
+      "copies": 1,
+      "bounds": [
+        94.51,
+        54.64,
+        18.65
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 66,
+        "lines": 1
+      }
+    },
+    "E40": {
+      "index": 65,
+      "mesh": "SM_Nev_E40",
+      "hash": "26b854035467",
+      "copies": 1,
+      "bounds": [
+        28.74,
+        32.82,
+        14.6
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "E42": {
+      "index": 66,
+      "mesh": "SM_Nev_E42",
+      "hash": "ec7a02cb3b08",
+      "copies": 1,
+      "bounds": [
+        31.4,
+        33.29,
+        18.55
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "EArmenian": {
+      "index": 67,
+      "mesh": "SM_Nev_EArmenian",
+      "hash": "2850813b491c",
+      "copies": 1,
+      "bounds": [
+        24.08,
+        34.51,
+        23.47
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "E44": {
+      "index": 68,
+      "mesh": "SM_Nev_E44",
+      "hash": "000142b2b384",
+      "copies": 1,
+      "bounds": [
+        80.64,
+        51.41,
+        24.66
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "E46": {
+      "index": 69,
+      "mesh": "SM_Nev_E46",
+      "hash": "9ef00102d51e",
+      "copies": 1,
+      "bounds": [
+        88.32,
+        52.02,
+        22.75
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "E48": {
+      "index": 70,
+      "mesh": "SM_Nev_E48",
+      "hash": "dd951c67176a",
+      "copies": 1,
+      "bounds": [
+        182.22,
+        75.41,
+        21.64
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "E50": {
+      "index": 71,
+      "mesh": "SM_Nev_E50",
+      "hash": "57e1e4edc31a",
+      "copies": 1,
+      "bounds": [
+        72.33,
+        50.48,
+        18.3
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "EWest": {
+      "index": 72,
+      "mesh": "SM_Nev_EWest",
+      "hash": "7d3d08f64931",
+      "copies": 1,
+      "bounds": [
+        636.44,
+        453.54,
+        4.85
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 90,
+        "lines": 4
+      }
+    },
+    "EEast": {
+      "index": 73,
+      "mesh": "SM_Nev_EEast",
+      "hash": "d4e73ab54c78",
+      "copies": 1,
+      "bounds": [
+        686.99,
+        631.89,
+        4.85
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ],
+      "vsm": {
+        "peak": 125,
+        "lines": 6
+      }
+    },
+    "ECanal": {
+      "index": 74,
+      "mesh": "SM_Nev_ECanal",
+      "hash": "74ef3e5716cb",
+      "copies": 1,
+      "bounds": [
+        572.56,
+        138.42,
+        4.78
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ],
+      "vsm": {
+        "peak": 120,
+        "lines": 4
+      }
+    },
+    "IRoad": {
+      "index": 75,
+      "mesh": "SM_Nev_IRoad",
+      "hash": "d423fd4873e9",
+      "copies": 1,
+      "bounds": [
+        743.31,
+        1144.02,
+        5.12
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ],
+      "vsm": {
+        "peak": 102,
+        "lines": 4
+      }
+    },
+    "IMoika": {
+      "index": 76,
+      "mesh": "SM_Nev_IMoika",
+      "hash": "28e49e5a583d",
+      "copies": 1,
+      "bounds": [
+        508.68,
+        774.2,
+        0.15
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 131,
+        "lines": 4
+      }
+    },
+    "I04": {
+      "index": 77,
+      "mesh": "SM_Nev_I04",
+      "hash": "0a524267040c",
+      "copies": 1,
+      "bounds": [
+        55.83,
+        95.82,
+        5.52
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "I12": {
+      "index": 78,
+      "mesh": "SM_Nev_I12",
+      "hash": "b59c2772f836",
+      "copies": 1,
+      "bounds": [
+        26.83,
+        30.42,
+        5.52
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "I01": {
+      "index": 79,
+      "mesh": "SM_Nev_I01",
+      "hash": "9ef2ed999aab",
+      "copies": 1,
+      "bounds": [
+        104.12,
+        116.48,
+        101.75
+      ],
+      "spatial": false,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "I03": {
+      "index": 80,
+      "mesh": "SM_Nev_I03",
+      "hash": "39d723c1c446",
+      "copies": 1,
+      "bounds": [
+        15.54,
+        15.54,
+        16.4
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "I06": {
+      "index": 81,
+      "mesh": "SM_Nev_I06",
+      "hash": "a5bb8359f1cb",
+      "copies": 1,
+      "bounds": [
+        136.42,
+        97.51,
+        0.18
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "ITrees": {
+      "index": 82,
+      "mesh": "SM_Nev_ITrees",
+      "hash": "12eeffc4d444",
+      "copies": 62,
+      "bounds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true
+    },
+    "I02": {
+      "index": 83,
+      "mesh": "SM_Nev_I02",
+      "hash": "1c4fe22b6963",
+      "copies": 1,
+      "bounds": [
+        130.8,
+        134.33,
+        18.81
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "I05": {
+      "index": 84,
+      "mesh": "SM_Nev_I05",
+      "hash": "5ad07c0e05d5",
+      "copies": 1,
+      "bounds": [
+        75.18,
+        80.86,
+        20.76
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "I07": {
+      "index": 85,
+      "mesh": "SM_Nev_I07",
+      "hash": "3b4d7d2ae935",
+      "copies": 1,
+      "bounds": [
+        150.36,
+        83.17,
+        18.96
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.11,
+        -0.06
+      ]
+    },
+    "I08": {
+      "index": 86,
+      "mesh": "SM_Nev_I08",
+      "hash": "8380fbf5e719",
+      "copies": 1,
+      "bounds": [
+        74.9,
+        63.15,
+        30.86
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "I09": {
+      "index": 87,
+      "mesh": "SM_Nev_I09",
+      "hash": "e7e154a7160d",
+      "copies": 1,
+      "bounds": [
+        80.75,
+        86.2,
+        20.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "I10": {
+      "index": 88,
+      "mesh": "SM_Nev_I10",
+      "hash": "eed660275e51",
+      "copies": 1,
+      "bounds": [
+        69.21,
+        65.64,
+        18.96
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "I11": {
+      "index": 89,
+      "mesh": "SM_Nev_I11",
+      "hash": "43af634b3254",
+      "copies": 1,
+      "bounds": [
+        99.28,
+        139.95,
+        18.21
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "I13": {
+      "index": 90,
+      "mesh": "SM_Nev_I13",
+      "hash": "8b5c6df10e73",
+      "copies": 1,
+      "bounds": [
+        69.85,
+        74.31,
+        19.86
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "I14": {
+      "index": 91,
+      "mesh": "SM_Nev_I14",
+      "hash": "675a8cabf493",
+      "copies": 1,
+      "bounds": [
+        77.01,
+        76.16,
+        22.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "I15": {
+      "index": 92,
+      "mesh": "SM_Nev_I15",
+      "hash": "74e9b0491838",
+      "copies": 1,
+      "bounds": [
+        64.89,
+        72.93,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "I16": {
+      "index": 93,
+      "mesh": "SM_Nev_I16",
+      "hash": "d3a270e813bc",
+      "copies": 1,
+      "bounds": [
+        51.36,
+        54.86,
+        23.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "I17": {
+      "index": 94,
+      "mesh": "SM_Nev_I17",
+      "hash": "c1a9fd57e5e5",
+      "copies": 1,
+      "bounds": [
+        51.19,
+        52.89,
+        23.26
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "I18": {
+      "index": 95,
+      "mesh": "SM_Nev_I18",
+      "hash": "68ee1f543e94",
+      "copies": 1,
+      "bounds": [
+        71.47,
+        63.16,
+        17.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "I19": {
+      "index": 96,
+      "mesh": "SM_Nev_I19",
+      "hash": "861b6ed369dc",
+      "copies": 1,
+      "bounds": [
+        72.23,
+        66.11,
+        16.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "I20": {
+      "index": 97,
+      "mesh": "SM_Nev_I20",
+      "hash": "dbf5d84e4959",
+      "copies": 1,
+      "bounds": [
+        67.82,
+        56.81,
+        23.26
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFr1025986": {
+      "index": 98,
+      "mesh": "SM_Nev_IFr1025986",
+      "hash": "01212d946d35",
+      "copies": 1,
+      "bounds": [
+        57.93,
+        57.24,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFr1026243": {
+      "index": 99,
+      "mesh": "SM_Nev_IFr1026243",
+      "hash": "23b0a236a336",
+      "copies": 1,
+      "bounds": [
+        63.65,
+        44.2,
+        19.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr1027337": {
+      "index": 100,
+      "mesh": "SM_Nev_IFr1027337",
+      "hash": "a5eaba00a75d",
+      "copies": 1,
+      "bounds": [
+        70.9,
+        63.01,
+        23.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFr1027341": {
+      "index": 101,
+      "mesh": "SM_Nev_IFr1027341",
+      "hash": "8fb50cb1ddef",
+      "copies": 1,
+      "bounds": [
+        56.49,
+        60.3,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFr1027342": {
+      "index": 102,
+      "mesh": "SM_Nev_IFr1027342",
+      "hash": "745a8e052e00",
+      "copies": 1,
+      "bounds": [
+        72.37,
+        62.26,
+        23.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFr1027344": {
+      "index": 103,
+      "mesh": "SM_Nev_IFr1027344",
+      "hash": "b60b89d58782",
+      "copies": 1,
+      "bounds": [
+        73.48,
+        64.42,
+        23.96
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFr1069800": {
+      "index": 104,
+      "mesh": "SM_Nev_IFr1069800",
+      "hash": "4a55b0b58f16",
+      "copies": 1,
+      "bounds": [
+        68.61,
+        53.83,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFr1069801": {
+      "index": 105,
+      "mesh": "SM_Nev_IFr1069801",
+      "hash": "790af703e67b",
+      "copies": 1,
+      "bounds": [
+        67.47,
+        54.23,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFr1101395": {
+      "index": 106,
+      "mesh": "SM_Nev_IFr1101395",
+      "hash": "343ace65ef31",
+      "copies": 1,
+      "bounds": [
+        63.57,
+        59.62,
+        14.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr1101397": {
+      "index": 107,
+      "mesh": "SM_Nev_IFr1101397",
+      "hash": "77d439c6a02a",
+      "copies": 1,
+      "bounds": [
+        59.35,
+        54.07,
+        19.16
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr1101405": {
+      "index": 108,
+      "mesh": "SM_Nev_IFr1101405",
+      "hash": "e1f5f5beed59",
+      "copies": 1,
+      "bounds": [
+        84.43,
+        98.81,
+        14.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr1101408": {
+      "index": 109,
+      "mesh": "SM_Nev_IFr1101408",
+      "hash": "500fc51bcdb8",
+      "copies": 1,
+      "bounds": [
+        60.04,
+        74.87,
+        23.66
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFr1251285": {
+      "index": 110,
+      "mesh": "SM_Nev_IFr1251285",
+      "hash": "bb7e8e489ba6",
+      "copies": 1,
+      "bounds": [
+        79.43,
+        69.9,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFr1258398": {
+      "index": 111,
+      "mesh": "SM_Nev_IFr1258398",
+      "hash": "c9b49ded7e68",
+      "copies": 1,
+      "bounds": [
+        70.83,
+        65.37,
+        19.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFr1265666": {
+      "index": 112,
+      "mesh": "SM_Nev_IFr1265666",
+      "hash": "d38958fdef09",
+      "copies": 1,
+      "bounds": [
+        71.36,
+        59.58,
+        14.66
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr1265667": {
+      "index": 113,
+      "mesh": "SM_Nev_IFr1265667",
+      "hash": "53d05cdf7ecb",
+      "copies": 1,
+      "bounds": [
+        69.28,
+        62.99,
+        23.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFr1385597": {
+      "index": 114,
+      "mesh": "SM_Nev_IFr1385597",
+      "hash": "fcbee153ef46",
+      "copies": 1,
+      "bounds": [
+        113.95,
+        96.33,
+        23.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.12,
+        -0.0
+      ]
+    },
+    "IFr1878250": {
+      "index": 115,
+      "mesh": "SM_Nev_IFr1878250",
+      "hash": "e1c3c5c4e5a7",
+      "copies": 1,
+      "bounds": [
+        51.78,
+        48.49,
+        22.76
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr2663141": {
+      "index": 116,
+      "mesh": "SM_Nev_IFr2663141",
+      "hash": "b4a567f439c6",
+      "copies": 1,
+      "bounds": [
+        71.32,
+        67.77,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr284113": {
+      "index": 117,
+      "mesh": "SM_Nev_IFr284113",
+      "hash": "9658fc15db29",
+      "copies": 1,
+      "bounds": [
+        50.07,
+        55.74,
+        23.66
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFr3107674": {
+      "index": 118,
+      "mesh": "SM_Nev_IFr3107674",
+      "hash": "845ca06b36d7",
+      "copies": 1,
+      "bounds": [
+        90.16,
+        106.87,
+        15.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr3107675": {
+      "index": 119,
+      "mesh": "SM_Nev_IFr3107675",
+      "hash": "ac7a6cbed4e9",
+      "copies": 1,
+      "bounds": [
+        79.84,
+        73.97,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFr3107677": {
+      "index": 120,
+      "mesh": "SM_Nev_IFr3107677",
+      "hash": "b2faf4416a6f",
+      "copies": 1,
+      "bounds": [
+        70.92,
+        65.23,
+        19.16
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr3119552": {
+      "index": 121,
+      "mesh": "SM_Nev_IFr3119552",
+      "hash": "01649eddef36",
+      "copies": 1,
+      "bounds": [
+        77.43,
+        72.19,
+        19.16
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFr3119553": {
+      "index": 122,
+      "mesh": "SM_Nev_IFr3119553",
+      "hash": "f6be7ac6507f",
+      "copies": 1,
+      "bounds": [
+        75.48,
+        70.69,
+        19.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr3757406": {
+      "index": 123,
+      "mesh": "SM_Nev_IFr3757406",
+      "hash": "535ae4c38df2",
+      "copies": 1,
+      "bounds": [
+        52.5,
+        49.26,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr401987": {
+      "index": 124,
+      "mesh": "SM_Nev_IFr401987",
+      "hash": "96a9eef96ff8",
+      "copies": 1,
+      "bounds": [
+        81.0,
+        74.7,
+        19.16
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr419767": {
+      "index": 125,
+      "mesh": "SM_Nev_IFr419767",
+      "hash": "7a1392884f9e",
+      "copies": 1,
+      "bounds": [
+        74.59,
+        57.42,
+        19.16
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr448431": {
+      "index": 126,
+      "mesh": "SM_Nev_IFr448431",
+      "hash": "c09c8b762c92",
+      "copies": 1,
+      "bounds": [
+        74.07,
+        69.33,
+        18.86
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFr448432": {
+      "index": 127,
+      "mesh": "SM_Nev_IFr448432",
+      "hash": "0bb03370c7f7",
+      "copies": 1,
+      "bounds": [
+        81.73,
+        78.48,
+        19.16
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr448433": {
+      "index": 128,
+      "mesh": "SM_Nev_IFr448433",
+      "hash": "2ef0ed73cb02",
+      "copies": 1,
+      "bounds": [
+        76.27,
+        72.62,
+        23.66
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFr448434": {
+      "index": 129,
+      "mesh": "SM_Nev_IFr448434",
+      "hash": "875d7a7c8105",
+      "copies": 1,
+      "bounds": [
+        73.64,
+        68.17,
+        15.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr448437": {
+      "index": 130,
+      "mesh": "SM_Nev_IFr448437",
+      "hash": "cdba11308467",
+      "copies": 1,
+      "bounds": [
+        71.86,
+        65.99,
+        19.16
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFr448438": {
+      "index": 131,
+      "mesh": "SM_Nev_IFr448438",
+      "hash": "b7458c372318",
+      "copies": 1,
+      "bounds": [
+        75.99,
+        70.41,
+        19.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFr448441": {
+      "index": 132,
+      "mesh": "SM_Nev_IFr448441",
+      "hash": "ba07c1a011e4",
+      "copies": 1,
+      "bounds": [
+        66.14,
+        57.73,
+        18.86
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFr545140": {
+      "index": 133,
+      "mesh": "SM_Nev_IFr545140",
+      "hash": "aa3dec49c1b0",
+      "copies": 1,
+      "bounds": [
+        115.21,
+        96.65,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFr7732397": {
+      "index": 134,
+      "mesh": "SM_Nev_IFr7732397",
+      "hash": "b5e34d27f244",
+      "copies": 1,
+      "bounds": [
+        63.22,
+        55.27,
+        19.16
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFw171470722": {
+      "index": 135,
+      "mesh": "SM_Nev_IFw171470722",
+      "hash": "349f5ef57c88",
+      "copies": 1,
+      "bounds": [
+        48.69,
+        54.39,
+        18.27
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFw232349540": {
+      "index": 136,
+      "mesh": "SM_Nev_IFw232349540",
+      "hash": "dc2e44828219",
+      "copies": 1,
+      "bounds": [
+        32.22,
+        37.53,
+        14.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFw232349541": {
+      "index": 137,
+      "mesh": "SM_Nev_IFw232349541",
+      "hash": "fcbbaa90a753",
+      "copies": 1,
+      "bounds": [
+        21.78,
+        33.55,
+        18.66
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw232360845": {
+      "index": 138,
+      "mesh": "SM_Nev_IFw232360845",
+      "hash": "b4266b824eaa",
+      "copies": 1,
+      "bounds": [
+        73.5,
+        63.27,
+        14.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFw49697152": {
+      "index": 139,
+      "mesh": "SM_Nev_IFw49697152",
+      "hash": "c286b16c1d9b",
+      "copies": 1,
+      "bounds": [
+        42.54,
+        37.19,
+        19.16
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw49831568": {
+      "index": 140,
+      "mesh": "SM_Nev_IFw49831568",
+      "hash": "62f59e8eaf24",
+      "copies": 1,
+      "bounds": [
+        62.75,
+        62.42,
+        15.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw49831592": {
+      "index": 141,
+      "mesh": "SM_Nev_IFw49831592",
+      "hash": "378bbec73899",
+      "copies": 1,
+      "bounds": [
+        49.2,
+        57.63,
+        14.96
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFw49832664": {
+      "index": 142,
+      "mesh": "SM_Nev_IFw49832664",
+      "hash": "35d7cdb2cf5f",
+      "copies": 1,
+      "bounds": [
+        52.87,
+        49.65,
+        23.96
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw49832665": {
+      "index": 143,
+      "mesh": "SM_Nev_IFw49832665",
+      "hash": "d052bc9a7c5f",
+      "copies": 1,
+      "bounds": [
+        47.09,
+        43.46,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFw49832667": {
+      "index": 144,
+      "mesh": "SM_Nev_IFw49832667",
+      "hash": "57842a45f282",
+      "copies": 1,
+      "bounds": [
+        42.67,
+        43.42,
+        23.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFw49832668": {
+      "index": 145,
+      "mesh": "SM_Nev_IFw49832668",
+      "hash": "8981ca69e44a",
+      "copies": 1,
+      "bounds": [
+        21.13,
+        32.6,
+        19.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFw49832671": {
+      "index": 146,
+      "mesh": "SM_Nev_IFw49832671",
+      "hash": "cec686dc2e89",
+      "copies": 1,
+      "bounds": [
+        64.18,
+        65.63,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFw49832676": {
+      "index": 147,
+      "mesh": "SM_Nev_IFw49832676",
+      "hash": "e5a560e13ae3",
+      "copies": 1,
+      "bounds": [
+        53.03,
+        54.23,
+        18.86
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw51411008": {
+      "index": 148,
+      "mesh": "SM_Nev_IFw51411008",
+      "hash": "e866cf9e664e",
+      "copies": 1,
+      "bounds": [
+        52.97,
+        31.47,
+        19.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFw52153127": {
+      "index": 149,
+      "mesh": "SM_Nev_IFw52153127",
+      "hash": "297032787ab5",
+      "copies": 1,
+      "bounds": [
+        65.86,
+        67.66,
+        23.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw52153135": {
+      "index": 150,
+      "mesh": "SM_Nev_IFw52153135",
+      "hash": "c43236b39ac0",
+      "copies": 1,
+      "bounds": [
+        85.92,
+        61.47,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFw52153146": {
+      "index": 151,
+      "mesh": "SM_Nev_IFw52153146",
+      "hash": "e190fe8a72ef",
+      "copies": 1,
+      "bounds": [
+        120.88,
+        76.71,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFw52153147": {
+      "index": 152,
+      "mesh": "SM_Nev_IFw52153147",
+      "hash": "06c48c018ddd",
+      "copies": 1,
+      "bounds": [
+        66.51,
+        57.84,
+        23.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFw52153150": {
+      "index": 153,
+      "mesh": "SM_Nev_IFw52153150",
+      "hash": "13d54c63972c",
+      "copies": 1,
+      "bounds": [
+        88.96,
+        88.88,
+        14.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw52153154": {
+      "index": 154,
+      "mesh": "SM_Nev_IFw52153154",
+      "hash": "fde50f6f16ab",
+      "copies": 1,
+      "bounds": [
+        21.3,
+        27.16,
+        14.94
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "IFw52153156": {
+      "index": 155,
+      "mesh": "SM_Nev_IFw52153156",
+      "hash": "12ee92c6bac8",
+      "copies": 1,
+      "bounds": [
+        45.61,
+        60.01,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw52153158": {
+      "index": 156,
+      "mesh": "SM_Nev_IFw52153158",
+      "hash": "5e0928bcf7e0",
+      "copies": 1,
+      "bounds": [
+        66.92,
+        65.13,
+        23.66
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw52153160": {
+      "index": 157,
+      "mesh": "SM_Nev_IFw52153160",
+      "hash": "1804d394f13b",
+      "copies": 1,
+      "bounds": [
+        67.82,
+        60.59,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw66061236": {
+      "index": 158,
+      "mesh": "SM_Nev_IFw66061236",
+      "hash": "af49e0def94f",
+      "copies": 1,
+      "bounds": [
+        61.26,
+        56.47,
+        14.66
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFw66067670": {
+      "index": 159,
+      "mesh": "SM_Nev_IFw66067670",
+      "hash": "a1e3fa941b33",
+      "copies": 1,
+      "bounds": [
+        57.15,
+        54.01,
+        14.3
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw66067685": {
+      "index": 160,
+      "mesh": "SM_Nev_IFw66067685",
+      "hash": "4a793d90b027",
+      "copies": 1,
+      "bounds": [
+        38.75,
+        19.4,
+        22.73
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw66331463": {
+      "index": 161,
+      "mesh": "SM_Nev_IFw66331463",
+      "hash": "b518d522533e",
+      "copies": 1,
+      "bounds": [
+        41.64,
+        73.62,
+        23.66
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw66339281": {
+      "index": 162,
+      "mesh": "SM_Nev_IFw66339281",
+      "hash": "0755b59f0c8b",
+      "copies": 1,
+      "bounds": [
+        82.17,
+        78.21,
+        18.86
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "IFw69741370": {
+      "index": 163,
+      "mesh": "SM_Nev_IFw69741370",
+      "hash": "6902583b1a4c",
+      "copies": 1,
+      "bounds": [
+        44.4,
+        47.32,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "IFw69741391": {
+      "index": 164,
+      "mesh": "SM_Nev_IFw69741391",
+      "hash": "c9eeacbc1e44",
+      "copies": 1,
+      "bounds": [
+        62.76,
+        53.25,
+        18.86
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "IFw69741401": {
+      "index": 165,
+      "mesh": "SM_Nev_IFw69741401",
+      "hash": "87f081b6ef37",
+      "copies": 1,
+      "bounds": [
+        39.91,
+        40.14,
+        18.86
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "CWest": {
+      "index": 166,
+      "mesh": "SM_Nev_CWest",
+      "hash": "7c2dbfc15329",
+      "copies": 1,
+      "bounds": [
+        552.11,
+        442.78,
+        4.78
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 72,
+        "lines": 2
+      }
+    },
+    "CEast": {
+      "index": 167,
+      "mesh": "SM_Nev_CEast",
+      "hash": "0a73c3a6e726",
+      "copies": 1,
+      "bounds": [
+        607.38,
+        613.71,
+        4.78
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 70,
+        "lines": 4
+      }
+    },
+    "CWater": {
+      "index": 168,
+      "mesh": "SM_Nev_CWater",
+      "hash": "36095ba6c041",
+      "copies": 1,
+      "bounds": [
+        583.8,
+        587.08,
+        0.18
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ],
+      "vsm": {
+        "peak": 85,
+        "lines": 3
+      }
+    },
+    "C11": {
+      "index": 169,
+      "mesh": "SM_Nev_C11",
+      "hash": "e42990c45617",
+      "copies": 1,
+      "bounds": [
+        118.92,
+        40.73,
+        4.68
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "C12": {
+      "index": 170,
+      "mesh": "SM_Nev_C12",
+      "hash": "7c1bbbd673f0",
+      "copies": 1,
+      "bounds": [
+        7.44,
+        17.52,
+        4.67
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "C13": {
+      "index": 171,
+      "mesh": "SM_Nev_C13",
+      "hash": "883d44f9959d",
+      "copies": 1,
+      "bounds": [
+        29.21,
+        30.52,
+        4.64
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "C14": {
+      "index": 172,
+      "mesh": "SM_Nev_C14",
+      "hash": "d646eca8504d",
+      "copies": 1,
+      "bounds": [
+        27.64,
+        18.52,
+        8.4
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "C01": {
+      "index": 173,
+      "mesh": "SM_Nev_C01",
+      "hash": "9282a1fc76a5",
+      "copies": 1,
+      "bounds": [
+        55.06,
+        71.08,
+        89.87
+      ],
+      "spatial": false,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        3.31,
+        -5.63
+      ]
+    },
+    "C02": {
+      "index": 174,
+      "mesh": "SM_Nev_C02",
+      "hash": "1db7d0d11046",
+      "copies": 1,
+      "bounds": [
+        84.95,
+        121.9,
+        39.96
+      ],
+      "spatial": false,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.93,
+        0.01
+      ]
+    },
+    "C05": {
+      "index": 175,
+      "mesh": "SM_Nev_C05",
+      "hash": "c30cd5bbe2aa",
+      "copies": 1,
+      "bounds": [
+        16.71,
+        26.39,
+        7.88
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "C06": {
+      "index": 176,
+      "mesh": "SM_Nev_C06",
+      "hash": "398cd5197ec2",
+      "copies": 1,
+      "bounds": [
+        20.24,
+        20.24,
+        20.66
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "C03": {
+      "index": 177,
+      "mesh": "SM_Nev_C03",
+      "hash": "7a0e6747c249",
+      "copies": 1,
+      "bounds": [
+        334.88,
+        439.56,
+        5.88
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.11,
+        0.01
+      ]
+    },
+    "C04": {
+      "index": 178,
+      "mesh": "SM_Nev_C04",
+      "hash": "e411075708df",
+      "copies": 1,
+      "bounds": [
+        129.81,
+        180.53,
+        0.27
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ],
+      "vsm": {
+        "peak": 99,
+        "lines": 2
+      }
+    },
+    "CTrees": {
+      "index": 179,
+      "mesh": "SM_Nev_CTrees",
+      "hash": "b0684eb65fd4",
+      "copies": 542,
+      "bounds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true
+    },
+    "CCourt": {
+      "index": 180,
+      "mesh": "SM_Nev_CCourt",
+      "hash": "e16691d4c2de",
+      "copies": 1,
+      "bounds": [
+        26.2,
+        107.95,
+        6.32
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "C08": {
+      "index": 181,
+      "mesh": "SM_Nev_C08",
+      "hash": "387eac089987",
+      "copies": 1,
+      "bounds": [
+        64.27,
+        111.89,
+        26.4
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.09,
+        0.0
+      ]
+    },
+    "C09": {
+      "index": 182,
+      "mesh": "SM_Nev_C09",
+      "hash": "4bb6f3470e6e",
+      "copies": 1,
+      "bounds": [
+        51.82,
+        69.86,
+        17.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "C10": {
+      "index": 183,
+      "mesh": "SM_Nev_C10",
+      "hash": "3a86a9f7f05f",
+      "copies": 1,
+      "bounds": [
+        89.29,
+        77.97,
+        17.02
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.05,
+        -0.0
+      ]
+    },
+    "CFr1453595": {
+      "index": 184,
+      "mesh": "SM_Nev_CFr1453595",
+      "hash": "3fe96b34b8f7",
+      "copies": 1,
+      "bounds": [
+        61.65,
+        94.63,
+        23.4
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.27,
+        0.15
+      ]
+    },
+    "CFw102273582": {
+      "index": 185,
+      "mesh": "SM_Nev_CFw102273582",
+      "hash": "f44f8e9f56f1",
+      "copies": 1,
+      "bounds": [
+        87.25,
+        69.75,
+        20.35
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.01,
+        0.15
+      ]
+    },
+    "CFw102270881": {
+      "index": 186,
+      "mesh": "SM_Nev_CFw102270881",
+      "hash": "6a30be49721c",
+      "copies": 1,
+      "bounds": [
+        51.36,
+        80.91,
+        20.24
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.02,
+        -0.1
+      ]
+    },
+    "CFw478514017": {
+      "index": 187,
+      "mesh": "SM_Nev_CFw478514017",
+      "hash": "e243b5eb20a6",
+      "copies": 1,
+      "bounds": [
+        38.91,
+        133.04,
+        14.04
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "CFr1410731": {
+      "index": 188,
+      "mesh": "SM_Nev_CFr1410731",
+      "hash": "16a14601d48c",
+      "copies": 1,
+      "bounds": [
+        165.63,
+        160.13,
+        21.91
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.07,
+        -0.02
+      ]
+    },
+    "CFw133054731": {
+      "index": 189,
+      "mesh": "SM_Nev_CFw133054731",
+      "hash": "da3b96f9cbf9",
+      "copies": 1,
+      "bounds": [
+        34.75,
+        48.29,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "CFw60146985": {
+      "index": 190,
+      "mesh": "SM_Nev_CFw60146985",
+      "hash": "b05fedb3b0f0",
+      "copies": 1,
+      "bounds": [
+        51.04,
+        27.8,
+        23.53
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.15,
+        -0.18
+      ]
+    },
+    "CFw102277643": {
+      "index": 191,
+      "mesh": "SM_Nev_CFw102277643",
+      "hash": "8d543fc3e241",
+      "copies": 1,
+      "bounds": [
+        45.5,
+        23.02,
+        23.02
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "CFw102305446": {
+      "index": 192,
+      "mesh": "SM_Nev_CFw102305446",
+      "hash": "9be6854a9c44",
+      "copies": 1,
+      "bounds": [
+        73.47,
+        37.41,
+        19.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "CFw71527665": {
+      "index": 193,
+      "mesh": "SM_Nev_CFw71527665",
+      "hash": "f2105e5cd948",
+      "copies": 1,
+      "bounds": [
+        51.99,
+        27.79,
+        19.76
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "CFw133054740": {
+      "index": 194,
+      "mesh": "SM_Nev_CFw133054740",
+      "hash": "cedf8739019b",
+      "copies": 1,
+      "bounds": [
+        8.81,
+        8.73,
+        17.53
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "CFw51133425": {
+      "index": 195,
+      "mesh": "SM_Nev_CFw51133425",
+      "hash": "041d94ca2e1f",
+      "copies": 1,
+      "bounds": [
+        32.84,
+        34.56,
+        18.68
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "CFr7034617": {
+      "index": 196,
+      "mesh": "SM_Nev_CFr7034617",
+      "hash": "ae0a869c1f28",
+      "copies": 1,
+      "bounds": [
+        59.64,
+        65.45,
+        23.87
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.01,
+        -0.15
+      ]
+    },
+    "CFw84841245": {
+      "index": 197,
+      "mesh": "SM_Nev_CFw84841245",
+      "hash": "5b10d40039fe",
+      "copies": 1,
+      "bounds": [
+        36.01,
+        53.23,
+        23.55
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "CFw28966479": {
+      "index": 198,
+      "mesh": "SM_Nev_CFw28966479",
+      "hash": "b2ef87720d82",
+      "copies": 1,
+      "bounds": [
+        104.26,
+        76.55,
+        24.83
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.01,
+        0.07
+      ]
+    },
+    "CFr7034615": {
+      "index": 199,
+      "mesh": "SM_Nev_CFr7034615",
+      "hash": "a53376babec9",
+      "copies": 1,
+      "bounds": [
+        52.79,
+        66.18,
+        19.24
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.06,
+        0.15
+      ]
+    },
+    "CFr7034616": {
+      "index": 200,
+      "mesh": "SM_Nev_CFr7034616",
+      "hash": "5a7866bf8204",
+      "copies": 1,
+      "bounds": [
+        38.58,
+        63.59,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "CFw71527082": {
+      "index": 201,
+      "mesh": "SM_Nev_CFw71527082",
+      "hash": "6f560455abf9",
+      "copies": 1,
+      "bounds": [
+        56.97,
+        41.99,
+        14.96
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "CFw28966473": {
+      "index": 202,
+      "mesh": "SM_Nev_CFw28966473",
+      "hash": "4af6a3c536f7",
+      "copies": 1,
+      "bounds": [
+        79.72,
+        33.87,
+        24.38
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.01,
+        -0.02
+      ]
+    },
+    "CFw28966476": {
+      "index": 203,
+      "mesh": "SM_Nev_CFw28966476",
+      "hash": "7877150fffc3",
+      "copies": 1,
+      "bounds": [
+        80.37,
+        34.63,
+        20.49
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.01,
+        0.17
+      ]
+    },
+    "CFw51133426": {
+      "index": 204,
+      "mesh": "SM_Nev_CFw51133426",
+      "hash": "f43ae64763e7",
+      "copies": 1,
+      "bounds": [
+        33.34,
+        36.81,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "CFw60146990": {
+      "index": 205,
+      "mesh": "SM_Nev_CFw60146990",
+      "hash": "a3785643d16e",
+      "copies": 1,
+      "bounds": [
+        30.49,
+        29.1,
+        23.06
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "CFr15746148": {
+      "index": 206,
+      "mesh": "SM_Nev_CFr15746148",
+      "hash": "4bb8679903ab",
+      "copies": 1,
+      "bounds": [
+        31.49,
+        41.3,
+        23.85
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.14,
+        -0.0
+      ]
+    },
+    "CFr15746147": {
+      "index": 207,
+      "mesh": "SM_Nev_CFr15746147",
+      "hash": "c5556505ba14",
+      "copies": 1,
+      "bounds": [
+        20.37,
+        19.76,
+        15.26
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "CFr1027898": {
+      "index": 208,
+      "mesh": "SM_Nev_CFr1027898",
+      "hash": "eef2e4bcd600",
+      "copies": 1,
+      "bounds": [
+        69.55,
+        55.09,
+        24.89
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.13,
+        0.05
+      ]
+    },
+    "CFr1057489": {
+      "index": 209,
+      "mesh": "SM_Nev_CFr1057489",
+      "hash": "159c3315761f",
+      "copies": 1,
+      "bounds": [
+        31.75,
+        49.75,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "CFr1057493": {
+      "index": 210,
+      "mesh": "SM_Nev_CFr1057493",
+      "hash": "5f04b7701f26",
+      "copies": 1,
+      "bounds": [
+        68.99,
+        83.32,
+        18.86
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ],
+      "vsm": {
+        "peak": 66,
+        "lines": 2
+      }
+    },
+    "CFr1057492": {
+      "index": 211,
+      "mesh": "SM_Nev_CFr1057492",
+      "hash": "3d0b939db5f9",
+      "copies": 1,
+      "bounds": [
+        37.85,
+        74.23,
+        19.16
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "CFr1057491": {
+      "index": 212,
+      "mesh": "SM_Nev_CFr1057491",
+      "hash": "cca24c6dfb51",
+      "copies": 1,
+      "bounds": [
+        46.62,
+        75.73,
+        27.03
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.05,
+        -0.0
+      ]
+    },
+    "CFr1502552": {
+      "index": 213,
+      "mesh": "SM_Nev_CFr1502552",
+      "hash": "fe9e33f2456b",
+      "copies": 1,
+      "bounds": [
+        50.04,
+        62.0,
+        15.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "CFw105506976": {
+      "index": 214,
+      "mesh": "SM_Nev_CFw105506976",
+      "hash": "193a0356b3f7",
+      "copies": 1,
+      "bounds": [
+        38.72,
+        40.98,
+        18.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "CFr54363": {
+      "index": 215,
+      "mesh": "SM_Nev_CFr54363",
+      "hash": "e6d7be88ab5b",
+      "copies": 1,
+      "bounds": [
+        99.3,
+        86.11,
+        17.38
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.01,
+        0.06
+      ]
+    },
+    "CFw62295243": {
+      "index": 216,
+      "mesh": "SM_Nev_CFw62295243",
+      "hash": "91137d684d1a",
+      "copies": 1,
+      "bounds": [
+        97.17,
+        56.82,
+        15.66
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.03,
+        -0.04
+      ]
+    },
+    "CFr1051889": {
+      "index": 217,
+      "mesh": "SM_Nev_CFr1051889",
+      "hash": "d5908fd47b10",
+      "copies": 1,
+      "bounds": [
+        87.13,
+        52.69,
+        19.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "CFw66875027": {
+      "index": 218,
+      "mesh": "SM_Nev_CFw66875027",
+      "hash": "75d6d1828881",
+      "copies": 1,
+      "bounds": [
+        86.18,
+        52.52,
+        15.56
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "CFw235984453": {
+      "index": 219,
+      "mesh": "SM_Nev_CFw235984453",
+      "hash": "2c26bdae3ab7",
+      "copies": 1,
+      "bounds": [
+        98.06,
+        162.88,
+        23.77
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.17,
+        -0.17
+      ]
+    },
+    "CFw66875037": {
+      "index": 220,
+      "mesh": "SM_Nev_CFw66875037",
+      "hash": "f771b7af2f11",
+      "copies": 1,
+      "bounds": [
+        110.7,
+        59.44,
+        23.66
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.1,
+        0.03
+      ]
+    },
+    "CFw252518847": {
+      "index": 221,
+      "mesh": "SM_Nev_CFw252518847",
+      "hash": "e37ce0ed751a",
+      "copies": 1,
+      "bounds": [
+        87.18,
+        81.31,
+        15.3
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.05,
+        -0.14
+      ]
+    },
+    "CFr1502675": {
+      "index": 222,
+      "mesh": "SM_Nev_CFr1502675",
+      "hash": "a377b19c5843",
+      "copies": 1,
+      "bounds": [
+        54.48,
+        73.57,
+        15.26
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "CFr936199": {
+      "index": 223,
+      "mesh": "SM_Nev_CFr936199",
+      "hash": "0e67df226501",
+      "copies": 1,
+      "bounds": [
+        102.68,
+        55.87,
+        14.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "CFw308977180": {
+      "index": 224,
+      "mesh": "SM_Nev_CFw308977180",
+      "hash": "945b90e1f159",
+      "copies": 1,
+      "bounds": [
+        10.54,
+        13.23,
+        17.4
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "CFw308977181": {
+      "index": 225,
+      "mesh": "SM_Nev_CFw308977181",
+      "hash": "8f44dfe6d45b",
+      "copies": 1,
+      "bounds": [
+        9.33,
+        7.96,
+        17.45
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "CFr1502674": {
+      "index": 226,
+      "mesh": "SM_Nev_CFr1502674",
+      "hash": "4baaed4af16c",
+      "copies": 1,
+      "bounds": [
+        42.71,
+        29.35,
+        19.46
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.0,
+        0.0
+      ]
+    },
+    "CFr6708701": {
+      "index": 227,
+      "mesh": "SM_Nev_CFr6708701",
+      "hash": "83ef974c6a6e",
+      "copies": 1,
+      "bounds": [
+        87.17,
+        44.66,
+        16.19
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.15,
+        0.11
+      ]
+    },
+    "CFw1260440832": {
+      "index": 228,
+      "mesh": "SM_Nev_CFw1260440832",
+      "hash": "4dcd6401aa61",
+      "copies": 1,
+      "bounds": [
+        42.78,
+        50.68,
+        14.36
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        -0.0
+      ]
+    },
+    "CFr3298899": {
+      "index": 229,
+      "mesh": "SM_Nev_CFr3298899",
+      "hash": "1ed7e476d11d",
+      "copies": 1,
+      "bounds": [
+        96.14,
+        57.41,
+        24.96
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.15,
+        0.16
+      ]
+    },
+    "CFw28691674": {
+      "index": 230,
+      "mesh": "SM_Nev_CFw28691674",
+      "hash": "5b4a26af5a8e",
+      "copies": 1,
+      "bounds": [
+        36.25,
+        46.34,
+        14.96
+      ],
+      "spatial": true,
+      "nanite": false,
+      "shadow": true,
+      "bounds_offset_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "CFw105506978": {
+      "index": 231,
+      "mesh": "SM_Nev_CFw105506978",
+      "hash": "2fc84fb6011d",
+      "copies": 1,
+      "bounds": [
+        26.75,
+        61.39,
+        14.76
+      ],
+      "spatial": true,
+      "nanite": true,
+      "shadow": true,
+      "bounds_offset_m": [
+        -0.16,
+        -0.0
+      ]
+    }
+  },
+  "vsm": {
+    "logs": {
+      "Capture": {
+        "overflows": 1,
+        "lines": 34
+      },
+      "Residency": {
+        "overflows": 1,
+        "lines": 36
+      },
+      "StreamVerified": {
+        "overflows": 1,
+        "lines": 0
+      }
+    },
+    "unmatched": {}
+  },
+  "counts": {
+    "yard": 432,
+    "building": 1399,
+    "water": 14,
+    "park": 73,
+    "bridge": 33,
+    "street": 802,
+    "path": 3020,
+    "service": 2017,
+    "passage": 744
+  }
+}

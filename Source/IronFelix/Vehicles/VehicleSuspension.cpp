@@ -120,25 +120,43 @@ void UVehicleSuspension::Simulate(float Dt, float Throttle, float Steering, bool
 
 	// Follow the cross-slope with a damped restoring torque. Keep pitch free on ramps.
 	FVector Assist = FVector::ZeroVector;
-	// On the flank the wheel sweeps can all miss. Only right the hull close to a floor.
-	if (Contacts == 0 && Up.Z < .75)
+	// The hull corner can turn a violent roll into a vertical launch before a tire
+	// takes load. Only dissipate the upward excess just as the hull leaves a road.
+	const float MaxRebound = FMath::Sqrt(2.f * Gravity * 3.f * C.HalfExtents.Z);
+	const bool bSideRebound = C.RollStiffness > 0 && Contacts < 3 && Linear.Z > MaxRebound
+		&& (Up.Z < 0 || FMath::Abs(Hull->GetRightVector().Z) > .5);
+	bool bRoadAtImpact = !RoadNormal.IsNearlyZero();
+	if (!bRoadAtImpact && ((Contacts == 0 && Up.Z < .75) || bSideRebound))
 	{
 		const FVector Start = Hull->GetComponentLocation();
 		FHitResult Floor;
 		const double Reach = Hull->Bounds.BoxExtent.Z + C.Travel;
-		if (GetWorld()->LineTraceSingleByChannel(Floor,Start,Start-FVector::UpVector*Reach,ECC_Vehicle,Params)
-			&& Floor.ImpactNormal.Z > .75)
+		const double Rise = bSideRebound ? FMath::Min(Linear.Z * Dt, 2. * Radius) : 0.;
+		if (GetWorld()->LineTraceSingleByChannel(Floor, Start, Start - FVector::UpVector * (Reach + Rise),
+			ECC_Vehicle, Params) && Floor.ImpactNormal.Z > .75)
 		{
-			RoadNormal = Floor.ImpactNormal;
+			bRoadAtImpact = true;
+			// Do not steer an airborne hull back toward a surface it is leaving.
+			if (!bSideRebound && Floor.Distance <= Reach) { RoadNormal = Floor.ImpactNormal; }
 		}
 	}
-	if (C.RollStiffness > 0 && (Contacts > 0 || !RoadNormal.IsNearlyZero()))
+	if (bSideRebound && bRoadAtImpact)
+	{
+		Hull->AddImpulse(FVector::UpVector * (MaxRebound - Linear.Z), NAME_None, true);
+	}
+	if (!bSideRebound && C.RollStiffness > 0 && (Contacts > 0 || !RoadNormal.IsNearlyZero()))
 	{
 		const FVector TargetUp = RoadNormal.GetSafeNormal(UE_SMALL_NUMBER,FVector::UpVector);
 		float Error = Up.Cross(TargetUp).Dot(Forward);
 		// Avoid a dead point when the roof is flat against the ground.
 		if (Up.Dot(TargetUp) < 0) { Error = Error < 0 ? -1.f : 1.f; }
-		const float Stiffness = FMath::Min(C.RollStiffness,.45f/(Step*Step));
+		// When one side loses the road its springs no longer provide a restoring couple.
+		// Blend in extra roll support only near a confirmed floor. Keep the normal handling
+		// and timestep limits when steering, crossing a crest or landing on all four wheels.
+		const float Recovery = Contacts < 3 && !RoadNormal.IsNearlyZero()
+			? FMath::GetMappedRangeValueClamped(FVector2f(.05f,.25f), FVector2f(0.f,1.f), FMath::Abs(Error))
+			: 0.f;
+		const float Stiffness = FMath::Min(C.RollStiffness * (1.f + Recovery),.45f/(Step*Step));
 		const float Damping = FMath::Min(1.3f*FMath::Sqrt(Stiffness),.7f/Step);
 		Assist += Forward * (Stiffness*Error - Damping*Omega.Dot(Forward));
 	}

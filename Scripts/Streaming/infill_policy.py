@@ -1,0 +1,116 @@
+"""Streaming changes for the main map only. Keep the driveable surface and its exact collision together."""
+
+from pathlib import Path
+import json
+import unreal as u
+
+GROUND = {"Shore", "IRoad", "EEast", "EWest", "CEast", "CWest", "PQuay", "FVolynGround"}
+DECKS = {"Bridge", "I04", "I12", "C12", "C13", "C14"} | {f"D{i}" for i in range(15, 21)}
+PINNED = {"PAdmiralty", "PWinter", "EKazan", "EColonnade", "I01", "C01", "C02"}
+SAVED = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir()))
+LIB = u.EditorAssetLibrary
+
+
+def keys():
+    rows = {}
+    car = []
+    for actor in u.get_editor_subsystem(u.EditorActorSubsystem).get_all_level_actors():
+        if isinstance(actor, u.DriveableCar):
+            car.append(actor)
+        for tag in map(str, actor.tags):
+            if tag.startswith("NEV_ID_"):
+                key = tag[7:]
+                assert key not in rows, key
+                rows[key] = actor
+    assert len(car) == 1 and not car[0].get_editor_property("is_spatially_loaded"), "Check car pin"
+    return rows
+
+
+def preflight():
+    assert LIB.does_asset_exist("/Game/Maps/Petrograd/Tests/Petrograd_BeforeInfill")
+    rows = keys()
+    old = json.loads((SAVED / "Completion/audit.json").read_text())
+    north = json.loads((SAVED / "Castle/Build/imported.json").read_text())
+    subset = {k: v for k, v in old.items() if v["parts"] and v["parts"][0]["name"].startswith("SM_Nev_")}
+    assert len(subset) == 231 and len(north) == 286
+    accepted = set(subset) | set(north)
+    new = json.loads((SAVED / "Infill/Build/imported.json").read_text())
+    assert not accepted.intersection(new)
+    actual = set(rows)
+    assert accepted <= actual <= (accepted | set(new)), "Unknown key or accepted actor missing"
+    if actual not in (accepted, accepted | set(new)):
+        # When extending an existing delivery, require its entire previous key set.
+        previous = json.loads((SAVED / "Infill/First/imported.json").read_text())
+        assert actual == accepted | set(previous), "Incomplete previous delivery"
+    for k in accepted:
+        a = rows[k]
+        comp = (
+            a.static_mesh_component
+            if isinstance(a, u.StaticMeshActor)
+            else a.get_component_by_class(u.InstancedStaticMeshComponent)
+        )
+        if k in north:
+            info = north[k]
+            assert comp.static_mesh.get_path_name().split(".")[0] == info["path"], k
+            loc = info["location"]
+            count = len(info.get("instances", [None]))
+        else:
+            info = subset[k]
+            assert comp.static_mesh.get_path_name() == info["parts"][0]["path"], k
+            loc = info["pivot"]
+            count = info["parts"][0]["instances"]
+        assert (a.get_actor_location() - u.Vector(*loc)).length() < 0.5, k
+        if isinstance(comp, u.InstancedStaticMeshComponent):
+            assert comp.get_instance_count() == count, k
+        if k in PINNED:
+            assert not a.get_editor_property("is_spatially_loaded"), k
+    print("INFILL_PREFLIGHT", len(accepted), len(rows))
+    return rows
+
+
+def proxy_layers(verify):
+    changed = 0
+    for suffix in ("Blocks", "Monuments"):
+        layer = LIB.load_asset("/Game/Environment/Streaming/HLOD_" + suffix)
+        assert layer and LIB.get_metadata_tag(layer, "IronCity") == "1"
+        settings = layer.get_editor_property("hlod_builder_settings")
+        merge = settings.get_editor_property("mesh_merge_settings")
+        assert not merge.get_editor_property("merge_materials")
+        nanite = merge.get_editor_property("nanite_settings")
+        if not nanite.enabled:
+            assert not verify
+            layer.modify()
+            settings.modify()
+            nanite.enabled = True
+            nanite.keep_percent_triangles = 1.0
+            nanite.trim_relative_error = 0.0
+            nanite.fallback_percent_triangles = 1.0
+            nanite.fallback_relative_error = 0.0
+            nanite.position_precision = 4
+            merge.set_editor_property("nanite_settings", nanite)
+            settings.set_editor_property("mesh_merge_settings", merge)
+            changed += 1
+        check = settings.get_editor_property("mesh_merge_settings").get_editor_property("nanite_settings")
+        assert check.enabled and check.keep_percent_triangles == 1 and check.fallback_relative_error == 0
+        print("INFILL_PROXY", suffix, check.enabled, check.position_precision)
+    return changed
+
+
+def support(verify=False):
+    rows = keys()
+    required = GROUND | DECKS | {k for k in rows if k.startswith(("DGround", "DApproach"))}
+    assert len(required) == 130 and required <= set(rows)
+    required.update(k for k in rows if k.startswith("FPad"))
+    changed = 0
+    for k in sorted(required):
+        a = rows[k]
+        assert isinstance(a, u.StaticMeshActor) and "Nevsky_Manual" not in map(str, a.tags), k
+        for prop in ("is_spatially_loaded", "enable_auto_lod_generation"):
+            if a.get_editor_property(prop):
+                assert not verify, (k, prop)
+                a.modify()
+                a.set_editor_property(prop, False)
+                assert not a.get_editor_property(prop), k
+                changed += 1
+    print("INFILL_SUPPORT", len(required), changed)
+    return changed + proxy_layers(verify)

@@ -14,7 +14,9 @@ import unreal as u
 
 base = "/Game/Maps/Petrograd/"
 sector = os.environ.get("NEV_SECTOR", "west")
-assert sector in ("east", "west", "palace", "isaac", "mikhail")
+assert sector in ("east", "west", "palace", "isaac", "mikhail", "castle", "infill")
+infill = sector == "infill"
+castle = sector == "castle"
 mikhail = sector == "mikhail"
 isaac = sector == "isaac"
 palace = sector == "palace"
@@ -22,7 +24,9 @@ extension = sector != "west"
 target = {
     "sandbox": base
     + (
-        "Tests/Mikhail_Sandbox"
+        "Tests/Castle_Sandbox"
+        if castle
+        else "Tests/Mikhail_Sandbox"
         if mikhail
         else (
             "Tests/Isaac_Sandbox"
@@ -37,7 +41,9 @@ target = {
     "main": base + "Main/Petrograd_Blockout",
 }[os.environ["NEV_TARGET"]]
 root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "Mikhail/Build"
+    "Infill/Build" if infill else "Castle/Build"
+    if castle
+    else "Mikhail/Build"
     if mikhail
     else (
         "Isaac/Build"
@@ -46,7 +52,9 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
     )
 )
 tag = (
-    "IronFelix_Mikhail"
+    "IronFelix_Infill" if infill else "IronFelix_Castle"
+    if castle
+    else "IronFelix_Mikhail"
     if mikhail
     else (
         "IronFelix_Isaac"
@@ -138,7 +146,46 @@ def apply():
     data = json.loads((root / "imported.json").read_text())
     manifest = json.loads((root / "manifest.json").read_text())["assets"]
     assert {k: {x: y for x, y in d.items() if x != "path"} for k, d in data.items()} == manifest
-    if mikhail:
+    if infill:
+        assert target == base + "Main/Petrograd_Blockout" and not os.getenv("NEV_ONLY")
+        assert all(k.startswith("F") for k in data) and "FVolynGround" in data
+        assert {"FGuards","FChoir","FMil27","FPost09","FMoika12"} <= set(data)
+        policy = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Streaming/infill_policy.py"))
+        policy["preflight"]()
+    elif castle:
+        assert all(k.startswith("D") for k in data)
+        assert {"D01", "D10", "D11", "D12", "D15", "D16", "D17", "DEngineer6", "DKlenovaya2", "DStables", "DFokin", "DCircus", "DApproachEast", "DApproachSouth"} <= data.keys()
+        assert any(k.startswith("DGround") for k in data)
+        assert any(k.startswith("DWater") for k in data)
+        for other, count in (("IronFelix_Nevsky", 17), ("IronFelix_NevskyEast", 37),
+                             ("IronFelix_NevskyPalace", 20), ("IronFelix_Isaac", 91),
+                             ("IronFelix_Mikhail", 66)):
+            assert sum(other in map(str, a.tags) for a in actors.get_all_level_actors()) == count
+        project_dir = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
+        saved = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir()))
+        terrain = json.loads((project_dir / "Scripts/Petrograd/Nevsky/castle_terrain.json").read_text())
+        for name, digest in terrain["mask_sha256"].items():
+            assert hashlib.sha256((saved / "Completion" / (name + ".bin")).read_bytes()).hexdigest() == digest, name
+        audit = json.loads((saved / "Completion/audit.json").read_text())
+        checked = 0
+        for actor in actors.get_all_level_actors():
+            for actor_tag in map(str, actor.tags):
+                if not actor_tag.startswith("NEV_ID_"):
+                    continue
+                key = actor_tag[7:]
+                if key not in audit:
+                    continue
+                current = component(actor)
+                expected_row = audit[key]
+                assert current and current.static_mesh.get_path_name() == expected_row["parts"][0]["path"], key
+                pivot = u.Vector(*expected_row["pivot"])
+                assert (actor.get_actor_location() - pivot).length() < 0.5, (key, "moved since terrain survey")
+                rotation, scale = actor.get_actor_rotation(), actor.get_actor_scale3d()
+                assert max(abs(rotation.pitch), abs(rotation.yaw), abs(rotation.roll)) < 0.01, (key, "rotated")
+                assert (scale - u.Vector(1, 1, 1)).length() < 0.001, (key, "rescaled")
+                checked += 1
+        assert checked == 231, checked
+    elif mikhail:
         assert len(data) == 66 and all(k.startswith("C") for k in data)
         assert {
             "C01",
@@ -174,6 +221,11 @@ def apply():
         set(rows) == set(data)
         and not legacy
         or (
+            (castle or infill) and bool(rows) and set(rows) < set(data) and not legacy
+            and os.getenv("NEV_EXTEND") == "1"
+            and lib.does_asset_exist(base + ("Tests/Petrograd_BeforeInfill" if infill else "Tests/Petrograd_BeforeCastle"))
+        )
+        or (
             extension
             and not rows
             and not legacy
@@ -181,7 +233,9 @@ def apply():
             and lib.does_asset_exist(
                 base
                 + (
-                    "Tests/Petrograd_BeforeMikhail"
+                    "Tests/Petrograd_BeforeInfill" if infill else "Tests/Petrograd_BeforeCastle"
+                    if castle
+                    else "Tests/Petrograd_BeforeMikhail"
                     if mikhail
                     else (
                         "Tests/Petrograd_BeforeIsaac"
@@ -207,7 +261,7 @@ def apply():
     )
     (nav,) = [a for a in actors.get_all_level_actors() if isinstance(a, u.NavMeshBoundsVolume)]
     only = os.getenv("NEV_ONLY")
-    assert not only or (only in data and rows)
+    assert not only or (only in data and rows and (not castle or set(rows)==set(data)))
     if extension:
         bp = lib.load_blueprint_class("/Game/Environment/Nevsky/BP_NevskyInstances")
         assert bp
@@ -223,7 +277,7 @@ def apply():
         expected[key] = m.get_path_name()
         loc = u.Vector(*info["location"])
         if a:
-            if isaac or mikhail:
+            if isaac or mikhail or castle or infill:
                 assert (a.get_actor_location()-loc).length()<0.5, "Moved manually, add "+lock
                 assert max(abs(t) for t in (a.get_actor_rotation().roll,a.get_actor_rotation().pitch,a.get_actor_rotation().yaw))<.01, "Rotated manually, add "+lock
                 assert (a.get_actor_scale3d()-u.Vector(1,1,1)).length()<0.001, "Rescaled manually, add "+lock
@@ -233,24 +287,9 @@ def apply():
             if prev == m and ("instances" not in info or instance_revision(info) in map(str, a.tags)):
                 continue
         changes[key] = (m, loc, info["hash"][:12])
-    if mikhail and os.getenv("NEV_LODS") == "1":
-        meshes = u.get_editor_subsystem(u.StaticMeshEditorSubsystem)
-        for key, (mesh, _, _) in changes.items():
-            if key in ("CEast", "CWest", "CTrees", "CWater") or data[key]["triangles"] < 9000:
-                continue
-            cfg = meshes.get_nanite_settings(mesh)
-            if not cfg.enabled:
-                cfg.enabled = True
-                cfg.keep_percent_triangles = 1.0
-                cfg.trim_relative_error = 0.0
-                cfg.fallback_relative_error = 0.0
-                cfg.fallback_percent_triangles = 1.0
-                cfg.position_precision = 4
-                meshes.set_nanite_settings(mesh, cfg, True)
-                assert lib.save_loaded_asset(mesh, False)
-            assert meshes.get_nanite_settings(mesh).enabled
-            assert meshes.get_convex_collision_count(mesh) == data[key]["hulls"]
-            print("MIKHAIL_CLUSTER", key)
+    if (mikhail or castle or infill) and os.getenv("NEV_LODS") == "1":
+        configure = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Petrograd/Nevsky/cluster_meshes.py"))["configure"]
+        configure(data,{k:row[0] for k,row in changes.items()})
     elif extension and os.getenv("NEV_LODS") == "1":
         for key in (
             tuple(k for k in data if data[k]["triangles"] > 18000 and k not in ("IRoad","IMoika")) if isaac else (
@@ -282,7 +321,9 @@ def apply():
                 )
                 a.set_actor_label("NEV_" + key)
                 a.set_folder_path(
-                    "Petrograd/Mikhail"
+                    "Petrograd/Infill" if infill else "Petrograd/Castle"
+                    if castle
+                    else "Petrograd/Mikhail"
                     if mikhail
                     else (
                         "Petrograd/Isaac"
@@ -303,7 +344,7 @@ def apply():
                 a.tags = [t for t in a.tags if not str(t).startswith("NEV_LAYOUT_")] + [
                     u.Name(instance_revision(data[key]))
                 ]
-            if not rows:
+            if key not in rows:
                 comp.set_collision_profile_name("BlockAll")
             a.tags = [t for t in a.tags if not str(t).startswith("NEV_HASH_")] + [
                 u.Name("NEV_HASH_" + rev)
@@ -320,7 +361,18 @@ def apply():
                 a.tags = list(a.tags) + [u.Name(tag), u.Name("NEV_ID_" + key)]
         for a in legacy:
             assert actors.destroy_actor(a)
-        if extension and not rows and not mikhail:
+        if castle and not only:
+            p, scale = nav.get_actor_location(), nav.get_actor_scale3d()
+            x0,y0 = p.x-scale.x*100,p.y-scale.y*100
+            x1,y1 = p.x+scale.x*100,p.y+scale.y*100
+            if x1 < 141000 or y1 < 170000:
+                nav.modify()
+                x1,y1 = max(141000,x1),max(170000,y1)
+                nav.set_actor_location(u.Vector((x0+x1)/2,(y0+y1)/2,p.z),False,False)
+                nav.set_actor_scale3d(u.Vector((x1-x0)/200,(y1-y0)/200,scale.z))
+                original[nav.get_path_name()] = index()[2][nav.get_path_name()]
+        support_changes = policy["support"]() if infill else 0
+        if extension and not rows and not mikhail and not castle and not infill:
             nav.modify()
             nav.set_actor_location(
                 u.Vector(-3000, 16000, 500) if isaac else u.Vector(8500, 16000, 500) if palace else u.Vector(-20000, 44000, 500), False, False
@@ -331,7 +383,7 @@ def apply():
             nav.modify()
             nav.set_actor_scale3d(u.Vector(230, 300, 20))
     print("NEV_APPLY", target, len(changes), len(legacy), len(original))
-    return bool(changes)
+    return bool(changes or support_changes)
 
 
 def go(s):
@@ -397,6 +449,13 @@ def tick(dt):
             assert not diff, diff
             if os.environ["NEV_TARGET"] == "sandbox":
                 assert not apply(), "Second run proposed duplicate or changed actors"
+            if infill:
+                policy = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Streaming/infill_policy.py"))
+                policy["preflight"]()
+                assert not policy["support"](True)
+                assert not apply(), "Second pass must not change accepted actors or add duplicates"
+            if (castle or infill) and os.environ["NEV_TARGET"]=="main" and not os.getenv("NEV_ONLY"):
+                runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Petrograd/Nevsky/castle_import_atlas.py"))
             print("NEV_VERIFIED", target, len(rows), len(others))
             finish()
     except Exception:

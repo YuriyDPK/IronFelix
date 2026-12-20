@@ -1,0 +1,188 @@
+"""Short real-render PIE smoke test. All movement and cameras are transient."""
+
+import math
+import os
+import time
+import traceback
+from pathlib import Path
+import unreal as u
+
+levels = u.get_editor_subsystem(u.LevelEditorSubsystem)
+editor = u.get_editor_subsystem(u.UnrealEditorSubsystem)
+series = os.getenv("NEV_SERIES", "review")
+output = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / "Castle" / series
+output.mkdir(parents=True, exist_ok=True)
+target = "/Game/Maps/Petrograd/" + (
+    "Tests/Castle_Sandbox" if os.getenv("NEV_TARGET") == "sandbox" else "Main/Petrograd_Blockout"
+)
+angle = math.radians(13.3)
+east_offset = 200 * math.cos(angle) - 26 * math.sin(angle)
+north_offset = 200 * math.sin(angle) + 26 * math.cos(angle)
+stage, since, view = "init", time.monotonic(), 0
+checks = []
+views = [
+    ("CastleApproach", (1435, 210), -6.5, 3, ((1435, 210), (1450, 205))),
+    ("Panteleimon", (1418, 532), 77, 3, ((1418, 532), (1490, 546))),
+    ("Field", (979, 686), -65, 3, ((979, 686), (959, 735))),
+    ("Garden", (1273, 780), -19, 3, ((1273, 780), (1257, 828))),
+]
+
+
+if series in ("review", "detail"):
+    views.extend(
+        [
+            ("Million", (745, 779), -127, 5, ((745, 779), (706, 747))),
+            ("Saltykov", (1054, 941), -23, 8, ((1054, 941), (1035, 986))),
+            ("SaltTown", (1478, 670), 49, 3, ((1478, 670), (1470, 736))),
+            ("Voskresensky", (1448, 267), -19, 8, ((1448, 267), (1423, 341))),
+            ("Courtyard", (1420, 348), 162, 8, ((1420, 348), (1420, 341))),
+            ("Summer", (1295, 1073), 46, 5, ((1295, 1073), (1301, 1082))),
+            ("Canal", (1112, 1068), 156, 0, ((1097, 1060), (1128, 1076))),
+            ("Laundry", (1320, 1160), 66, 2, ((1320, 1160), (1380, 1184))),
+            ("Engineer", (1432, 489), -34, 3, ((1432, 489), (1418, 510))),
+            ("Sadovy", (1299, 404), -20, 2, ((1299, 404), (1287, 439))),
+            ("Lower", (1304, 452), 66, 2, ((1304, 452), (1341, 471))),
+        ]
+    )
+
+if series == "detail":
+    views = [item for item in views if item[0] == "Summer"] + [
+        ("PalaceSouth", (1325, 1073), 9, 6, ((1325, 1073), (1325, 1084))),
+        ("SaltQuay", (1450, 680), 38, 4, ((1450, 680), (1460, 704))),
+    ]
+
+if series == "infill_after":
+    for title, pos, yaw, pitch, dest in [
+        ("SummerArrival", (1295, 1073), 46, 6, (1301, 1082)),
+        ("Sadovaya", (1324, -131), -167, 5, (1301, -225)),
+        ("Guards", (627, 132), -139, 15, (611, 93)),
+        ("Maria", (615, 111), 96, 14, (618, 134)),
+        ("Volyn", (430, 100), 81, 5, (585, 124)),
+        ("Quay", (451, 418), 131, 4, (465, 422)),
+        ("Volkonsky", (477, 438), 141, 9, (497, 414)),
+        ("Courts", (509, 417), -24, 7, (508, 429)),
+        ("Konyushennaya", (624, 161), 12, 6, (650, 263)),
+        ("Archway", (584, 361), 111, 5, (617, 347)),
+        ("Post", (-672, -490), 150, 8, (-658, -514)),
+        ("Marine", (-463, -646), -117, 5, (-547, -678)),
+        ("Canal", (648, -582), -70, 4, (621, -600)),
+    ]:
+        views.append((title, pos, yaw, pitch, (pos, dest)))
+
+
+def point(e, n, z=120):
+    return u.Vector((n + north_offset) * 100, (e - east_offset) * 100, z)
+
+
+def go(next_stage):
+    global stage, since
+    stage, since = next_stage, time.monotonic()
+
+
+def command(text):
+    u.SystemLibrary.execute_console_command(editor.get_game_world() or editor.get_editor_world(), text)
+
+
+def tick(_):
+    global view
+    try:
+        elapsed = time.monotonic() - since
+        if stage == "init" and elapsed > 5:
+            assert editor.get_editor_world().get_path_name().split(".")[0] == target
+            command("t.IdleWhenNotForeground 0")
+            command("Slate.bAllowThrottling 0")
+            levels.editor_request_begin_play()
+            go("play")
+        elif stage == "play" and elapsed > 12:
+            world = editor.get_game_world()
+            assert world
+            pawn = u.GameplayStatics.get_player_pawn(world, 0)
+            assert pawn
+            movement = pawn.get_component_by_class(u.CharacterMovementComponent)
+            if movement:
+                movement.disable_movement()
+            command("r.ScreenPercentage 75")
+            print(
+                "CASTLE_PIE_PLAYER",
+                pawn.get_class().get_name(),
+                u.GameplayStatics.get_player_controller(world, 0).get_viewport_size(),
+            )
+            go("move")
+        elif stage == "move" and elapsed > 1:
+            name, pos, yaw, pitch, _ = views[view]
+            world = editor.get_game_world()
+            pawn = u.GameplayStatics.get_player_pawn(world, 0)
+            if series == "infill_after":
+                # Trace before moving the streaming source. Recast alone does not prove ground support.
+                for check in views[view][4]:
+                    hit = u.SystemLibrary.line_trace_single(
+                        world, point(*check, 55), point(*check, -65), u.TraceTypeQuery.TRACE_TYPE_QUERY1,
+                        False, [pawn], u.DrawDebugTrace.NONE, False,
+                    )
+                    print("INFILL_EARLY", name, check, bool(hit))
+            assert pawn.set_actor_location(point(*pos, 350), False, True)
+            camera = pawn.get_component_by_class(u.CameraComponent)
+            assert camera
+            camera.set_absolute(True, True, False)
+            camera.set_world_location_and_rotation(
+                point(*pos, 180), u.Rotator(yaw=yaw, pitch=pitch), False, True
+            )
+            print("CASTLE_PIE_MOVE", name, pos)
+            go("settle")
+        elif stage == "settle" and elapsed > (10 if view < 4 else (19 if views[view][0] == "Post" else 8)):
+            if view < 4 and series != "detail":
+                print("NORTH_SAMPLE", series, views[view][0])
+                command("csvprofile start")
+                go("capture")
+            else:
+                go("check")
+        elif stage == "capture" and elapsed > 6:
+            command("csvprofile stop")
+            go("check")
+        elif stage == "check" and elapsed > 0.6:
+            name, _, _, _, positions = views[view]
+            world = editor.get_game_world()
+            pawn = u.GameplayStatics.get_player_pawn(world, 0)
+            for pos in positions:
+                hit = u.SystemLibrary.line_trace_single(
+                    world,
+                    point(*pos, 600),
+                    point(*pos, -100),
+                    u.TraceTypeQuery.TRACE_TYPE_QUERY1,
+                    False,
+                    [pawn],
+                    u.DrawDebugTrace.NONE,
+                    False,
+                )
+                checks.append(bool(hit))
+                print("CASTLE_PIE_FLOOR", name, pos, bool(hit))
+            route = u.NavigationSystemV1.find_path_to_location_synchronously(
+                world, point(*positions[0]), point(*positions[1])
+            )
+            good = bool(route and route.is_valid() and not route.is_partial())
+            print("CASTLE_PIE_PATH", name, good)
+            checks.append(good)
+            command(
+                'Shot filename="'
+                + str(output / (name + "_" + os.getenv("NEV_TARGET", "main") + ".png"))
+                + '" -nosuffix'
+            )
+            go("shot")
+        elif stage == "shot" and elapsed > 2.5:
+            view += 1
+            go("move" if view < len(views) else "stop")
+        elif stage == "stop" and elapsed > 1:
+            levels.editor_request_end_play()
+            print("CASTLE_PIE_RESULT", len(checks), all(checks))
+            go("exit")
+        elif stage == "exit" and elapsed > 3:
+            u.unregister_slate_post_tick_callback(handle)
+            command("QUIT_EDITOR")
+    except Exception:
+        u.log_error("CASTLE_PIE_ERROR " + traceback.format_exc())
+        if levels.is_in_play_in_editor():
+            levels.editor_request_end_play()
+        go("exit")
+
+
+handle = u.register_slate_post_tick_callback(tick)

@@ -99,6 +99,10 @@ bool FVehicleStabilityTest::RunTest(const FString& Parameters)
 		double PeakKmh = 0;
 		double MinUp = 1;
 		double ImpactMinUp = 1;
+		FTransform RestPose;
+		bool bFlankTest = false;
+		double FlankTime = 0;
+		double PeakRebound = 0;
 		bool bImpulseApplied = false;
 		float Time = 0;
 		int32 Frames = 0;
@@ -125,17 +129,41 @@ bool FVehicleStabilityTest::RunTest(const FString& Parameters)
 		const AActor* Car = S->GetOwner();
 		const float Dt = Car->GetWorld()->GetDeltaSeconds();
 		const float T = Run->Time;
+		if (Run->bFlankTest)
+		{
+			// A fixed side landing exercises recovery even when the impact was absorbed.
+			if (Run->FlankTime == 0)
+			{
+				TestTrue(TEXT("Side landing starts at a significant tilt"), Car->GetActorUpVector().Z < .35);
+			}
+			S->Simulate(Dt,0,0,true);
+			Run->FlankTime += Dt;
+			if (Run->FlankTime < 4.5) { return false; }
+			AddInfo(FString::Printf(TEXT("V8 flank endUp=%.3f contacts=%d"),Car->GetActorUpVector().Z,S->Contacts));
+			TestTrue(TEXT("Recovered wheel support from the flank"), Car->GetActorUpVector().Z > .98 && S->Contacts >= 3);
+			return true;
+		}
 		if (Run->bImpulseApplied)
 		{
 			Run->ImpactMinUp = FMath::Min(Run->ImpactMinUp,Car->GetActorUpVector().Z);
 			S->Simulate(Dt,0,0,true);
+			Run->PeakRebound = FMath::Max(Run->PeakRebound, Car->GetActorLocation().Z - Run->RestPose.GetLocation().Z);
 			Run->Time += Dt;
 			if (Run->Time<13.f) { return false; }
-			AddInfo(FString::Printf(TEXT("V8 impact minUp=%.3f endUp=%.3f contacts=%d"),
-				Run->ImpactMinUp,Car->GetActorUpVector().Z,S->Contacts));
-			TestTrue(TEXT("Impact produced significant tilt"),Run->ImpactMinUp<.35);
+			AddInfo(FString::Printf(TEXT("V8 impact minUp=%.3f endUp=%.3f contacts=%d rebound=%.1fcm"),
+				Run->ImpactMinUp,Car->GetActorUpVector().Z,S->Contacts,Run->PeakRebound));
+			TestTrue(TEXT("Impact rebound stays below four metres"), Run->PeakRebound < 400.);
+			// Resisting a rollover is valid. Exercise the severe starting angle independently.
+			TestTrue(TEXT("Impact tilted the chassis"), Run->ImpactMinUp < Run->MinUp);
 			TestTrue(TEXT("Recovered wheel support after impact"),Car->GetActorUpVector().Z>.98 && S->Contacts>=3);
-			return true;
+
+			// Reset only the test fixture, after sampling the complete free impact response.
+			auto* Hull = CastChecked<UBoxComponent>(Car->GetRootComponent());
+			const FQuat Side = Run->RestPose.GetRotation() * FQuat(FVector::ForwardVector, FMath::DegreesToRadians(100.));
+			Hull->SetWorldLocationAndRotation(Run->RestPose.GetLocation(), Side, false, nullptr, ETeleportType::ResetPhysics);
+			Hull->WakeAllRigidBodies();
+			Run->bFlankTest = true;
+			return false;
 		}
 		const FRotator Rotation = Car->GetActorRotation();
 		Run->MaxRoll = FMath::Max(Run->MaxRoll,FMath::Abs(Rotation.Roll));
@@ -156,6 +184,7 @@ bool FVehicleStabilityTest::RunTest(const FString& Parameters)
 		TestTrue(TEXT("Braked on road"),S->Contacts>=3 && S->Speed()<15);
 		// Stress the anti-roll response separately from the measured steering manoeuvre.
 		auto* Hull = CastChecked<UBoxComponent>(Car->GetRootComponent());
+		Run->RestPose = Car->GetActorTransform();
 		Hull->AddAngularImpulseInRadians(Car->GetActorForwardVector()*45.,NAME_None,true);
 		Run->bImpulseApplied = true;
 		return false;

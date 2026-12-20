@@ -9,11 +9,13 @@ import unreal as u
 
 base = "/Game/Environment/Nevsky"
 sector = os.getenv("NEV_SECTOR", "west")
-assert sector in ("east", "west", "palace", "isaac", "mikhail")
+assert sector in ("east", "west", "palace", "isaac", "mikhail", "castle", "infill")
 isaac = sector == "isaac"
 east = sector != "west"
 root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) / (
-    "Mikhail/Build"
+    "Infill/Build" if sector == "infill" else "Castle/Build"
+    if sector == "castle"
+    else "Mikhail/Build"
     if sector == "mikhail"
     else (
         "Isaac/Build"
@@ -21,6 +23,8 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
         else "Palace/Build" if sector == "palace" else "East/Build" if east else "Nevsky/Build"
     )
 )
+if sector=="castle" and os.getenv("NEV_PREVIEW")=="1":
+    root = root.parent / "Preview"
 manifest = json.loads((root / "manifest.json").read_text())
 lib = u.EditorAssetLibrary
 tools = u.AssetToolsHelpers.get_asset_tools()
@@ -107,7 +111,7 @@ def load_mesh(info):
     slots = mesh.get_editor_property("static_materials")
     names = [str(s.get_editor_property("material_slot_name")) for s in slots]
     box = mesh.get_bounding_box()
-    if not new and sector == "mikhail" and mesh.get_editor_property("nanite_settings").enabled:
+    if not new and sector in ("mikhail", "castle", "infill") and mesh.get_editor_property("nanite_settings").enabled:
         # Nanite can enlarge render bounds. Recheck the actual imported source
         # vertices without changing the saved mesh or loosening the 1 cm limit.
         lod = u.GeometryScriptMeshReadLOD(lod_type=u.GeometryScriptLODType.SOURCE_MODEL)
@@ -153,6 +157,6 @@ for k, info in manifest["assets"].items():
 (root / "imported.json").write_text(json.dumps(manifest["assets"], indent=2))
 import runpy
 project = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
-if (project / "Saved/Interface/Atlas.json").exists():
+if sector not in ("castle", "infill") and (project / "Saved/Interface/Atlas.json").exists():
     runpy.run_path(str(project / "Scripts/Interface/prepare.py"))["import_plan"]()
 print("NEV_IMPORT_DONE")

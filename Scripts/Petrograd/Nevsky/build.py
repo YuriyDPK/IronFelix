@@ -19,12 +19,16 @@ from modules import PALETTE, SLATE, BOX
 from architecture import structure
 from street import landscape
 
+infill = "infill" in sys.argv
+castle = "castle" in sys.argv or infill
 mikhail = "mikhail" in sys.argv
 isaac = "isaac" in sys.argv
 palace = "palace" in sys.argv
 east = "east" in sys.argv
 OUT = HERE.parents[2] / (
-    "Saved/Mikhail/Build"
+    "Saved/Infill/Build" if infill else "Saved/Castle/Build"
+    if castle
+    else "Saved/Mikhail/Build"
     if mikhail
     else (
         "Saved/Isaac/Build"
@@ -32,8 +36,12 @@ OUT = HERE.parents[2] / (
         else "Saved/Palace/Build" if palace else "Saved/East/Build" if east else "Saved/Nevsky/Build"
     )
 )
+if castle and "preview" in sys.argv:
+    OUT = OUT.parent / "Preview"
 OUT.mkdir(exist_ok=True, parents=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
+if castle:
+    PALETTE = PALETTE + [('Paving', .19), ('Earth', .425)]
 mats = []
 for name, v in PALETTE:
     m = bpy.data.materials.new(name)
@@ -56,7 +64,18 @@ def triangulate(rings, grid=False):
         xs, ys = zip(*rings[0])
         for x in range(math.floor(min(xs)), math.ceil(max(xs)), 2):
             for y in range(math.floor(min(ys)), math.ceil(max(ys)), 2):
-                points.append(Vector((x + 0.355, y + 0.217)))
+                sample = Vector((x + 0.355, y + 0.217))
+                if castle:
+                    # Exclude roof samples almost coincident with an eave. Such slivers
+                    # are harmless in double precision but can collapse during FBX import.
+                    from mathutils.geometry import intersect_point_line
+                    if any(0 <= t <= 1 and (sample-p).length < .002
+                           for loop in polygons for i,j in zip(loop,loop[1:]+loop[:1])
+                           if min(points[i].x,points[j].x)-.02 < sample.x < max(points[i].x,points[j].x)+.02
+                           and min(points[i].y,points[j].y)-.02 < sample.y < max(points[i].y,points[j].y)+.02
+                           for p,t in [intersect_point_line(sample,points[i],points[j])]):
+                        continue
+                points.append(sample)
     edges = [(a, b) for r in polygons for a, b in zip(r, r[1:] + r[:1])]
     verts, _, faces, *_ = delaunay_2d_cdt(points, edges, [], 1, 0.0001, False)
 
@@ -157,7 +176,7 @@ def export(key, batch, origin):
         u, v = (axis + 1) % 3, (axis + 2) % 3
         coords2 = [(verts[i][u], verts[i][v]) for i in face.vertices]
         # Very long strips and thin triangles need a local origin for half precision UVs.
-        if palace or mikhail or isaac or key in ("04", "15", "Shore"):
+        if castle or palace or mikhail or isaac or key in ("04", "15", "Shore"):
             left, base = map(min, zip(*coords2))
             right, top = map(max, zip(*coords2))
             coords2 = [
@@ -172,7 +191,8 @@ def export(key, batch, origin):
     bpy.context.view_layer.objects.active = asset
     asset.select_set(True)
     explicit_tangents = (
-        mikhail
+        castle
+        or mikhail
         or isaac
         or key
         in {
@@ -224,7 +244,7 @@ def export(key, batch, origin):
     asset.location = pos
     dims = [(max(v) - min(v)) * 100 for v in zip(*verts)]
     digest = hashlib.sha256(repr((verts, batch.faces, batch.slots, batch.hulls)).encode()).hexdigest()
-    if palace or mikhail or isaac or key in ("04", "15", "Shore"):
+    if castle or palace or mikhail or isaac or key in ("04", "15", "Shore"):
         digest = hashlib.sha256((digest + "local_uv").encode()).hexdigest()
     if explicit_tangents:
         digest = hashlib.sha256((digest + "fbx-tspace1").encode()).hexdigest()
@@ -244,7 +264,13 @@ def export(key, batch, origin):
     return info
 
 
-if mikhail:
+if infill:
+    from infill import generate
+    manifest = generate(export, roof, slab, xyz)
+elif castle:
+    from castle import generate
+    manifest = generate(export, roof, slab, xyz)
+elif mikhail:
     from mikhail import generate
 
     manifest = generate(export, roof, slab, xyz)
@@ -283,4 +309,5 @@ bpy.ops.wm.save_as_mainfile(filepath=str(OUT / "Nevsky.blend"))
 
 # Refresh the shared plan once per sector export, outside the game loop.
 import runpy
-runpy.run_path(str(HERE.parents[1] / "Interface" / "atlas.py"))["build"]()
+if "preview" not in sys.argv:
+    runpy.run_path(str(HERE.parents[1] / "Interface" / "atlas.py"))["build"]()

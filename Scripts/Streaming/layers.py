@@ -44,13 +44,21 @@ monuments = {
 
 
 def category(key):
+    if key in {"FChoir","FGuards","FPost09","FMil27","FKon08D"}:
+        return "monuments"
+    if key.startswith(("DGround", "DWater", "DApproach", "FStreet", "FVolynGround", "FPad")):
+        return "waterfront"
+    if key in {"D15", "D16", "D17", "D18", "D19", "D20"}:
+        return "bridges"
+    if key in {"D01", "D06", "D10", "DCircus", "DMarble", "DChurch", "D13"}:
+        return "monuments"
     if key in skyline:
         return "skyline"
     if key in roads:
         return "waterfront"
     if key in bridges:
         return "bridges"
-    if key in parks:
+    if key in parks or key.startswith(("DField", "DGarden")) and not key.endswith("Trees"):
         return "parks"
     if key.endswith("Trees"):
         return "vegetation"

@@ -9,14 +9,17 @@ sys.path.insert(0, str(HERE))
 from plan import drawing, load, read_features
 
 palace = "palace" in sys.argv
+castle = "castle" in sys.argv
 isaac = "isaac" in sys.argv
 east = "east" in sys.argv
 root = HERE.parents[2] / (
-    "Saved/Mikhail"
+    "Saved/Infill" if "infill" in sys.argv else "Saved/Castle"
+    if castle
+    else "Saved/Mikhail"
     if "mikhail" in sys.argv
     else "Saved/Isaac" if isaac else "Saved/Palace" if palace else "Saved/East" if east else "Saved/Nevsky"
 )
-bpy.ops.wm.open_mainfile(filepath=str(root / "Build/Nevsky.blend"))
+bpy.ops.wm.open_mainfile(filepath=str(root / ("Preview/Nevsky.blend" if "preview" in sys.argv else "Build/Nevsky.blend")))
 scene = bpy.context.scene
 scene.render.engine = "CYCLES"
 scene.cycles.samples = 6
@@ -65,7 +68,7 @@ def shoot(name, eye, aim, lens, width=1550, height=930, ortho=False, flip=False)
     if name == "Overview":
         cam.rotation_euler = (0, 0, math.radians(-103.3))
     cam.data.type = "ORTHO" if ortho else "PERSP"
-    cam.data.clip_end = 1600
+    cam.data.clip_end = 3500 if castle else 1600
     cam.data.clip_start = 0.08
     if ortho:
         cam.data.ortho_scale = lens
@@ -86,6 +89,32 @@ def shoot(name, eye, aim, lens, width=1550, height=930, ortho=False, flip=False)
 profiles = load("profiles.json")
 fs = read_features(load("modern.geojson"))
 args = sys.argv[sys.argv.index("--") + 1 :]
+if "infill" in args:
+    from north_plan import point
+    for label,eye,aim,lens in [
+        ("Infill", (687,-200,534),(544,362,0),30),
+        ("Moika", (343,411,102),(503,336,5),32),
+        ("Guards", (628,167,10),(588,103,19),27),
+        ("Yards", (510,446,86),(600,323,4),33),
+        ("Canal", (745,-381,107),(610,-510,2),33),
+        ("Post", (-503,-450,88),(-607,-541,6),30),
+    ]:
+        if len(set(args)-{"preview"})==1 or label in args:
+            shoot(label, (*point(*eye[:2]), eye[2]), (*point(*aim[:2]),aim[2]),lens,1480,930)
+if castle:
+    from north_plan import point
+    def view(title,eye,aim,lens):
+        shoot(title, (*point(*eye[:2]), eye[2]), (*point(*aim[:2]),aim[2]),lens,1300,810)
+    view("SouthClose",(1455,249,3.8),(1441,291,10),28)
+    view("Saltykov",(1064,918,3),(1050,949,7),26)
+    shoot("NorthOverview", (*point(1100,-157),1450), (*point(1100,650),0),1900,1920,1520,True)
+    view("NorthField",(926,536,148),(1100,759,0),31)
+    view("NorthGarden",(1115,916,132),(1300,876,0),28)
+    view("NorthMillion",(862,839,73),(653,704,4),32)
+    view("NorthIsland",(1536,272,169),(1330,590,0),26)
+    shoot("CastleSouth", (1460, -430, 8), (1308, -664, 14), 30, 1200, 720)
+    shoot("CastleNorth", (1255, -790, 18), (1308, -664, 12), 34, 1200, 720)
+    shoot("CastleAerial", (1445, -505, 170), (1308, -664, 5), 35, 1200, 720)
 if "views" in args:
     shoot("Wawelberg", (181, 16, 2.6), (155, 45, 10), 22)
     shoot("Kotomin", (431, 30, 2.2), (391, 10, 8), 31)

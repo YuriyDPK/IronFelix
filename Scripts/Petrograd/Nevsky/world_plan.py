@@ -9,6 +9,7 @@ from geography import ORIGIN, local
 from expansion.coverage_grid import DX, DY
 import vasilyevsky_plan as v
 import density_plan as w
+import southwest_plan as sw
 import peterside_plan as side
 import taurida_plan as taurida
 
@@ -22,7 +23,7 @@ DIRECTIONS = [
     ("Линии острова", (-2024, 566), (-2180, 479)),
     ("К северу от Дивенской", (308, 2468), (238, 2628)),
     ("К Выборгской стороне", (2053, 1407), (2061, 1640)),
-    ("Продолжение Садовой", (539, -973), (366, -1094)),
+    ("Продолжение Садовой", (-1542, -2212), (-1700, -2290)),
     ("К Александро-Невской лавре", (3186, -887), (3420, -1035)),
 ]
 AREAS = [
@@ -90,12 +91,12 @@ BLUE = "#166087"
 OCHRE = "#915708"
 TEAL = "#006c68"
 PAPER = "#f8f6ef"
-SCALE = 0.30
+SCALE = 0.218
 
 
 def xy(pt):
     e, n = pt
-    return (775 + e * SCALE, 995 - n * SCALE)
+    return (900 + e * SCALE, 804 - n * SCALE)
 
 
 def path(pts):
@@ -136,26 +137,29 @@ def geojson():
 
     for title, a, b in DIRECTIONS:
         add("possible_extension", title, [a, b], "LineString")
-    for title, line, width in w.ROADS:
-        add("street_W", title, line, "LineString", width_m=width)
-    for k, item in w.LOTS.items():
-        loops = w.rings(k)
-        add(
-            "building_W",
-            k,
-            loops[0],
-            "Polygon",
-            zone=item["zone"],
-            ref=item["ref"],
-            survey_date=item.get("survey_date"),
-            historical_review=True,
-        )
-        for hole in loops[1:]:
-            rows[-1]["geometry"]["coordinates"].append(
-                [wgs(q) for q in hole + [hole[0]]]
+    for suffix, plan in (("W", w), ("S", sw)):
+        for title, line, width in plan.ROADS:
+            add(f"street_{suffix}", title, line, "LineString", width_m=width)
+        for k, item in plan.LOTS.items():
+            loops = plan.rings(k)
+            add(
+                f"building_{suffix}",
+                k,
+                loops[0],
+                "Polygon",
+                zone=item["zone"],
+                ref=item["ref"],
+                survey_date=item.get("survey_date"),
+                historical_review=True,
             )
-        for ref, line in w.passages(k):
-            add("passage_W", k, line, "LineString", ref=ref)
+            for hole in loops[1:]:
+                rows[-1]["geometry"]["coordinates"].append(
+                    [wgs(q) for q in hole + [hole[0]]]
+                )
+            for ref, line in plan.passages(k):
+                add(f"passage_{suffix}", k, line, "LineString", ref=ref)
+    for title, a, b, width, kind in sw.BRIDGES.values():
+        add("bridge_S", title, [a, b], "LineString", width_m=width, structure=kind)
     for number, name, ring in AREAS:
         add("infill", name, ring, "Polygon", number=number)
     for number, name, pt, _ in JOINS:
@@ -187,13 +191,13 @@ def geojson():
 
 
 def draw():
-    if atlas.latest != "W":
-        raise ValueError("Use NEV_ADDITION=W")
+    if atlas.latest != "S":
+        raise ValueError("Use NEV_ADDITION=S")
     s = []
     put = s.append
     put(
         f"""<svg xmlns="http://www.w3.org/2000/svg" width="2380" height="1740" viewBox="0 0 2380 1740" lang="ru">
-    <title>Петроград. Территория IronFelix после этапа 6</title>
+    <title>Петроград. Территория IronFelix после этапа 7</title>
     <desc>Декабрь 1917 года. Уплотнение застройки, соединения улиц, направления роста и исторические допущения.</desc>
     <defs>
       <clipPath id="frame"><rect x="70" y="185" width="2240" height="1160"/></clipPath>
@@ -234,8 +238,8 @@ def draw():
     )
     label(70, 124, "Петроград", 61, INK, bold=True)
     label(440, 121, "Конец декабря 1917 года", 33)
-    label(2308, 62, "ЭТАП  06     /     ГОРОДСКИЕ КВАРТАЛЫ", 21, TEAL, "end", True)
-    label(2308, 117, "Уплотнение застройки и связи улиц", 30, INK, "end")
+    label(2308, 62, "ЭТАП  07     /     ЮГО-ЗАПАД", 21, TEAL, "end", True)
+    label(2308, 117, "От Сенной площади до Коломны", 30, INK, "end")
     line(70, 156, 2310, 156, INK, 2)
     put('<rect x="70" y="185" width="2240" height="1160" fill="#ecebe4"/>')
     put(
@@ -267,8 +271,12 @@ def draw():
             put(f'<path fill="{palette[i]}" d="M{" ".join(coords)}Z"/>')
 
     points, roads = atlas.build(collect=collect)
-    assert len(points) == 184 + len(w.PLACES)
-    assert len(roads) == 1520 + sum(len(line) - 1 for _, line, _ in w.ROADS)
+    assert len(points) == 184 + len(w.PLACES) + len(sw.PLACES)
+    # Includes the extra Palace Embankment segment and driveable bridges.
+    segments = sum(len(line) - 1 for _, line, _ in w.ROADS + sw.ROADS)
+    assert len(roads) == 1521 + segments + sum(
+        width > 4 for _, _, _, width, _ in sw.BRIDGES.values()
+    )
     put("</g>")
     for title, a, b in DIRECTIONS:
         x, y = xy(a)
@@ -304,16 +312,20 @@ def draw():
 
     for args in [
         (-1530, 787, "Васильевский остров"),
-        (-507, 616, "Стрелка"),
+        (-507, 525, "Стрелка"),
         (420, 2157, "Петроградская сторона"),
         (154, 1416, "Крепость"),
         (-38, 137, "Адмиралтейство"),
         (-160, -742, "Исаакиевская площадь"),
+        (-1410, -1630, "Коломна"),
+        (226, -1265, "Сенная площадь"),
+        (-852, -1286, "Театральная площадь"),
+        (45, -1585, "Юсуповский сад"),
         (1012, 212, "Михайловский дворец"),
         (1160, -663, "Садовая"),
         (1470, -315, "Невский проспект"),
         (2000, 916, "Литейный"),
-        (3493, 932, "Таврический сад"),
+        (3653, 932, "Таврический сад"),
         (4450, 1524, "Смольный"),
         (2550, -596, "Знаменская площадь"),
     ]:
@@ -350,10 +362,10 @@ def draw():
     label(147, 553, "Возможное продолжение", 19)
     for i in range(2):
         put(
-            f'<rect x="{100 + 75 * i}" y="1281" width="75" height="9" stroke="{INK}" fill="{INK if not i else PAPER}"/>'
+            f'<rect x="{100 + 250 * SCALE * i}" y="1281" width="{250 * SCALE}" height="9" stroke="{INK}" fill="{INK if not i else PAPER}"/>'
         )
     label(100, 1316, "0", 17)
-    label(250, 1316, "500 м", 17, anchor="end")
+    label(100 + 500 * SCALE, 1316, "500 м", 17, anchor="end")
     label(
         2277,
         1300,

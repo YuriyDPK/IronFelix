@@ -273,7 +273,7 @@ def export(key, batch, origin):
     if explicit_tangents:
         info["tangents"] = True
     print("NEV_EXPORT", key, info["triangles"], len(hulls), batch.apertures, flush=True)
-    if extension in ('Z','L','T','P','V','W'):
+    if extension in ('Z','L','T','P','V','W','S'):
         data = asset.data
         bpy.data.objects.remove(asset, do_unlink=True)
         bpy.data.meshes.remove(data)
@@ -285,7 +285,9 @@ if quay_only:
     ring = edge_support()["FPadMil"]
     manifest = {"FPadMil": export("FPadMil", edge_pad("FPadMil", ring, slab), point(*ring[0]))}
 elif extension:
-    if extension == 'W':
+    if extension == 'S':
+        from southwest import generate
+    elif extension == 'W':
         from density import generate
     elif extension == 'V':
         from vasilyevsky import generate

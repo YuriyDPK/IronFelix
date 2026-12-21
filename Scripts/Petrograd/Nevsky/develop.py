@@ -17,8 +17,8 @@ if not __debug__:
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[2]
 SAVED = PROJECT / "Saved"
-STAGE = os.environ.get("NEV_ADDITION", "W")
-if STAGE not in ("BC", "Z", "L", "T", "P", "V", "W"):
+STAGE = os.environ.get("NEV_ADDITION", "S")
+if STAGE not in ("BC", "Z", "L", "T", "P", "V", "W", "S"):
     raise ValueError(f"No development recipe for {STAGE!r}")
 WORK = SAVED / "Continuous" / STAGE
 BUILD = WORK / "Build"
@@ -95,17 +95,17 @@ def prepare():
             "architecture",
         )
     ]
-    if STAGE in ("Z", "L", "T", "P", "V", "W"):
+    if STAGE in ("Z", "L", "T", "P", "V", "W", "S"):
         inputs.extend([HERE / "znamenskaya_plan.py", HERE / "parcel_plan.py"])
     else:
         inputs.remove(HERE / "znamenskaya.json")
-    architecture = [HERE / "znamenskaya.py"] if STAGE in ("Z", "L", "T", "P", "V", "W") else []
-    if STAGE in ("L", "T", "P", "V", "W"):
+    architecture = [HERE / "znamenskaya.py"] if STAGE in ("Z", "L", "T", "P", "V", "W", "S") else []
+    if STAGE in ("L", "T", "P", "V", "W", "S"):
         inputs.append(HERE / "liteiny_plan.py")
         architecture.append(HERE / "liteiny.py")
     else:
         inputs.remove(HERE / "liteiny.json")
-    if STAGE in ("T", "P", "V", "W"):
+    if STAGE in ("T", "P", "V", "W", "S"):
         inputs.extend([HERE / "taurida_plan.py", HISTORY / "Taurida_preparation.geojson"])
         architecture.extend([
             HERE / "taurida.py", HERE / "taurida_landmarks.py", HERE / "east_landmarks.py",
@@ -113,23 +113,28 @@ def prepare():
         ])
     else:
         inputs.remove(HERE / "taurida.json")
-    if STAGE in ("P", "V", "W"):
+    if STAGE in ("P", "V", "W", "S"):
         inputs.append(HERE / "peterside_plan.py")
         architecture.extend([HERE / "peterside.py", HERE / "peterside_landmarks.py"])
     else:
         inputs.remove(HERE / "peterside.json")
-    if STAGE in ("V", "W"):
+    if STAGE in ("V", "W", "S"):
         inputs.extend([HERE / "vasilyevsky_plan.py", HISTORY / "Vasilyevsky_preparation.geojson"])
         architecture.extend(HERE / (name + ".py") for name in (
             "vasilyevsky", "vasilyevsky_forms", "palace", "palace_data"
         ))
     else:
         inputs.remove(HERE / "vasilyevsky.json")
-    if STAGE == "W":
+    if STAGE in ("W", "S"):
         inputs.append(HERE / "density_plan.py")
         architecture.extend([HERE / "density.py", HERE / "density_forms.py"])
     else:
         inputs.remove(HERE / "density.json")
+    if STAGE == "S":
+        inputs.append(HERE / "southwest_plan.py")
+        architecture.extend([HERE / "southwest.py", HERE / "southwest_forms.py"])
+    else:
+        inputs.remove(HERE / "southwest.json")
     generated = [BUILD / "manifest.json", BUILD / "cache.json"]
     plans = [SAVED / "Interface/Atlas.json", SAVED / "Interface/T_CityPlan.png"]
     py = [sys.executable, "-B"]
@@ -170,19 +175,22 @@ def prepare():
             [py + [ATLAS]],
         )
         results = dict(geometry=mesh.result(), atlas=maps)
-    if STAGE in ("Z", "L", "T", "P", "V", "W"):
+    if STAGE in ("Z", "L", "T", "P", "V", "W", "S"):
         tests = {
             "Z": ["test_znamenskaya"],
             "L": ["test_liteiny", "test_znamenskaya.ZnamenskayaTests.test_vaults"],
             "T": ["test_taurida", "test_liteiny.LiteinyTests.test_atlas"],
+            "S": ["test_southwest", "test_density.DensityTests.test_atlas"],
             "W": ["test_density", "test_island.IslandTests.test_atlas"],
             "V": ["test_island", "test_peterside.PetrogradSideTests.test_atlas"],
             "P": ["test_peterside", "test_taurida.TauridaTests.test_atlas"],
         }[STAGE]
         test_inputs = [HERE / (name.split(".")[0] + ".py") for name in tests]
+        if STAGE == "S":
+            test_inputs.extend([HERE / "southwest_checks.py", SAVED / "Continuous/W/Full/imported.json"])
         if STAGE == "T":
             test_inputs.append(SAVED / "Continuous/L/Full/imported.json")
-        if STAGE in ("V", "W"):
+        if STAGE in ("V", "W", "S"):
             test_inputs.extend([
                 SAVED / "Continuous/P/Full/imported.json", SAVED / "Palace/Build/imported.json"
             ])

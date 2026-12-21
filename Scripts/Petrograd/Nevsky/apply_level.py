@@ -7,6 +7,7 @@ import runpy
 import hashlib
 import json
 import os
+import sys
 import time
 import traceback
 from pathlib import Path
@@ -53,8 +54,10 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
 )
 addition = os.getenv("NEV_ADDITION")
 if addition:
-    assert infill and addition in ("A","BC","Z","L","T","P","V","W")
+    assert infill and addition in ("A","BC","Z","L","T","P","V","W","S")
     root = root.parents[1] / "Continuous" / addition / "Full"
+    project_dir = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
+    sys.path.insert(0, str(project_dir / "Scripts/Petrograd/Nevsky"))
 tag = (
     "IronFelix_Infill" if infill else "IronFelix_Castle"
     if castle
@@ -79,6 +82,7 @@ save = u.EditorLoadingAndSavingUtils
 lib = u.EditorAssetLibrary
 stage = "init"
 start = time.monotonic()
+started_frame = u.SystemLibrary.get_frame_count()
 
 
 def component(a):
@@ -142,8 +146,53 @@ def index():
     return rows, legacy, others
 
 
+southwest_nav_tag = "IronFelix_Nav_Southwest"
+
+
+def fit_southwest_navigation(primary, extra):
+    # Keep the W rectangle. Extending it across the full width would reserve
+    # 1,101,849 Recast tiles, including empty space south of the eastern districts.
+    p = primary.get_actor_location()
+    scale = primary.get_actor_scale3d()
+    south = p.x - scale.x * 100
+    assert abs(south + 107000) < .1 or abs(south + 224000) < .1, south
+    assert len(extra) <= 1
+    changed = False
+    if extra:
+        wing = extra[0]
+    else:
+        wing = actors.duplicate_actor(primary, editor.get_editor_world(), u.Vector(0, 0, 0))
+        assert isinstance(wing, u.NavMeshBoundsVolume) and wing != primary
+        wing.set_actor_label("Petrograd_Nav_Southwest")
+        wing.tags = list(wing.tags) + [u.Name(southwest_nav_tag)]
+        changed = True
+    # UE centimetres. The two volumes overlap by 20 m across the join.
+    for volume, x0, x1, y0, y1 in (
+        (primary, -107000, p.x + scale.x * 100, p.y - scale.y * 100, p.y + scale.y * 100),
+        (wing, -224000, -105000, -205000, 56000),
+    ):
+        pos = u.Vector((x0 + x1) / 2, (y0 + y1) / 2, p.z)
+        size = u.Vector((x1 - x0) / 200, (y1 - y0) / 200, scale.z)
+        if (volume.get_actor_location() - pos).length() > .1 or (
+            volume.get_actor_scale3d() - size
+        ).length() > .0001:
+            volume.modify()
+            volume.set_actor_scale3d(size)
+            volume.set_actor_location(pos, False, False)
+            changed = True
+        centre, radius = volume.get_actor_bounds(False)
+        assert abs(centre.x - pos.x) < 1 and abs(centre.y - pos.y) < 1
+        assert abs(radius.x - size.x * 100) < 1 and abs(radius.y - size.y * 100) < 1
+    if changed:
+        after = index()[2]
+        for volume in (primary, wing):
+            original[volume.get_path_name()] = after[volume.get_path_name()]
+    print("SOUTHWEST_NAV_BOUNDS", changed, primary.get_actor_label(), wing.get_actor_label())
+    return changed
+
+
 def apply():
-    global original, expected
+    global original, expected, geometry_changed
     assert editor.get_editor_world().get_path_name().split(".")[0] == target
     assert not levels.is_in_play_in_editor()
     assert not save.get_dirty_content_packages() and not save.get_dirty_map_packages()
@@ -157,11 +206,11 @@ def apply():
         assert {"FGuards","FChoir","FMil27","FPost09","FMoika12"} <= set(data)
         policy = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Streaming/infill_policy.py"))
         existing=policy["preflight"]()
-        if addition in ("BC","Z","L","T","P","V","W"):
+        if addition in ("BC","Z","L","T","P","V","W","S"):
             patches={"DGround13_0":json.loads((root/"shore.json").read_text())}
-            if addition in ("P", "V", "W"):
+            if addition in ("P", "V", "W", "S"):
                 patches.update(json.loads((root/"trinity.json").read_text()))
-            if addition in ("V","W"):
+            if addition in ("V","W","S"):
                 patches["PQuay"]=json.loads((root/"island.json").read_text())["PQuay"]
             for k,patch in patches.items():
                 bank=existing[k]
@@ -278,7 +327,10 @@ def apply():
             and lib.does_asset_exist(base + "Tests/Petrograd_BeforeNevsky07")
         )
     )
-    (nav,) = [a for a in actors.get_all_level_actors() if isinstance(a, u.NavMeshBoundsVolume)]
+    volumes = [a for a in actors.get_all_level_actors() if isinstance(a, u.NavMeshBoundsVolume)]
+    extra = [a for a in volumes if southwest_nav_tag in map(str, a.tags)]
+    (nav,) = [a for a in volumes if a not in extra]
+    nav_changed = False
     only = os.getenv("NEV_ONLY")
     assert not only or (only in data and rows and (not castle or set(rows)==set(data)))
     if extension:
@@ -380,16 +432,18 @@ def apply():
                 a.tags = list(a.tags) + [u.Name(tag), u.Name("NEV_ID_" + key)]
         for a in legacy:
             assert actors.destroy_actor(a)
-        if (castle or infill) and not only:
+        if addition == "S":
+            nav_changed = fit_southwest_navigation(nav, extra)
+        elif (castle or infill) and not only:
             p, scale = nav.get_actor_location(), nav.get_actor_scale3d()
             x0,y0 = p.x-scale.x*100,p.y-scale.y*100
             x1,y1 = p.x+scale.x*100,p.y+scale.y*100
             # Retain existing bounds and cover the western end of the Lines.
-            west = -248000 if addition in ("V","W") else -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
+            west = -248000 if addition in ("V","W","S") else -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
             east = 179000 if 'FExtCSheremetev' in data else 170000
             south = x0
-            north = 267000 if addition == "W" else 252000 if addition in ("P", "V", "W") else 227000 if addition == "T" else 155000 if addition == "L" else 141000
-            if addition in ("Z", "L", "T", "P", "V", "W"):
+            north = 267000 if addition in ("W", "S") else 252000 if addition in ("P", "V", "W", "S") else 227000 if addition == "T" else 155000 if addition == "L" else 141000
+            if addition in ("Z", "L", "T", "P", "V", "W", "S"):
                 east, south = (482000 if addition in ("T", "P", "V", "W") else 289000), min(x0, -107000 if addition == "W" else -98000)
             if x1 < north - .1 or y1 < east - 0.1 or y0 > west + 0.1 or x0 > south + 0.1:
                 x0 = south
@@ -421,13 +475,15 @@ def apply():
             nav.modify()
             nav.set_actor_scale3d(u.Vector(230, 300, 20))
     print("NEV_APPLY", target, len(changes), len(legacy), len(original))
-    return bool(changes or support_changes)
+    geometry_changed = bool(changes or support_changes)
+    return geometry_changed or nav_changed
 
 
 def go(s):
-    global start, stage
+    global start, stage, started_frame
     print("CITY_STEP_SECONDS",stage,round(time.monotonic()-start,2))
     stage = s
+    started_frame = u.SystemLibrary.get_frame_count()
     start = time.monotonic()
 
 
@@ -448,7 +504,7 @@ def load_generated_world():
     wp.load_actors([a.guid for a in descriptors])
 
 
-def tick(dt):
+def advance(dt):
     try:
         t = time.monotonic() - start
         if stage == "init" and t > 5:
@@ -472,13 +528,19 @@ def tick(dt):
             # BuildPaths returns immediately in that case, even with a clean MapCheck.
             world = editor.get_editor_world()
             if infill and u.NavigationSystemV1.is_navigation_being_built_or_locked(world):
-                if t > (7200 if addition in ("V","W") else 3600 if addition in ("L","T","P","V","W") else 1800):
+                if t > (7200 if addition in ("V","W","S") else 3600 if addition in ("L","T","P","V","W","S") else 1800):
                     raise TimeoutError("Navigation still busy or locked after the batch timeout")
                 return
+            if addition == "S" and geometry_changed:
+                from southwest_checks import verify_support
+                verify_support(world,index()[0])
             print("NEV_BUILD_PATHS", round(t, 2))
             cmd("BuildPaths")
             go("save")
         elif stage == "save" and t > 23:
+            if addition == "S":
+                from southwest_checks import verify_paths
+                verify_paths(editor.get_editor_world())
             assert save.save_dirty_packages(True, True) and levels.save_current_level()
             go("reload")
         elif stage == "reload" and t > 5:
@@ -517,6 +579,22 @@ def tick(dt):
     except Exception:
         u.log_error(traceback.format_exc())
         finish()
+
+
+busy = False
+
+
+def tick(dt):
+    global busy
+    # Slate slow tasks can tick recursively while WP releases dirty actors.
+    # Wall time alone may expire inside that same engine frame.
+    if busy or (stage == "reload" and u.SystemLibrary.get_frame_count() - started_frame < 5):
+        return
+    busy = True
+    try:
+        advance(dt)
+    finally:
+        busy = False
 
 
 handle = u.register_slate_post_tick_callback(tick)

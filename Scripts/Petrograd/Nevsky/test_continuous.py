@@ -3,7 +3,7 @@
 import json
 from math import ceil
 import unittest
-from continuous_install import expected_keys, SAVED
+from continuous_install import revisions, expected_keys, SAVED
 from continuous_plan import (
     HERE,
     ADDITIONS,
@@ -54,7 +54,7 @@ class ContinuousTests(unittest.TestCase):
                 receipt = set(json.loads((folder / "installed.json").read_text()))
                 self.assertLessEqual(previous, receipt)
                 self.assertLessEqual(receipt, rows.keys())
-            self.assertEqual(keys & previous, {"FPadExtPN2_4"} if stage == "V" else set())
+            self.assertEqual(keys & previous, revisions(stage))
             base = json.loads((SAVED / "Infill/Build/imported.json").read_text())
             self.assertEqual({k: rows[k] for k in base}, base)
 

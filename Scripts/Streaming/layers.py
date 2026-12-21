@@ -76,6 +76,11 @@ petrograd_monuments = {
 
 
 def category(key):
+    if key.startswith("FExtS") and key[5:] in {
+        "Saviour","Yusupov","Fontanka","Mariinsky","Nicholas","Belfry","Guard",
+        "Rows","Pokrov","Synagogue","Conservatory"
+    }:
+        return "monuments"
     if key.startswith(("FExtPBridge", "FExtVBridge")):
         return "bridges"
     if key.startswith("FExtW") and key[5:] in {"Palace","Basin","Greek","Sands","Guards","Lourdes"}:

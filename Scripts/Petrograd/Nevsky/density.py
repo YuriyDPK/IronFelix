@@ -28,9 +28,9 @@ def lot(key, roof, slab, party):
     return b
 
 
-def surfaces(slab):
+def surfaces(slab, pads=None):
     out = defaultdict(Batch)
-    for cell, tiles in w.pads().items():
+    for cell, tiles in (w.pads() if pads is None else pads).items():
         for tile in tiles:
             slab(out[cell], drawing_rings(tile), -0.526, -0.047, ROAD, True)
     for j, r in enumerate(w.GREEN):

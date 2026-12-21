@@ -73,6 +73,11 @@ public:
 	float OpenAngle = 68.f;
 	UPROPERTY(EditAnywhere, Category="Driver", meta=(ClampMin="0.1"))
 	float DoorSeconds = .58f;
+	/** Time for the hand to take or release the latch at either end of the swing. */
+	UPROPERTY(EditAnywhere, Category="Driver", meta=(ClampMin="0.08", ClampMax="0.6"))
+	float HandleSeconds = .23f;
+	UPROPERTY(EditAnywhere, Category="Driver")
+	FVector RunningBoard = FVector(-9,66,-50);
 	UPROPERTY(EditAnywhere, Category="Driver", meta=(ClampMin="0.3"))
 	float TransferSeconds = 1.32f;
 	UPROPERTY(EditAnywhere, Category="Camera")

@@ -159,7 +159,8 @@ bool FCarPIETest::RunTest(const FString& Parameters)
 		Key(EKeys::E,true);
 		return true;
 	}));
-	ADD_LATENT_AUTOMATION_COMMAND(FWaitLatentCommand(3.2f));
+	// Both door swings now include reaching for and letting go of the handle.
+	ADD_LATENT_AUTOMATION_COMMAND(FWaitLatentCommand(4.2f));
 	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this, Player, Key]()
 	{
 		Key(EKeys::E,false);

@@ -58,6 +58,9 @@ class Cache:
             self.hits += 1
         else:
             info = generate()
+            if info.get("tangents") and not info.get("shared"):
+                from fbx_frames import fix_export
+                fix_export(fbx)
             self.files[key] = dict(input=signature, info=info, sha256=digest(fbx))
             tmp = self.path.with_suffix(".tmp")
             tmp.write_text(json.dumps(self.files, sort_keys=True))

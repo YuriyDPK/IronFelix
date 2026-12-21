@@ -11,7 +11,8 @@ struct FDriverPose
 {
 	bool Capture(USkeletalMeshComponent& Source, UPoseableMeshComponent& Display);
 	void Evaluate(UPoseableMeshComponent& Display, const UVehicleSetup& Config,
-		const FTransform& Rim, const FVector& Outside, float Seated);
+		const FTransform& Rim, const FVector& Outside, float Seated,
+		const FVector& Handle, float Reach);
 private:
 	struct FLimb
 	{

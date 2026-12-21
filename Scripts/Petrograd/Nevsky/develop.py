@@ -147,7 +147,10 @@ def prepare():
         mesh = pool.submit(
             run,
             "geometry",
-            inputs + architecture + [HERE / "dev_cache.py", HERE / "build.py", HERE / "check_mesh.py", BLENDER],
+            inputs + architecture + [
+                HERE / "dev_cache.py", HERE / "build.py", HERE / "check_mesh.py",
+                HERE / "fbx_frames.py", BLENDER,
+            ],
             generated,
             [
                 [

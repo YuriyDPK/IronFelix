@@ -12,6 +12,7 @@ public:
 	void Bind(UStaticMeshComponent* Panel, float Degrees);
 	bool IsClear(const AActor* Occupant) const;
 	void SetFraction(float Fraction);
+	FVector GripPoint(bool bInside) const;
 	FVector StandingPoint() const;
 	float Side() const { return Angle < 0 ? 1.f : -1.f; }
 

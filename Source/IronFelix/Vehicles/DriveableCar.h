@@ -19,7 +19,7 @@ class UPoseableMeshComponent;
 
 enum class ECarPhase : uint8
 {
-	Parked, Approach, OpenIn, Sit, CloseIn, Driving, OpenOut, Stand, CloseOut
+	Parked, Approach, OpenIn, Sit, CloseIn, Driving, OpenOut, Stand, CloseOut, Reopen
 };
 
 /** Single-player touring car. Visual parts are authored in vehicle space, +X forward. */
@@ -55,7 +55,8 @@ private:
 	void Advance(ECarPhase Next);
 	void Approach(float Dt);
 	void CancelEntry();
-	void Transfer(float Alpha);
+	void Transfer(float Alpha, float Reach = 0);
+	bool SwingDoor(bool bOpening, bool bSeated);
 	void FinishExit();
 	void Drive(float Dt, APlayerController* PC);
 	void PlayTransition(float Dt);

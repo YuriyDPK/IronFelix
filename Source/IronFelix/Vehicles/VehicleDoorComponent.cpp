@@ -17,6 +17,17 @@ void UVehicleDoorComponent::SetFraction(float Fraction)
 	Mesh->SetRelativeRotation(Closed * FRotator(0, Angle * FMath::SmoothStep(0.f,1.f,Fraction), 0).Quaternion());
 }
 
+FVector UVehicleDoorComponent::GripPoint(bool bInside) const
+{
+	// Pivot at the leading edge. Use the inner rail when pulling from the seat.
+	FVector Min, Max;
+	Mesh->GetLocalBounds(Min, Max);
+	const float Face = (Side()>0) != bInside ? .92f : .12f;
+	return Mesh->GetRelativeTransform().TransformPosition(FVector(
+		FMath::Lerp(Min.X,Max.X,bInside ? .55 : .13),
+		FMath::Lerp(Min.Y,Max.Y,double(Face)),Max.Z-6));
+}
+
 FVector UVehicleDoorComponent::StandingPoint() const
 {
 	const FVector Pivot = Mesh->GetRelativeLocation();

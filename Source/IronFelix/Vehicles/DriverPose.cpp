@@ -50,6 +50,7 @@ void FDriverPose::Solve(const FLimb& L, const FVector& Goal, const FVector& Pole
 	const FVector OldC = End.GetLocation();
 	const FVector Offset = Goal-A;
 	const FVector Axis = Offset.GetSafeNormal();
+	if (Axis.IsNearlyZero() || Weight<=0) return;
 	const double U = FVector::Distance(A,OldB);
 	const double V = FVector::Distance(OldB,OldC);
 	const double Reach = FMath::Clamp(Offset.Size(),FMath::Abs(U-V)+.01,U+V-.01);
@@ -70,28 +71,52 @@ void FDriverPose::Solve(const FLimb& L, const FVector& Goal, const FVector& Pole
 }
 
 void FDriverPose::Evaluate(UPoseableMeshComponent& Display, const UVehicleSetup& Config,
-	const FTransform& Rim, const FVector& Outside, float Seated)
+	const FTransform& Rim, const FVector& Outside, float Seated, const FVector& Handle, float Reach)
 {
-	const float Blend = FMath::SmoothStep(0.f,1.f,Seated);
-	const float Rise = 4*Blend*(1-Blend);
+	const float Side = FMath::Sign(Outside.Y);
+	const float Seat = FMath::SmoothStep(.13f,.87f,Seated);
+	const float Duck = FMath::Square(FMath::Sin(UE_PI*Seated));
+	const float Turn = FMath::SmoothStep(.20f,.80f,Seated);
+	const FRotator Facing(0,-65*Side,0);
+	const FTransform Standing = Rest[0]*FTransform(Facing,Outside);
+	const FVector Lean = FMath::Lerp(FVector(8,-12*Side,-4),FVector(6,10*Side,-2),Seat);
 	Pose = Rest;
 	FTransform& Root = Pose[0];
-	const FVector Start = Outside+Root.GetLocation();
-	const float Side = FMath::Sign(Outside.Y);
-	Root.SetLocation(FMath::Lerp(Start,Config.Hip,Blend)+FVector(15,0,-12)*Rise);
-	Root.SetRotation(FRotator(-17*Rise-4*Blend,Side*(-65*(1-Blend)),0).Quaternion()*Root.GetRotation());
+	Root.SetLocation(FMath::Lerp(Standing.GetLocation(),Config.Hip,Seat)
+		+ FVector(11,0,-13)*Duck + Lean*Reach);
+	const FRotator Bend(-4*Seat-23*Duck-16*Reach, Facing.Yaw*(1-Turn)+22*Side*Reach*Seat,-6*Side*Duck);
+	Root.SetRotation((Bend.Quaternion()*Rest[0].GetRotation()).GetNormalized());
 	for (int32 I=1; I<Pose.Num(); ++I) { Pose[I] *= Pose[Parents[I]]; }
+
 	for (int32 I=0; I<2; ++I)
 	{
 		const float Sign = I ? 1.f : -1.f;
+		const bool bDoorSide = Sign==Side;
 		const FVector Grip = Rim.TransformPosition(FVector(0,Sign*Config.GripRadius,0));
-		const FVector HandDir = Rim.TransformVectorNoScale(FVector(1,-Sign*.15,.22)).GetSafeNormal();
-		Solve(Arms[I],Grip-HandDir*10,FVector(-.5,Sign*.5,-1),HandDir,FMath::SmoothStep(.1f,.88f,Seated));
-		const float Delay = Sign==Side ? .24f : 0.f;
-		const float T = FMath::SmoothStep(Delay,.76f+Delay,Seated);
-		const FVector Foot = FMath::Lerp(Outside+FVector(0,Sign*11,-80),Config.Pedals+FVector(0,Sign*8,0),T)
-			+FVector(14,0,38)*(4*T*(1-T));
-		Solve(Legs[I],Foot,FVector(1,-Sign*.07,1),FVector(1,0,-.55),FMath::SmoothStep(0.f,.2f,Seated));
+		const FVector WheelDir = Rim.TransformVectorNoScale(FVector(1,-Sign*.15,.22)).GetSafeNormal();
+		const float OnWheel = bDoorSide ? FMath::SmoothStep(.62f,.96f,Seated) : FMath::SmoothStep(.16f,.60f,Seated);
+		const float Latch = bDoorSide ? Reach : 0.f;
+		const FVector DoorDir = (Handle-Pose[Arms[I].A].GetLocation()).GetSafeNormal();
+		const FVector HandDir = FMath::Lerp(WheelDir,DoorDir,Latch).GetSafeNormal();
+		const FVector Hand = FMath::Lerp(Grip,Handle,Latch);
+		Solve(Arms[I],Hand-HandDir*9,FVector(-.5,Sign*.5,-1),HandDir,FMath::Max(OnWheel,Latch));
+
+		// Inward foot steps first. The other remains planted until the hips cross
+		// the sill. Reversing the same path plants the outside foot first on exit.
+		FTransform Planted = Rest[Legs[I].End];
+		for (int32 Bone=Parents[Legs[I].End]; Bone>0; Bone=Parents[Bone]) Planted *= Rest[Bone];
+		Planted *= Standing;
+		const FVector Start = Planted.GetLocation();
+		const FVector Board(Config.RunningBoard.X+(bDoorSide ? -9 : 9),Side*Config.RunningBoard.Y,Config.RunningBoard.Z);
+		const FVector Pedal = Config.Pedals+FVector(0,Sign*8,0);
+		const float Step = FMath::SmoothStep(bDoorSide ? .46f : .03f,bDoorSide ? .72f : .25f,Seated);
+		const float In = FMath::SmoothStep(bDoorSide ? .73f : .28f,bDoorSide ? .99f : .61f,Seated);
+		FVector Foot = FMath::Lerp(FMath::Lerp(Start,Board,Step),Pedal,In);
+		Foot.Z += 4*(15*Step*(1-Step)+17*In*(1-In));
+		const FVector Toe = Planted.TransformVector(Rest[Legs[I].Tip].GetLocation()).GetSafeNormal();
+		const FVector Forward = FMath::Lerp(Toe,FVector(1,0,-.55),Step);
+		Solve(Legs[I],Foot,FMath::Lerp(Facing.Vector(),FVector(1,0,0),Step)+FVector(0,Sign*.15,.8),
+			Forward,FMath::Max(Reach,FMath::SmoothStep(0.f,.14f,Seated)));
 	}
 	auto& Local = Display.BoneSpaceTransforms;
 	Local = Rest;
@@ -107,13 +132,17 @@ void FDriverPose::Evaluate(UPoseableMeshComponent& Display, const UVehicleSetup&
 		}
 	}
 	// Curl the four non-thumb fingers toward the palm, about their shared bend axis.
-	const float Curl = FMath::SmoothStep(.65f,1.f,Seated);
+	const float WheelCurl = FMath::SmoothStep(.65f,1.f,Seated);
 	for (int32 I=0; I<2; ++I)
 	{
 		const auto& Hand = Pose[Arms[I].End];
 		const FVector Direction = Hand.TransformVector(Rest[Arms[I].Tip].GetLocation()).GetSafeNormal();
-		const FVector Inward = Rim.TransformVectorNoScale(FVector(0,I ? -1 : 1,0));
+		const float Latch = (I ? 1.f : -1.f)==Side ? Reach : 0.f;
+		const float Curl = FMath::Max(WheelCurl,Latch);
+		const FVector Inward = FMath::Lerp(Rim.TransformVectorNoScale(FVector(0,I ? -1 : 1,0)),
+			FVector(0,0,-1),Latch).GetSafeNormal();
 		const FVector Axis = Direction.Cross(Inward).GetSafeNormal();
+		if (Axis.IsNearlyZero()) continue;
 		for (int32 Finger : Fingers[I])
 		{
 			const FVector LocalAxis = Hand.GetRotation().UnrotateVector(Axis);

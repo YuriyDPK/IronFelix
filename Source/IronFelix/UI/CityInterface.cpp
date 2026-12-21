@@ -1,4 +1,6 @@
 #include "CityInterface.h"
+#include "CityLoading.h"
+#include "Engine/GameInstance.h"
 #include "Containers/Ticker.h"
 #include "GameFramework/Character.h"
 #include "IronScreen.h"
@@ -22,6 +24,11 @@ void UCityInterface::OnWorldBeginPlay(UWorld& World)
 	bTitle=World.GetMapName().EndsWith(TEXT("IronFelix_Menu"));
 	if ((!bTitle && !World.GetMapName().EndsWith(TEXT("Petrograd_Blockout"))) ||
 		World.GetNetMode()==NM_DedicatedServer || FParse::Param(FCommandLine::Get(),TEXT("NoCityUI"))) return;
+	if (auto* Loading=UGameInstance::GetSubsystem<UCityLoading>(World.GetGameInstance()))
+	{
+		if (bTitle) Loading->Prepare();
+		else Loading->OnCityBeginPlay(World);
+	}
 	World.GetTimerManager().SetTimerForNextTick(this,&UCityInterface::Start);
 }
 
@@ -284,6 +291,10 @@ void UCityInterface::Action(ECityAction Cmd,int Param,int Direction)
 	case A::Quit: Parent=Page; Change(P::Quit);break;
 	case A::Exit: UKismetSystemLibrary::QuitGame(GetWorld(),Player.Get(),EQuitPreference::Quit,false);break;
 	case A::NewGame: case A::Main:
+		if (Cmd==A::NewGame)
+		{
+			if (auto* Loading=GetWorld()->GetGameInstance()->GetSubsystem<UCityLoading>()) Loading->BeginCityTravel();
+		}
 		UGameplayStatics::SetGamePaused(GetWorld(),false);
 		UGameplayStatics::OpenLevel(GetWorld(),Cmd==A::Main?TEXT("/Game/Maps/IronFelix_Menu"):TEXT("/Game/Maps/Petrograd/Main/Petrograd_Blockout"));
 		break;

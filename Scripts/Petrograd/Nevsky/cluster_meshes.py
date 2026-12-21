@@ -39,6 +39,7 @@ def full_detail(cfg):
     cfg.trim_relative_error = 0.0
     cfg.fallback_relative_error = 0.0
     cfg.fallback_percent_triangles = 1.0
+    cfg.fallback_target = u.NaniteFallbackTarget.PERCENT_TRIANGLES
     cfg.position_precision = 4
 
 
@@ -50,9 +51,12 @@ def defer_field(data):
 
 def finish_import(mesh):
     # Apply full Nanite and LOD0 settings together. A failed check prevents batch save.
+    u.SystemLibrary.execute_console_command(None, 'IronFelix.PrepareCityBasis '+mesh.get_path_name())
+    assert u.EditorAssetLibrary.get_metadata_tag(mesh,'IronBasisPrepared') == '1', mesh.get_name()
     editor = u.get_editor_subsystem(u.StaticMeshEditorSubsystem)
     lod = editor.get_lod_build_settings(mesh, 0)
     assert lod.distance_field_resolution_scale == 0.0, mesh.get_name()
+    lod.recompute_tangents = False
     source = mesh.get_editor_property("asset_import_data")
     source.set_editor_property("distance_field_resolution_scale", 1.0)
     cfg = editor.get_nanite_settings(mesh)
@@ -64,5 +68,6 @@ def finish_import(mesh):
     assert source.get_editor_property("distance_field_resolution_scale") == 1.0
     saved = editor.get_nanite_settings(mesh)
     assert saved.enabled and saved.position_precision == 4
+    assert saved.fallback_target == u.NaniteFallbackTarget.PERCENT_TRIANGLES
     assert saved.keep_percent_triangles == saved.fallback_percent_triangles == 1.0
     assert saved.trim_relative_error == saved.fallback_relative_error == 0.0

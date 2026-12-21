@@ -208,6 +208,8 @@ void ADriveableCar::CancelEntry()
 		Driver->EnableInput(PC);
 	}
 	DriverDoor->SetFraction(0);
+	Occupant->SetVisibility(false);
+	Driver->GetMesh()->SetVisibility(true);
 	Driver->GetCharacterMovement()->SetMovementMode(MOVE_Walking);
 	Driver = nullptr;
 	Advance(ECarPhase::Parked);
@@ -256,9 +258,22 @@ void ADriveableCar::RequestExit()
 	Advance(ECarPhase::OpenOut);
 }
 
-void ADriveableCar::Transfer(float Alpha)
+void ADriveableCar::Transfer(float Alpha, float Reach)
 {
-	Pose.Evaluate(*Occupant,*VehicleSetup,Steering->GetRelativeTransform(),Outside,Alpha);
+	Pose.Evaluate(*Occupant,*VehicleSetup,Steering->GetRelativeTransform(),Outside,Alpha,
+		DriverDoor->GripPoint(Alpha>.5f),Reach);
+}
+
+bool ADriveableCar::SwingDoor(bool bOpening, bool bSeated)
+{
+	const float Hand=FMath::Max(.08f,VehicleSetup->HandleSeconds);
+	const float Travel=FMath::Max(.1f,VehicleSetup->DoorSeconds);
+	const float Duration=Hand*2+Travel;
+	const float Fraction=FMath::Clamp((Elapsed-Hand)/Travel,0.f,1.f);
+	DriverDoor->SetFraction(bOpening ? Fraction : 1-Fraction);
+	const float Reach=FMath::SmoothStep(0.f,Hand,FMath::Min(Elapsed,Duration-Elapsed));
+	Transfer(bSeated ? 1.f : 0.f,Reach);
+	return Elapsed>=Duration;
 }
 
 void ADriveableCar::FinishExit()
@@ -267,7 +282,8 @@ void ADriveableCar::FinishExit()
 	FVector Point;
 	if (!FindExit(Driver,Point))
 	{
-		Advance(ECarPhase::Sit);
+		// The landing was blocked while closing. Reopen before returning to the seat.
+		Advance(ECarPhase::Reopen);
 		return;
 	}
 	ACharacter* Character = Driver;
@@ -285,7 +301,6 @@ void ADriveableCar::FinishExit()
 
 void ADriveableCar::PlayTransition(float Dt)
 {
-	const float Door = FMath::Min(1.f,Elapsed/VehicleSetup->DoorSeconds);
 	const float Move = FMath::Min(1.f,Elapsed/VehicleSetup->TransferSeconds);
 	switch (State)
 	{
@@ -293,11 +308,22 @@ void ADriveableCar::PlayTransition(float Dt)
 		Approach(Dt);
 		break;
 	case ECarPhase::OpenIn:
-		DriverDoor->SetFraction(Door);
-		if (Door>=1)
+		if (!Occupant->IsVisible())
+		{
+			// Let the walking blend settle while the character still owns the camera.
+			if (Elapsed<.16f) break;
+			if (!DriverDoor->IsClear(Driver) || !Pose.Capture(*Driver->GetMesh(),*Occupant))
+			{
+				CancelEntry(); return;
+			}
+			Elapsed=0;
+			Driver->GetMesh()->SetVisibility(false);
+			Occupant->SetVisibility(true);
+		}
+		if (SwingDoor(true,false))
 		{
 			auto* PC = Cast<APlayerController>(Driver->GetController());
-			if (!PC || !DriverDoor->IsClear(Driver) || !Pose.Capture(*Driver->GetMesh(),*Occupant))
+			if (!PC || !DriverDoor->IsClear(Driver))
 			{
 				CancelEntry(); return;
 			}
@@ -305,6 +331,7 @@ void ADriveableCar::PlayTransition(float Dt)
 			Driver->EnableInput(PC);
 			Driver->SetActorEnableCollision(false);
 			Driver->SetActorHiddenInGame(true);
+			Driver->GetMesh()->SetVisibility(true);
 			Driver->AttachToActor(this,FAttachmentTransformRules::SnapToTargetNotIncludingScale);
 			const FRotator View = PC->GetControlRotation();
 			PC->Possess(this);
@@ -313,8 +340,6 @@ void ADriveableCar::PlayTransition(float Dt)
 			Orbit.Pitch = FMath::Clamp(FRotator::NormalizeAxis(View.Pitch), VehicleSetup->PitchMin, VehicleSetup->PitchMax);
 			Boom->SetWorldRotation(FRotator(Orbit.Pitch, View.Yaw, 0));
 			bExitReady = false;
-			Transfer(0);
-			Occupant->SetVisibility(true);
 			Advance(ECarPhase::Sit);
 		}
 		break;
@@ -323,21 +348,24 @@ void ADriveableCar::PlayTransition(float Dt)
 		if (Move>=1) { Advance(ECarPhase::CloseIn); }
 		break;
 	case ECarPhase::CloseIn:
-		DriverDoor->SetFraction(1-Door);
-		if (Door>=1) { Suspension->SetDriving(true); Advance(ECarPhase::Driving); }
+		if (SwingDoor(false,true)) { Suspension->SetDriving(true); Advance(ECarPhase::Driving); }
 		break;
 	case ECarPhase::OpenOut:
-		DriverDoor->SetFraction(Door);
-		Transfer(1);
-		if (Door>=1) { Advance(ECarPhase::Stand); }
+		if (SwingDoor(true,true))
+		{
+			FVector Landing;
+			Advance(FindExit(Driver,Landing) ? ECarPhase::Stand : ECarPhase::CloseIn);
+		}
 		break;
 	case ECarPhase::Stand:
 		Transfer(1-Move);
 		if (Move>=1) { Advance(ECarPhase::CloseOut); }
 		break;
 	case ECarPhase::CloseOut:
-		DriverDoor->SetFraction(1-Door);
-		if (Door>=1) { FinishExit(); }
+		if (SwingDoor(false,false)) { FinishExit(); }
+		break;
+	case ECarPhase::Reopen:
+		if (SwingDoor(true,false)) { Advance(ECarPhase::Sit); }
 		break;
 	default: break;
 	}

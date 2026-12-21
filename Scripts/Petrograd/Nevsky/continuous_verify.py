@@ -9,7 +9,7 @@ import unreal as u
 
 project = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
 stage = os.environ["NEV_ADDITION"]
-assert stage in ("A", "BC", "Z", "L")
+assert stage in ("A", "BC", "Z", "L", "T")
 import sys
 
 sys.path.insert(0, str(project / "Scripts/Petrograd/Nevsky"))
@@ -59,7 +59,11 @@ for k, v in assets.items():
         continue
     pinned = k.startswith(("DGround", "FPad")) or k in ("FExtBBridge", "FExtCBridge")
     assert a.get_editor_property("is_spatially_loaded") != pinned, k
-    assert owners.get(v["path"]) == [a.get_path_name()], k
+    if v.get("shared"):
+        assert a.get_path_name() in owners[v["path"]]
+        assert a.get_component_by_class(u.InstancedStaticMeshComponent).get_instance_count() == len(v["instances"])
+    else:
+        assert owners.get(v["path"]) == [a.get_path_name()], k
     mesh = (
         a.static_mesh_component.static_mesh
         if isinstance(a, u.StaticMeshActor)

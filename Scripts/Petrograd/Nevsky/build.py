@@ -269,7 +269,7 @@ def export(key, batch, origin):
     if explicit_tangents:
         info["tangents"] = True
     print("NEV_EXPORT", key, info["triangles"], len(hulls), batch.apertures, flush=True)
-    if extension in ('Z','L'):
+    if extension in ('Z','L','T'):
         data = asset.data
         bpy.data.objects.remove(asset, do_unlink=True)
         bpy.data.meshes.remove(data)
@@ -277,7 +277,9 @@ def export(key, batch, origin):
 
 
 if extension:
-    if extension == 'L':
+    if extension == 'T':
+        from taurida import generate
+    elif extension == 'L':
         from liteiny import generate
     elif extension == 'Z':
         from znamenskaya import generate

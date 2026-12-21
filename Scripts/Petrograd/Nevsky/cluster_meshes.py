@@ -27,12 +27,42 @@ def enable_clusters(meshes, mesh):
 def request_clusters(meshes, mesh):
     cfg = meshes.get_nanite_settings(mesh)
     if not cfg.enabled:
-        cfg.enabled = True
-        cfg.keep_percent_triangles = 1.0
-        cfg.trim_relative_error = 0.0
-        cfg.fallback_relative_error = 0.0
-        cfg.fallback_percent_triangles = 1.0
-        cfg.position_precision = 4
+        full_detail(cfg)
         meshes.set_nanite_settings(mesh, cfg, True)
         return True
     return False
+
+
+def full_detail(cfg):
+    cfg.enabled = True
+    cfg.keep_percent_triangles = 1.0
+    cfg.trim_relative_error = 0.0
+    cfg.fallback_relative_error = 0.0
+    cfg.fallback_percent_triangles = 1.0
+    cfg.position_precision = 4
+
+
+def defer_field(data):
+    # Transient FBX task only. The first mesh is discarded after material assignment.
+    assert data.get_editor_property("distance_field_resolution_scale") == 1.0
+    data.set_editor_property("distance_field_resolution_scale", 0.0)
+
+
+def finish_import(mesh):
+    # Apply full Nanite and LOD0 settings together. A failed check prevents batch save.
+    editor = u.get_editor_subsystem(u.StaticMeshEditorSubsystem)
+    lod = editor.get_lod_build_settings(mesh, 0)
+    assert lod.distance_field_resolution_scale == 0.0, mesh.get_name()
+    source = mesh.get_editor_property("asset_import_data")
+    source.set_editor_property("distance_field_resolution_scale", 1.0)
+    cfg = editor.get_nanite_settings(mesh)
+    full_detail(cfg)
+    editor.set_nanite_settings(mesh, cfg, False)
+    lod.distance_field_resolution_scale = 1.0
+    editor.set_lod_build_settings(mesh, 0, lod)
+    assert editor.get_lod_build_settings(mesh, 0).distance_field_resolution_scale == 1.0
+    assert source.get_editor_property("distance_field_resolution_scale") == 1.0
+    saved = editor.get_nanite_settings(mesh)
+    assert saved.enabled and saved.position_precision == 4
+    assert saved.keep_percent_triangles == saved.fallback_percent_triangles == 1.0
+    assert saved.trim_relative_error == saved.fallback_relative_error == 0.0

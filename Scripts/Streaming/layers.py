@@ -17,12 +17,14 @@ folder = "/Game/Environment/Streaming"
 skyline = {"PAdmiralty", "PWinter", "EKazan", "EColonnade", "I01", "C01", "C02"}
 roads = {"Shore", "IRoad", "IMoika", "ECanal", "EEast", "EWest", "CEast", "CWest", "CWater", "PQuay"}
 bridges = {"FExtBBridge", "FExtCBridge", "Bridge", "I04", "I12", "C12", "C13", "C14"}
-parks = {"PGarden", "I06", "C03", "C04", "CCourt"}
+parks = {"FExtTGarden", "PGarden", "I06", "C03", "C04", "CCourt"}
 monuments = {
     "07-09",
     "18",
     "PArch",
     "PAlexander",
+    "FExtTPalace", "FExtTCathedral", "FExtTInstitute", "FExtTConvent",
+    "FExtTTower", "FExtTGuards", "FExtTKikin", "FExtTArakcheev", "FExtTSorrow", "FExtTSign",
     "FExtLArsenal", "FExtLCourt", "FExtLTransfiguration", "FExtLHospital",
     "FExtLSimeon", "FExtLSergius", "FExtLAnnenkirche", "FExtLYusupova",
     "FExtLMuruzi", "FExtLOfficers", "FExtLAppanages", "FExtLPel",

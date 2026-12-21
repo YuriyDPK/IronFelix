@@ -27,14 +27,16 @@ if sector=="castle" and os.getenv("NEV_PREVIEW")=="1":
     root = root.parent / "Preview"
 stage = os.getenv("NEV_ADDITION")
 if stage:
-    assert sector == "infill" and stage in ("A","BC","Z","L")
+    assert sector == "infill" and stage in ("A","BC","Z","L","T")
     root = root.parents[1] / "Continuous" / stage / "Build"
 manifest = json.loads((root / "manifest.json").read_text())
 if stage:
     import sys
     sys.path.insert(0,str(root.parents[3]/"Scripts/Petrograd/Nevsky"))
     from continuous_install import expected_keys
+    from cluster_meshes import defer_field, finish_import, full_detail
     assert manifest["assets"].keys()==expected_keys(stage)
+defer_initial_field = stage == "T" and bool(u.get_editor_subsystem(u.StaticMeshEditorSubsystem))
 lib = u.EditorAssetLibrary
 tools = u.AssetToolsHelpers.get_asset_tools()
 u.SystemLibrary.execute_console_command(None, "Interchange.FeatureFlags.Import.FBX 0")
@@ -87,6 +89,10 @@ def prepare_mesh(info):
     folder = base + "/Meshes/" + info["hash"][:12]
     path = folder + "/" + filename
     new = not lib.does_asset_exist(path)
+    if "shared" in info:
+        if new:
+            raise RuntimeError("Missing previously accepted mesh " + filename)
+        return None
     if new:
         ui = u.FbxImportUI()
         ui.automated_import_should_detect_type = False
@@ -97,6 +103,9 @@ def prepare_mesh(info):
         data = ui.static_mesh_import_data
         if info.get("tangents"):
             data.normal_import_method = u.FBXNormalImportMethod.FBXNIM_IMPORT_NORMALS_AND_TANGENTS
+        if defer_initial_field:
+            assert filename.startswith("SM_Nev_F")
+            defer_field(data)
         data.combine_meshes = False
         data.auto_generate_collision = False
         data.generate_lightmap_u_vs = False
@@ -127,6 +136,11 @@ def load_mesh(info,task,pending):
     assert isinstance(mesh, u.StaticMesh)
     # The source, bounds and hulls were checked before the first grouped save.
     # A hit still requires the live package and matching UE metadata above.
+    if "shared" in info:
+        # Instanced trees already have a saved, checked source mesh in BC.
+        assert not new and info["shared"] == "FExtBTrees" and info["instances"]
+        assert filename == "SM_Nev_FExtBTrees" and mesh.get_editor_property("nanite_settings").enabled
+        return path
     if stage and not new and delivered.get(filename) == dict(info,path=path):
         return path
     slots = mesh.get_editor_property("static_materials")
@@ -168,15 +182,13 @@ def load_mesh(info,task,pending):
                 mesh.set_material(i, materials[k])
         lib.set_metadata_tag(mesh, "NevskySource", info["hash"])
         if stage and filename.startswith("SM_Nev_F"):
-            # Configure once before the grouped save, preserving full source and fallback.
-            cfg=mesh.get_editor_property("nanite_settings")
-            cfg.enabled=True
-            cfg.keep_percent_triangles=1.0
-            cfg.trim_relative_error=0.0
-            cfg.fallback_relative_error=0.0
-            cfg.fallback_percent_triangles=1.0
-            cfg.position_precision=4
-            mesh.set_editor_property("nanite_settings",cfg)
+            if defer_initial_field:
+                finish_import(mesh)
+                assert u.get_editor_subsystem(u.StaticMeshEditorSubsystem).get_convex_collision_count(mesh) == hulls
+            else:
+                cfg = mesh.get_editor_property("nanite_settings")
+                full_detail(cfg)
+                mesh.set_editor_property("nanite_settings", cfg)
         pending.append(mesh)
     if east:
         assert all(mesh.get_material(i) == materials[k] for i, k in enumerate(names))
@@ -189,7 +201,8 @@ delivered={}
 if stage and (root/"imported.json").is_file():
     delivered={v["mesh"]:v for v in json.loads((root/"imported.json").read_text()).values()}
 items=list(manifest["assets"].values())
-size=16 if stage else 1
+# One pass and bounded source batches on the 16 GB machine.
+size=32 if stage == "T" else 16 if stage else 1
 count=0
 for offset in range(0,len(items),size):
     chunk=items[offset:offset+size]

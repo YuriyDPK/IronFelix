@@ -2,7 +2,7 @@
 
 Целевая дата — конец декабря 1917 года. Пакет V построен от Стрелки до 6–7-й линий. На левом берегу включена полоса Английской набережной между Благовещенской площадью и участком Сената. У Биржевого моста проезд выведен к Зоологическому переулку на Петроградской стороне.
 
-[Общий план города](Petrograd_plan.svg) · [граница и сверка](Petrograd_plan.md) · [исходный реестр](Vasilyevsky_preparation.geojson) · [паспорта корпусов](../../Scripts/Petrograd/Nevsky/vasilyevsky.json) · [план в метрах](../../Scripts/Petrograd/Nevsky/vasilyevsky_plan.py)
+[Общий план города](Petrograd_plan.svg) · [направления роста и сверка](Petrograd_plan.md) · [исходный реестр](Vasilyevsky_preparation.geojson) · [паспорта корпусов](../../Scripts/Petrograd/Nevsky/vasilyevsky.json) · [план в метрах](../../Scripts/Petrograd/Nevsky/vasilyevsky_plan.py)
 
 ## Что сохранено
 

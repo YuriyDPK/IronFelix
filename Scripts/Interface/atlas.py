@@ -10,11 +10,11 @@ from isaac_data import survey as south
 from castle_terrain import point as en_point
 from castle import circus_footprints, peter_footprint, survey as castle_survey
 
-latest=os.environ.get('NEV_ADDITION','V')
+latest=os.environ.get('NEV_ADDITION','W')
 # Keep the world origin fixed. Fit the island within the existing 8K texture budget.
 size,span,origin=(5632,4048,(982,-90)) if latest in ('Z','L') else (4096,2944,(322,-90))
-if latest in ('T','P','V'):size,span,origin=8192,5888,(1840,-455)
-if latest == 'V':size,span,origin=8192,7296,(1090,-455)
+if latest in ('T','P','V','W'):size,span,origin=8192,5888,(1840,-455)
+if latest in ('V','W'):size,span,origin=8192,7296,(1090,-455)
 angle=math.radians(13.3)
 c,s=math.cos(angle),math.sin(angle)
 def project(point):
@@ -58,7 +58,7 @@ def build(include_castle=True, collect=None):
     sites=atlas['sites']
     roads=[]
     nodes={n:drawing(q) for f in features if f['properties']['layer']=='road' for n,q in zip(f['properties']['nodes'],f['geometry']['coordinates'])}
-    if latest == 'V':
+    if latest in ('V','W'):
         import vasilyevsky_plan as island
         # The Neva behind both banks. Older quarters are painted on top.
         gulf = [(-1530,-164.7),(-1276.6988,-470.6146), *reversed(island.BANKS[1]),
@@ -203,7 +203,7 @@ def build(include_castle=True, collect=None):
                 stroke([en_point(*p) for p in (path[0],path[-1])],1.77,street)
         from continuous_plan import ADDITIONS, TITLES, STAGES, rings, gates, roads as extensions, gallery, arcade
         from continuous_plan import DECKS, GARDENS, MONUMENT, PATHS, surveyed, shore
-        upto=STAGES[-1] if latest in ('Z','L','T','P','V') else latest[-1]
+        upto=STAGES[-1] if latest in ('Z','L','T','P','V','W') else latest[-1]
         assert upto in tuple(STAGES)
         for stage in STAGES[:STAGES.index(upto)+1]:
             for ring in shore(stage)[1]:poly([en_point(*v) for v in ring],water)
@@ -235,7 +235,7 @@ def build(include_castle=True, collect=None):
             if stage=='A':
                 stroke([en_point(*v) for v in gallery()],3.75,street)
                 stroke([en_point(*v) for v in arcade()],1.3,monument)
-        if latest in ('Z','L','T','P','V'):
+        if latest in ('Z','L','T','P','V','W'):
             from znamenskaya_plan import LOTS as parcels, rings as outlines, gates as portals
             from znamenskaya_plan import CHURCH, MONUMENT as rider, ROADS, SQUARE
             from north_plan import strip
@@ -261,7 +261,7 @@ def build(include_castle=True, collect=None):
                               ((2131,-511),'Дом Юсуповой'),((1991,-513),'Литейный проспект'),
                               ((2754,-747),'Знаменская площадь')]:
                 label(en_point(*pos),title,'Декабрь 1917 года. Реконструкция, размеры уточняются.')
-        if latest in ('L','T','P','V'):
+        if latest in ('L','T','P','V','W'):
             import liteiny_plan as district
             poly(line_en(district.WATER), water)
             for title,path,width in district.ROADS:
@@ -277,7 +277,7 @@ def build(include_castle=True, collect=None):
                 for path in district.gates(key):stroke(line_en(path),1.77,street)
             for title,pos in district.TITLES.values():
                 label(en_point(*pos),title,'Литейная часть, декабрь 1917 года. Реконструкция.')
-        if latest in ('T','P','V'):
+        if latest in ('T','P','V','W'):
             import taurida_plan as t
             poly(line_en(t.WATER),water)
             poly(line_en(t.GARDEN),park)
@@ -301,7 +301,7 @@ def build(include_castle=True, collect=None):
                 for path in t.gates(key):stroke(line_en(path),1.77,street)
             for title,pos in [*t.TITLES.values(),*t.PLACES]:
                 label(en_point(*pos),title,'Декабрь 1917 года. Реконструкция, размеры уточняются.')
-        if latest in ('P', 'V'):
+        if latest in ('P', 'V', 'W'):
             import peterside_plan as side
             poly(line_en(side.WET[2]), water)
             poly(line_en(side.LAND[0]), paper)
@@ -337,7 +337,7 @@ def build(include_castle=True, collect=None):
                     stroke(line_en(path), 1.77, street)
             for title, pos in [*side.TITLES.values(), *side.PLACES]:
                 label(en_point(*pos), title, 'Петроградская сторона, декабрь 1917 года. Реконструкция.')
-        if latest == 'V':
+        if latest in ('V','W'):
             for loop in island.LAND:
                 poly(line_en(loop), paper)
             for loop in island.GREEN:
@@ -365,6 +365,28 @@ def build(include_castle=True, collect=None):
                 poly(line_en(ring), monument)
             for title, pos in island.PLACES:
                 label(en_point(*pos), title, 'Васильевская часть и мосты. Реконструкция на декабрь 1917 года.')
+        if latest == 'W':
+            import density_plan as infill_w
+            # Support sheets overlap older streets. Do not paint over their parcels.
+            for loop in infill_w.GREEN:
+                poly(line_en(loop), park)
+            for path in infill_w.PATHS:
+                stroke(line_en(path), 1.4, street)
+            for title, path, width in infill_w.ROADS:
+                line = line_en(path)
+                stroke(line, width/2, street)
+                for a, b in zip(line, line[1:]):
+                    roads.append([title, *project(a), *project(b)])
+            for key in infill_w.LOTS:
+                outer, *holes = [line_en(r) for r in infill_w.rings(key)]
+                poly(outer, monument if key[5:] in infill_w.TITLES else block)
+                stroke(outer+[outer[0]], .54, edge)
+                for hole in holes:
+                    poly(hole, court)
+                for path in infill_w.gates(key):
+                    stroke(line_en(path), 1.77, street)
+            for title, pos in infill_w.PLACES:
+                label(en_point(*pos), title, 'Петроград, декабрь 1917 года. Реконструкция, размеры ориентировочные.')
     if collect is not None:
         return points, roads
     out=root/'Saved/Interface'

@@ -8,6 +8,7 @@ from xml.sax.saxutils import escape
 from geography import ORIGIN, local
 from expansion.coverage_grid import DX, DY
 import vasilyevsky_plan as v
+import density_plan as w
 import peterside_plan as side
 import taurida_plan as taurida
 
@@ -16,61 +17,63 @@ sys.path.insert(0, str(HERE.parents[1] / "Interface"))
 import atlas
 
 OUT = HERE.parents[2] / "Docs/Historical"
-# Editorial envelopes in survey EN. These are not shipping bounds or a navigation mask.
-BOUNDARY = [
-    (-2250, 1040),
-    (-1700, 1325),
-    (-1060, 1165),
-    (-570, 1070),
-    (-558, 2425),
-    (1270, 2425),
-    (1560, 1870),
-    (1550, 1440),
-    (2160, 1550),
-    (2910, 1510),
-    (3475, 1710),
-    (4200, 2220),
-    (4460, 2200),
-    (4800, 1900),
-    (4940, 1630),
-    (4940, 690),
-    (4210, 560),
-    (3190, -515),
-    (3110, -1010),
-    (1880, -1010),
-    (1100, -985),
-    (-765, -985),
-    (-925, -645),
-    (-1330, -635),
-    (-1595, -203),
-    (-2250, 1040),
+# Index of work packages. No polygon here is a limit on the playable area.
+DIRECTIONS = [
+    ("Линии острова", (-2024, 566), (-2180, 479)),
+    ("К северу от Дивенской", (308, 2468), (238, 2628)),
+    ("К Выборгской стороне", (2053, 1407), (2061, 1640)),
+    ("Продолжение Садовой", (539, -973), (366, -1094)),
+    ("К Александро-Невской лавре", (3186, -887), (3420, -1035)),
 ]
-GAPS = [
+AREAS = [
     (
         "01",
         "Знаменская — Кирочная",
-        [(2500, -334), (2810, -350), (3040, -422), (3160, 610), (2540, 611)],
+        [
+            (2405, -155),
+            (2680, -340),
+            (2880, -435),
+            (3265, 282),
+            (3289, 718),
+            (2417, 745),
+        ],
     ),
-    ("02", "Суворовский проспект", [(3210, -312), (4010, 536), (3200, 594)]),
-    ("03", "Южнее Невского", [(2100, -666), (2650, -832), (2640, -943), (2070, -888)]),
+    (
+        "02",
+        "Суворовский проспект",
+        [
+            (2910, -407),
+            (3012, -750),
+            (3450, -465),
+            (3995, 437),
+            (4135, 791),
+            (3290, 707),
+            (3266, 281),
+        ],
+    ),
+    (
+        "03",
+        "Южнее Невского",
+        [(1982, -636), (2670, -805), (2640, -989), (2308, -1003), (1983, -925)],
+    ),
     (
         "04",
         "За Галерной улицей",
-        [(-1115, -533), (-740, -320), (-764, -437), (-905, -565)],
+        [(-1167, -539), (-740, -320), (-663, -561), (-914, -781), (-1111, -673)],
     ),
     (
         "05",
         "Дворы у Литейного",
-        [(2120, -201), (2346, -213), (2332, -363), (2160, -329)],
+        [(2090, -206), (2366, -194), (2351, -351), (2150, -305)],
     ),
 ]
-STUBS = [
+JOINS = [
     ("1", "Средний проспект", (-1945, 613), (-100, -60)),
     ("2", "Каменноостровский проспект", (352, 2373), (-33, 112)),
     ("3", "Литейный проспект", (2053, 1407), (9, 132)),
-    ("4", "Знаменская улица", (2677, -342), (0, 155)),
+    ("4", "Знаменская улица", (2677, -342), (-91, 150)),
     ("5", "Суворовский проспект", (4135, 791), (-112, -94)),
-    ("6", "Садовая улица", (613, -923), (-51, -98)),
+    ("6", "Садовая улица", (613, -923), (-80, -118)),
     ("7", "Невский проспект", (3026, -770), (117, -56)),
 ]
 REVIEW = [
@@ -114,6 +117,8 @@ def geojson():
     def add(kind, label, points, geom, **more):
         if geom == "Point":
             coords = wgs(points)
+        elif geom == "LineString":
+            coords = list(map(wgs, points))
         elif geom == "Polygon":
             ring = list(points)
             if ring[-1] != ring[0]:
@@ -129,11 +134,32 @@ def geojson():
             )
         )
 
-    add("proposed_boundary", "Проект границы", BOUNDARY, "Polygon")
-    for number, name, ring in GAPS:
-        add("gap", name, ring, "Polygon", number=number)
-    for number, name, pt, _ in STUBS:
-        add("road_end", name, pt, "Point", number=number)
+    for title, a, b in DIRECTIONS:
+        add("possible_extension", title, [a, b], "LineString")
+    for title, line, width in w.ROADS:
+        add("street_W", title, line, "LineString", width_m=width)
+    for k, item in w.LOTS.items():
+        loops = w.rings(k)
+        add(
+            "building_W",
+            k,
+            loops[0],
+            "Polygon",
+            zone=item["zone"],
+            ref=item["ref"],
+            survey_date=item.get("survey_date"),
+            historical_review=True,
+        )
+        for hole in loops[1:]:
+            rows[-1]["geometry"]["coordinates"].append(
+                [wgs(q) for q in hole + [hole[0]]]
+            )
+        for ref, line in w.passages(k):
+            add("passage_W", k, line, "LineString", ref=ref)
+    for number, name, ring in AREAS:
+        add("infill", name, ring, "Polygon", number=number)
+    for number, name, pt, _ in JOINS:
+        add("connection", name, pt, "Point", number=number)
     for number, name, pt in REVIEW:
         add("review", name, pt, "Point", number=number)
     for plan, reason in [
@@ -161,21 +187,23 @@ def geojson():
 
 
 def draw():
-    if atlas.latest != "V":
-        raise ValueError("Use NEV_ADDITION=V")
+    if atlas.latest != "W":
+        raise ValueError("Use NEV_ADDITION=W")
     s = []
     put = s.append
-    put(f"""<svg xmlns="http://www.w3.org/2000/svg" width="2380" height="1740" viewBox="0 0 2380 1740" lang="ru">
-    <title>Петроград. Территория IronFelix после этапа 5</title>
-    <desc>Декабрь 1917 года. Проектная граница, построенные кварталы, пробелы, обрывы улиц и исторические допущения.</desc>
+    put(
+        f"""<svg xmlns="http://www.w3.org/2000/svg" width="2380" height="1740" viewBox="0 0 2380 1740" lang="ru">
+    <title>Петроград. Территория IronFelix после этапа 6</title>
+    <desc>Декабрь 1917 года. Уплотнение застройки, соединения улиц, направления роста и исторические допущения.</desc>
     <defs>
-      <pattern id="gaps" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
-       <rect width="12" height="12" fill="#f3d9a1" opacity=".8"/><path d="M1 0V12" stroke="#cf9142" stroke-width="2.5"/>
-      </pattern>
-      <clipPath id="bounds"><polygon points="{path(BOUNDARY)}"/></clipPath>
+      <clipPath id="frame"><rect x="70" y="185" width="2240" height="1160"/></clipPath>
+      <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+        <path d="M0 0L6 3L0 6Z" fill="{TEAL}"/>
+      </marker>
     </defs>
     <rect width="2380" height="1740" fill="{PAPER}"/>
-    <g font-family="Arial, Helvetica, sans-serif">""")
+    <g font-family="Arial, Helvetica, sans-serif">"""
+    )
 
     def label(x, y, t, size=21, fill=INK, anchor="start", bold=False, extra=""):
         put(
@@ -206,12 +234,12 @@ def draw():
     )
     label(70, 124, "Петроград", 61, INK, bold=True)
     label(440, 121, "Конец декабря 1917 года", 33)
-    label(2308, 62, "ЭТАП  05     /     ВАСИЛЬЕВСКИЙ ОСТРОВ", 21, TEAL, "end", True)
-    label(2308, 117, "Рабочий план застройки и границ", 30, INK, "end")
+    label(2308, 62, "ЭТАП  06     /     ГОРОДСКИЕ КВАРТАЛЫ", 21, TEAL, "end", True)
+    label(2308, 117, "Уплотнение застройки и связи улиц", 30, INK, "end")
     line(70, 156, 2310, 156, INK, 2)
     put('<rect x="70" y="185" width="2240" height="1160" fill="#ecebe4"/>')
     put(
-        '<g clip-path="url(#bounds)"><rect x="70" y="185" width="2240" height="1160" fill="#fbf8ee"/>'
+        '<g clip-path="url(#frame)"><rect x="70" y="185" width="2240" height="1160" fill="#fbf8ee"/>'
     )
     palette = [
         "#fbf8ee",
@@ -239,17 +267,21 @@ def draw():
             put(f'<path fill="{palette[i]}" d="M{" ".join(coords)}Z"/>')
 
     points, roads = atlas.build(collect=collect)
-    assert len(points) == 184 and len(roads) == 1520
+    assert len(points) == 184 + len(w.PLACES)
+    assert len(roads) == 1520 + sum(len(line) - 1 for _, line, _ in w.ROADS)
     put("</g>")
-    put(
-        f'<polygon points="{path(BOUNDARY)}" fill="none" stroke="{TEAL}" stroke-width="3.6" stroke-dasharray="14 8"/>'
-    )
-    for num, name, ring in GAPS:
+    for title, a, b in DIRECTIONS:
+        x, y = xy(a)
+        u, v = xy(b)
         put(
-            f'<polygon points="{path(ring)}" fill="url(#gaps)" stroke="{OCHRE}" stroke-width="1.8"><title>{escape(name)}</title></polygon>'
+            f'<path d="M{x} {y}L{u} {v}" stroke="{TEAL}" stroke-width="3.6" stroke-dasharray="8 4" marker-end="url(#arrow)"><title>{escape(title)}</title></path>'
+        )
+    for num, name, ring in AREAS:
+        put(
+            f'<polygon points="{path(ring)}" fill="#e69f33" fill-opacity=".09" stroke="{OCHRE}" stroke-width="1.9" stroke-dasharray="5 3"><title>{escape(name)}</title></polygon>'
         )
         dot(*xy(tuple(sum(a) / len(a) for a in zip(*ring))), num, OCHRE, 19)
-    for num, name, q, (e, n) in STUBS:
+    for num, name, q, (e, n) in JOINS:
         assert any(
             t == name and abs(x + DX - q[0]) < 1.1 and abs(-y - DY - q[1]) < 1.1
             for t, a, b, c, d in roads
@@ -276,14 +308,14 @@ def draw():
         (420, 2157, "Петроградская сторона"),
         (154, 1416, "Крепость"),
         (-38, 137, "Адмиралтейство"),
-        (-225, -742, "Исаакиевская площадь"),
+        (-160, -742, "Исаакиевская площадь"),
         (1012, 212, "Михайловский дворец"),
         (1160, -663, "Садовая"),
         (1470, -315, "Невский проспект"),
         (2000, 916, "Литейный"),
         (3493, 932, "Таврический сад"),
         (4450, 1524, "Смольный"),
-        (2713, -541, "Знаменская площадь"),
+        (2550, -596, "Знаменская площадь"),
     ]:
         tag(*args)
     x, y = xy((605, 930))
@@ -315,7 +347,7 @@ def draw():
     put(
         f'<path d="M99 547H135" stroke="{TEAL}" stroke-width="3" stroke-dasharray="10 5"/>'
     )
-    label(147, 553, "Предлагаемая граница", 19)
+    label(147, 553, "Возможное продолжение", 19)
     for i in range(2):
         put(
             f'<rect x="{100 + 75 * i}" y="1281" width="75" height="9" stroke="{INK}" fill="{INK if not i else PAPER}"/>'
@@ -325,23 +357,23 @@ def draw():
     label(
         2277,
         1300,
-        "Контур для обсуждения. Игровые ограничения не менялись.",
+        "Стрелки показывают возможное развитие сети улиц.",
         18,
         INK,
         "end",
     )
     line(70, 1372, 2310, 1372, INK, 2)
     for x, title, col in [
-        (74, "ПРОБЕЛЫ ЗАСТРОЙКИ", OCHRE),
-        (816, "КОНЦЫ УЛИЦ", RED),
+        (74, "ЗОНЫ УПЛОТНЕНИЯ", OCHRE),
+        (816, "СОЕДИНЕНИЯ УЛИЦ", RED),
         (1556, "ТРЕБУЕТ СВЕРКИ", BLUE),
     ]:
         label(x, 1421, title, 22, col, bold=True)
-    for i, (num, name, _) in enumerate(GAPS):
+    for i, (num, name, _) in enumerate(AREAS):
         y = 1464 + i * 31
         label(74, y, num, 19, OCHRE, bold=True)
         label(121, y, name, 21)
-    for i, (num, name, *_) in enumerate(STUBS):
+    for i, (num, name, *_) in enumerate(JOINS):
         x, y = 816 + (i // 4) * 343, 1464 + (i % 4) * 37
         label(x, y, num, 19, RED, bold=True)
         label(x + 30, y, name, 18)
@@ -353,7 +385,7 @@ def draw():
     label(
         72,
         1700,
-        "План составлен по общей геометрии обеих карт игры. Штриховка показывает зоны для исследования.",
+        "Обе игровые карты используют единый атлас. Контуры зон на плане ориентировочные.",
         19,
     )
     label(2308, 1700, "© OpenStreetMap contributors · ODbL 1.0", 19, TEAL, "end")

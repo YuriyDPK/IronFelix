@@ -269,7 +269,7 @@ def export(key, batch, origin):
     if explicit_tangents:
         info["tangents"] = True
     print("NEV_EXPORT", key, info["triangles"], len(hulls), batch.apertures, flush=True)
-    if extension in ('Z','L','T','P','V'):
+    if extension in ('Z','L','T','P','V','W'):
         data = asset.data
         bpy.data.objects.remove(asset, do_unlink=True)
         bpy.data.meshes.remove(data)
@@ -277,7 +277,9 @@ def export(key, batch, origin):
 
 
 if extension:
-    if extension == 'V':
+    if extension == 'W':
+        from density import generate
+    elif extension == 'V':
         from vasilyevsky import generate
     elif extension == 'P':
         from peterside import generate

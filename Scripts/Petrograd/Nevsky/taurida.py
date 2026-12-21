@@ -150,9 +150,9 @@ def works():
     return b
 
 
-def reuse_trees(points, xyz, template):
+def reuse_trees(points, xyz, template, *, anchor=None):
     # Reuse the exact BC mesh, hash and collision. Only transforms belong to T.
-    origin = point(*points[0][:2])
+    origin = point(*(anchor if anchor is not None else points[0][:2]))
     x, y, _ = xyz(origin[0] - 200, origin[1] - 26, 0)
     instances = []
     for e, n, yaw, scale in points:

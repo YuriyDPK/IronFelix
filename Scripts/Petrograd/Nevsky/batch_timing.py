@@ -64,7 +64,10 @@ def report(stage):
     work = SAVED / "Continuous" / stage
     stats = {}
     seen_meshes, seen_fields = set(), set()
-    for task in ("Main", "HLOD"):
+    tasks = ["Main", "HLOD"]
+    if (work / ("City" + stage + "Walks.start")).exists():
+        tasks.insert(1, "Walks")
+    for task in tasks:
         item, meshes, fields = measure(work, "City" + stage + task, stage)
         if task == "HLOD":
             item["repeat_meshes"] = len(meshes & seen_meshes)
@@ -79,7 +82,7 @@ def report(stage):
 
 
 if __name__ == "__main__":
-    for key in sys.argv[1:] or ["V"]:
-        if key not in {"L", "T", "P", "V"}:
-            sys.exit("Expected L, T, P or V")
+    for key in sys.argv[1:] or ["W"]:
+        if key not in {"L", "T", "P", "V", "W"}:
+            sys.exit("Expected L, T, P, V or W")
         print(key, json.dumps(report(key)))

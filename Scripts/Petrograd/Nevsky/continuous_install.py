@@ -8,6 +8,9 @@ SAVED = HERE.parents[2] / "Saved"
 
 
 def expected_keys(code):
+    if code == 'P':
+        from peterside_plan import expected
+        return expected()
     if code == 'T':
         from taurida_plan import expected
         return expected()
@@ -79,6 +82,16 @@ def combine(stage):
                 and 0 < replacement["hulls"] < original["hulls"]
             )
             (out / "shore.json").write_text(json.dumps(replacement, indent=2))
+        if code == "P":
+            from peterside_plan import PATCHES
+            original = json.loads((SAVED / "Castle/Build/imported.json").read_text())
+            changes = {}
+            for key in sorted(PATCHES):
+                patch = changes[key] = rows.pop(key)
+                del current["assets"][key]
+                assert patch["location"] == original[key]["location"], key
+                assert 0 < patch["hulls"] < original[key]["hulls"], key
+            (out / "trinity.json").write_text(json.dumps(changes, indent=2))
         full.update(rows)
         manifest["assets"].update(current["assets"])
     for filename, payload in [("manifest", manifest), ("imported", full), ("previous", previous)]:

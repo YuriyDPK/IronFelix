@@ -54,7 +54,32 @@ monuments = {
 }
 
 
+petrograd_monuments = {
+    "FExtPArsenal",
+    "FExtPBoat",
+    "FExtPBrandt",
+    "FExtPCabin",
+    "FExtPCathedral",
+    "FExtPChapel",
+    "FExtPCommandant",
+    "FExtPCrypt",
+    "FExtPEast",
+    "FExtPEngineers",
+    "FExtPFort",
+    "FExtPKshesinskaya",
+    "FExtPMint",
+    "FExtPMosque",
+    "FExtPPeople",
+    "FExtPTrinity",
+    "FExtPWest",
+}
+
+
 def category(key):
+    if key.startswith("FExtPBridge"):
+        return "bridges"
+    if key in petrograd_monuments:
+        return "monuments"
     if key in {"FExtBTheatre","FExtBLibrary","FExtBAnichkov","FExtBEliseev","FExtBBeloselsky","FExtCSheremetev","FExtCShuvalov"}:
         return "monuments"
     if key in {"FExtASenate","FExtASynod","FExtAArch","FExtAPages","FExtABank","FChoir","FGuards","FPost09","FMil27","FKon08D"}:

@@ -9,7 +9,7 @@ import unreal as u
 
 project = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
 stage = os.environ["NEV_ADDITION"]
-assert stage in ("A", "BC", "Z", "L", "T")
+assert stage in ("A", "BC", "Z", "L", "T", "P")
 import sys
 
 sys.path.insert(0, str(project / "Scripts/Petrograd/Nevsky"))
@@ -57,7 +57,7 @@ for k, v in assets.items():
     if "Nevsky_Manual" in map(str, a.tags):
         layers[k] = "manual"
         continue
-    pinned = k.startswith(("DGround", "FPad")) or k in ("FExtBBridge", "FExtCBridge")
+    pinned = k.startswith(("DGround", "FPad", "FExtPBridge")) or k in ("FExtBBridge", "FExtCBridge")
     assert a.get_editor_property("is_spatially_loaded") != pinned, k
     if v.get("shared"):
         assert a.get_path_name() in owners[v["path"]]

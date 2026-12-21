@@ -11,10 +11,22 @@ SAVED = Path(__file__).resolve().parents[3] / "Saved"
 
 def measure(work, name, stage):
     text = (SAVED / "Logs" / (name + ".log")).read_text(errors="replace")
-    matches = re.findall(r"Built static mesh .*?/(SM_Nev_F\w+)\.", text)
+    matches = re.findall(
+        r"Built static mesh .*?/(SM_Nev_(?:F\w+|DGround7_[78]))\.", text
+    )
     district = re.compile(r"SM_Nev_F(?:Pad|Street)?Ext" + re.escape(stage))
-    meshes = {m for m in matches if district.match(m)}
-    fields = re.findall(r"Finished distance field build in [\d.]+s .*?, (SM_Nev_F\w+)", text)
+
+    def belongs(name):
+        return district.match(name) or (
+            stage == "P" and name in {"SM_Nev_DGround7_7", "SM_Nev_DGround7_8"}
+        )
+
+    meshes = {m for m in matches if belongs(m)}
+    fields = re.findall(
+        r"Finished distance field build in [\d.]+s .*?, (SM_Nev_(?:F\w+|DGround7_[78]))",
+        text,
+    )
+    fields = [m for m in fields if belongs(m)]
     data = {
         "meshes_built": len(meshes),
         "fields": len(fields),
@@ -33,7 +45,9 @@ def measure(work, name, stage):
     waiting = re.search(r"NEV_BUILD_PATHS ([\d.]+)", text)
     if waiting:
         data["lock_wait_s"] = float(waiting[1])
-        during = text.partition("CITY_STEP_SECONDS apply")[2].partition("NEV_BUILD_PATHS")[0]
+        during = text.partition("CITY_STEP_SECONDS apply")[2].partition(
+            "NEV_BUILD_PATHS"
+        )[0]
         data["fields_during_wait"] = during.count("Finished distance field build")
     nav = re.search(r"Build total execution time: ([\d.]+)s", text)
     if nav:
@@ -63,7 +77,7 @@ def report(stage):
 
 
 if __name__ == "__main__":
-    for key in sys.argv[1:] or ["T"]:
-        if key not in {"L", "T"}:
-            sys.exit("Expected L or T")
+    for key in sys.argv[1:] or ["P"]:
+        if key not in {"L", "T", "P"}:
+            sys.exit("Expected L, T or P")
         print(key, json.dumps(report(key)))

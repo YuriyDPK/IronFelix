@@ -10,10 +10,10 @@ from isaac_data import survey as south
 from castle_terrain import point as en_point
 from castle import circus_footprints, peter_footprint, survey as castle_survey
 
-latest=os.environ.get('NEV_ADDITION','T')
+latest=os.environ.get('NEV_ADDITION','P')
 # Expand the canvas at constant metres per pixel. The world origin stays fixed.
 size,span,origin=(5632,4048,(982,-90)) if latest in ('Z','L') else (4096,2944,(322,-90))
-if latest=='T':size,span,origin=8192,5888,(1840,-455)
+if latest in ('T','P'):size,span,origin=8192,5888,(1840,-455)
 angle=math.radians(13.3)
 c,s=math.cos(angle),math.sin(angle)
 def project(point):
@@ -193,7 +193,7 @@ def build(include_castle=True):
                 stroke([en_point(*p) for p in (path[0],path[-1])],1.77,street)
         from continuous_plan import ADDITIONS, TITLES, STAGES, rings, gates, roads as extensions, gallery, arcade
         from continuous_plan import DECKS, GARDENS, MONUMENT, PATHS, surveyed, shore
-        upto=STAGES[-1] if latest in ('Z','L','T') else latest[-1]
+        upto=STAGES[-1] if latest in ('Z','L','T','P') else latest[-1]
         assert upto in tuple(STAGES)
         for stage in STAGES[:STAGES.index(upto)+1]:
             for ring in shore(stage)[1]:poly([en_point(*v) for v in ring],water)
@@ -225,7 +225,7 @@ def build(include_castle=True):
             if stage=='A':
                 stroke([en_point(*v) for v in gallery()],3.75,street)
                 stroke([en_point(*v) for v in arcade()],1.3,monument)
-        if latest in ('Z','L','T'):
+        if latest in ('Z','L','T','P'):
             from znamenskaya_plan import LOTS as parcels, rings as outlines, gates as portals
             from znamenskaya_plan import CHURCH, MONUMENT as rider, ROADS, SQUARE
             from north_plan import strip
@@ -251,7 +251,7 @@ def build(include_castle=True):
                               ((2131,-511),'Дом Юсуповой'),((1991,-513),'Литейный проспект'),
                               ((2754,-747),'Знаменская площадь')]:
                 label(en_point(*pos),title,'Декабрь 1917 года. Реконструкция, размеры уточняются.')
-        if latest in ('L','T'):
+        if latest in ('L','T','P'):
             import liteiny_plan as district
             poly(line_en(district.WATER), water)
             for title,path,width in district.ROADS:
@@ -267,7 +267,7 @@ def build(include_castle=True):
                 for path in district.gates(key):stroke(line_en(path),1.77,street)
             for title,pos in district.TITLES.values():
                 label(en_point(*pos),title,'Литейная часть, декабрь 1917 года. Реконструкция.')
-        if latest=='T':
+        if latest in ('T','P'):
             import taurida_plan as t
             poly(line_en(t.WATER),water)
             poly(line_en(t.GARDEN),park)
@@ -291,6 +291,42 @@ def build(include_castle=True):
                 for path in t.gates(key):stroke(line_en(path),1.77,street)
             for title,pos in [*t.TITLES.values(),*t.PLACES]:
                 label(en_point(*pos),title,'Декабрь 1917 года. Реконструкция, размеры уточняются.')
+        if latest == 'P':
+            import peterside_plan as side
+            poly(line_en(side.WET[2]), water)
+            poly(line_en(side.LAND[0]), paper)
+            for loop in side.WET[:2]:
+                poly(line_en(loop), water)
+            for loop, colour in zip(side.LAND[1:], (park, court)):
+                poly(line_en(loop), colour)
+            for shell, *holes in side.FORT.values():
+                poly(line_en(shell), edge)
+                for hole in holes:
+                    poly(line_en(hole), court)
+            for path in side.PATHS:
+                stroke(line_en(path), 1.39, street)
+            for title, a, b, width in side.BRIDGES.values():
+                line = line_en([a, b])
+                stroke(line, width/2, bridge)
+                roads.append([title, *project(line[0]), *project(line[1])])
+            for title, path, width in side.ROADS:
+                line = line_en(path)
+                stroke(line, width/2, street)
+                for a, b in zip(line, line[1:]):
+                    roads.append([title, *project(a), *project(b)])
+            for group in side.GATES.values():
+                for a, b, title in group:
+                    stroke(line_en([a, b]), 2.82, street)
+            for key in side.LOTS:
+                outer, *holes = [line_en(r) for r in side.rings(key)]
+                poly(outer, monument if key[5:] in side.TITLES else block)
+                stroke(outer+[outer[0]], .54, edge)
+                for hole in holes:
+                    poly(hole, court)
+                for path in side.gates(key):
+                    stroke(line_en(path), 1.77, street)
+            for title, pos in [*side.TITLES.values(), *side.PLACES]:
+                label(en_point(*pos), title, 'Петроградская сторона, декабрь 1917 года. Реконструкция.')
     out=root/'Saved/Interface'
     out.mkdir(exist_ok=True,parents=True)
     data=b''.join(b'\0'+row for row in image)

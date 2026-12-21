@@ -37,7 +37,7 @@ def preflight():
     stage = os.getenv("NEV_ADDITION")
     base = SAVED / "Infill/Build"
     if stage:
-        assert stage in ("A", "BC", "Z", "L", "T")
+        assert stage in ("A", "BC", "Z", "L", "T", "P")
         base = SAVED / "Continuous" / stage / "Full"
     new = json.loads((base / "imported.json").read_text())
     assert not accepted.intersection(new)
@@ -82,9 +82,12 @@ def preflight():
         if k in north:
             info = north[k]
             paths={info["path"]}
-            if stage in ("BC", "Z", "L", "T") and k=="DGround13_0":
+            if stage in ("BC", "Z", "L", "T", "P") and k=="DGround13_0":
                 assert "Nevsky_Manual" not in map(str,a.tags)
                 paths.add(json.loads((base/"shore.json").read_text())["path"])
+            if stage == "P" and k in ("DGround7_7", "DGround7_8"):
+                assert "Nevsky_Manual" not in map(str,a.tags)
+                paths.add(json.loads((base/"trinity.json").read_text())[k]["path"])
             assert comp.static_mesh.get_path_name().split(".")[0] in paths,k
             loc = info["location"]
             count = len(info.get("instances", [None]))
@@ -135,7 +138,7 @@ def support(verify=False):
     required = GROUND | DECKS | {k for k in rows if k.startswith(("DGround", "DApproach"))}
     assert len(required) == 130 and required <= set(rows)
     required.update({"FExtBBridge","FExtCBridge"} & rows.keys())
-    required.update(k for k in rows if k.startswith("FPad"))
+    required.update(k for k in rows if k.startswith(("FPad", "FExtPBridge")))
     changed = 0
     for k in sorted(required):
         a = rows[k]

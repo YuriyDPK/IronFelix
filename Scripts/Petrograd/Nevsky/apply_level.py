@@ -53,7 +53,7 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
 )
 addition = os.getenv("NEV_ADDITION")
 if addition:
-    assert infill and addition in ("A","BC","Z","L","T")
+    assert infill and addition in ("A","BC","Z","L","T","P")
     root = root.parents[1] / "Continuous" / addition / "Full"
 tag = (
     "IronFelix_Infill" if infill else "IronFelix_Castle"
@@ -150,20 +150,25 @@ def apply():
     data = json.loads((root / "imported.json").read_text())
     manifest = json.loads((root / "manifest.json").read_text())["assets"]
     assert {k: {x: y for x, y in d.items() if x != "path"} for k, d in data.items()} == manifest
+    banks=[]
     if infill:
         assert target == base + "Main/Petrograd_Blockout" and not os.getenv("NEV_ONLY")
         assert all(k.startswith("F") for k in data) and "FVolynGround" in data
         assert {"FGuards","FChoir","FMil27","FPost09","FMoika12"} <= set(data)
         policy = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Streaming/infill_policy.py"))
         existing=policy["preflight"]()
-        if addition in ("BC","Z","L","T"):
-            patch=json.loads((root/"shore.json").read_text())
-            bank=existing["DGround13_0"]
-            bank_mesh=lib.load_asset(patch["path"])
-            assert bank_mesh and lib.get_metadata_tag(bank_mesh,"NevskySource")==patch["hash"]
-            assert (bank.get_actor_location()-u.Vector(*patch["location"])).length()<.5
-            assert (bank.get_actor_scale3d()-u.Vector(1,1,1)).length()<.001
-            assert max(abs(getattr(bank.get_actor_rotation(),n)) for n in ("yaw","pitch","roll"))<.01
+        if addition in ("BC","Z","L","T","P"):
+            patches={"DGround13_0":json.loads((root/"shore.json").read_text())}
+            if addition == "P":
+                patches.update(json.loads((root/"trinity.json").read_text()))
+            for k,patch in patches.items():
+                bank=existing[k]
+                bank_mesh=lib.load_asset(patch["path"])
+                assert bank_mesh and lib.get_metadata_tag(bank_mesh,"NevskySource")==patch["hash"]
+                assert (bank.get_actor_location()-u.Vector(*patch["location"])).length()<.5
+                assert (bank.get_actor_scale3d()-u.Vector(1,1,1)).length()<.001
+                assert max(abs(getattr(bank.get_actor_rotation(),n)) for n in ("yaw","pitch","roll"))<.01
+                banks.append((bank,bank_mesh,patch))
     elif castle:
         assert all(k.startswith("D") for k in data)
         assert {"D01", "D10", "D11", "D12", "D15", "D16", "D17", "DEngineer6", "DKlenovaya2", "DStables", "DFokin", "DCircus", "DApproachEast", "DApproachSouth"} <= data.keys()
@@ -381,9 +386,9 @@ def apply():
             west = -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
             east = 179000 if 'FExtCSheremetev' in data else 170000
             south = x0
-            north = 227000 if addition == "T" else 155000 if addition == "L" else 141000
-            if addition in ("Z", "L", "T"):
-                east, south = (482000 if addition == "T" else 289000), min(x0, -98000)
+            north = 252000 if addition == "P" else 227000 if addition == "T" else 155000 if addition == "L" else 141000
+            if addition in ("Z", "L", "T", "P"):
+                east, south = (482000 if addition in ("T", "P") else 289000), min(x0, -98000)
             if x1 < north - .1 or y1 < east - 0.1 or y0 > west + 0.1 or x0 > south + 0.1:
                 x0 = south
                 y0 = min(y0, west)
@@ -393,7 +398,9 @@ def apply():
                 nav.set_actor_scale3d(u.Vector((x1-x0)/200,(y1-y0)/200,scale.z))
                 original[nav.get_path_name()] = index()[2][nav.get_path_name()]
         support_changes = policy["support"]() if infill else 0
-        if addition in ("BC","Z","L","T") and bank.static_mesh_component.static_mesh!=bank_mesh:
+        for bank,bank_mesh,patch in banks:
+            if bank.static_mesh_component.static_mesh == bank_mesh:
+                continue
             bank.modify()
             comp=bank.static_mesh_component
             comp.modify()
@@ -463,7 +470,7 @@ def tick(dt):
             # BuildPaths returns immediately in that case, even with a clean MapCheck.
             world = editor.get_editor_world()
             if infill and u.NavigationSystemV1.is_navigation_being_built_or_locked(world):
-                if t > (3600 if addition in ("L","T") else 1800):
+                if t > (3600 if addition in ("L","T","P") else 1800):
                     raise TimeoutError("Navigation still busy or locked after the batch timeout")
                 return
             print("NEV_BUILD_PATHS", round(t, 2))

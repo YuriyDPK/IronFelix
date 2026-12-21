@@ -17,8 +17,8 @@ if not __debug__:
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[2]
 SAVED = PROJECT / "Saved"
-STAGE = os.environ.get("NEV_ADDITION", "T")
-if STAGE not in ("BC", "Z", "L", "T"):
+STAGE = os.environ.get("NEV_ADDITION", "P")
+if STAGE not in ("BC", "Z", "L", "T", "P"):
     raise ValueError(f"No development recipe for {STAGE!r}")
 WORK = SAVED / "Continuous" / STAGE
 BUILD = WORK / "Build"
@@ -95,17 +95,17 @@ def prepare():
             "architecture",
         )
     ]
-    if STAGE in ("Z", "L", "T"):
+    if STAGE in ("Z", "L", "T", "P"):
         inputs.extend([HERE / "znamenskaya_plan.py", HERE / "parcel_plan.py"])
     else:
         inputs.remove(HERE / "znamenskaya.json")
-    architecture = [HERE / "znamenskaya.py"] if STAGE in ("Z", "L", "T") else []
-    if STAGE in ("L", "T"):
+    architecture = [HERE / "znamenskaya.py"] if STAGE in ("Z", "L", "T", "P") else []
+    if STAGE in ("L", "T", "P"):
         inputs.append(HERE / "liteiny_plan.py")
         architecture.append(HERE / "liteiny.py")
     else:
         inputs.remove(HERE / "liteiny.json")
-    if STAGE == "T":
+    if STAGE in ("T", "P"):
         inputs.extend([HERE / "taurida_plan.py", HISTORY / "Taurida_preparation.geojson"])
         architecture.extend([
             HERE / "taurida.py", HERE / "taurida_landmarks.py", HERE / "east_landmarks.py",
@@ -113,6 +113,11 @@ def prepare():
         ])
     else:
         inputs.remove(HERE / "taurida.json")
+    if STAGE == "P":
+        inputs.append(HERE / "peterside_plan.py")
+        architecture.extend([HERE / "peterside.py", HERE / "peterside_landmarks.py"])
+    else:
+        inputs.remove(HERE / "peterside.json")
     generated = [BUILD / "manifest.json", BUILD / "cache.json"]
     plans = [SAVED / "Interface/Atlas.json", SAVED / "Interface/T_CityPlan.png"]
     py = [sys.executable, "-B"]
@@ -153,15 +158,20 @@ def prepare():
             [py + [ATLAS]],
         )
         results = dict(geometry=mesh.result(), atlas=maps)
-    if STAGE in ("Z", "L", "T"):
+    if STAGE in ("Z", "L", "T", "P"):
         tests = {
             "Z": ["test_znamenskaya"],
             "L": ["test_liteiny", "test_znamenskaya.ZnamenskayaTests.test_vaults"],
             "T": ["test_taurida", "test_liteiny.LiteinyTests.test_atlas"],
+            "P": ["test_peterside", "test_taurida.TauridaTests.test_atlas"],
         }[STAGE]
         test_inputs = [HERE / (name.split(".")[0] + ".py") for name in tests]
         if STAGE == "T":
             test_inputs.append(SAVED / "Continuous/L/Full/imported.json")
+        if STAGE == "P":
+            test_inputs.extend([
+                SAVED / "Continuous/T/Full/imported.json", SAVED / "Castle/Build/imported.json"
+            ])
         # The previous coverage raster stops at the Fontanka. Test the new
         # survey directly in EN instead of clipping it to that rectangle.
         results["checks"] = run(

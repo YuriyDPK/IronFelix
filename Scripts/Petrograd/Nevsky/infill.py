@@ -186,6 +186,30 @@ def make(key, roof, slab):
     return batch
 
 
+def edge_pad(key, ring, slab):
+    bed = Batch()
+    slab(bed, [drawn(ring)], -0.55, -0.044, EARTH, True)
+    if key == "FPadMil":
+        from infill_plan import palace_seam
+        from north_surfaces import quay
+        from modules import RIVER
+
+        bank, water, (start, end, width) = palace_seam()
+        slab(bed, [drawn(water)], -3.84, -3.72, RIVER, False)
+        for a, b in zip(bank, bank[1:]):
+            quay(Wall(bed, point(*a), point(*b)))
+        # Match north_surfaces: 13 m carriageway, 2.15 m footways starting
+        # 6 m inside the first segment. Only the missing interval is filled.
+        road = Wall(bed, point(*start), point(*end))
+        half = width / 2
+        road.block(0, road.length, -half, half, -.10, .014, PAVING, True)
+        for side in (-1, 1):
+            d = side * half
+            road.block(0, road.length + 6, *sorted((d, d + side * 2.15)), -.12, .106, PLASTER, True)
+            road.block(0, road.length + 6, d - .115, d + .115, .08, .14, STONE)
+    return bed
+
+
 def generate(export, roof, slab, xyz):
     result = {k: export(k, make(k, roof, slab), point(*walls(k)[0][0])) for k in LOTS}
     # Surface ribbons already have structural ground below. Never layer wheel colliders.
@@ -193,9 +217,7 @@ def generate(export, roof, slab, xyz):
     slab(support, [drawn(apron())], -0.55, -0.046, PAVING, True)
     result["FVolynGround"] = export("FVolynGround", support, point(450, 103))
     for key, ring in edge_support().items():
-        slab_batch = Batch()
-        slab(slab_batch, [drawn(ring)], -0.55, -0.044, EARTH, True)
-        result[key] = export(key, slab_batch, point(*ring[0]))
+        result[key] = export(key, edge_pad(key, ring, slab), point(*ring[0]))
     for key, ring in quarter_ground().items():
         bed = Batch()
         slab(bed, [drawn(ring)], -0.58, -0.052, EARTH, True)

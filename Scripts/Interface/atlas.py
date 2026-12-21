@@ -124,6 +124,10 @@ def build(include_castle=True, collect=None):
         north=survey()
         for rings in geography()[1]:
             poly(drawing_rings(rings)[0],water)
+        from infill_plan import palace_seam
+        _, river_joint, (west, east, width) = palace_seam()
+        poly([en_point(*v) for v in river_joint], water)
+        stroke([en_point(*west), en_point(*east)], width / 2, street)
         for ref in ('D02','D03'):
             poly(drawing_rings(north[ref])[0],park)
         poly(drawing_rings(north['D04'])[0],water)
@@ -387,6 +391,8 @@ def build(include_castle=True, collect=None):
                     stroke(line_en(path), 1.77, street)
             for title, pos in infill_w.PLACES:
                 label(en_point(*pos), title, 'Петроград, декабрь 1917 года. Реконструкция, размеры ориентировочные.')
+    if include_castle:
+        roads.append(['Дворцовая набережная', *project(en_point(*west)), *project(en_point(*east))])
     if collect is not None:
         return points, roads
     out=root/'Saved/Interface'

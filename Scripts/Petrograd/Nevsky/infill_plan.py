@@ -187,6 +187,25 @@ def apron():
     return [(434.5, 15), (500, 15), (500, 212), (404, 212)] + [local(bank[i]) for i in range(324, 331)]
 
 
+@lru_cache(None)
+def palace_seam():
+    """Shared surveyed bank, missing river surface and western road extension (EN metres)."""
+    from north_plan import geography, road_axes, point
+    from palace_data import survey
+
+    coast = source()["r2599821"]["geometry"]["coordinates"][0]
+    bank = [local(p) for p in coast[1528:1539]]
+    land, _, parapets = geography()
+    assert bank[:2] == land[1][0][-2:] and bank[0] == parapets[-1][-1]
+    assert dist(bank[-1], point(*survey()["Neva"][-1])) < .001
+    # Underlap the three existing sheets of water. Do not extend the land over the river.
+    water = bank[1:] + [(342, 811), (441, 792)]
+    road, width = next((p, w) for name, p, w in road_axes() if name == "Дворцовая набережная")
+    a, b = road[:2]
+    start = tuple(x + 24 * (x - y) / dist(a, b) for x, y in zip(a, b))
+    return bank, water, (start, a, width)
+
+
 def edge_support():
     # Extend beneath the old cut edges, without overlaying navigable water.
     return {
@@ -202,7 +221,9 @@ def edge_support():
         ],
         "FPadCanal": [(548, -514), (555, -630), (597, -616), (653, -584), (682, -566), (688, -537)],
         "FPadSad": [(1273, -337), (1390, -362), (1468, -315), (1498, -60), (1480, -38), (1332, -48)],
-        "FPadMil": [(436, 698), (446, 698), (446, 705), (436, 705)],
+        # Retain the accepted pivot. Extend the old 10x7 m apron to the actual bank.
+        "FPadMil": [(436, 698), (446, 698), (446, 705), (439.2, 725.5),
+                    *palace_seam()[0][1:], (425.2, 717.95)],
         "FPadQuay": [(469, 9), (494, 9), (494, 21), (469, 21)],
     }
 

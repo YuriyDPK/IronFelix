@@ -26,10 +26,15 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
 if sector=="castle" and os.getenv("NEV_PREVIEW")=="1":
     root = root.parent / "Preview"
 stage = os.getenv("NEV_ADDITION")
+if os.getenv("NEV_QUAY") == "1":
+    assert sector == "infill" and not stage
+    root = root.parents[1] / "QuayFix/Build"
 if stage:
     assert sector == "infill" and stage in ("A","BC","Z","L","T","P","V","W")
     root = root.parents[1] / "Continuous" / stage / "Build"
 manifest = json.loads((root / "manifest.json").read_text())
+if os.getenv("NEV_QUAY") == "1":
+    assert set(manifest["assets"]) == {"FPadMil"}
 if stage:
     import sys
     sys.path.insert(0,str(root.parents[3]/"Scripts/Petrograd/Nevsky"))

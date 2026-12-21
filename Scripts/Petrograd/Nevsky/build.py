@@ -37,7 +37,11 @@ OUT = HERE.parents[2] / (
     )
 )
 extension = next((v.split("=")[1] for v in sys.argv if v.startswith("extend=")), None)
-if extension:
+quay_only = "quay-fix" in sys.argv
+if quay_only:
+    assert infill and not extension
+    OUT = HERE.parents[2] / "Saved/QuayFix/Build"
+elif extension:
     from continuous_plan import BATCHES
     assert infill and extension in BATCHES
     OUT = HERE.parents[2] / "Saved/Continuous" / extension / "Build"
@@ -276,7 +280,11 @@ def export(key, batch, origin):
     return info
 
 
-if extension:
+if quay_only:
+    from infill import edge_pad, edge_support, point
+    ring = edge_support()["FPadMil"]
+    manifest = {"FPadMil": export("FPadMil", edge_pad("FPadMil", ring, slab), point(*ring[0]))}
+elif extension:
     if extension == 'W':
         from density import generate
     elif extension == 'V':
@@ -336,10 +344,10 @@ else:
     manifest["Shore"] = export("Shore", ground, (200, 26))
     manifest["Bridge"] = export("Bridge", crossing, (430, 26))
 (OUT / "manifest.json").write_text(json.dumps(dict(assets=manifest, palette=dict(PALETTE)), indent=2))
-if not extension:
+if not extension and not quay_only:
     bpy.ops.wm.save_as_mainfile(filepath=str(OUT / "Nevsky.blend"))
 
 # Refresh the shared plan once per sector export, outside the game loop.
 import runpy
-if not extension and "preview" not in sys.argv:
+if not extension and not quay_only and "preview" not in sys.argv:
     runpy.run_path(str(HERE.parents[1] / "Interface" / "atlas.py"))["build"]()

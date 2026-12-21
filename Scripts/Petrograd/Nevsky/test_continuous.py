@@ -54,7 +54,7 @@ class ContinuousTests(unittest.TestCase):
                 receipt = set(json.loads((folder / "installed.json").read_text()))
                 self.assertLessEqual(previous, receipt)
                 self.assertLessEqual(receipt, rows.keys())
-            self.assertTrue(keys.isdisjoint(previous))
+            self.assertEqual(keys & previous, {"FPadExtPN2_4"} if stage == "V" else set())
             base = json.loads((SAVED / "Infill/Build/imported.json").read_text())
             self.assertEqual({k: rows[k] for k in base}, base)
 

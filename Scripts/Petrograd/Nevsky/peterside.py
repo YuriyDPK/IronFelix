@@ -128,10 +128,10 @@ def bridge(key):
     return b
 
 
-def near_bridge(a, b, margin=0):
+def near_bridge(a, b, margin=0, decks=None):
     # Split long edges where necessary so only the deck mouths interrupt the rail.
     x, y = [(u + v) / 2 for u, v in zip(a, b)]
-    for _, c, d, w in p.BRIDGES.values():
+    for _, c, d, w in (decks or p.BRIDGES).values():
         dx, dy = [(v - u) / dist(c, d) for u, v in zip(c, d)]
         if (
             -3 - margin < (x - c[0]) * dx + (y - c[1]) * dy < dist(c, d) + 3 + margin
@@ -141,10 +141,13 @@ def near_bridge(a, b, margin=0):
     return False
 
 
-def terrain(slab):
+def terrain(slab, district=p, extra=None, selected=None):
+    decks = {**district.BRIDGES, **(extra or {})}
     batches = {}
-    for xy, polys in p.pads().items():
+    for xy, polys in district.pads().items():
         b = batches[xy] = Batch()
+        if selected and xy != selected:
+            continue
         for tile in polys:
             slab(b, drawing_rings(tile), -0.485, -0.035, ROAD, True)
 
@@ -156,14 +159,16 @@ def terrain(slab):
             else batches[min(batches, key=lambda k: dist(k, idx))]
         )
 
-    for j, r in enumerate(p.BANKS):
-        for (x, y), a, c in divide(r + [r[0]] if j else r):
+    for j, r in enumerate(district.BANKS):
+        for (x, y), a, c in divide(r + [r[0]] if j and district is p else r):
             b = cell(x, y)
+            if selected and b is not batches[selected]:
+                continue
             w = Wall(b, point(*a), point(*c))
             w.block(-0.012, w.length + 0.012, -0.19, 0.19, -3.92, 0.025, SLATE)
             steps = (
                 ceil(w.length / 2.5)
-                if near_bridge(a, c, w.length / 2)
+                if near_bridge(a, c, w.length / 2, decks)
                 else 1
             )
             for i in range(steps):
@@ -171,7 +176,7 @@ def terrain(slab):
                     tuple(s + (t - s) * m / steps for s, t in zip(a, c))
                     for m in (i, i + 1)
                 ]
-                if near_bridge(u, v):
+                if near_bridge(u, v, decks=decks):
                     continue
                 rail = Wall(b, point(*u), point(*v))
                 if not j and u[0] > 700:
@@ -187,7 +192,7 @@ def terrain(slab):
                         rail.block(
                             q - 0.065, q + 0.065, -0.076, 0.076, 0.23, 1.04, SLATE
                         )
-    for i, (_, r, w) in enumerate(p.ROADS + [("", r, 2.78) for r in p.PATHS]):
+    for i, (_, r, w) in enumerate(district.ROADS + [("", r, 2.78) for r in district.PATHS]):
         # Mitre the individual road edges rather than clipping across a concave junction.
         path = strip(r, w)
         z = 0.011 + i * 0.00048
@@ -195,6 +200,8 @@ def terrain(slab):
             x = int((a[0] + c[0]) // (2 * TILE))
             y = int((a[1] + c[1]) // (2 * TILE))
             b = cell(x, y)
+            if selected and b is not batches[selected]:
+                continue
             q = [path[k], path[k + 1], path[-k - 2], path[-k - 1]]
             b.face([(*point(*v), z) for v in q], PAVING if w >= 4 else EARTH)
             if w > 5:

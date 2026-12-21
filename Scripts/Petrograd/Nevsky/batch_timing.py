@@ -12,18 +12,20 @@ SAVED = Path(__file__).resolve().parents[3] / "Saved"
 def measure(work, name, stage):
     text = (SAVED / "Logs" / (name + ".log")).read_text(errors="replace")
     matches = re.findall(
-        r"Built static mesh .*?/(SM_Nev_(?:F\w+|DGround7_[78]))\.", text
+        r"Built static mesh .*?/(SM_Nev_(?:F\w+|DGround7_[78]|PQuay))\.", text
     )
     district = re.compile(r"SM_Nev_F(?:Pad|Street)?Ext" + re.escape(stage))
 
     def belongs(name):
         return district.match(name) or (
+            stage == "V" and name in {"SM_Nev_PQuay", "SM_Nev_FPadExtPN2_4"}
+        ) or (
             stage == "P" and name in {"SM_Nev_DGround7_7", "SM_Nev_DGround7_8"}
         )
 
     meshes = {m for m in matches if belongs(m)}
     fields = re.findall(
-        r"Finished distance field build in [\d.]+s .*?, (SM_Nev_(?:F\w+|DGround7_[78]))",
+        r"Finished distance field build in [\d.]+s .*?, (SM_Nev_(?:F\w+|DGround7_[78]|PQuay))",
         text,
     )
     fields = [m for m in fields if belongs(m)]
@@ -77,7 +79,7 @@ def report(stage):
 
 
 if __name__ == "__main__":
-    for key in sys.argv[1:] or ["P"]:
-        if key not in {"L", "T", "P"}:
-            sys.exit("Expected L, T or P")
+    for key in sys.argv[1:] or ["V"]:
+        if key not in {"L", "T", "P", "V"}:
+            sys.exit("Expected L, T, P or V")
         print(key, json.dumps(report(key)))

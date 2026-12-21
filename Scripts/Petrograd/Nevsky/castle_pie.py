@@ -120,6 +120,15 @@ if series == "cityT":
         ("Cathedral", (4528, 1295), 90, 19, ((4378, 1259), (4592, 1295))),
     ]
 
+if series == "cityV":
+    views = [
+        ("PalaceBridge", (-168, 344), -37, 5, ((-128, 289), (-327, 583))),
+        ("Exchange", (-308, 736), -111, 6, ((-420, 800), (-330, 1262))),
+        ("Kunstkamera", (-421, 446), -47, 16, ((-335, 557), (-1001, 99))),
+        ("Andrew", (-1600, 230), -24, 14, ((-1206, 464), (-1665, 275))),
+        ("Nicholas", (-1206, -409), -26, 3, ((-974, -314), (-1386, -90))),
+    ]
+
 if series == "cityP":
     views = [
         ("Trinity", (955, 1026), -23, 4, ((962, 997), (720, 1583))),
@@ -161,12 +170,12 @@ if series == "quarter_turn":
 # initial viewport while PIE already answers physics and navigation queries.
 retake = set(filter(None, os.getenv("NEV_RECAPTURE", "").split(",")))
 if retake:
-    assert series in ("cityL", "cityT", "cityP") and retake <= {item[0] for item in views}
+    assert series in ("cityL", "cityT", "cityP", "cityV") and retake <= {item[0] for item in views}
     views = [item for item in views if item[0] in retake]
 
 
 def settle_seconds():
-    if series in ("cityT", "cityP"):
+    if series in ("cityT", "cityP", "cityV"):
         return 36 if view == 0 else 14
     if series == "cityL":
         return 36 if view == 0 else (16 if retake else 8)
@@ -243,7 +252,7 @@ def tick(_):
                 command('Shot filename="' + str(output / (name + "_turn.png")) + '" -nosuffix')
             go("settle")
         elif stage == "settle" and elapsed > settle_seconds():
-            if view < 4 and series not in ("detail", "quarter_turn", "cityBC", "cityZ", "cityL", "cityT", "cityP"):
+            if view < 4 and series not in ("detail", "quarter_turn", "cityBC", "cityZ", "cityL", "cityT", "cityP", "cityV"):
                 print("NORTH_SAMPLE", series, views[view][0])
                 command("csvprofile start")
                 go("capture")

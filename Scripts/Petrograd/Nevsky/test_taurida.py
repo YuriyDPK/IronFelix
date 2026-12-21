@@ -97,8 +97,8 @@ class TauridaTests(unittest.TestCase):
 
     def test_atlas(self):
         atlas = json.loads((SAVED / "Interface/Atlas.json").read_text())
-        self.assertEqual(8192 / atlas["span"], 32 / 23)
         names = {p[2] for p in atlas["points"]}
+        self.assertEqual(atlas["span"], 7296 if "Биржевой мост" in names else 5888)
         self.assertTrue({v[0] for v in [*t.TITLES.values(), *t.PLACES]} <= names)
         roads = set(map(tuple, atlas["roads"]))
         for name, path, _ in t.ROADS:

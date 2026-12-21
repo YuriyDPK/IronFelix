@@ -37,7 +37,7 @@ def preflight():
     stage = os.getenv("NEV_ADDITION")
     base = SAVED / "Infill/Build"
     if stage:
-        assert stage in ("A", "BC", "Z", "L", "T", "P")
+        assert stage in ("A", "BC", "Z", "L", "T", "P", "V")
         base = SAVED / "Continuous" / stage / "Full"
     new = json.loads((base / "imported.json").read_text())
     assert not accepted.intersection(new)
@@ -52,15 +52,22 @@ def preflight():
         installed = set(json.loads(receipt.read_text())) if receipt.exists() else previous
         assert previous <= installed <= new.keys(), "Refusing to remove installed actors"
         assert actual in (accepted | installed, accepted | set(new)), "Partial generation"
+        island = json.loads((base / "island.json").read_text()) if stage == "V" else None
         for k in previous:
             a = rows[k]
+            if island and k == "FPadExtPN2_4":
+                assert "Nevsky_Manual" not in map(str, a.tags)
+                assert (a.get_actor_location() - u.Vector(*new[k]["location"])).length() < 0.5
             if "Nevsky_Manual" in map(str, a.tags):
                 continue
             comp = (a.static_mesh_component if isinstance(a, u.StaticMeshActor)
                     else a.get_component_by_class(u.InstancedStaticMeshComponent))
             if "instances" in new[k]:
                 assert comp.get_instance_count() == len(new[k]["instances"]), k
-            assert comp.static_mesh.get_path_name().split(".")[0] == new[k]["path"], k
+            paths = {new[k]["path"]}
+            if island and k == "FPadExtPN2_4":
+                paths.add(island["prior_pad"]["path"])
+            assert comp.static_mesh.get_path_name().split(".")[0] in paths, k
     elif actual not in (accepted, accepted | set(new)):
         if any(k.startswith("FBlock") for k in new):
             previous = {k for k in new if not k.startswith(("FBlock", "FPadr", "FStreetMore"))}
@@ -82,10 +89,10 @@ def preflight():
         if k in north:
             info = north[k]
             paths={info["path"]}
-            if stage in ("BC", "Z", "L", "T", "P") and k=="DGround13_0":
+            if stage in ("BC", "Z", "L", "T", "P", "V") and k=="DGround13_0":
                 assert "Nevsky_Manual" not in map(str,a.tags)
                 paths.add(json.loads((base/"shore.json").read_text())["path"])
-            if stage == "P" and k in ("DGround7_7", "DGround7_8"):
+            if stage in ("P", "V") and k in ("DGround7_7", "DGround7_8"):
                 assert "Nevsky_Manual" not in map(str,a.tags)
                 paths.add(json.loads((base/"trinity.json").read_text())[k]["path"])
             assert comp.static_mesh.get_path_name().split(".")[0] in paths,k
@@ -93,7 +100,13 @@ def preflight():
             count = len(info.get("instances", [None]))
         else:
             info = subset[k]
-            assert comp.static_mesh.get_path_name() == info["parts"][0]["path"], k
+            if stage == "V" and k == "PQuay":
+                assert "Nevsky_Manual" not in map(str, a.tags)
+                assert comp.static_mesh.get_path_name().split(".")[0] in {
+                    info["parts"][0]["path"].split(".")[0], island[k]["path"]
+                }
+            else:
+                assert comp.static_mesh.get_path_name() == info["parts"][0]["path"], k
             loc = info["pivot"]
             count = info["parts"][0]["instances"]
         assert (a.get_actor_location() - u.Vector(*loc)).length() < 0.5, k
@@ -138,7 +151,7 @@ def support(verify=False):
     required = GROUND | DECKS | {k for k in rows if k.startswith(("DGround", "DApproach"))}
     assert len(required) == 130 and required <= set(rows)
     required.update({"FExtBBridge","FExtCBridge"} & rows.keys())
-    required.update(k for k in rows if k.startswith(("FPad", "FExtPBridge")))
+    required.update(k for k in rows if k.startswith(("FPad", "FExtPBridge", "FExtVBridge")))
     changed = 0
     for k in sorted(required):
         a = rows[k]

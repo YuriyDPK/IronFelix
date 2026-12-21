@@ -53,7 +53,7 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
 )
 addition = os.getenv("NEV_ADDITION")
 if addition:
-    assert infill and addition in ("A","BC","Z","L","T","P")
+    assert infill and addition in ("A","BC","Z","L","T","P","V")
     root = root.parents[1] / "Continuous" / addition / "Full"
 tag = (
     "IronFelix_Infill" if infill else "IronFelix_Castle"
@@ -157,10 +157,12 @@ def apply():
         assert {"FGuards","FChoir","FMil27","FPost09","FMoika12"} <= set(data)
         policy = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Streaming/infill_policy.py"))
         existing=policy["preflight"]()
-        if addition in ("BC","Z","L","T","P"):
+        if addition in ("BC","Z","L","T","P","V"):
             patches={"DGround13_0":json.loads((root/"shore.json").read_text())}
-            if addition == "P":
+            if addition in ("P", "V"):
                 patches.update(json.loads((root/"trinity.json").read_text()))
+            if addition == "V":
+                patches["PQuay"]=json.loads((root/"island.json").read_text())["PQuay"]
             for k,patch in patches.items():
                 bank=existing[k]
                 bank_mesh=lib.load_asset(patch["path"])
@@ -382,13 +384,13 @@ def apply():
             p, scale = nav.get_actor_location(), nav.get_actor_scale3d()
             x0,y0 = p.x-scale.x*100,p.y-scale.y*100
             x1,y1 = p.x+scale.x*100,p.y+scale.y*100
-            # The survey now reaches 745 m west of the common EN origin.
-            west = -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
+            # Retain existing bounds and cover the western end of the Lines.
+            west = -248000 if addition == "V" else -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
             east = 179000 if 'FExtCSheremetev' in data else 170000
             south = x0
-            north = 252000 if addition == "P" else 227000 if addition == "T" else 155000 if addition == "L" else 141000
-            if addition in ("Z", "L", "T", "P"):
-                east, south = (482000 if addition in ("T", "P") else 289000), min(x0, -98000)
+            north = 252000 if addition in ("P", "V") else 227000 if addition == "T" else 155000 if addition == "L" else 141000
+            if addition in ("Z", "L", "T", "P", "V"):
+                east, south = (482000 if addition in ("T", "P", "V") else 289000), min(x0, -98000)
             if x1 < north - .1 or y1 < east - 0.1 or y0 > west + 0.1 or x0 > south + 0.1:
                 x0 = south
                 y0 = min(y0, west)
@@ -470,7 +472,7 @@ def tick(dt):
             # BuildPaths returns immediately in that case, even with a clean MapCheck.
             world = editor.get_editor_world()
             if infill and u.NavigationSystemV1.is_navigation_being_built_or_locked(world):
-                if t > (3600 if addition in ("L","T","P") else 1800):
+                if t > (7200 if addition == "V" else 3600 if addition in ("L","T","P","V") else 1800):
                     raise TimeoutError("Navigation still busy or locked after the batch timeout")
                 return
             print("NEV_BUILD_PATHS", round(t, 2))

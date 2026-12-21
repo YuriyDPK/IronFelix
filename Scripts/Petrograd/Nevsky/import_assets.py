@@ -27,7 +27,7 @@ if sector=="castle" and os.getenv("NEV_PREVIEW")=="1":
     root = root.parent / "Preview"
 stage = os.getenv("NEV_ADDITION")
 if stage:
-    assert sector == "infill" and stage in ("A","BC","Z","L","T","P")
+    assert sector == "infill" and stage in ("A","BC","Z","L","T","P","V")
     root = root.parents[1] / "Continuous" / stage / "Build"
 manifest = json.loads((root / "manifest.json").read_text())
 if stage:
@@ -36,8 +36,8 @@ if stage:
     from continuous_install import expected_keys
     from cluster_meshes import defer_field, finish_import, full_detail
     assert manifest["assets"].keys()==expected_keys(stage)
-defer_initial_field = stage in ("T", "P") and bool(u.get_editor_subsystem(u.StaticMeshEditorSubsystem))
-if stage == "P":
+defer_initial_field = stage in ("T", "P", "V") and bool(u.get_editor_subsystem(u.StaticMeshEditorSubsystem))
+if stage in ("P", "V"):
     assert defer_initial_field, "Run this batch in the editor with StaticMeshEditorSubsystem"
 lib = u.EditorAssetLibrary
 tools = u.AssetToolsHelpers.get_asset_tools()
@@ -203,7 +203,7 @@ if stage and (root/"imported.json").is_file():
     delivered={v["mesh"]:v for v in json.loads((root/"imported.json").read_text()).values()}
 items=list(manifest["assets"].values())
 # One pass and bounded source batches on the 16 GB machine.
-size=32 if stage in ("T", "P") else 16 if stage else 1
+size=32 if stage in ("T", "P", "V") else 16 if stage else 1
 count=0
 for offset in range(0,len(items),size):
     chunk=items[offset:offset+size]

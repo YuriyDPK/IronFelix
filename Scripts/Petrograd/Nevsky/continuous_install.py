@@ -1,4 +1,4 @@
-"""Combine complete, disjoint infill manifests without modifying a delivered generation."""
+"""Combine complete, infill manifests with explicit bridge joints without modifying a delivered generation."""
 
 import json
 import sys
@@ -8,6 +8,9 @@ SAVED = HERE.parents[2] / "Saved"
 
 
 def expected_keys(code):
+    if code == 'V':
+        from vasilyevsky_plan import expected
+        return expected()
     if code == 'P':
         from peterside_plan import expected
         return expected()
@@ -60,7 +63,7 @@ def combine(stage):
         assert {k: {a: b for a, b in cfg.items() if a != "path"} for k, cfg in rows.items()} == current[
             "assets"
         ]
-        assert not full.keys() & rows.keys() and rows
+        assert rows and full.keys() & rows.keys() == ({"FPadExtPN2_4"} if code == "V" else set())
         assert all(
             r["path"] == "/Game/Environment/Nevsky/Meshes/" + r["hash"][:12] + "/" + r["mesh"]
             for r in rows.values()
@@ -92,6 +95,14 @@ def combine(stage):
                 assert patch["location"] == original[key]["location"], key
                 assert 0 < patch["hulls"] < original[key]["hulls"], key
             (out / "trinity.json").write_text(json.dumps(changes, indent=2))
+        if code == "V":
+            quay = rows.pop("PQuay")
+            del current["assets"]["PQuay"]
+            original = json.loads((SAVED / "Palace/Build/imported.json").read_text())["PQuay"]
+            pad = "FPadExtPN2_4"
+            assert quay["location"] == original["location"] and quay["hulls"] == original["hulls"] > 0
+            assert rows[pad]["location"] == full[pad]["location"] and rows[pad]["hulls"] > 0
+            (out / "island.json").write_text(json.dumps(dict(PQuay=quay, prior_pad=full[pad]), indent=2))
         full.update(rows)
         manifest["assets"].update(current["assets"])
     for filename, payload in [("manifest", manifest), ("imported", full), ("previous", previous)]:

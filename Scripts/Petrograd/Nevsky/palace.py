@@ -46,7 +46,7 @@ def rail(w, high=False):
             w.block(x - 0.128, x + 0.128, -0.18, 0.18, 0, height + 0.19)
 
 
-def quay(d, slab):
+def quay(d, slab, palace_bridge=False):
     b = Batch()
     r = parcels(d)
     slab(b, [r[::-1]], -0.48, 0, ROAD, True)
@@ -54,10 +54,14 @@ def quay(d, slab):
     slab(b, [bank + [(-64, -984), (-704, -743), (-819, -60)]], -3.81, -3.69, RIVER, False)
     c = d["Canal"][0]
     slab(b, [c], -3.81, -3.69, RIVER, False)
-    for a, p in zip(bank, bank[1:]):
+    for index, (a, p) in enumerate(zip(bank, bank[1:])):
         if 108.2 <= a[0] < 115.41:
             continue
         w = Wall(b, a, p)
+        if palace_bridge and 41 <= index < 53:
+            # Only the parapet across the 1916 bridge mouth is open.
+            w.block(-0.02,w.length+0.02,-0.26,0.23,-4,0,PLASTER,True)
+            continue
         w.block(-0.02, w.length + 0.02, -0.26, 0.23, -4, 1.04, PLASTER, True)
         w.block(0, w.length, -0.33, 0.3, 1.02, 1.16)
     for start, end, cut in [(c[2], c[7], (160, 184)), (c[0], c[8], (156, 180))]:

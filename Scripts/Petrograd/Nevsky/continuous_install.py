@@ -8,6 +8,9 @@ SAVED = HERE.parents[2] / "Saved"
 
 
 def revisions(code):
+    if code == "X":
+        from industrial_plan import replacements
+        return replacements()
     if code == 'S':
         from southwest_plan import replacements
         return replacements()
@@ -15,6 +18,9 @@ def revisions(code):
 
 
 def expected_keys(code):
+    if code == "X":
+        from industrial_plan import expected
+        return expected()
     if code == 'S':
         from southwest_plan import expected
         return expected()
@@ -116,11 +122,14 @@ def combine(stage):
             assert quay["location"] == original["location"] and quay["hulls"] == original["hulls"] > 0
             assert rows[pad]["location"] == full[pad]["location"] and rows[pad]["hulls"] > 0
             (out / "island.json").write_text(json.dumps(dict(PQuay=quay, prior_pad=full[pad]), indent=2))
-        if code == "S":
+        if code in ("S","X"):
             prior = {k: full[k] for k in sorted(revisions(code))}
             for k,old in prior.items():
                 assert rows[k]["location"] == old["location"] and rows[k]["hulls"] > 0
-            (out / "southwest.json").write_text(json.dumps(prior, indent=2))
+            joints = out / "southwest.json"
+            if code == "X":
+                prior.update(json.loads(joints.read_text()))
+            joints.write_text(json.dumps(prior, indent=2))
         full.update(rows)
         manifest["assets"].update(current["assets"])
     for filename, payload in [("manifest", manifest), ("imported", full), ("previous", previous)]:

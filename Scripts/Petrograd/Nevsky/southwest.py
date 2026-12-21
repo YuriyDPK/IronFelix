@@ -73,11 +73,11 @@ def bridge(name):
     return batch
 
 
-def segments(a,b):
+def segments(a,b,bridges=s.BRIDGES):
     # Subtract bridge entrances from the bank in deck coordinates. Splitting
     # just at survey vertices would leave bars protruding across skew roads.
     ranges=[(0.,1.)]
-    for _,p,q,width,_ in s.BRIDGES.values():
+    for _,p,q,width,_ in bridges.values():
         u,v=((j-i)/dist(p,q) for i,j in zip(p,q))
         lo,hi=0.,1.
         for x,y,limit,stop in [(u,v,-.23,dist(p,q)+.23),(-v,u,-width/2-.06,width/2+.06)]:

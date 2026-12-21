@@ -7,7 +7,7 @@ from plan_geometry import inside, edges
 from continuous_plan import midway
 
 
-def parcel_rules(source, preference, adjust=lambda key, loops, ref, a, b: (ref, a, b), adjacent=None):
+def parcel_rules(source, preference, adjust=lambda key, loops, ref, a, b: (ref, a, b), adjacent=None, candidates=None):
     neighbours = {**(adjacent or {}), **source["lots"]}
 
     @lru_cache(None)
@@ -24,7 +24,7 @@ def parcel_rules(source, preference, adjust=lambda key, loops, ref, a, b: (ref, 
         box = bbox(key)
         return [
             k
-            for k in neighbours
+            for k in (candidates(key) if candidates else neighbours)
             if k != key and all(x < b + 6 and a < y + 6 for (x, y), (a, b) in zip(box, bbox(k)))
         ]
 

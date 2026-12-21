@@ -30,7 +30,7 @@ if os.getenv("NEV_QUAY") == "1":
     assert sector == "infill" and not stage
     root = root.parents[1] / "QuayFix/Build"
 if stage:
-    assert sector == "infill" and stage in ("A","BC","Z","L","T","P","V","W","S")
+    assert sector == "infill" and stage in ("A","BC","Z","L","T","P","V","W","S","X")
     root = root.parents[1] / "Continuous" / stage / "Build"
 manifest = json.loads((root / "manifest.json").read_text())
 if os.getenv("NEV_QUAY") == "1":
@@ -41,8 +41,8 @@ if stage:
     from continuous_install import expected_keys
     from cluster_meshes import defer_field, finish_import, full_detail
     assert manifest["assets"].keys()==expected_keys(stage)
-defer_initial_field = stage in ("T", "P", "V", "W", "S") and bool(u.get_editor_subsystem(u.StaticMeshEditorSubsystem))
-if stage in ("P", "V", "W", "S"):
+defer_initial_field = stage in ("T", "P", "V", "W", "S", "X") and bool(u.get_editor_subsystem(u.StaticMeshEditorSubsystem))
+if stage in ("P", "V", "W", "S", "X"):
     assert defer_initial_field, "Run this batch in the editor with StaticMeshEditorSubsystem"
 lib = u.EditorAssetLibrary
 tools = u.AssetToolsHelpers.get_asset_tools()
@@ -207,8 +207,13 @@ delivered={}
 if stage and (root/"imported.json").is_file():
     delivered={v["mesh"]:v for v in json.loads((root/"imported.json").read_text()).values()}
 items=list(manifest["assets"].values())
+# X spans several districts in a single editor session. Resume only batches
+# that really made it to disk, keeping the live metadata check on cache hits.
+receipt = root / "batch_receipt.json"
+if stage=="X" and receipt.is_file():
+    delivered.update(json.loads(receipt.read_text()))
 # One pass and bounded source batches on the 16 GB machine.
-size=32 if stage in ("T", "P", "V", "W", "S") else 16 if stage else 1
+size=32 if stage in ("T", "P", "V", "W", "S", "X") else 16 if stage else 1
 count=0
 for offset in range(0,len(items),size):
     chunk=items[offset:offset+size]
@@ -221,6 +226,11 @@ for offset in range(0,len(items),size):
     if pending:
         assert u.get_editor_subsystem(u.EditorAssetSubsystem).save_loaded_assets(pending,False)
         count+=len(pending)
+    if stage=="X" and pending:
+        delivered.update({v["mesh"]:v for v in chunk if not v.get("shared")})
+        tmp=receipt.with_suffix(".tmp")
+        tmp.write_text(json.dumps(delivered))
+        tmp.replace(receipt)
     print("CITY_IMPORT_BATCH",offset,len(pending),round(time.monotonic()-started,2))
 print("CITY_IMPORT_TIMING",count,len(items)-count,round(time.monotonic()-started,2))
 temp=root/"imported.tmp"

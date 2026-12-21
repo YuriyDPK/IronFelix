@@ -15,6 +15,9 @@ def measure(work, name, stage):
         log = SAVED / "Logs" / log.name
     text = log.read_text(errors="replace")
     revised = set()
+    if stage == "X":
+        import industrial_plan
+        revised = {"SM_Nev_" + k for k in industrial_plan.replacements()}
     if stage == "S":
         import southwest_plan
         revised = {"SM_Nev_" + k for k in southwest_plan.replacements()}
@@ -71,7 +74,7 @@ def measure(work, name, stage):
         data["nav_s"] = float(nav[1])
         nav_log = text.partition("NEV_BUILD_PATHS")[2]
         data["nav_limited"] = "Navmesh bounds are too large!" in nav_log
-    paths = re.findall(r"SOUTHWEST_PATH (.+?) (True|False)", text)
+    paths = re.findall(r"(?:SOUTHWEST|X)_PATH (.+?) (True|False)", text)
     if paths:
         data["path_checks"] = {key: result == "True" for key, result in paths}
     if "NEV_VERIFIED " in text:
@@ -109,7 +112,7 @@ def report(stage):
 
 
 if __name__ == "__main__":
-    for key in sys.argv[1:] or ["S"]:
-        if key not in {"L", "T", "P", "V", "W", "S"}:
-            sys.exit("Expected L, T, P, V, W or S")
+    for key in sys.argv[1:] or ["X"]:
+        if key not in {"L", "T", "P", "V", "W", "S", "X"}:
+            sys.exit("Expected L, T, P, V, W, S or X")
         print(key, json.dumps(report(key)))

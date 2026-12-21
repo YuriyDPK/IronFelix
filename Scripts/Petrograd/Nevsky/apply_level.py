@@ -54,7 +54,7 @@ root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_saved_dir())) 
 )
 addition = os.getenv("NEV_ADDITION")
 if addition:
-    assert infill and addition in ("A","BC","Z","L","T","P","V","W","S")
+    assert infill and addition in ("A","BC","Z","L","T","P","V","W","S","X")
     root = root.parents[1] / "Continuous" / addition / "Full"
     project_dir = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir()))
     sys.path.insert(0, str(project_dir / "Scripts/Petrograd/Nevsky"))
@@ -206,11 +206,11 @@ def apply():
         assert {"FGuards","FChoir","FMil27","FPost09","FMoika12"} <= set(data)
         policy = runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Streaming/infill_policy.py"))
         existing=policy["preflight"]()
-        if addition in ("BC","Z","L","T","P","V","W","S"):
+        if addition in ("BC","Z","L","T","P","V","W","S","X"):
             patches={"DGround13_0":json.loads((root/"shore.json").read_text())}
-            if addition in ("P", "V", "W", "S"):
+            if addition in ("P", "V", "W", "S", "X"):
                 patches.update(json.loads((root/"trinity.json").read_text()))
-            if addition in ("V","W","S"):
+            if addition in ("V","W","S","X"):
                 patches["PQuay"]=json.loads((root/"island.json").read_text())["PQuay"]
             for k,patch in patches.items():
                 bank=existing[k]
@@ -329,6 +329,10 @@ def apply():
     )
     volumes = [a for a in actors.get_all_level_actors() if isinstance(a, u.NavMeshBoundsVolume)]
     extra = [a for a in volumes if southwest_nav_tag in map(str, a.tags)]
+    if addition == "X":
+        from industrial_checks import bounds_tag, VOLUMES
+        tags = {bounds_tag(k) for k in VOLUMES if k != "Central"}
+        extra = [a for a in volumes if tags.intersection(map(str, a.tags))]
     (nav,) = [a for a in volumes if a not in extra]
     nav_changed = False
     only = os.getenv("NEV_ONLY")
@@ -432,18 +436,25 @@ def apply():
                 a.tags = list(a.tags) + [u.Name(tag), u.Name("NEV_ID_" + key)]
         for a in legacy:
             assert actors.destroy_actor(a)
-        if addition == "S":
+        if addition == "X":
+            from industrial_checks import fit
+            nav_changed, fitted = fit(nav, extra, actors, editor.get_editor_world())
+            if nav_changed:
+                after = index()[2]
+                for volume in fitted:
+                    original[volume.get_path_name()] = after[volume.get_path_name()]
+        elif addition == "S":
             nav_changed = fit_southwest_navigation(nav, extra)
         elif (castle or infill) and not only:
             p, scale = nav.get_actor_location(), nav.get_actor_scale3d()
             x0,y0 = p.x-scale.x*100,p.y-scale.y*100
             x1,y1 = p.x+scale.x*100,p.y+scale.y*100
             # Retain existing bounds and cover the western end of the Lines.
-            west = -248000 if addition in ("V","W","S") else -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
+            west = -248000 if addition in ("V","W","S","X") else -96000 if infill and any(k.startswith("FBlock") for k in data) else y0
             east = 179000 if 'FExtCSheremetev' in data else 170000
             south = x0
-            north = 267000 if addition in ("W", "S") else 252000 if addition in ("P", "V", "W", "S") else 227000 if addition == "T" else 155000 if addition == "L" else 141000
-            if addition in ("Z", "L", "T", "P", "V", "W", "S"):
+            north = 267000 if addition in ("W", "S", "X") else 252000 if addition in ("P", "V", "W", "S", "X") else 227000 if addition == "T" else 155000 if addition == "L" else 141000
+            if addition in ("Z", "L", "T", "P", "V", "W", "S", "X"):
                 east, south = (482000 if addition in ("T", "P", "V", "W") else 289000), min(x0, -107000 if addition == "W" else -98000)
             if x1 < north - .1 or y1 < east - 0.1 or y0 > west + 0.1 or x0 > south + 0.1:
                 x0 = south
@@ -528,18 +539,24 @@ def advance(dt):
             # BuildPaths returns immediately in that case, even with a clean MapCheck.
             world = editor.get_editor_world()
             if infill and u.NavigationSystemV1.is_navigation_being_built_or_locked(world):
-                if t > (7200 if addition in ("V","W","S") else 3600 if addition in ("L","T","P","V","W","S") else 1800):
+                if t > (7200 if addition in ("V","W","S","X") else 3600 if addition in ("L","T","P","V","W","S","X") else 1800):
                     raise TimeoutError("Navigation still busy or locked after the batch timeout")
                 return
             if addition == "S" and geometry_changed:
                 from southwest_checks import verify_support
                 verify_support(world,index()[0])
+            if addition == "X" and geometry_changed:
+                from industrial_checks import verify_support
+                verify_support(world, index()[0])
             print("NEV_BUILD_PATHS", round(t, 2))
             cmd("BuildPaths")
             go("save")
         elif stage == "save" and t > 23:
             if addition == "S":
                 from southwest_checks import verify_paths
+                verify_paths(editor.get_editor_world())
+            if addition == "X":
+                from industrial_checks import verify_paths
                 verify_paths(editor.get_editor_world())
             assert save.save_dirty_packages(True, True) and levels.save_current_level()
             go("reload")
@@ -568,6 +585,10 @@ def advance(dt):
                 policy["preflight"]()
                 assert not policy["support"](True)
                 assert not apply(), "Second pass must not change accepted actors or add duplicates"
+                if addition == "X":
+                    # Check the serialized Recast tiles too, including a resumed save.
+                    from industrial_checks import verify_paths
+                    verify_paths(editor.get_editor_world())
             if (castle or infill) and os.environ["NEV_TARGET"]=="main" and not os.getenv("NEV_ONLY"):
                 runpy.run_path(str(Path(u.Paths.project_dir()) / "Scripts/Petrograd/Nevsky/castle_import_atlas.py"))
             if addition:

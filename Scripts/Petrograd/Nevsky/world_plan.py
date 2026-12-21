@@ -135,7 +135,25 @@ def geojson():
             )
         )
 
-    for title, a, b in DIRECTIONS:
+    if atlas.latest == "X":
+        import industrial_plan as extension
+        for sector,data in extension.SHEETS.items():
+            for k,cfg in data["lots"].items():
+                outer,*holes=extension.rings(k)
+                add("building_X", k, outer, "Polygon", sector=sector.upper(), ref=cfg["ref"],
+                    title=extension.TITLES.get(k), survey_date=cfg.get("survey_date"),
+                    historical_review=True, footprint="estimate" if cfg["ref"].startswith("estimate_") else "survey")
+                for ring in holes:
+                    rows[-1]["geometry"]["coordinates"].append([wgs(pt) for pt in ring+[ring[0]]])
+                for ref,axis in extension.passages(k):add("passage_X",k,axis,"LineString",ref=ref)
+            for name,line,width in data["roads"]:add("street_X",name,line,"LineString",width_m=width)
+            for line in data["rails"]:add("rail_X","Подъездной путь",line,"LineString")
+            for ring in data["water"]:add("water_X",sector,ring,"Polygon")
+        for title,a,b,width,form in extension.BRIDGES.values():
+            add("bridge_X",title,[a,b],"LineString",width_m=width,structure=form)
+        for title,pt in extension.PLACES:add("place_X",title,pt,"Point")
+        for part in extension.piers():add("pier_X","Нарвские ворота",part,"Polygon")
+    for title, a, b in ([] if atlas.latest=="X" else DIRECTIONS):
         add("possible_extension", title, [a, b], "LineString")
     for suffix, plan in (("W", w), ("S", sw)):
         for title, line, width in plan.ROADS:
@@ -406,5 +424,9 @@ def draw():
 
 
 if __name__ == "__main__":
-    draw()
+    if atlas.latest=="X":
+        from industrial_map import overview
+        overview(atlas, OUT)
+    else:
+        draw()
     geojson()

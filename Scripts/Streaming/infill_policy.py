@@ -37,7 +37,7 @@ def preflight():
     stage = os.getenv("NEV_ADDITION")
     base = SAVED / "Infill/Build"
     if stage:
-        assert stage in ("A", "BC", "Z", "L", "T", "P", "V", "W", "S")
+        assert stage in ("A", "BC", "Z", "L", "T", "P", "V", "W", "S", "X")
         base = SAVED / "Continuous" / stage / "Full"
     new = json.loads((base / "imported.json").read_text())
     assert not accepted.intersection(new)
@@ -52,7 +52,7 @@ def preflight():
         installed = set(json.loads(receipt.read_text())) if receipt.exists() else previous
         assert previous <= installed <= new.keys(), "Refusing to remove installed actors"
         assert actual in (accepted | installed, accepted | set(new)), "Partial generation"
-        island = json.loads((base / "island.json").read_text()) if stage in ("V","W","S") else None
+        island = json.loads((base / "island.json").read_text()) if stage in ("V","W","S","X") else None
         joints = json.loads((base / "southwest.json").read_text()) if (base / "southwest.json").is_file() else {}
         for k in previous:
             a = rows[k]
@@ -92,10 +92,10 @@ def preflight():
         if k in north:
             info = north[k]
             paths={info["path"]}
-            if stage in ("BC", "Z", "L", "T", "P", "V", "W", "S") and k=="DGround13_0":
+            if stage in ("BC", "Z", "L", "T", "P", "V", "W", "S", "X") and k=="DGround13_0":
                 assert "Nevsky_Manual" not in map(str,a.tags)
                 paths.add(json.loads((base/"shore.json").read_text())["path"])
-            if stage in ("P", "V", "W", "S") and k in ("DGround7_7", "DGround7_8"):
+            if stage in ("P", "V", "W", "S", "X") and k in ("DGround7_7", "DGround7_8"):
                 assert "Nevsky_Manual" not in map(str,a.tags)
                 paths.add(json.loads((base/"trinity.json").read_text())[k]["path"])
             assert comp.static_mesh.get_path_name().split(".")[0] in paths,k
@@ -103,7 +103,7 @@ def preflight():
             count = len(info.get("instances", [None]))
         else:
             info = subset[k]
-            if stage in ("V","W","S") and k == "PQuay":
+            if stage in ("V","W","S","X") and k == "PQuay":
                 assert "Nevsky_Manual" not in map(str, a.tags)
                 assert comp.static_mesh.get_path_name().split(".")[0] in {
                     info["parts"][0]["path"].split(".")[0], island[k]["path"]

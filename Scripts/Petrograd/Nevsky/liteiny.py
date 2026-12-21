@@ -318,7 +318,7 @@ def block(keys, roof, slab):
     return result
 
 
-def terrain(slab):
+def terrain(slab, openings=None):
     batches = {}
     for cell, polys in pads().items():
         b = batches[cell] = Batch()
@@ -330,7 +330,8 @@ def terrain(slab):
         return batches[ij] if ij in batches else batches[min(batches, key=lambda k: dist(k, ij))]
 
     for (x, y), a, b in divide(COAST):
-        quay(Wall(cell(x, y), point(*a), point(*b)))
+        for u, v in (openings(a, b) if openings else [(a, b)]):
+            quay(Wall(cell(x, y), point(*u), point(*v)))
 
     # West streets use existing support. Keep the surface, curb and rail cuts in register.
     def ribbon(line, width, d, z, mat):

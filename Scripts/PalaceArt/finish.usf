@@ -1,0 +1,59 @@
+// Pixel-only Custom node. Drawing coordinates match the 13.3 degree city survey.
+float3 p=PosCm*0.01;
+float2 sheet=float2(dot(p.xy,float2(-0.23005,0.97318)),dot(p.xy,float2(-0.97318,-0.23005)))+float2(200,26);
+float3 n=normalize(Parameters.TangentToWorld[2]);
+float3 w=abs(n);
+bool top=w.z>max(w.x,w.y);
+float3 U=top?float3(1,0,0):(w.x>w.y?float3(0,1,0):float3(1,0,0));
+float3 V=top?float3(0,-1,0):float3(0,0,-1);
+float2 q=float2(dot(p,U),dot(p,V));
+if (Kind==2) q=q*float2(.75,2.1)+ClockSec*float2(.033,.014);
+if (Kind==8 && top) {
+    U=float3(.8042,-.5944,0); V=float3(.5944,.8042,0);
+    q=float2(dot(p,U),dot(p,V));
+}
+float2 uv=(Kind==9)?LocalUV:q/max(.05,Metres);
+float3 base=Texture2DSample(Tile,TileSampler,uv).rgb;
+float2 xy=Texture2DSample(Bump,BumpSampler,uv).rg*2-1;
+float3 arm=Texture2DSample(Packed,PackedSampler,uv).rgb;
+float macro=sin(dot(p,float3(.42,.73,.11)))*sin(dot(p,float3(.26,-.53,.39)));
+float3 painted=base*Paint*(1+.085*macro);
+float met=saturate(Metal+arm.b);
+float rough=clamp(Rough+(arm.g-.7)*.38+.021*macro,.065,1);
+float relief=Strength;
+if (Kind==1) { // backed glazing
+    float f=1-abs(dot(n,normalize(Parameters.CameraVector)));
+    painted*=.56+f*f*1.35;
+    rough=.14+.015*macro;
+}
+if (Kind==3 && p.z<-.1) {painted=float3(.044,.053,.052)*(1+.09*macro);met=.69;rough=.53;}
+if (Kind==4 && !(top && abs(p.z-.025)<.004)) {
+    // Shared Lime section contains square cobbles, quay faces and upper gallery.
+    painted=(p.z>8?float3(.46,.345,.216):float3(.25,.213,.186))*(.86+.64*base.g);
+    relief=.08;
+}
+if (Kind==5 && p.z>.065) {painted=float3(.022,.028,.027);relief=.08;rough=.51;met=.52;}
+if (Kind==6) painted*=lerp(.72,1,smoothstep(.22,1.8,p.z));
+if ((Kind==4 || Kind==10) && top) {
+    // Broad damp patches modulate stone and joint response independently of the repeat.
+    float2 drift=p.xy * .081 + float2(.51,.28) * macro;
+    float damp=smoothstep(.15,.83, Texture2DSample(Tile,TileSampler,drift).g * 2.2 + .26*macro);
+    painted*=1-.29*damp;
+    rough=lerp(rough,.46,damp*.72);
+}
+if (Kind==6) {
+    painted*=.98+.07*macro;
+}
+float mask=1;
+if (Limit>0) {
+    mask=1-smoothstep(-152,-127,sheet.y);
+    if(Limit==1) mask=max(mask, smoothstep(-100,-45,sheet.x)*(1-smoothstep(-86,-30,sheet.y)));
+    mask*=smoothstep(-339,-260,sheet.x)*(1-smoothstep(260,315,sheet.x));
+    if(Limit==2) mask*=1-smoothstep(-125,-120,sheet.y);
+}
+OutMetal=met*mask;
+OutRough=lerp(.84,rough,mask);
+OutAO=lerp(1,arm.r,mask);
+float3 orient=normalize(n+mask*relief*(xy.x*U+xy.y*V));
+OutNormal=mul(Parameters.TangentToWorld,orient);
+return lerp(float3(Gray,Gray,Gray),painted,mask);

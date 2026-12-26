@@ -1,0 +1,88 @@
+{
+  "id": "PWinter.South.Portico",
+  "epoch": "1917-12",
+  "basis": "2008 Scan Operator plate 07, published preview. Relative image coordinates only. Working scale tied to the accepted city and parapet, not survey-grade.",
+  "view": {
+    "origin_px": [
+      425.5,
+      497
+    ],
+    "metres_per_pixel": 0.0624,
+    "piers_px": [
+      254,
+      270,
+      334,
+      349,
+      502,
+      517,
+      581,
+      597
+    ],
+    "upper_windows_px": [
+      218,
+      270,
+      301,
+      374,
+      425.5,
+      477,
+      550,
+      581,
+      633
+    ],
+    "portals_px": [
+      [
+        301,
+        27,
+        395,
+        372
+      ],
+      [
+        425.5,
+        42,
+        395,
+        372
+      ],
+      [
+        550,
+        27,
+        395,
+        372
+      ]
+    ],
+    "side_axes_px": [
+      166,
+      218,
+      633,
+      685
+    ],
+    "upper_sill_px": 243,
+    "piano_sill_px": 337,
+    "balcony_px": 355,
+    "cornice_px": 162,
+    "attic_px": 143
+  },
+  "extent_old_bays": 7,
+  "source_hash": "36170ee4b05b",
+  "confidence": {
+    "B": "rhythm, sculptural subjects, three portals, metalwork, composition, monochromatic plaster",
+    "C": "depths, original reliefs, exact scale, frame divisions, sculpture poses, distribution of metal finishes",
+    "U": "crown and insignia on 31 December, clock time, exact paint, original scan scale"
+  },
+  "references": [
+    "https://photogrammetria.ru/155-arhitekturnye-obmery-ermitazh-yuzhnyy-fasad.html",
+    "https://legalacts.ru/doc/prikaz-minkultury-rossii-ot-09122019-n-1920-ob-utverzhdenii/",
+    "https://www.fontanka.ru/2009/08/24/67013368/",
+    "https://russiainphoto.ru/photos/219435/",
+    "https://russiainphoto.ru/photos/146007/",
+    "https://russiainphoto.ru/photos/239305/",
+    "https://commons.wikimedia.org/wiki/File:0674Cc._St._Petersburg._Gate_of_Winter_Palace.jpg",
+    "https://commons.wikimedia.org/wiki/File:Winter_Palace_gates.jpg",
+    "https://commons.wikimedia.org/wiki/File:0748Aa._St._Petersburg._Winter_Palace.jpg",
+    "https://commons.wikimedia.org/wiki/File:Winter_Palace_-_Palace_Square_facade.jpg",
+    "https://commons.wikimedia.org/wiki/File:0747Aa._St._Petersburg._Winter_Palace.jpg",
+    "https://commons.wikimedia.org/wiki/File:Главный_вход_во_внутренний_двор_Зимнего_дворца_в_Петербурге_2022.jpg",
+    "https://commons.wikimedia.org/wiki/File:Детали_фасада_Зимнего_дворца.jpg",
+    "https://commons.wikimedia.org/wiki/File:Ermitage_South_facade_Saint_Petersburg.jpg",
+    "https://commons.wikimedia.org/wiki/File:Enterence_to_Winter_Palace_IMG_7109.JPG"
+  ]
+}

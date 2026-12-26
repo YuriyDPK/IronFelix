@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Исаакиевский собор · IronFelix</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#191c1e;color:#eeeee9;font:16px/1.5 system-ui,-apple-system,sans-serif;max-width:1440px;padding:2.4rem 4vw}main{display:grid;grid-template-columns: minmax(0,2.7fr) minmax(265px,1fr);gap:2.5rem;align-items:start}header{border-top:1px solid #827563;display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:.18em;color:#d6bd93;padding:1em 0}h1,h2{font:normal clamp(2rem,4vw,4.2rem)/1.09 Georgia,serif;margin:.28em 0 .58em}h2{font-size:1.75rem}hr{border:none;border-top:1px solid #505052;margin:1.8rem 0}button{background:none;color:#cdcec8;cursor:pointer;border:none;border-bottom:1px solid #60594e;font:inherit;font-size:.95em;padding:.6em 1.05em}
+button[aria-pressed=true]{color:#eac48b;border-bottom:2px solid #eac48b}nav{display:flex;flex-wrap:wrap;margin-bottom:1.1em}
+section{position:relative;display:grid;place-items:center;max-width:100%}img{width:100%;display:block;max-height:75vh;object-fit:contain;grid-area:1/1}
+#prior{clip-path:inset(0 calc(100% - var(--t)) 0 0)}
+i{position:absolute;height:100%;left:var(--t);background:#fff;width:1px;box-shadow:0 0 3px #363636;pointer-events:none}
+label{display:flex;align-items:center;font-size:.88rem;gap:12px;margin:.7em 0}input{flex:1;accent-color:#c5a170;min-width:100px;cursor:ew-resize}
+a{color:#e5c08d;text-underline-offset:.2em}p{color:#d2d4d2}small{color:#a7afad;display:block;margin-top:1.3em}aside{font-size:.93rem}aside a{display:block;margin:.9em 0}
+@media(max-width:850px){main{grid-template-columns:1fr;gap:0}header{font-size:10px}body{padding:1rem}button{padding:.44em .55em}}
+</style>
+<header><span>IRONFELIX &nbsp; / &nbsp; ПЕТРОГРАД</span><span>ДЕКАБРЬ 1917</span></header>
+<h1>Исаакиевский собор</h1>
+<nav aria-label="Выбор ракурса"></nav>
+<main><div>
+<section style="--t:32%"><img id="current" alt="Реконструкция собора"><img id="prior" alt="Исходная модель сектора"><i></i></section>
+<label>Модель I01<input id="divider" aria-label="Доля исходной модели" type="range" min="0" max="100" value="32">Реконструкция</label>
+</div><aside>
+<h2 id="title"></h2><p id="desc"></p>
+<a id="new" href="#">Открыть рендер целиком ↗</a><a id="old" href="#">Открыть исходный вид ↗</a>
+<hr>
+<h2>Свидетельства эпохи</h2>
+<a href="https://russiainphoto.ru/photos/12874/">Исаакиевская площадь, 1900-е</a>
+<a href="https://russiainphoto.ru/photos/239322/">Боковой вид, 1900–1905</a>
+<a href="https://russiainphoto.ru/photos/145851/">Молебен у портика, июнь 1917</a>
+<a href="https://collection.artsacademymuseum.org/entity/OBJECT/1914">Монферран и Оливье, продольный разрез 1845 года</a>
+<a href="https://www.cathedral.ru/storage/files/zsRdMJ5bJrgIBdwk6WAi70ZQpEzjy5Ubhfh7BAEl.pdf#page=14">Размеры и фотофиксация КГИОП</a>
+<small>Одинаковые камеры и освещение Blender Cycles. Слева прежний FBX с приближёнными материалами, справа IC17. Площадь и окружающие дома исключены. Нейтральная плоскость служит для теней. Снежный покров на конкретную дату не установлен.</small>
+</aside></main>
+<script>
+const entries=[
+['Square','С площади','Общий силуэт','Сравните посадку четырёх звонниц, строй колонн и сужение купола к фонарю. Высота 101,5 м отсчитана от уровня земли.'],
+['West','С запада','Западный портик','Восьмиколонный портик, ступени и угловая пластика аттика. Боковой вид выявляет глубину северного и южного портиков.'],
+['Portal','Вход','Южные врата','Высота глаза над площадкой 1,67 м. Видны парные бронзовые створки с рельефами, люнет и мраморное обрамление. Иконография малых панелей и лица интерпретированы.'],
+['Relief','Фронтон','Поклонение волхвов','Над горельефом по мотивам работы Ивана Витали стоят Матфей и ангел. На углах расположены Андрей и Филипп. Рисунок золочёных букв восстановлен приближённо.'],
+['Dome','Верх','Купол и звонницы','У барабана 24 колонки, на балюстраде стоят 24 ангела. В модели использованы шесть вариантов этих фигур. Профили рёбер и золочение оценочные.']]
+const el=id=>document.getElementById(id)
+entries.forEach(([file,label,title,desc],index)=>{
+ const b=document.createElement('button')
+ b.textContent=label
+ document.querySelector('nav').append(b)
+ b.onclick=()=>{
+  document.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',String(t===b)))
+  el('title').textContent=title
+  el('desc').textContent=desc
+  el('current').src=el('new').href=file+'.png'
+  el('prior').src=el('old').href='Before'+file+'.png'
+ }
+})
+document.querySelector('button').click()
+el('divider').oninput=e=>document.querySelector('section').style.setProperty('--t',e.target.value+'%')
+</script></html>

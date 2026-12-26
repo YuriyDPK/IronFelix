@@ -74,7 +74,8 @@ namespace LocomotionBake
 
 	static void Prepare()
 	{
-		if (!FParse::Param(FCommandLine::Get(),TEXT("BakeFelixMotion"))) return;
+		const bool bStreet=FParse::Param(FCommandLine::Get(),TEXT("StreetMotion"));
+		if (!bStreet && !FParse::Param(FCommandLine::Get(),TEXT("BakeFelixMotion"))) return;
 		const FString Root=TEXT("/Game/Characters/Dzerzhinsky/");
 		const FString Prefix=Root+TEXT("Animations/Meshy_AI_The_Iron_Commissar_20261218_animated_mixamo_All_animation");
 		const FString Folder=Root+TEXT("Animation/");
@@ -86,6 +87,11 @@ namespace LocomotionBake
 		};
 		UAnimSequence* Jump=Sequence(Folder+TEXT("A_FelixJump"));
 		UAnimSequence* Previous=Sequence(Prefix+TEXT("Regular_Jump"));
+		if (bStreet)
+		{
+			Previous=Jump;
+			Jump=Sequence(Folder+TEXT("Street/A_Street_Jump"));
+		}
 		UAnimGraphNode_SequencePlayer* Player=nullptr;
 		TArray<UEdGraph*> Graphs;
 		BP->GetAllGraphs(Graphs);
@@ -105,9 +111,9 @@ namespace LocomotionBake
 			}
 		}
 		if (!Player || !Jump || !Previous) return;
-		if (!Bake(Sequence(Prefix+TEXT("Run_03")),Sequence(Folder+TEXT("A_FelixRun")),EClip::Run)
+		if (!bStreet && (!Bake(Sequence(Prefix+TEXT("Run_03")),Sequence(Folder+TEXT("A_FelixRun")),EClip::Run)
 			|| !Bake(Sequence(Prefix+TEXT("Running")),Sequence(Folder+TEXT("A_FelixSprint")),EClip::Sprint)
-			|| !Bake(Sequence(Prefix+TEXT("Jump_Over_Obstacle_2")),Jump,EClip::Air)) return;
+			|| !Bake(Sequence(Prefix+TEXT("Jump_Over_Obstacle_2")),Jump,EClip::Air))) return;
 
 		Player->Modify();
 		Player->Node.SetSequence(Jump);

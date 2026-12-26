@@ -1,0 +1,28 @@
+{
+    "id": "PAdmiralty",
+    "version": "AD17.1",
+    "epoch": "1917-12 OS",
+    "basis": [93, 137],
+    "tower": [111, 120, 42, 44],
+    "original": {
+        "path": "/Game/Environment/Nevsky/Meshes/cb81de96f782/SM_Nev_PAdmiralty",
+        "sha256": "cb81de96f7825ec86c47856b2725a179420eedd4b764f5f912636eff90bee19f",
+        "ucx": 254,
+        "xyz_cm": [29386.89807541927, -28650.010615136296, 0]
+    },
+    "control_metres": {
+        "cornice": 16.51,
+        "attic": 20.08,
+        "deck": 23.09,
+        "lantern": 44.08,
+        "vane_top": 72.0,
+        "tower_width": 28.63,
+        "vault_width": 6.10,
+        "vault_top": 8.00,
+        "south_length": 405.95,
+        "pavilion_width": 23.4,
+        "pavilion_opening": 11.0
+    },
+    "source": "Sinyaver 1948, tables 1–3, plates 22–33. See Docs/Historical/AdmiraltySources.md",
+    "attribution": "© OpenStreetMap contributors, ODbL 1.0, relation 2612859"
+}

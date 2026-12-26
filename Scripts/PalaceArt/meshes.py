@@ -4,8 +4,9 @@ from materials import asset, root, tools, out, save, u, lib
 import json
 
 
-def import_modules():
-    data = json.loads((out / "Fbx/layout.json").read_text())
+def import_modules(folder=None):
+    batch = folder or (out / "Fbx")
+    data = json.loads((batch / "layout.json").read_text())
     tasks = []
     for k, item in data.items():
         name = item["name"]
@@ -30,7 +31,7 @@ def import_modules():
             u.FBXNormalImportMethod.FBXNIM_IMPORT_NORMALS_AND_TANGENTS
         )
         t = u.AssetImportTask()
-        t.filename = str(out / "Fbx" / item["file"])
+        t.filename = str(batch / item["file"])
         t.destination_name = name
         t.destination_path = folder
         t.options = ui

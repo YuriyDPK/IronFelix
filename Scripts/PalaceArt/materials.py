@@ -58,9 +58,8 @@ def textures():
     return images
 
 
-def master(images):
-    code = (src / "finish.usf").read_text()
-    name = "M_PA_Masonry"
+def master(images, name="M_PA_Masonry", code=None):
+    code = code or (src / "finish.usf").read_text()
     mat = asset(root + "/" + name)
     if (
         mat

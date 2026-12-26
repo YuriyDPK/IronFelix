@@ -1,6 +1,7 @@
 #include "CityInterface.h"
 #include "CityLoading.h"
 #include "Engine/GameInstance.h"
+#include "CityTravel.h"
 #include "Containers/Ticker.h"
 #include "GameFramework/Character.h"
 #include "IronScreen.h"
@@ -12,6 +13,7 @@
 #include "InputModifiers.h"
 #include "Components/InputComponent.h"
 #include "Engine/World.h"
+#include "EngineUtils.h"
 #include "GameFramework/PlayerController.h"
 #include "GameFramework/SpringArmComponent.h"
 #include "Kismet/GameplayStatics.h"
@@ -70,6 +72,7 @@ void UCityInterface::Start()
 
 void UCityInterface::Deinitialize()
 {
+	CancelTravel();
 	if (GetWorld()) GetWorld()->GetTimerManager().ClearTimer(RefreshTimer);
 	if (Player.IsValid())
 	{
@@ -204,6 +207,7 @@ void UCityInterface::Change(ECityPage Next)
 	if (!PC || !Screen) return;
 	SampleAt=0; FPSLabel.Reset(); bDirtyHUD=true;
 	const bool Game=Next==ECityPage::HUD;
+	if (Next!=ECityPage::Map) CancelTravel();
 	Page=Next;
 	ChangedAt=FPlatformTime::Seconds();
 	if (!Game)
@@ -265,10 +269,22 @@ void UCityInterface::Action(ECityAction Cmd,int Param,int Direction)
 	case A::Map:
 		if (Page==P::Map){Change(Parent); break;}
 		if (Page!=P::HUD && Page!=P::Pause) break;
-		Parent=Page; Map.Center=Position; Map.Zoom=1.65; Change(P::Map); break;
+		TravelMessage.Reset(); Parent=Page; Map.Center=Position; Map.Zoom=1.65; Change(P::Map); break;
 	case A::Center: Map.Center=Position; break;
-	case A::Clear: Map.Destination.Reset(); Map.Selection=INDEX_NONE; break;
-	case A::Target: if(Map.Points.IsValidIndex(Map.Selection)) Map.Destination=Map.Points[Map.Selection].Pos; break;
+	case A::Teleport: BeginTravel();break;
+	case A::Layer:
+		Settings.ToggleLayer(Param);
+		if (!Settings.Layers.Has(EPlanLayer::Icons)) Map.Selection=INDEX_NONE;
+		break;
+	case A::Clear: if(TravelPending()) break; TravelMessage.Reset(); Map.Destination.Reset(); Map.Selection=INDEX_NONE; break;
+	case A::Target:
+		if(!TravelPending() && Map.Points.IsValidIndex(Map.Selection))
+		{
+			Map.Destination=Map.Points[Map.Selection].Pos;
+			Map.Selection=INDEX_NONE;
+			TravelMessage.Reset();
+		}
+		break;
 	case A::Zoom: Map.Magnify(Direction>0?1.32:1./1.32,Map.Center);break;
 	case A::Hide:
 		bHidden=!bHidden; SampleAt=0; FPSLabel.Reset(); bDirtyHUD=true;
@@ -305,4 +321,64 @@ void UCityInterface::Action(ECityAction Cmd,int Param,int Direction)
 		break;
 	default:break;
 	}
+}
+
+void UCityInterface::BeginTravel()
+{
+#if !UE_BUILD_SHIPPING
+	if (Page!=ECityPage::Map || TravelPending() || !Settings.Current.bTeleport || !Player.IsValid())return;
+	APawn* Pawn=Player->GetPawn();
+	if(!Pawn || !GetWorld()->GetWorldPartition())return;
+	const bool Site=Map.Points.IsValidIndex(Map.Selection);
+	if(!Site && !Map.Destination)return;
+	for(TActorIterator<ADriveableCar> It(GetWorld());It;++It)
+	{
+		if(It->Phase()!=ECarPhase::Parked && (It->Phase()!=ECarPhase::Driving || *It!=Pawn))
+		{
+			TravelMessage=TEXT("Дождитесь окончания посадки или выхода.");
+			return;
+		}
+	}
+	TravelMessage.Reset();
+	Travel=MakeShared<FCityTravel>(*Pawn,Map,Site?Map.Points[Map.Selection].Pos:*Map.Destination);
+	TWeakPtr<FCityTravel> Request=Travel;
+	FTSTicker::GetCoreTicker().AddTicker(FTickerDelegate::CreateWeakLambda(this,[this,Request](float Dt)
+	{
+		return Request.IsValid() && UpdateTravel(Dt);
+	}),.035f);
+	Screen->InvalidateLayoutAndVolatility();
+#endif
+}
+
+void UCityInterface::CancelTravel()
+{
+	Travel.Reset();
+}
+
+bool UCityInterface::UpdateTravel(float)
+{
+	if (!Travel || Page!=ECityPage::Map || !Screen || !Player.IsValid())
+	{
+		CancelTravel();
+		return false;
+	}
+	const auto Result=Travel->Poll(TravelMessage);
+	if(Result==FCityTravel::EResult::Waiting)return true;
+	CancelTravel();
+	if(Result==FCityTravel::EResult::Moved)
+	{
+		if(APawn* Current=Player->GetPawn())
+		{
+			if(auto* Arm=Current->FindComponentByClass<USpringArmComponent>())
+			{
+				Arm->PreviousDesiredLoc=Arm->PreviousArmOrigin=Arm->GetComponentLocation()+Arm->TargetOffset;
+				Arm->PreviousDesiredRot=Arm->GetTargetRotation();
+			}
+		}
+		if(APlayerCameraManager* Camera=Player->PlayerCameraManager) Camera->SetGameCameraCutThisFrame();
+		LastPlace=LastUpdate=0;
+		Change(ECityPage::HUD);
+	}
+	else Screen->InvalidateLayoutAndVolatility();
+	return false;
 }

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="../../../Saved/GeneralStaff/">
+<title>Главный штаб · Петроград, 1917</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2e9;color:#242e29;font:16px/1.53 -apple-system,system-ui,sans-serif}
+main{width:min(1360px,93%);margin:0 auto 6em}header,nav,.cap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin:32px 0 42px;border-bottom:1px solid #93978b;padding-bottom:15px;letter-spacing:.13em;font-size:12px;font-weight:650}
+h1,h2{font:normal clamp(48px,7vw,100px)/1.04 Georgia,serif;margin:0 0 .22em;letter-spacing:-.04em}
+h2{font-size:clamp(30px,3.8vw,54px);margin:18px 0 24px}p{max-width:84ch;color:#49544d}a{color:#87452d;text-underline-offset:4px}
+small,.cap,figcaption{font-size:14px;line-height:1.55;color:#555d55}nav{justify-content:flex-start;margin:22px 0 12px}
+button{color:#283f36;background:transparent;border:1px solid #6b7971;padding:9px 16px;font:inherit;border-radius:32px;cursor:pointer}
+button[aria-pressed=true]{background:#263f35;color:#fff}section{border-top:1px solid #adb0a5;padding-top:16px;margin-top:54px}
+figure{margin:0}img{width:100%;display:block}figcaption{padding:9px 0 16px}
+#plate{--pct:41%;position:relative;overflow:hidden;background:#d7d4cb;margin:auto;max-width:1150px}
+#plate img{max-height:82vh;object-fit:contain}#prev{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pct)) 0 0)}
+#line{position:absolute;top:0;bottom:0;left:var(--pct);width:2px;background:#fff;box-shadow:0 0 5px #0005}
+#line:before{content:'↔';position:absolute;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:#fff;color:#293d34;font-size:24px;padding:3px 11px}
+input{cursor:ew-resize;position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0}#plate:focus-within{outline:3px solid #a85830}
+.cap{max-width:1150px;margin:9px auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.grid img{background:#e2ded1;aspect-ratio:1.39;object-fit:contain}.grid img:hover{filter:brightness(1.05)}
+.lead{font:normal 20px/1.5 Georgia,serif}.index{font-size:12px;color:#884428;letter-spacing:.15em;font-weight:650}
+footer{border-top:1px solid #999c8e;padding-top:20px;margin-top:35px;font-size:14px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}#plate img{max-height:none}header{margin:24px 0}main{width:94%}.cap{font-size:12px}}
+</style></head>
+<body><main>
+<header><span>IRONFELIX　 /　 ПЕТРОГРАД</span><span>ДВОРЦОВАЯ ПЛОЩАДЬ　 ·　 GS17</span></header>
+<h1>Главный штаб</h1>
+<p class="lead">Конец декабря 1917 года по старому стилю. Реконструкция экстерьера по обмерам, фотографиям и геометрии города в IronFelix.</p>
+<nav><button aria-pressed="true" data-view="Archive">С площади</button><button aria-pressed="false" data-view="Street">Правый устой</button><small>Потяните разделитель или используйте стрелки клавиатуры</small></nav>
+<div id="plate"><img id="next" src="Archive.png" alt="Новая реконструкция"><img id="prev" src="BeforeArchive.png" alt="Прежние четыре корпуса из FBX"><div id="line"></div><input aria-label="Доля прежнего вида" type="range" min="0" max="100" value="41"></div>
+<div class="cap"><span>Слева · исходные меши Nevsky</span><span>Справа · GS17</span></div>
+<p>Обе версии сняты в Blender с одной камеры при одинаковом свете. В исходной версии показаны четыре несущих меша без поздней отделки PA17. Для сравнения им назначены материалы той же палитры. Серый фон служит для чтения формы.</p>
+<section><span class="index">01　 /　 ИСТОЧНИКИ</span><h2>Пролёт и ордер</h2>
+<div class="grid">
+<figure><a href="https://russiainphoto.ru/photos/66214/"><img src="66214.jpg" alt="Арка на архивном снимке"></a><figcaption>1896–1898 · «История России в фотографиях», № 66214. Ранний вид позволяет сопоставить силуэт и постановку фигур. Колоризация не определяет краску 1917 года.</figcaption></figure>
+<figure><a href="Archive.png"><img src="Archive.png" alt="Вид модели со стороны площади"></a><figcaption>GS17 · визуально подобранный ракурс с площади, высота глаз 1,66 м. Тёплая окраска и степень износа предположительны.</figcaption></figure>
+<figure><a href="https://photogrammetria.ru/154-arhitekturnye-obmery-arka-glavnogo-shtaba.html"><img src="a6.jpg" alt="Развёртка арки"></a><figcaption>«Архитектурная Фотограмметрия» · обмерная развёртка арки, 2003. Масштаб в проекте задан по ориентиру ширины проёма 17 м.</figcaption></figure>
+<figure><a href="Street.png"><img src="Street.png" alt="Крупный план ордера и арматуры"></a><figcaption>Колонны, трофеи, часовой и крылатая фигура. Композиция учитывает обмер. Лица, складки, детали оружия и светильников интерпретированы.</figcaption></figure>
+</div></section>
+<section><span class="index">02　 /　 ЧЕКАННАЯ МЕДЬ</span><h2>Колесница Славы</h2>
+<a href="Crown.png"><img src="Crown.png" alt="Колесница с шестью конями, воинами и крылатой Славой"></a>
+<p>Габарит с навершием 15,62 × 9,59 × 9,94 м по <a href="https://www.nkj.ru/archive/articles/2863/">описанию реставратора</a>. Двуглавый орёл на жезле выделен в съёмный модуль. Наличие знака на выбранную дату пока не доказано.</p></section>
+<section><span class="index">03　 /　 ПЛАН И ПРОЕЗД</span><h2>От площади к Большой Морской</h2>
+<a href="Courts.png"><img src="Courts.png" alt="Крыши и дворы обоих крыльев"></a>
+<p>Слева видны пять открытых дворов восточного крыла. Справа от центральной арки видны купол библиотеки и круглый двор. Кровля, внутренние флигели и стыки со смежными домами восстановлены с меньшей точностью.</p>
+<div class="grid">
+<figure><a href="a2.jpg"><img src="a2.jpg" alt="Поздняя фотография проезда"></a><figcaption>Поздний контрольный вид · «Архитектурная Фотограмметрия». Современная окраска приведена только для сравнения формы.</figcaption></figure>
+<figure><a href="Vault.png"><img src="Vault.png" alt="Свод модели со стороны площади"></a><figcaption>Проезд GS17 · кессоны, розетки и поворот за второй аркой. Показания часов условны. Соседние дома и покрытие улицы в набор не входят.</figcaption></figure>
+</div></section>
+<footer>Blender 5.2 · Cycles　 /　 <a href="GeneralStaff1917.blend">Сцена</a>　 /　 <a href="layout.json">Манифест</a>　 /　 <a href="verified.json">Проверка FBX</a></footer>
+</main><script>
+for(const img of document.querySelectorAll('img[src$=".jpg"]')){
+ const fallback=()=>img.replaceWith(document.createTextNode('Открыть источник ↗'));
+ img.addEventListener('error',fallback);
+ if(img.complete&&!img.naturalWidth)fallback();
+}
+const plate=document.querySelector('#plate'), control=document.querySelector('input');
+control.oninput=()=>plate.style.setProperty('--pct',control.value+'%');
+const buttons=document.querySelectorAll('button');
+buttons.forEach(b=>b.onclick=()=>{
+buttons.forEach(el=>el.setAttribute('aria-pressed',String(el===b)));
+document.querySelector('#prev').src='Before'+b.dataset.view+'.png';
+document.querySelector('#next').src=b.dataset.view+'.png';
+});
+</script></body></html>

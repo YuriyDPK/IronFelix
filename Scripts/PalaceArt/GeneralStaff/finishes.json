@@ -1,0 +1,14 @@
+{
+    "Plaster": ["Rossi", "a46b55", 0.81, 0, 0.27],
+    "Stucco": ["WinterFrame", "ba8368", 0.73, 0, 0.20],
+    "Order": ["Limestone", "e1d7c2", 0.70, 0, 0.16],
+    "Relief": ["WinterFrame", "c08b70", 0.72, 0, 0.13],
+    "Plinth": ["Granite", "725e56", 0.60, 0, 0.44],
+    "Roof": ["Roof", "545956", 0.59, 0.25, 0.44],
+    "Patina": ["Copper", "48513e", 0.62, 0.2, 0.28],
+    "Bronze": ["Bronze", "5e6043", 0.56, 0.32, 0.29],
+    "Ironwork": ["Iron", "373635", 0.46, 0.54, 0.22],
+    "Glazing": ["Glass", "35414a", 0.16, 0.08, 0.026],
+    "Frame": ["Painted", "c5b49b", 0.55, 0, 0.115],
+    "Oak": ["Wood", "52382d", 0.57, 0, 0.24]
+}

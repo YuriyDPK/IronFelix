@@ -106,12 +106,12 @@ def centre(r):
     return tuple(sum(s) / len(s) for s in zip(*r))
 
 
-def planting(d, slab):
+def planting(d, slab, *, separate_fence=False):
     b = Batch()
     for key in ["Garden", "Fence"]:
         slab(b, d[key], -0.18, 0.06, SLATE, False)
     for i, (a, p) in enumerate(edges(d["Fence"][0])):
-        if dist(a, p) > 0.72 and i not in (2, 3, 14, 52, 54, 67):
+        if not separate_fence and dist(a, p) > 0.72 and i not in (2, 3, 14, 52, 54, 67):
             rail(Wall(b, a, p), True)
     paths = []
     for k, line in d.items():

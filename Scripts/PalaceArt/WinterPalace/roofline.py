@@ -137,7 +137,8 @@ def cap(profile, ribs, mat, radius):
 def tower():
     # Octagonal drum, blind niches and a folded metal roof.
     a.model("Semaphore")
-    a.put("Semaphore", -97.07, -150.75, EAVE)
+    tx, ty = -97.07, -150.75
+    a.put("Semaphore", tx, ty, EAVE)
     a.lathe(
         0,
         0,
@@ -173,7 +174,9 @@ def tower():
             path += [w.at(l - 0.44, 0.10, 5.63 + offset), w.at(l, 0.1, 5.63 + offset)]
             for p, q in zip(path, path[1:]):
                 beam(p, q, 0.076, a.TR)
-        a.put("HeadA", *w.at(l / 2, 0.11, 5.372), degrees(atan2(w.s, w.c)), 1.12)
+        x, y, z = w.at(l / 2, 0.11, 5.372)
+        # Instances are in palace space, unlike the drum mesh.
+        a.put("HeadA", tx + x, ty + y, EAVE + z, degrees(atan2(w.s, w.c)), 1.12)
         a.lathe(
             4.205 * cos(t), 4.205 * sin(t), 3.48, [(0, 0.089), (3.9, 0.089)], "Lead", 9
         )

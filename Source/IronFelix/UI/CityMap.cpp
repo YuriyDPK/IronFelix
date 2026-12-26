@@ -1,4 +1,6 @@
 #include "CityMap.h"
+#include "Misc/Base64.h"
+#include "Misc/Compression.h"
 #include "Serialization/JsonReader.h"
 #include "Serialization/JsonSerializer.h"
 
@@ -15,6 +17,27 @@ void FCityMap::Load()
 	Span=Root->GetNumberField(TEXT("span"));
 	const auto& O=Root->GetArrayField(TEXT("origin"));
 	Origin=FVector2D(O[0]->AsNumber(),O[1]->AsNumber());
+	Points.Reset(); Streets.Reset(); RoadNames.Reset(); Districts.Reset(); Blocked.Reset();
+	const TArray<TSharedPtr<FJsonValue>>* Areas=nullptr;
+	if (Root->TryGetArrayField(TEXT("districts"),Areas))
+	{
+		for (const auto& Area:*Areas)
+		{
+			const auto& V=Area->AsArray();
+			Districts.Add(FCityPoint{{V[0]->AsNumber(),V[1]->AsNumber()},V[2]->AsString(),{},false});
+		}
+	}
+#if !UE_BUILD_SHIPPING
+	FString Encoded;
+	TArray<uint8> Packed;
+	if (Root->TryGetNumberField(TEXT("maskSize"),Resolution) && Resolution>0 && Resolution<=16384 && Resolution%8==0 &&
+		Root->TryGetStringField(TEXT("blocked"),Encoded) && FBase64::Decode(Encoded,Packed))
+	{
+		Blocked.SetNumUninitialized(Resolution*Resolution/8);
+		if (!FCompression::UncompressMemory(NAME_Zlib,Blocked.GetData(),Blocked.Num(),Packed.GetData(),Packed.Num()))
+			Blocked.Reset();
+	}
+#endif
 	for (const auto& Item:Root->GetArrayField(TEXT("points")))
 	{
 		const auto& V=Item->AsArray();
@@ -23,6 +46,7 @@ void FCityMap::Load()
 	for (const auto& Item:Root->GetArrayField(TEXT("roads")))
 	{
 		const auto& V=Item->AsArray();
+		RoadNames.Add(V[0]->AsString());
 		Streets.Add(FCityStreet{{V[1]->AsNumber(),V[2]->AsNumber()},{V[3]->AsNumber(),V[4]->AsNumber()},V[0]->AsString()});
 	}
 }
@@ -57,13 +81,22 @@ void FCityMap::Magnify(double Factor,FVector2D Anchor)
 	Zoom=FMath::Clamp(Zoom*Factor,1.,19.);
 	Pan((Anchor-Center)*(1.-Old/Zoom));
 }
-void FCityMap::Select(FVector2D P,double Radius)
+bool FCityMap::IsOpen(FVector2D Point) const
+{
+	if (Blocked.IsEmpty() || Point.ContainsNaN() || Span<=0) return false;
+	const FVector2D UV=(Point-Origin)/Span+FVector2D(.5,.5);
+	if (UV.GetMin()<0 || UV.GetMax()>=1) return false;
+	const int32 Bit=FMath::FloorToInt(UV.Y*Resolution)*Resolution+FMath::FloorToInt(UV.X*Resolution);
+	return !(Blocked[Bit/8] & (128>>(Bit%8)));
+}
+
+void FCityMap::Select(FVector2D P,double Radius,bool bIcons)
 {
 	Selection=INDEX_NONE;
 	for (int i=0;i<Points.Num();i++)
 	{
 		const double D=(Points[i].Pos-P).Size();
-		if (Points[i].bLandmark && D<Radius){Selection=i;Radius=D;}
+		if (bIcons && Points[i].bLandmark && D<Radius){Selection=i;Radius=D;}
 	}
 	if (Selection==INDEX_NONE && (P-Origin).GetAbsMax()<=Span*.5) Destination=P;
 }

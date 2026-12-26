@@ -65,6 +65,7 @@ FReply UIronScreen::NativeOnMouseButtonDown(const FGeometry& G,const FPointerEve
 	}
 	if(UI->Page==ECityPage::Map && Cursor.X<MapMid.X*2)
 	{
+		if(UI->TravelPending()) return FReply::Handled();
 		if(Left){bDrag=true; Press=Previous=Cursor;return FReply::Handled().CaptureMouse(TakeWidget());}
 		if(E.GetEffectingButton()==EKeys::RightMouseButton)UI->Action(ECityAction::Clear);
 		Invalidate(EInvalidateWidgetReason::Paint);
@@ -76,7 +77,11 @@ FReply UIronScreen::NativeOnMouseButtonUp(const FGeometry& G,const FPointerEvent
 	if(bDrag && UI->Page==ECityPage::Map)
 	{
 		Cursor=G.AbsoluteToLocal(E.GetScreenSpacePosition())/Units;
-		if((Cursor-Press).Size()<5)UI->Map.Select(At(Cursor),15/Pixels);
+		if(!UI->TravelPending() && (Cursor-Press).Size()<5 && Cursor.X<MapMid.X*2)
+		{
+			UI->TravelMessage.Reset();
+			UI->Map.Select(At(Cursor),15/Pixels,UI->Settings.Layers.Has(EPlanLayer::Icons));
+		}
 		Invalidate(EInvalidateWidgetReason::Paint);
 	}
 	bDrag=false;

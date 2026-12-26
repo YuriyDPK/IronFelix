@@ -38,12 +38,12 @@ PlayerController обеспечивает круговую загрузку, в 
 
 ## Диагностический захват Mac
 
-Запускайте после полного замера. На этой машине приложение сохраняет трассу и изображения в собственном контейнере macOS. Укажите свободное имя, не публикуйте сырые трассы, логи и пользовательские параметры. Для локального запуска с подготовленной сборкой M4Final используйте команды ниже. При другом идентификаторе приложения уточните его каталог в Library/Containers.
+Запускайте после полного замера. На этой машине приложение сохраняет трассу и изображения в собственном контейнере macOS. Укажите свободное имя, не публикуйте сырые трассы, логи и пользовательские параметры. Ниже используется сборка `Repeat`, подготовленная через [Cook и Stage](PERFORMANCE.md#условия-и-воспроизведение). При другом идентификаторе приложения уточните его каталог в Library/Containers.
 
 ```sh
 box="$HOME/Library/Containers/com.YourCompany.IronFelix/Data"
 mkdir -p "$box/tmp/CityReview"
-Scripts/Streaming/measure.command M4Final CityReview \
+Scripts/Streaming/measure.command Repeat CityReview \
     -CityShots="$box/tmp/CityReview" -trace=default,frame,cpu,gpu,loadtime,memory \
     -tracefile="$box/tmp/CityReview/World.utrace" \
     -ExecCmds="r.Shadow.Virtual.AccumulateStats 480,r.Shadow.Virtual.NonNanite.NumPageAreaDiagSlots 6" \

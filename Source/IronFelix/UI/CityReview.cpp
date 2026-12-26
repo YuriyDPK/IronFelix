@@ -18,7 +18,7 @@ bool FCityFPSTest::RunTest(const FString&)
 {
 	FCitySettings Options;
 	Options.Tab=3;
-	TestEqual(TEXT("Display rows"),Options.Count(),7);
+	TestEqual(TEXT("Display rows"),Options.Count(),8);
 	TestFalse(TEXT("Off by default"),Options.Current.bShowFPS);
 	Options.Adjust(6,1);
 	TestTrue(TEXT("Independent of frame cap and mini map"),Options.Draft.bShowFPS && Options.Draft.Limit==0 && Options.Draft.bMap);
@@ -51,6 +51,8 @@ bool FCityPlanTest::RunTest(const FString&)
 // Opt-in Metal standalone review. Only run with a disposable user settings file.
 void StartCityReview(UCityInterface* UI)
 {
+	extern void StartTravelReview(UCityInterface* UI);
+	StartTravelReview(UI);
 	using A=ECityAction; using P=ECityPage;
 	if(!FParse::Param(FCommandLine::Get(),TEXT("CityReview")) || !IsRunningGame())return;
 	FTSTicker::GetCoreTicker().AddTicker(FTickerDelegate::CreateWeakLambda(UI,[UI,Step=0,Retries=0](float)mutable
@@ -187,5 +189,43 @@ void StartCityReview(UCityInterface* UI)
 		}
 		return true;
 	}),.8f);
+}
+#endif
+
+#if WITH_EDITOR && WITH_DEV_AUTOMATION_TESTS
+IMPLEMENT_SIMPLE_AUTOMATION_TEST(FCityLayerTest,"IronFelix.UI.PlanLayers",EAutomationTestFlags::EditorContext|EAutomationTestFlags::EngineFilter)
+bool FCityLayerTest::RunTest(const FString&)
+{
+	FPlanLayers Layers;
+	for(int I=0;I<FPlanLayers::Count;++I)
+	{
+		Layers.Toggle(I);
+		TestEqual(TEXT("Only one bit changes"),Layers.Flags,FPlanLayers::All^(1<<I));
+		Layers.Toggle(I);
+	}
+	Layers.Toggle(FPlanLayers::Count);
+	TestEqual(TEXT("Bare plan"),Layers.Flags,0);
+	Layers.Toggle(FPlanLayers::Count);
+	TestEqual(TEXT("Show all"),Layers.Flags,FPlanLayers::All);
+	FCityMap Map;
+	Map.Load();
+	TestTrue(TEXT("District anchors"),Map.Districts.Num()>=6);
+	for(const auto& Point:Map.Points)
+		TestTrue(TEXT("Projection round trip"),Map.ToMap(Map.ToWorld(Point.Pos)).Equals(Point.Pos,.0001));
+	TestTrue(TEXT("Nevsky open"),Map.IsOpen({0,0}));
+	TestFalse(TEXT("Outside atlas"),Map.IsOpen(Map.Origin+FVector2D(Map.Span,0)));
+	if(!Map.Points.IsEmpty())
+	{
+		const auto Place=Map.Points[0].Pos;
+		Map.Select(Place,12,false);
+		TestTrue(TEXT("Hidden icons ignore hit"),Map.Selection==INDEX_NONE && Map.Destination && Map.Destination.GetValue()==Place);
+	}
+	FCitySettings Options;
+	Options.Tab=3;
+	Options.Adjust(7,1);
+	TestTrue(TEXT("Teleport draft disabled"),!Options.Draft.bTeleport && Options.Current.bTeleport);
+	Options.Cancel();
+	TestTrue(TEXT("Restore travel"),Options.Draft.bTeleport);
+	return true;
 }
 #endif

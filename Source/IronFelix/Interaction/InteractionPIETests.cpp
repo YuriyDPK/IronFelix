@@ -24,7 +24,18 @@ bool FInteractionPIETest::RunTest(const FString& Parameters)
 	const TSharedRef<FVector> JumpStart = MakeShared<FVector>(FVector::ZeroVector);
 	FAutomationEditorCommonUtils::LoadMap(TEXT("/Game/Maps/Petrograd/Main/Petrograd_Blockout"));
 	ADD_LATENT_AUTOMATION_COMMAND(FStartPIECommand(false));
-	ADD_LATENT_AUTOMATION_COMMAND(FWaitLatentCommand(2.0f));
+	// Duplicating the WP world can take longer than the old wall-clock delay.
+	// Give the character and the spring arm two actual seconds of simulation.
+	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this, Started = 0.0]() mutable
+	{
+		const double Now = FPlatformTime::Seconds();
+		if (!Started) { Started = Now; }
+		UWorld* World = GEditor ? GEditor->PlayWorld : nullptr;
+		if (World && World->GetTimeSeconds() >= 2.0) { return true; }
+		if (Now - Started < 120.0) { return false; }
+		AddError(TEXT("PIE did not enter gameplay"));
+		return true;
+	}));
 	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this]()
 	{
 		UWorld* World = GEditor ? GEditor->PlayWorld : nullptr;
@@ -51,10 +62,11 @@ bool FInteractionPIETest::RunTest(const FString& Parameters)
 		return true;
 	}));
 	ADD_LATENT_AUTOMATION_COMMAND(FWaitLatentCommand(0.5f));
-	// The offset spring arm moves the camera while it rotates. Refine the aim
-	// from the new view position after lag has settled, as a player would.
-	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([]()
+	// Track the target as the lagged spring arm changes the eye position.
+	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([Started = 0.0]() mutable
 	{
+		const double Now = FPlatformTime::Seconds();
+		if (!Started) { Started = Now; }
 		UWorld* World = GEditor ? GEditor->PlayWorld : nullptr;
 		APlayerController* Controller = World ? World->GetFirstPlayerController() : nullptr;
 		AInteractionTestActor* Target = nullptr;
@@ -64,6 +76,12 @@ bool FInteractionPIETest::RunTest(const FString& Parameters)
 			FVector Location; FRotator Rotation;
 			Controller->GetPlayerViewPoint(Location, Rotation);
 			Controller->SetControlRotation((Target->GetActorLocation() - Location).Rotation());
+			ACharacter* Character = Controller->GetCharacter();
+			auto* Component = Character ? Character->FindComponentByClass<UInteractionComponent>() : nullptr;
+			if (Component && Component->GetInteractionTarget() == Target) { return true; }
+			if (Now - Started < 3.0) { return false; }
+			UE_LOG(LogTemp, Warning, TEXT("Interaction aim timed out: eye=%s actor=%s target=%s"),
+				*Location.ToString(), *GetNameSafe(Character), *Target->GetActorLocation().ToString());
 		}
 		return true;
 	}));

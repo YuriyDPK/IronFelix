@@ -8,7 +8,7 @@
 class UIronScreen;
 class UInteractionComponent;
 enum class ECityPage : uint8 { HUD, Title, Pause, Map, Settings, Controls, About, Quit, Confirm };
-enum class ECityAction : uint8 { None, NewGame, Resume, Pause, Map, Center, Clear, Target, Settings, Tab, Adjust, Apply, Defaults, Accept, Back, About, Controls, Main, Quit, Exit, Hide, Zoom };
+enum class ECityAction : uint8 { None, NewGame, Resume, Pause, Map, Center, Clear, Target, Settings, Tab, Adjust, Apply, Defaults, Accept, Back, About, Controls, Main, Quit, Exit, Hide, Zoom, Layer, Teleport };
 
 UCLASS()
 class IRONFELIX_API UCityInterface : public UWorldSubsystem
@@ -25,6 +25,8 @@ public:
 	void Change(ECityPage Page);
 	void Refresh();
 	void CheckVideo();
+	bool TravelPending() const { return Travel.IsValid(); }
+	FString TravelMessage;
 	FCitySettings Settings;
 	FCityMap Map;
 	ECityPage Page=ECityPage::HUD, Parent=ECityPage::HUD;
@@ -38,6 +40,10 @@ public:
 	UPROPERTY(Transient)
 	TObjectPtr<UIronScreen> Screen;
 private:
+	TSharedPtr<class FCityTravel> Travel;
+	void BeginTravel();
+	bool UpdateTravel(float DeltaSeconds);
+	void CancelTravel();
 	UPROPERTY(Transient)
 	TObjectPtr<UInputComponent> Keys;
 	TWeakObjectPtr<APlayerController> Player;

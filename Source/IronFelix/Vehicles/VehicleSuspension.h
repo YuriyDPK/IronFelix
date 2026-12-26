@@ -17,6 +17,7 @@ public:
 	void Simulate(float Dt, float Throttle, float Steering, bool Brake);
 	float Speed() const;
 	float SteeringFraction() const { return Turn; }
+	const TArray<FVector>& RestMounts() const { return Mounts; }
 	int32 Contacts = 0;
 
 private:

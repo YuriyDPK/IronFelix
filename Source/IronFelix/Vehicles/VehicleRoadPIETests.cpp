@@ -111,9 +111,13 @@ bool FVehicleStabilityTest::RunTest(const FString& Parameters)
 	FAutomationEditorCommonUtils::LoadMap(TEXT("/Game/Maps/Petrograd/Main/Petrograd_Blockout"));
 	ADD_LATENT_AUTOMATION_COMMAND(FStartPIECommand(false));
 	ADD_LATENT_AUTOMATION_COMMAND(FWaitLatentCommand(1.f));
-	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this, Run]()
+	// Begin the acceleration measurement after the world is running. An editor
+	// wait alone also counts duplication of the map and the first streaming flush.
+	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this, Run, StartFrame = uint64(0)]() mutable
 	{
 		if (!GEditor->PlayWorld) { AddError(TEXT("PIE missing")); return true; }
+		if (!StartFrame) { StartFrame = GFrameCounter; }
+		if (GFrameCounter - StartFrame < 20) { return false; }
 		TActorIterator<ADriveableCar> It(GEditor->PlayWorld);
 		if (!It) { AddError(TEXT("Missing vehicle")); return true; }
 		Run->Suspension = It->FindComponentByClass<UVehicleSuspension>();

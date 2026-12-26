@@ -1,14 +1,53 @@
 #include "CharacterLocomotionAnimInstance.h"
-#include "GameFramework/Pawn.h"
-#include "GameFramework/PawnMovementComponent.h"
+#include "CharacterLocomotionComponent.h"
+#include "FelixAnimProxy.h"
+#include "Animation/AnimSequence.h"
+#include "GameFramework/Character.h"
+#include "GameFramework/CharacterMovementComponent.h"
+#include "UObject/ConstructorHelpers.h"
+
+UCharacterLocomotionAnimInstance::UCharacterLocomotionAnimInstance()
+{
+	ConstructorHelpers::FObjectFinder<UAnimSequence> Land(TEXT("/Game/Characters/Dzerzhinsky/Animation/Street/A_Street_Land"));
+	ConstructorHelpers::FObjectFinder<UAnimSequence> Fall(TEXT("/Game/Characters/Dzerzhinsky/Animation/Street/A_Street_Fall"));
+	Landing = Land.Object;
+	Falling = Fall.Object;
+}
+
+FAnimInstanceProxy* UCharacterLocomotionAnimInstance::CreateAnimInstanceProxy()
+{
+	return new FFelixAnimProxy(this);
+}
+
+void UCharacterLocomotionAnimInstance::DestroyAnimInstanceProxy(FAnimInstanceProxy* Proxy)
+{
+	delete static_cast<FFelixAnimProxy*>(Proxy);
+}
+
+void UCharacterLocomotionAnimInstance::NativeInitializeAnimation()
+{
+	Super::NativeInitializeAnimation();
+	Modes.Reset();
+	GetProxyOnGameThread<FFelixAnimProxy>().Bind(*this);
+}
 
 void UCharacterLocomotionAnimInstance::NativeUpdateAnimation(float DeltaSeconds)
 {
 	Super::NativeUpdateAnimation(DeltaSeconds);
-	const APawn* Pawn = TryGetPawnOwner();
+	APawn* Pawn = TryGetPawnOwner();
 	const UPawnMovementComponent* Movement = IsValid(Pawn) ? Pawn->GetMovementComponent() : nullptr;
-	GroundSpeed = IsValid(Pawn) ? Pawn->GetVelocity().Size2D() : 0.0f;
+	SpeedCmPerSecond = Movement && !Movement->IsFlying() ? Pawn->GetVelocity().Size2D() : 0.f;
 	bIsInAir = Movement && Movement->IsFalling();
 	bIsGrounded = !bIsInAir;
-	LocomotionState = bIsInAir ? 3 : (GroundSpeed < 3.0f ? 0 : (GroundSpeed < 300.0f ? 1 : 2));
+	GroundSpeed = SpeedCmPerSecond;
+	LocomotionState = bIsInAir ? 3 : (GroundSpeed < 3.f ? 0 : (GroundSpeed < 300.f ? 1 : 2));
+	if (ACharacter* Character = Cast<ACharacter>(Pawn))
+	{
+		// Blueprint components may not exist when the skeletal mesh first initializes.
+		if (!Modes.IsValid())
+		{
+			Modes = Character->FindComponentByClass<UCharacterLocomotionComponent>();
+		}
+		GetProxyOnGameThread<FFelixAnimProxy>().Gather(*this, *Character, DeltaSeconds);
+	}
 }

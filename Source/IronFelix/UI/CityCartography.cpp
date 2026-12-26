@@ -39,33 +39,79 @@ void UIronScreen::PaintMap(FCityDraw& D,bool Mini) const
 		V={Sample({0,0}),Sample({Side,0}),Sample({Side,D.H}),Sample({0,D.H})};
 	}
 	D.Shape(V,FLinearColor::White,&Print);
-	TArray<FBox2D> Labels;
-	for(int I=0;I<M.Points.Num();I++)
+	const auto& Layers=UI->Settings.Layers;
+	const bool Icons=Mini || Layers.Has(EPlanLayer::Icons);
+	const bool Markers=Mini || Layers.Has(EPlanLayer::Markers);
+	const FVector2D Here=Project(UI->Position);
+	TArray<FBox2D> Taken;
+	auto Reserve=[&](FVector2D P,double R)
+	{
+		Taken.Emplace(P-FVector2D(R,R),P+FVector2D(R,R));
+	};
+	if(!Mini)
+	{
+		Reserve(Here,18);
+		Taken.Emplace(FVector2D(0,D.H-68),FVector2D(210,D.H));
+		if(Markers && M.Destination) Reserve(Project(*M.Destination),14);
+	}
+	for(int I=0;I<M.Points.Num() && Icons;++I)
 	{
 		const auto& Site=M.Points[I];
-		FVector2D P=Project(Site.Pos);
-		if(!Inside(P))continue;
-		if(Site.bLandmark)
-		{
-			D.Dot(P,Mini?5:10,M.Selection==I?D.Red:D.Ink);
-			D.Dot(P,Mini?2:4,D.Paper);
-		}
-		if(Mini || (!Site.bLandmark && M.Zoom<1.6))continue;
-		const double Width=FMath::Min(246,Site.Name.Len()*10+20);
-		FBox2D B({P.X-Width*.5,P.Y-41},{P.X+Width*.5,P.Y-13});
-		if(B.Min.X<0 || B.Max.X>Side || Labels.ContainsByPredicate([&](auto& Other){return Other.Intersect(B);}))continue;
-		Labels.Add(B);
-		D.Rect(B.Min.X,B.Min.Y,Width,28,D.Paper.CopyWithNewOpacity(.91));
-		D.Text(Site.Name,P.X,P.Y-27,17,D.Ink,Site.bLandmark,.5,Width-10);
+		const auto P=Project(Site.Pos);
+		if(!Site.bLandmark || !Inside(P))continue;
+		const double R=Mini?5:M.Zoom<2?6:9;
+		D.Dot(P,R,M.Selection==I?D.Red:D.Ink);
+		D.Dot(P,R*.4,D.Paper);
+		if(!Mini) Reserve(P,R+1);
 	}
-	for(const auto& Pair:UI->Markers)
+	auto Label=[&](const FString& Text,FVector2D P,int Font,bool Bold)
+	{
+		if(Mini || !Inside(P))return false;
+		const double W=FMath::Min(300.,Text.Len()*Font*.65+20);
+		FBox2D B(P-FVector2D(W*.5,Font*.5+7),P+FVector2D(W*.5,Font*.5+7));
+		if(B.Min.X<4 || B.Min.Y<4 || B.Max.X>Side-4 || B.Max.Y>D.H-4 ||
+			Taken.ContainsByPredicate([&](const FBox2D& Other){return Other.Intersect(B);}))return false;
+		Taken.Add(B.ExpandBy(3.));
+		D.Rect(B.Min.X,B.Min.Y,W,B.GetSize().Y,D.Paper.CopyWithNewOpacity(.91f));
+		D.Text(Text,P.X,P.Y,Font,D.Ink,Bold,.5,W-10);
+		return true;
+	};
+	if(Markers)for(const auto& Pair:UI->Markers)
 	{
 		auto P=Project(Pair.Value.Pos);
 		if(!Inside(P))continue;
 		D.Rect(P.X-4,P.Y-4,8,8,D.Red);
-		if(!Mini)D.Text(Pair.Value.Name,P.X,P.Y+20,17,D.Ink,true,.5);
+		Label(Pair.Value.Name,P+FVector2D(0,22),17,true);
 	}
-	if(M.Destination)
+	if(!Mini)
+	{
+		if(Layers.Has(EPlanLayer::Districts) && M.Zoom<7)
+			for(const auto& Site:M.Districts) Label(Site.Name.ToUpper(),Project(Site.Pos),21,true);
+		TSet<FString> Printed;
+		if(Layers.Has(EPlanLayer::Landmarks))
+		{
+			for(int Pass=0;Pass<2;++Pass) for(int I=0;I<M.Points.Num();++I)
+			{
+				const auto& Site=M.Points[I];
+				if((Pass==0)!=(I==M.Selection) || (Pass && M.Zoom<(Site.bLandmark?1.45:2.4)))continue;
+				if(M.RoadNames.Contains(Site.Name))continue;
+				if(!Printed.Contains(Site.Name) && Label(Site.Name,Project(Site.Pos)-FVector2D(0,Icons && Site.bLandmark?28:0),17,Site.bLandmark))
+					Printed.Add(Site.Name);
+			}
+		}
+		if(Layers.Has(EPlanLayer::Streets) && M.Zoom>=2.)
+		{
+			for(const auto& S:M.Streets)
+			{
+				if(Printed.Contains(S.Name) || S.Name.IsEmpty()) continue;
+				const FVector2D Delta=S.B-S.A;
+				if(Delta.Size()*Scale<42 && M.Zoom<6)continue;
+				const auto Point=S.A+Delta*FMath::Clamp(((M.Center-S.A)|Delta)/FMath::Max(.001,Delta.SizeSquared()),.18,.82);
+				if(Label(S.Name,Project(Point),16,false)) Printed.Add(S.Name);
+			}
+		}
+	}
+	if(Markers && M.Destination)
 	{
 		FVector2D P=Project(*M.Destination);
 		if(Mini && !Inside(P))P=Mid+(P-Mid).GetSafeNormal()*(Radius-10);
@@ -74,7 +120,6 @@ void UIronScreen::PaintMap(FCityDraw& D,bool Mini) const
 			D.Dot(P,Mini?9:13,D.Paper); D.Dot(P,Mini?7:10,D.Red); D.Dot(P,3,D.Paper);
 		}
 	}
-	auto Here=Project(UI->Position);
 	if(Inside(Here))
 	{
 		D.Dot(Here,16,D.Paper);
@@ -84,42 +129,52 @@ void UIronScreen::PaintMap(FCityDraw& D,bool Mini) const
 	if(Mini)return;
 	const double X=Side+29;
 	D.Rect(Side,0,378,D.H,D.Ink);
-	D.Rect(X,49,46,8,D.Red);
-	D.Text(TEXT("ПЕТРОГРАД"),X,101,47,D.Paper,true);
-	D.Text(TEXT("ПЛАН ГОРОДА    /    XII   1917"),X,148,19,D.Muted,true);
-	D.Rect(X,183,318,1,D.Muted);
-	if(M.Points.IsValidIndex(M.Selection))
+	D.Rect(X,28,44,6,D.Red);
+	D.Text(TEXT("ПЕТРОГРАД"),X,67,40,D.Paper,true);
+	D.Text(TEXT("ПЛАН ГОРОДА    /    XII   1917"),X,105,17,D.Muted,true);
+	const bool Selected=M.Points.IsValidIndex(M.Selection);
+	if(Selected)
 	{
 		const auto& Site=M.Points[M.Selection];
-		D.Text(Site.Name,X,231,29,D.Paper,true,0,320);
+		D.Text(Site.Name,X,151,25,D.Paper,true,0,320);
 		TArray<FString> Words;
 		Site.Note.ParseIntoArrayWS(Words);
 		FString Line;
-		double Y=277;
+		double Y=189;
 		for(const FString& Word:Words)
 		{
-			if(Line.Len()+Word.Len()>28){D.Text(Line,X,Y,20,D.Muted);Line.Reset(); Y+=27;}
+			if(!Line.IsEmpty() && Line.Len()+Word.Len()>32){D.Text(Line,X,Y,17,D.Muted,false,0,317);Line.Reset(); Y+=21;}
 			Line+=Word+TEXT(" ");
 		}
-		D.Text(Line,X,Y,20,D.Muted);
-		D.Button(A::Target,TEXT("Поставить метку"),X,373,316,49,0,true);
+		D.Text(Line,X,Y,17,D.Muted,false,0,317);
+		D.Button(A::Target,TEXT("Поставить метку"),X,255,318,37,0,false,true,19);
 	}
 	else
 	{
-		D.Text(TEXT("ВЫ БЛИЗ"),X,221,17,D.Muted,true);
-		D.Text(UI->Place,X,257,25,D.Paper,true,0,315);
-		D.Text(TEXT("Нажмите на чёрный знак,"),X,321,20,D.Paper);
-		D.Text(TEXT("чтобы узнать о здании."),X,349,20,D.Paper);
-		D.Text(TEXT("Щелчок по плану ставит метку."),X,394,19,D.Muted);
+		D.Text(UI->Place,X,151,24,D.Paper,true,0,318);
+		D.Text(TEXT("Щелчок по плану ставит метку."),X,194,18,D.Muted);
+		D.Text(TEXT("Тяните план для перемещения."),X,220,18,D.Muted);
+		if(M.Destination)
+			D.Button(A::Clear,FString::Printf(TEXT("Снять метку    /    %d м"),FMath::RoundToInt32((*M.Destination-UI->Position).Size())),X,255,318,37,0,false,true,19);
 	}
-	if(M.Destination)
+	if(UI->Settings.Current.bTeleport)
 	{
-		D.Dot({X+9,478},9,D.Red);
-		D.Text(FString::Printf(TEXT("До метки    %d м"),FMath::RoundToInt32((*M.Destination-UI->Position).Size())),X+30,478,23,D.Paper,true);
-		D.Button(A::Clear,TEXT("Снять метку    /    ПКМ"),X,511,319,45,0,false,true,20);
+		const bool Enabled=!UI->TravelPending() && (Selected || M.Destination.IsSet());
+		D.Button(A::Teleport,UI->TravelPending()?TEXT("Загрузка района…"):TEXT("Телепортироваться"),X,300,318,45,0,Enabled,Enabled,21);
+		D.Text(UI->TravelMessage,X,365,17,D.Paper,false,0,320);
 	}
-	D.Text(TEXT("Тяните план мышью"),X,D.H-277,19,D.Muted);
-	D.Text(TEXT("Колесо меняет масштаб"),X,D.H-247,19,D.Muted);
+	D.Rect(X,389,318,1,D.Muted);
+	D.Text(TEXT("СЛОИ ПЛАНА"),X,412,16,D.Muted,true);
+	const TCHAR* Names[]={TEXT("Названия улиц"),TEXT("Достопримечательности"),TEXT("Названия районов"),TEXT("Знаки достопримечательностей"),TEXT("Пользовательские метки")};
+	for(int I=0;I<FPlanLayers::Count;++I)
+	{
+		const double Y=430+I*37;
+		D.Button(A::Layer,Names[I],X,Y,318,36,I,false,true,17);
+		D.Dot({X+305,Y+18},6,D.Paper);
+		D.Dot({X+305,Y+18},Layers.Has(EPlanLayer(I))?5:4,Layers.Has(EPlanLayer(I))?D.Red:D.Ink);
+	}
+	D.Button(A::Layer,Layers.Flags?TEXT("Скрыть все подписи"):TEXT("Показать все подписи"),X,628,318,41,FPlanLayers::Count,false,true,19);
+	D.Rect(X,687,318,1,D.Muted);
 	D.Button(A::Zoom,TEXT("−                 Масштаб                  +"),X,D.H-202,318,43,0,true,true,19);
 	D.Button(A::Center,TEXT("C     К персонажу"),X,D.H-151,318,43);
 	D.Button(A::Back,TEXT("M    Закрыть карту"),X,D.H-97,318,43);

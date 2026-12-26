@@ -1,5 +1,7 @@
 #include "CharacterLocomotionComponent.h"
 
+#include "Components/CapsuleComponent.h"
+#include "GameFramework/SpringArmComponent.h"
 #include "EnhancedInputComponent.h"
 #include "EnhancedInputSubsystems.h"
 #include "Engine/LocalPlayer.h"
@@ -12,7 +14,8 @@
 
 UCharacterLocomotionComponent::UCharacterLocomotionComponent()
 {
-	PrimaryComponentTick.bCanEverTick = false;
+	PrimaryComponentTick.bCanEverTick = true;
+	PrimaryComponentTick.bStartWithTickEnabled = false;
 }
 
 void UCharacterLocomotionComponent::BeginPlay()
@@ -23,6 +26,7 @@ void UCharacterLocomotionComponent::BeginPlay()
 		Character->ReceiveControllerChangedDelegate.AddDynamic(this, &UCharacterLocomotionComponent::OnControllerChanged);
 		if (UCharacterMovementComponent* Movement = Character->GetCharacterMovement())
 		{
+			Movement->AddTickPrerequisiteComponent(this);
 			Movement->MaxAcceleration = Acceleration;
 			Movement->BrakingDecelerationWalking = BrakingDeceleration;
 			Movement->bOrientRotationToMovement = true;
@@ -41,6 +45,7 @@ void UCharacterLocomotionComponent::BeginPlay()
 void UCharacterLocomotionComponent::EndPlay(const EEndPlayReason::Type EndPlayReason)
 {
 	if (GetWorld()) { GetWorld()->GetTimerManager().ClearTimer(BindInputTimer); }
+	if (bFlight) { RestoreMovement(); }
 	CleanupInput();
 	if (ACharacter* Character = Cast<ACharacter>(GetOwner()))
 	{
@@ -52,6 +57,7 @@ void UCharacterLocomotionComponent::EndPlay(const EEndPlayReason::Type EndPlayRe
 void UCharacterLocomotionComponent::OnControllerChanged(APawn* Pawn, AController* OldController, AController* NewController)
 {
 	GetWorld()->GetTimerManager().ClearTimer(BindInputTimer);
+	if (bFlight) { RestoreMovement(); }
 	CleanupInput();
 	StopSprint();
 	if (NewController && NewController->IsLocalPlayerController())
@@ -76,6 +82,13 @@ void UCharacterLocomotionComponent::TryBindInput()
 	SprintAction->ValueType = EInputActionValueType::Boolean;
 	MappingContext = NewObject<UInputMappingContext>(this);
 	MappingContext->MapKey(ToggleAction, WalkToggleKey);
+	if (FlightKey.IsValid())
+	{
+		FlightAction = NewObject<UInputAction>(this);
+		FlightAction->ValueType = EInputActionValueType::Boolean;
+		MappingContext->MapKey(FlightAction, FlightKey);
+		FlightBinding = Input->BindAction(FlightAction, ETriggerEvent::Started, this, &UCharacterLocomotionComponent::ToggleFlight).GetHandle();
+	}
 	MappingContext->MapKey(SprintAction, SprintKey);
 	if (AlternateSprintKey.IsValid() && AlternateSprintKey != SprintKey) { MappingContext->MapKey(SprintAction, AlternateSprintKey); }
 	Subsystem->AddMappingContext(MappingContext, InputMappingPriority);
@@ -92,6 +105,7 @@ void UCharacterLocomotionComponent::CleanupInput()
 {
 	if (UEnhancedInputComponent* Input = BoundInput.Get())
 	{
+		if (FlightAction) { Input->RemoveBindingByHandle(FlightBinding); }
 		Input->RemoveBindingByHandle(ToggleBinding);
 		Input->RemoveBindingByHandle(SprintStartBinding);
 		Input->RemoveBindingByHandle(SprintEndBinding);
@@ -102,7 +116,7 @@ void UCharacterLocomotionComponent::CleanupInput()
 		if (MappingContext) { Subsystem->RemoveMappingContext(MappingContext); }
 	}
 	BoundInput.Reset(); BoundSubsystem.Reset();
-	ToggleAction = nullptr; SprintAction = nullptr; MappingContext = nullptr;
+	FlightAction = nullptr; ToggleAction = nullptr; SprintAction = nullptr; MappingContext = nullptr;
 }
 
 void UCharacterLocomotionComponent::ToggleWalk() { bWalkingMode = !bWalkingMode; ApplyMovementMode(); }
@@ -118,4 +132,103 @@ void UCharacterLocomotionComponent::ApplyMovementMode()
 			Movement->MaxWalkSpeed = FMath::Max(1.0f, bSprinting ? SprintSpeed : (bWalkingMode ? WalkSpeed : RunSpeed));
 		}
 	}
+}
+
+void UCharacterLocomotionComponent::ToggleFlight()
+{
+	ACharacter* Person = Cast<ACharacter>(GetOwner());
+	if (!Person || !Person->IsLocallyControlled() || GetNetMode() != NM_Standalone) return;
+	auto* Move = Person->GetCharacterMovement();
+	auto* PC = Cast<APlayerController>(Person->GetController());
+	if (!PC || !Move || PC->IsMoveInputIgnored()) return;
+
+	if (!bFlight)
+	{
+		if ((!Move->IsMovingOnGround() && !Move->IsFalling()) || !Person->GetActorEnableCollision()) return;
+		SavedAcceleration = Move->MaxAcceleration;
+		SavedFlySpeed = Move->MaxFlySpeed;
+		if (auto* Arm = Person->FindComponentByClass<USpringArmComponent>())
+		{
+			bArmCollision = Arm->bDoCollisionTest;
+			Arm->bDoCollisionTest = false;
+		}
+		Person->StopJumping();
+		Move->StopMovementImmediately();
+		Person->SetActorEnableCollision(false);
+		Move->bCheatFlying = true;
+		Move->SetMovementMode(MOVE_Flying);
+		Move->MaxAcceleration = FlightSpeed * 32.f;
+		bFlight = true;
+		SetComponentTickEnabled(true);
+		PC->ClientMessage(TEXT("Полёт   •   V — приземлиться   •   Shift — быстрее   •   Пробел / Ctrl — высота"));
+		return;
+	}
+
+	// Never restore collision in a facade or over a missing streaming cell.
+	float Radius, Half;
+	Person->GetCapsuleComponent()->GetScaledCapsuleSize(Radius, Half);
+	const auto Shape = FCollisionShape::MakeCapsule(Radius, Half);
+	const FCollisionQueryParams Query(SCENE_QUERY_STAT(FlightLanding), false, Person);
+	const FVector Origin = Person->GetActorLocation();
+	for (int32 Index = 0; Index < 17; ++Index)
+	{
+		const FVector Point = Origin + FVector(Index == 0 ? 0 : (Index <= 8 ? 110 : 240), 0, 0)
+			.RotateAngleAxis(Index * 45.f, FVector::UpVector);
+		FHitResult Hit;
+		if (!GetWorld()->LineTraceSingleByChannel(Hit, Point + FVector(0,0,Half),
+			Point - FVector(0,0,200000), ECC_Pawn, Query) || !Move->IsWalkable(Hit) || Hit.bStartPenetrating) continue;
+		const FVector Target = Hit.ImpactPoint + FVector(0,0,Half + 4.f);
+		if (GetWorld()->OverlapBlockingTestByChannel(Target, FQuat::Identity, ECC_Pawn, Shape, Query)) continue;
+		if (!Person->SetActorLocation(Target, false, nullptr, ETeleportType::TeleportPhysics)) continue;
+		RestoreMovement();
+		PC->ClientMessage(TEXT("Полёт выключен"));
+		return;
+	}
+	PC->ClientMessage(TEXT("Нет свободной опоры. Переместитесь над улицей и нажмите V."));
+}
+
+void UCharacterLocomotionComponent::RestoreMovement()
+{
+	bFlight = false;
+	SetComponentTickEnabled(false);
+	ACharacter* Person = CastChecked<ACharacter>(GetOwner());
+	if (auto* Arm = Person->FindComponentByClass<USpringArmComponent>())
+	{
+		Arm->bDoCollisionTest = bArmCollision;
+	}
+	auto* Move = Person->GetCharacterMovement();
+	Move->MaxAcceleration = SavedAcceleration;
+	Move->MaxFlySpeed = SavedFlySpeed;
+	if (Move->bCheatFlying)
+	{
+		Move->StopMovementImmediately();
+		Person->SetActorEnableCollision(true);
+		Move->bCheatFlying = false;
+		Move->SetMovementMode(MOVE_Falling);
+	}
+	ApplyMovementMode();
+}
+
+void UCharacterLocomotionComponent::TickComponent(float Dt, ELevelTick TickType, FActorComponentTickFunction* TickFunction)
+{
+	Super::TickComponent(Dt, TickType, TickFunction);
+	if (!bFlight) return;
+	auto* Person = CastChecked<ACharacter>(GetOwner());
+	auto* Move = Person->GetCharacterMovement();
+	auto* PC = Cast<APlayerController>(Person->GetController());
+	if (!PC || !Move->bCheatFlying || !Move->IsFlying())
+	{
+		RestoreMovement();
+		return;
+	}
+	// Preserve the character's existing move bindings, adding camera pitch to forward only.
+	const FRotator View = PC->GetControlRotation();
+	const FVector Input = Person->ConsumeMovementInputVector();
+	const FVector Horizontal = FRotator(0, View.Yaw, 0).Vector();
+	const double Vertical = int(PC->IsInputKeyDown(EKeys::SpaceBar)) - int(PC->IsInputKeyDown(EKeys::LeftControl)
+		|| PC->IsInputKeyDown(EKeys::RightControl));
+	const FVector Direction = Input + (View.Vector() - Horizontal) * FVector::DotProduct(Input, Horizontal)
+		+ FVector::UpVector * Vertical;
+	Move->MaxFlySpeed = FlightSpeed * (bSprinting ? 2.5f : 1.f);
+	if (!PC->IsMoveInputIgnored()) Person->AddMovementInput(Direction.GetClampedToMaxSize(1.));
 }

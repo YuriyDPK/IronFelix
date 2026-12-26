@@ -1,0 +1,27 @@
+{
+  "id": "PNew",
+  "version": "NH17.1",
+  "epoch": "1917-12 OS",
+  "basis": [
+    7,
+    16
+  ],
+  "original": {
+    "path": "/Game/Environment/Nevsky/Meshes/fce90d6d5e9f/SM_Nev_PNew",
+    "sha256": "fce90d6d5e9f3e7f0c1f23c18ec363ae92ba4bac1521a8812a512d2c0e6ce07b",
+    "ucx": 129,
+    "xyz_cm": [
+      48227.23288692176,
+      5747.5974800736485,
+      0
+    ]
+  },
+  "control_metres": {
+    "cornice": 19.48,
+    "attic": 24.2,
+    "portico": 20.28,
+    "statue_with_base": 6.5
+  },
+  "source": "Klenze after Fedorov et al. figs. 4.44 and 4.55. See Docs/Historical/NewHermitage.md for uncertainty.",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0, relation 1202918"
+}

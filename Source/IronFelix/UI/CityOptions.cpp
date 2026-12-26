@@ -11,7 +11,11 @@ namespace CityOptions
 	const TCHAR* Video[]={TEXT("Разрешение"),TEXT("Режим экрана"),TEXT("Вертикальная синхронизация"),TEXT("Предел кадров / с"),TEXT("Профиль"),TEXT("Масштаб рендеринга"),TEXT("Тени"),TEXT("Текстуры"),TEXT("Глобальное освещение"),TEXT("Отражения"),TEXT("Сглаживание"),TEXT("Дальность прорисовки"),TEXT("Постобработка")};
 	const TCHAR* Input[]={TEXT("Мышь  /  пешком"),TEXT("Мышь  /  автомобиль"),TEXT("Инверсия Y  /  пешком"),TEXT("Инверсия Y  /  автомобиль")};
 	const TCHAR* Audio[]={TEXT("Общая громкость"),TEXT("Музыка"),TEXT("Эффекты"),TEXT("Диалоги")};
-	const TCHAR* Display[]={TEXT("Показывать HUD"),TEXT("Масштаб HUD"),TEXT("Мини-карта"),TEXT("Вращение карты"),TEXT("Подсказки"),TEXT("Масштаб мини-карты"),TEXT("Показывать FPS")};
+	const TCHAR* Display[]={TEXT("Показывать HUD"),TEXT("Масштаб HUD"),TEXT("Мини-карта"),TEXT("Вращение карты"),TEXT("Подсказки"),TEXT("Масштаб мини-карты"),TEXT("Показывать FPS")
+#if !UE_BUILD_SHIPPING
+		,TEXT("Разрешить телепортацию через карту")
+#endif
+	};
 	const TCHAR* Modes[]={TEXT("Полный экран"),TEXT("Без рамки"),TEXT("В окне")};
 	const TCHAR* Levels[]={TEXT("Низкое"),TEXT("Среднее"),TEXT("Высокое"),TEXT("Эпическое"),TEXT("Кино"),TEXT("Apple M4 Development"),TEXT("Своё")};
 	int Preset(const FCityOptions& O)
@@ -66,6 +70,11 @@ using namespace CityOptions;
 void FCitySettings::Load()
 {
 	ReadVideo(Current);
+	GConfig->GetInt(Section,TEXT("PlanLayers"),Layers.Flags,GGameUserSettingsIni);
+	Layers.Flags &= FPlanLayers::All;
+#if !UE_BUILD_SHIPPING
+	GConfig->GetBool(Section,TEXT("AllowMapTeleport"),Current.bTeleport,GGameUserSettingsIni);
+#endif
 	for(auto& Pair:TArray<TPair<FString,float*>>{{TEXT("Walk"),&Current.FootGain},{TEXT("Car"),&Current.CarGain},{TEXT("HUDScale"),&Current.HUD},{TEXT("Zoom"),&Current.Zoom}})
 	{
 		GConfig->GetFloat(Section,*Pair.Key,*Pair.Value,GGameUserSettingsIni);
@@ -81,9 +90,18 @@ void FCitySettings::Load()
 	GConfig->GetBool(Section,TEXT("FlipCar"),Current.bFlipCar,GGameUserSettingsIni);
 	Draft=Current;
 }
+void FCitySettings::ToggleLayer(int32 Row)
+{
+	Layers.Toggle(Row);
+	GConfig->SetInt(Section,TEXT("PlanLayers"),Layers.Flags,GGameUserSettingsIni);
+	GConfig->Flush(false,GGameUserSettingsIni);
+}
 void FCitySettings::Save()
 {
 	const auto& O=Current;
+#if !UE_BUILD_SHIPPING
+	GConfig->SetBool(Section,TEXT("AllowMapTeleport"),O.bTeleport,GGameUserSettingsIni);
+#endif
 	GConfig->SetFloat(Section,TEXT("Walk"),O.FootGain,GGameUserSettingsIni);
 	GConfig->SetFloat(Section,TEXT("Car"),O.CarGain,GGameUserSettingsIni);
 	GConfig->SetFloat(Section,TEXT("HUDScale"),O.HUD,GGameUserSettingsIni);
@@ -112,7 +130,7 @@ FString FCitySettings::Value(int I) const
 	}
 	if(Tab==3) switch(I){
 		case 0:return Flag(D.bHUD);case 1:return Percent(D.HUD);case 2:return Flag(D.bMap);
-		case 3:return Flag(D.bRotate);case 4:return Flag(D.bHints);case 5:return Percent(D.Zoom);default:return Flag(D.bShowFPS);}
+		case 3:return Flag(D.bRotate);case 4:return Flag(D.bHints);case 5:return Percent(D.Zoom);case 6:return Flag(D.bShowFPS);default:return Flag(D.bTeleport);}
 	switch(I){
 		case 0:return FString::Printf(TEXT("%d × %d"),D.Size.X,D.Size.Y);
 		case 1:return Modes[D.Mode]; case 2:return Flag(D.bVsync);
@@ -133,7 +151,11 @@ void FCitySettings::Adjust(int I,int Step)
 		case 0:D.bHUD=!D.bHUD; break;case 1:D.HUD=FMath::Clamp(D.HUD+Step*.05f,.65f,1.4f);break;
 		case 2:D.bMap=!D.bMap;break;case 3:D.bRotate=!D.bRotate;break;case 4:D.bHints=!D.bHints;break;
 		case 5:D.Zoom=FMath::Clamp(D.Zoom+Step*.1f,.5f,2.f);break;
-		case 6:D.bShowFPS=!D.bShowFPS;break;}
+		case 6:D.bShowFPS=!D.bShowFPS;break;
+#if !UE_BUILD_SHIPPING
+		case 7:D.bTeleport=!D.bTeleport;break;
+#endif
+	}
 	if(Tab!=0)return;
 	switch(I){
 	case 0:D.Size=Cycle<FIntPoint>(D.Size,{{1024,768},{1280,720},{1440,900},{1600,900},{1920,1080},{2560,1440}},Step); break;

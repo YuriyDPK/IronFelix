@@ -1,0 +1,26 @@
+// Local variation for the Palace Square finish. No extra scene captures or time dependence.
+bool field=Kind==4 && abs(p.z-.025)<.004;
+if (top && (field || Kind==10 || Kind==11 || Kind==12 || Kind==13)) {
+    float2 drift=float2(dot(p.xy,float2(.902,.432)),dot(p.xy,float2(-.432,.902)));
+    float broad=Texture2DSample(Tile,TileSampler,drift*.032+.12*macro).r;
+    float fine=Texture2DSample(Tile,TileSampler,drift*.86).g;
+    float bank=saturate(.6*broad+.23*macro+.39*fine+.21*(1-arm.r));
+    float frost=Kind==11?.27+.58*smoothstep(.05,.46,bank):
+                Kind==12?.28*smoothstep(.07,.38,bank):
+                Kind==13?.77+.17*macro:.35*smoothstep(.36,.63,bank);
+    float3 ice=float3(.44,.52,.62)*(.87+fine*.19+.065*macro);
+    painted=lerp(painted,ice,frost);
+    rough=lerp(rough,Kind==13?.27:.84,frost);
+    relief*=1.-.56*frost;
+    if (field || Kind==10) {
+        float variation=smoothstep(.02,.36,broad+.115*macro);
+        painted*=lerp(.83,1.14,variation);
+        rough=lerp(rough,.32,.6*(1.-variation));
+    }
+}
+if (Kind==14) {
+    // Mineral flecks in the polished red granite.
+    float vein=Texture2DSample(Tile,TileSampler,uv*.23).r;
+    painted*=.81+.38*vein+.21*macro;
+    rough=clamp(rough-.09*vein,.21,.6);
+}

@@ -3,6 +3,7 @@
 #include "DriveableCar.h"
 #include "VehicleSetup.h"
 #include "VehicleSuspension.h"
+#include "../Characters/CharacterLocomotionComponent.h"
 #include "Components/PoseableMeshComponent.h"
 #include "../Interaction/InteractionComponent.h"
 #include "Components/StaticMeshComponent.h"
@@ -56,7 +57,8 @@ bool FCarPIETest::RunTest(const FString& Parameters)
 		}
 		TestEqual(TEXT("All car parts survive reload"), LoadedParts, 10);
 		*Start = It->GetActorLocation();
-		TestEqual(TEXT("Faster run"), PC->GetCharacter()->GetCharacterMovement()->MaxWalkSpeed, 312.5f);
+		auto* Locomotion = PC->GetCharacter()->FindComponentByClass<UCharacterLocomotionComponent>();
+		TestTrue(TEXT("Run before entry"), Locomotion && PC->GetCharacter()->GetCharacterMovement()->MaxWalkSpeed == Locomotion->RunSpeed);
 		PC->GetCharacter()->TeleportTo(*Start + It->GetActorRightVector() * -204, It->GetActorRotation());
 		PC->SetControlRotation(It->GetActorRightVector().Rotation());
 		return true;
@@ -173,7 +175,8 @@ bool FCarPIETest::RunTest(const FString& Parameters)
 	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this, Player, Key]()
 	{
 		auto* Character = Player() ? Player()->GetCharacter() : nullptr;
-		TestTrue(TEXT("Sprint rebound"), Character && Character->GetCharacterMovement()->MaxWalkSpeed == 531.25f);
+		auto* Locomotion = Character ? Character->FindComponentByClass<UCharacterLocomotionComponent>() : nullptr;
+		TestTrue(TEXT("Sprint rebound"), Locomotion && Character->GetCharacterMovement()->MaxWalkSpeed == Locomotion->SprintSpeed);
 		Key(EKeys::LeftShift,false);
 		return true;
 	}));

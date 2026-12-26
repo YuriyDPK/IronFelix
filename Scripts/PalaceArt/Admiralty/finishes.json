@@ -1,0 +1,18 @@
+{
+    "Ochre": ["Pavilion", "dcb478", 0.81, 0, 0.34],
+    "Lime": ["Limestone", "e6decb", 0.74, 0, 0.23],
+    "Carving": ["Limestone", "dcd3bd", 0.68, 0, 0.15],
+    "Granite": ["Granite", "846d63", 0.65, 0, 0.41],
+    "Marble": ["Limestone", "bfb5a3", 0.73, 0, 0.26],
+    "Zinc": ["Painted", "c0bbaa", 0.59, 0.26, 0.13],
+    "Globe": ["Limestone", "b8af97", 0.66, 0, 0.19],
+    "Slate": ["Roof", "58605d", 0.55, 0.31, 0.43],
+    "Brick": ["Brick", "a35f48", 0.85, 0, 0.60],
+    "Glass": ["Glass", "384955", 0.16, 0.08, 0.029],
+    "Wood": ["Wood", "594130", 0.59, 0, 0.20],
+    "Frame": ["Painted", "443b31", 0.54, 0.02, 0.125],
+    "Iron": ["Iron", "303539", 0.45, 0.60, 0.23],
+    "Bronze": ["Bronze", "675538", 0.51, 0.68, 0.22],
+    "Gilt": ["Bronze", "fcc35a", 0.275, 0.96, 0.064],
+    "Shadow": ["OldLime", "887150", 0.76, 0, 0.18]
+}

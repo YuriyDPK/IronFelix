@@ -6,7 +6,7 @@ public class IronFelix : ModuleRules
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 		PublicDependencyModuleNames.AddRange(new[] { "Core", "CoreUObject", "Engine", "InputCore", "UMG" });
-		PrivateDependencyModuleNames.AddRange(new[] { "EnhancedInput", "SlateCore", "Slate", "Json", "RenderCore", "RHI", "MoviePlayer" });
+		PrivateDependencyModuleNames.AddRange(new[] { "EnhancedInput", "SlateCore", "Slate", "Json", "NavigationSystem", "AnimationCore", "RenderCore", "RHI", "MoviePlayer" });
 		if (Target.bBuildEditor)
 		{
 			PrivateDependencyModuleNames.AddRange(new[] { "UnrealEd", "MeshDescription", "StaticMeshDescription", "AnimGraph", "BlueprintGraph" });

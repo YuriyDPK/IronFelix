@@ -1,0 +1,63 @@
+{
+  "source": "Saved/Continuous/T/Build/imported.json",
+  "hash": "169a5d6fd94f4bd1bf6ab039d8bfc06178013f2e385bf9fdd46b83ae06ca4b96",
+  "replace_after_match": {
+    "FExtTPalace": {
+      "bounds": [
+        16997.158641722952,
+        24492.540402380622,
+        3102.0
+      ],
+      "hash": "fcd367f8cd37dbe248abc78cb354bdbcd142d9dbbbaa1869e6f0d290f20b2b00",
+      "hulls": 116,
+      "location": [
+        133629.65597255586,
+        344072.4645311865,
+        0
+      ],
+      "materials": [
+        "Lime",
+        "Trim",
+        "Reveal",
+        "Zinc",
+        "Paving",
+        "Earth"
+      ],
+      "mesh": "SM_Nev_FExtTPalace",
+      "openings": 632,
+      "tangents": true,
+      "triangles": 63349,
+      "path": "/Game/Environment/Nevsky/Meshes/fcd367f8cd37/SM_Nev_FExtTPalace"
+    }
+  },
+  "keep": {
+    "FExtTGarden": {
+      "bounds": [
+        52841.50401642112,
+        57895.574731927096,
+        233.0
+      ],
+      "hash": "ba33578e0445db8ee780a53a92f982365ec58a2943cb2e0023c37fad8d7b2d68",
+      "hulls": 10,
+      "location": [
+        102631.25981298253,
+        321134.55186114734,
+        0
+      ],
+      "materials": [
+        "Lime",
+        "Trim",
+        "Zinc",
+        "Water",
+        "Paving",
+        "Earth"
+      ],
+      "mesh": "SM_Nev_FExtTGarden",
+      "openings": 0,
+      "tangents": true,
+      "triangles": 53192,
+      "path": "/Game/Environment/Nevsky/Meshes/ba33578e0445/SM_Nev_FExtTGarden"
+    }
+  },
+  "tree_conflicts": {}
+}

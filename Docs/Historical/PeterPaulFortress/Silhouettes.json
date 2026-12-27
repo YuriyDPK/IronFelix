@@ -1,0 +1,53 @@
+{
+  "Дворцовая набережная": {
+    "mean_px": 0.13,
+    "p95_px": 0.84,
+    "peak_px": 5.41,
+    "compared_columns": 1134,
+    "unmatched": 0,
+    "eye_ENZ_m": [
+      282,
+      631,
+      1.76
+    ],
+    "target_EN_m": [
+      210,
+      1410
+    ],
+    "pitch": 2.4
+  },
+  "Стрелка Васильевского острова": {
+    "mean_px": 0.11,
+    "p95_px": 0.67,
+    "peak_px": 2.47,
+    "compared_columns": 784,
+    "unmatched": 0,
+    "eye_ENZ_m": [
+      -279,
+      732,
+      1.76
+    ],
+    "target_EN_m": [
+      208,
+      1420
+    ],
+    "pitch": 2.6
+  },
+  "Нева": {
+    "mean_px": 0.29,
+    "p95_px": 2.18,
+    "peak_px": 6.55,
+    "compared_columns": 1280,
+    "unmatched": 0,
+    "eye_ENZ_m": [
+      383,
+      1056,
+      0.22
+    ],
+    "target_EN_m": [
+      214,
+      1430
+    ],
+    "pitch": 5
+  }
+}

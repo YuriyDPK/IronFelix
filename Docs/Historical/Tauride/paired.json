@@ -1,0 +1,742 @@
+{
+  "Baseline5": {
+    "level": "/Game/Environment/PalaceArt/Tauride/L_TP17_Winter_1917_R2",
+    "umap": "ae625db25b92b149a5773b1f062dddcffd11f0c52df4962e47677dd427f4ed7f",
+    "metrics": {
+      "size": "1600 x 900",
+      "samples": {
+        "PlayerStart": {
+          "FrameTime": [
+            16.17,
+            21.451,
+            23.099
+          ],
+          "GameThreadTime": [
+            1.273,
+            1.756,
+            1.904
+          ],
+          "RenderThreadTime": [
+            16.166,
+            21.419,
+            23.133
+          ],
+          "GPUTime": [
+            15.611,
+            19.978,
+            22.008
+          ],
+          "PhysicalUsedMB": [
+            6421.587,
+            6423.442,
+            6423.692
+          ],
+          "over_budget_pct": 34.2,
+          "fps": 61.8
+        },
+        "Facade": {
+          "FrameTime": [
+            18.456,
+            21.474,
+            23.316
+          ],
+          "GameThreadTime": [
+            1.292,
+            1.58,
+            1.735
+          ],
+          "RenderThreadTime": [
+            18.451,
+            21.46,
+            23.292
+          ],
+          "GPUTime": [
+            17.754,
+            20.707,
+            21.924
+          ],
+          "PhysicalUsedMB": [
+            6459.288,
+            6461.255,
+            6461.333
+          ],
+          "over_budget_pct": 86.7,
+          "fps": 54.2
+        },
+        "Portico": {
+          "FrameTime": [
+            17.517,
+            20.582,
+            22.781
+          ],
+          "GameThreadTime": [
+            1.668,
+            2.075,
+            2.76
+          ],
+          "RenderThreadTime": [
+            17.512,
+            20.483,
+            22.892
+          ],
+          "GPUTime": [
+            16.877,
+            18.902,
+            20.102
+          ],
+          "PhysicalUsedMB": [
+            6456.802,
+            6498.52,
+            6498.692
+          ],
+          "over_budget_pct": 63.3,
+          "fps": 57.1
+        },
+        "Gate": {
+          "FrameTime": [
+            17.889,
+            20.786,
+            22.306
+          ],
+          "GameThreadTime": [
+            1.872,
+            2.643,
+            3.113
+          ],
+          "RenderThreadTime": [
+            17.882,
+            20.856,
+            22.27
+          ],
+          "GPUTime": [
+            17.235,
+            19.358,
+            19.638
+          ],
+          "PhysicalUsedMB": [
+            6462.227,
+            6462.177,
+            6504.317
+          ],
+          "over_budget_pct": 76.7,
+          "fps": 55.9
+        },
+        "Garden": {
+          "FrameTime": [
+            17.727,
+            21.591,
+            22.651
+          ],
+          "GameThreadTime": [
+            1.951,
+            2.672,
+            2.914
+          ],
+          "RenderThreadTime": [
+            17.72,
+            21.608,
+            22.806
+          ],
+          "GPUTime": [
+            17.114,
+            19.927,
+            21.468
+          ],
+          "PhysicalUsedMB": [
+            6469.511,
+            6516.599,
+            6516.63
+          ],
+          "over_budget_pct": 64.2,
+          "fps": 56.4
+        },
+        "Birdseye": {
+          "FrameTime": [
+            15.969,
+            18.495,
+            19.15
+          ],
+          "GameThreadTime": [
+            1.856,
+            2.498,
+            2.972
+          ],
+          "RenderThreadTime": [
+            15.964,
+            18.491,
+            19.151
+          ],
+          "GPUTime": [
+            15.331,
+            16.149,
+            16.66
+          ],
+          "PhysicalUsedMB": [
+            6473.525,
+            6515.427,
+            6515.458
+          ],
+          "over_budget_pct": 32.5,
+          "fps": 62.6
+        },
+        "Vestibule": {
+          "FrameTime": [
+            19.99,
+            23.292,
+            25.397
+          ],
+          "GameThreadTime": [
+            1.655,
+            1.953,
+            2.504
+          ],
+          "RenderThreadTime": [
+            19.986,
+            23.26,
+            25.391
+          ],
+          "GPUTime": [
+            19.381,
+            21.612,
+            23.287
+          ],
+          "PhysicalUsedMB": [
+            6478.675,
+            6504.489,
+            6543.802
+          ],
+          "over_budget_pct": 97.5,
+          "fps": 50.0
+        },
+        "Dome": {
+          "FrameTime": [
+            20.346,
+            26.247,
+            59.929
+          ],
+          "GameThreadTime": [
+            2.124,
+            2.725,
+            4.71
+          ],
+          "RenderThreadTime": [
+            20.339,
+            25.336,
+            59.974
+          ],
+          "GPUTime": [
+            19.304,
+            22.28,
+            27.732
+          ],
+          "PhysicalUsedMB": [
+            6461.634,
+            6464.536,
+            6464.645
+          ],
+          "over_budget_pct": 91.7,
+          "fps": 49.1
+        },
+        "Catherine": {
+          "FrameTime": [
+            20.515,
+            23.872,
+            26.028
+          ],
+          "GameThreadTime": [
+            2.246,
+            2.586,
+            3.295
+          ],
+          "RenderThreadTime": [
+            20.506,
+            23.871,
+            25.966
+          ],
+          "GPUTime": [
+            19.909,
+            22.397,
+            24.483
+          ],
+          "PhysicalUsedMB": [
+            6457.765,
+            6459.817,
+            6459.864
+          ],
+          "over_budget_pct": 99.2,
+          "fps": 48.7
+        },
+        "Duma": {
+          "FrameTime": [
+            18.654,
+            22.058,
+            23.376
+          ],
+          "GameThreadTime": [
+            1.512,
+            1.69,
+            2.12
+          ],
+          "RenderThreadTime": [
+            18.649,
+            22.107,
+            23.366
+          ],
+          "GPUTime": [
+            18.1,
+            21.025,
+            22.707
+          ],
+          "PhysicalUsedMB": [
+            6459.581,
+            6478.63,
+            6478.708
+          ],
+          "over_budget_pct": 97.5,
+          "fps": 53.6
+        },
+        "Tribune": {
+          "FrameTime": [
+            20.279,
+            22.918,
+            23.812
+          ],
+          "GameThreadTime": [
+            1.441,
+            1.797,
+            2.097
+          ],
+          "RenderThreadTime": [
+            20.273,
+            22.905,
+            23.706
+          ],
+          "GPUTime": [
+            19.684,
+            22.028,
+            22.849
+          ],
+          "PhysicalUsedMB": [
+            6480.658,
+            6482.505,
+            6504.864
+          ],
+          "over_budget_pct": 100.0,
+          "fps": 49.3
+        },
+        "Office": {
+          "FrameTime": [
+            19.065,
+            21.658,
+            24.584
+          ],
+          "GameThreadTime": [
+            1.645,
+            1.908,
+            2.115
+          ],
+          "RenderThreadTime": [
+            19.06,
+            21.851,
+            24.561
+          ],
+          "GPUTime": [
+            18.483,
+            20.676,
+            22.77
+          ],
+          "PhysicalUsedMB": [
+            6474.341,
+            6476.489,
+            6498.927
+          ],
+          "over_budget_pct": 97.5,
+          "fps": 52.5
+        }
+      }
+    },
+    "csv": "12fc98db9dbe9cceddee92a6e9cf27e29752361083933f4da084b29bafaab113",
+    "log": "8479c7d542d6f93194e7efdf0f99f62b144e02aeea43ddb973fea7a9ad068f08",
+    "simultaneous_ue": 1,
+    "warnings_vsm": 1,
+    "aggregate": {
+      "mean": 18.5482,
+      "fps": 53.91,
+      "p95": 22.7769,
+      "over": 1129,
+      "frames": 1440,
+      "max": 59.9295,
+      "rss_mib": 2433.4
+    }
+  },
+  "Repeat5": {
+    "level": "/Game/Environment/PalaceArt/Tauride/L_TP17_Winter_1917_R3",
+    "umap": "8f5b55d97cf2602ef900b4257707d27afcf985f303fe773d4533e1d28da69312",
+    "metrics": {
+      "size": "1600 x 900",
+      "samples": {
+        "PlayerStart": {
+          "FrameTime": [
+            17.87,
+            21.291,
+            23.17
+          ],
+          "GameThreadTime": [
+            1.506,
+            1.776,
+            4.968
+          ],
+          "RenderThreadTime": [
+            17.865,
+            21.303,
+            23.164
+          ],
+          "GPUTime": [
+            17.284,
+            20.318,
+            20.934
+          ],
+          "PhysicalUsedMB": [
+            6429.435,
+            6433.536,
+            6433.724
+          ],
+          "over_budget_pct": 67.5,
+          "fps": 56.0
+        },
+        "Facade": {
+          "FrameTime": [
+            18.772,
+            21.855,
+            23.071
+          ],
+          "GameThreadTime": [
+            1.315,
+            1.753,
+            1.873
+          ],
+          "RenderThreadTime": [
+            18.767,
+            21.874,
+            23.027
+          ],
+          "GPUTime": [
+            18.002,
+            20.895,
+            21.752
+          ],
+          "PhysicalUsedMB": [
+            6465.556,
+            6468.333,
+            6468.505
+          ],
+          "over_budget_pct": 89.2,
+          "fps": 53.3
+        },
+        "Portico": {
+          "FrameTime": [
+            17.031,
+            19.317,
+            20.62
+          ],
+          "GameThreadTime": [
+            1.465,
+            1.671,
+            1.796
+          ],
+          "RenderThreadTime": [
+            17.024,
+            19.31,
+            20.593
+          ],
+          "GPUTime": [
+            16.39,
+            18.51,
+            19.822
+          ],
+          "PhysicalUsedMB": [
+            6458.024,
+            6494.692,
+            6494.88
+          ],
+          "over_budget_pct": 55.8,
+          "fps": 58.7
+        },
+        "Gate": {
+          "FrameTime": [
+            17.663,
+            20.291,
+            21.244
+          ],
+          "GameThreadTime": [
+            1.802,
+            2.352,
+            4.357
+          ],
+          "RenderThreadTime": [
+            17.657,
+            20.175,
+            21.22
+          ],
+          "GPUTime": [
+            16.983,
+            19.166,
+            20.022
+          ],
+          "PhysicalUsedMB": [
+            6467.665,
+            6512.583,
+            6512.755
+          ],
+          "over_budget_pct": 70.8,
+          "fps": 56.6
+        },
+        "Garden": {
+          "FrameTime": [
+            17.175,
+            19.798,
+            20.735
+          ],
+          "GameThreadTime": [
+            1.525,
+            1.835,
+            1.978
+          ],
+          "RenderThreadTime": [
+            17.17,
+            19.813,
+            20.661
+          ],
+          "GPUTime": [
+            16.574,
+            18.739,
+            20.45
+          ],
+          "PhysicalUsedMB": [
+            6481.113,
+            6535.895,
+            6535.927
+          ],
+          "over_budget_pct": 60.0,
+          "fps": 58.2
+        },
+        "Birdseye": {
+          "FrameTime": [
+            15.755,
+            17.9,
+            18.665
+          ],
+          "GameThreadTime": [
+            1.632,
+            2.027,
+            2.657
+          ],
+          "RenderThreadTime": [
+            15.75,
+            17.853,
+            18.639
+          ],
+          "GPUTime": [
+            15.09,
+            15.908,
+            16.108
+          ],
+          "PhysicalUsedMB": [
+            6479.288,
+            6512.677,
+            6512.708
+          ],
+          "over_budget_pct": 15.8,
+          "fps": 63.5
+        },
+        "Vestibule": {
+          "FrameTime": [
+            19.503,
+            22.538,
+            23.913
+          ],
+          "GameThreadTime": [
+            1.541,
+            1.906,
+            2.091
+          ],
+          "RenderThreadTime": [
+            19.498,
+            22.485,
+            23.907
+          ],
+          "GPUTime": [
+            18.877,
+            21.289,
+            22.518
+          ],
+          "PhysicalUsedMB": [
+            6470.786,
+            6548.099,
+            6548.13
+          ],
+          "over_budget_pct": 97.5,
+          "fps": 51.3
+        },
+        "Dome": {
+          "FrameTime": [
+            19.018,
+            21.585,
+            22.98
+          ],
+          "GameThreadTime": [
+            1.489,
+            1.716,
+            1.954
+          ],
+          "RenderThreadTime": [
+            19.013,
+            21.593,
+            22.957
+          ],
+          "GPUTime": [
+            18.406,
+            20.754,
+            22.355
+          ],
+          "PhysicalUsedMB": [
+            6480.647,
+            6506.067,
+            6506.13
+          ],
+          "over_budget_pct": 96.7,
+          "fps": 52.6
+        },
+        "Catherine": {
+          "FrameTime": [
+            19.346,
+            22.843,
+            24.735
+          ],
+          "GameThreadTime": [
+            1.52,
+            1.831,
+            2.008
+          ],
+          "RenderThreadTime": [
+            19.34,
+            22.805,
+            24.705
+          ],
+          "GPUTime": [
+            18.74,
+            21.694,
+            23.558
+          ],
+          "PhysicalUsedMB": [
+            6482.349,
+            6497.88,
+            6497.942
+          ],
+          "over_budget_pct": 99.2,
+          "fps": 51.7
+        },
+        "Duma": {
+          "FrameTime": [
+            18.415,
+            21.242,
+            23.118
+          ],
+          "GameThreadTime": [
+            1.305,
+            1.525,
+            1.735
+          ],
+          "RenderThreadTime": [
+            18.411,
+            21.227,
+            23.115
+          ],
+          "GPUTime": [
+            17.843,
+            19.837,
+            22.826
+          ],
+          "PhysicalUsedMB": [
+            6462.941,
+            6463.942,
+            6483.833
+          ],
+          "over_budget_pct": 94.2,
+          "fps": 54.3
+        },
+        "Tribune": {
+          "FrameTime": [
+            19.976,
+            22.809,
+            24.226
+          ],
+          "GameThreadTime": [
+            1.396,
+            1.684,
+            1.907
+          ],
+          "RenderThreadTime": [
+            19.972,
+            22.792,
+            24.21
+          ],
+          "GPUTime": [
+            19.365,
+            21.927,
+            22.671
+          ],
+          "PhysicalUsedMB": [
+            6483.35,
+            6503.114,
+            6503.161
+          ],
+          "over_budget_pct": 99.2,
+          "fps": 50.1
+        },
+        "Office": {
+          "FrameTime": [
+            18.59,
+            21.17,
+            22.128
+          ],
+          "GameThreadTime": [
+            1.36,
+            1.673,
+            1.742
+          ],
+          "RenderThreadTime": [
+            18.584,
+            21.12,
+            22.141
+          ],
+          "GPUTime": [
+            17.986,
+            19.956,
+            20.404
+          ],
+          "PhysicalUsedMB": [
+            6483.228,
+            6527.255,
+            6527.286
+          ],
+          "over_budget_pct": 95.0,
+          "fps": 53.8
+        }
+      }
+    },
+    "csv": "5a2e9fb33803033473df7ab7a34f7af77f2b28ef0cbca446b0c8f720a27c7168",
+    "log": "a47533e1fed98f060df52260168e9d0625776cb4836606339cca9ad99da92ae0",
+    "simultaneous_ue": 1,
+    "warnings_vsm": 1,
+    "aggregate": {
+      "mean": 18.2596,
+      "fps": 54.77,
+      "p95": 21.7629,
+      "over": 1129,
+      "frames": 1440,
+      "max": 24.7349,
+      "rss_mib": 2795.4
+    }
+  }
+}

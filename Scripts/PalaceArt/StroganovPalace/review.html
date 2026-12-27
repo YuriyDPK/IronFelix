@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Строгановский дворец · Петроград, декабрь 1917</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2eee5;color:#282d2c;font:15px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,header>div{max-width:1520px;margin:auto;padding:0 4vw}header{background:#1b3334;color:#fff9e9;padding:26px 0 23px;border-top:4px solid #bb845a}
+header>div{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,b,.stamp,h3{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.stamp{color:#e1c19d}h1,h2{font:normal clamp(27px,3.8vw,50px)/1.07 Georgia,serif;margin:8px 0 0}h2{font-size:27px;margin:12px 0}h3{margin:22px 0 7px;color:#805535}p{margin:9px 0}header a{color:inherit}a{color:#285c58;text-underline-offset:3px}nav{display:grid;grid-template-columns:125px 1fr;gap:5px 8px;padding:20px 0 15px;border-bottom:1px solid #c5b9ab}nav small{padding-top:5px;color:#6b6257}nav div{display:flex;gap:4px;flex-wrap:wrap}button,select,.file{appearance:none;cursor:pointer;background:#fbf9f4;color:#34342e;border:1px solid #cabfaf;border-radius:4px;font:inherit;font-size:13px;padding:4px 10px}button:hover,.file:hover{border-color:#9c633c}button[aria-pressed=true]{background:#214342;color:white;border-color:#214342}
+section{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(270px,1fr);align-items:start;gap:3vw;padding:16px 0 32px}figure{margin:0}#plate{position:relative;margin:0 auto;width:fit-content;max-width:100%;background:#c9c4ba}img{display:block;width:auto;max-width:100%;max-height:76vh}#old{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}#edge{position:absolute;top:0;bottom:0;border-left:2px solid #fff9ec;box-shadow:0 0 6px #0006}#compare{display:flex;align-items:center;gap:12px;margin:10px auto;color:#6c5845;font-size:13px}input[type=range]{width:100%;accent-color:#925537;min-width:40px}#tools{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin:15px 0 12px}
+[hidden]{display:none!important}aside{font-size:14px;min-width:0}aside h2{margin-top:0}#plan{display:block;background:#fbf8f2;width:100%;max-height:360px;border:1px solid #d5ccbd;margin:10px 0}#way{width:100%;padding:7px 9px;appearance:auto}#stats{font-variant-numeric:tabular-nums}footer{border-top:1px solid #b7ac9a;padding:15px 0 35px;color:#746957;font-size:12px;overflow-wrap:anywhere}#ref{color:#594a3e}#mode{color:#875f3b}#title{margin-top:18px}#review{max-width:86ch}#timing{padding:10px;background:#e4e6d9}label.file{position:relative;overflow:hidden}#photo{opacity:0;position:absolute;inset:0;cursor:pointer;width:100%}.file:focus-within{outline:2px solid #91582e}
+@media(max-width:850px){section,nav{grid-template-columns:1fr}section{gap:20px}nav{gap:5px}header{padding:17px 0}nav small{margin-top:3px}aside h2{margin-top:12px}#plan{max-height:310px}#tools{gap:8px}}
+</style>
+<header><div><div><div class="stamp">Петроград &nbsp; / &nbsp; Декабрь 1917</div><h1>Строгановский дворец</h1></div>
+<div>Невский, 17 &nbsp;·&nbsp; Мойка, 46<br><small>IronFelix &nbsp; / &nbsp; STG17 &nbsp; / &nbsp; 1 ∶ 1</small></div></div></header>
+<main>
+<nav id="tabs" aria-label="Ракурсы"></nav>
+<section>
+<figure>
+<div id="plate"><img id="frame" alt=""><img id="old" alt="Архивный снимок" hidden><div id="edge" hidden></div></div>
+<div id="compare" hidden>Архив<input type="range" min="0" max="100" value="44" id="split" aria-label="Доля архивного кадра">Модель</div>
+<figcaption><h2 id="title"></h2><small id="mode"></small><p id="review"></p>
+<div id="tools"><a id="open" target="_blank" rel="noopener">Открыть кадр</a><a id="source" target="_blank" rel="noopener">Источник</a>
+<label class="file" id="upload">Выбрать снимок для сравнения<input type="file" accept="image/*" id="photo"></label></div>
+<p id="ref"></p></figcaption>
+</figure>
+<aside>
+<h2>Проезд и двор</h2>
+<p>21 ось вдоль Невского и 17 вдоль Мойки. Ширина проезда между стенами 4,20 м, длина 13,36 м.</p>
+<svg id="plan" viewBox="-4 -10 89 81" role="img" aria-label="Схема участка с проверяемым маршрутом">
+<g transform="scale(1 -1)"><path id="shell" fill="#d9b698" stroke="#925537" stroke-width=".27" fill-rule="evenodd"/>
+<path id="vault" stroke="#fff9ef" stroke-width="4.2"/><g id="marks"></g>
+<polyline id="track" stroke="#0a5755" stroke-width=".85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g fill="#4a4940" text-anchor="middle" font-family="Georgia,serif" font-size="2.9"><text x="36" y="-6">Невский проспект</text><text x="36" y="30">Двор</text><text transform="translate(82 25) rotate(90)">Мойка</text><text x="65" y="64">10 м</text></g>
+<path d="M60 66v1h10v-1" stroke="#836045" fill="none" stroke-width=".4"/></svg>
+<p>Точки обозначают колонны, синие метки — входы. Показана местная проекция со стороны проспекта.</p>
+<label for="way"><h3>Маршрут персонажа</h3></label><select id="way"></select><p id="stats"></p>
+<h3>Игровой замер</h3><div id="timing"></div>
+<h3>Пределы реконструкции</h3><p>Окраска, расстановка садовой пластики, рисунок малых рельефов и отдельные входы восстановлены предположительно. Транспорт, фонари улицы, соседние дома и набережную добавляет городской уровень.</p>
+</aside>
+</section>
+<footer><span id="level"></span><br><a href="STG17.json">Манифест интеграции</a> &nbsp; · &nbsp; <a href="../../Docs/Historical/StroganovPalace.md">Источники и методика</a> &nbsp; · &nbsp; Контур © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0</footer>
+</main>
+<script>
+const data=/*STG_DATA*/;
+const $=s=>document.getElementById(s);
+const title={Prospect:'С Невского',Corner:'Два фасада',Nevsky:'Невский',Moika:'Мойка',Portal:'Ворота',Gate:'Вход',Vault:'Свод',Garden:'Двор',Sphinx:'Сфинксы',Heraldry:'Герб',Above:'Сверху',Roof:'Кровля',Gate1912:'Ворота 1912'};
+const notes={
+Prospect:'Угол здания, балкон над правым входом и линия верхнего карниза позволяют сопоставить перспективу. На фотографии видны соседний дом и уличное оборудование. В игровой сцене ворота раскрыты.',
+Corner:'Слева полукруглое завершение ризалита над въездом, справа треугольный фронтон над балконом. Старый снимок служит для проверки двух объёмов и линии перелома фасадов.',
+Nevsky:'На первом этаже чередуются лучковые и треугольные сандрики. В центре колонны стоят группами по две и по три, а в боковых частях балконы над входами перекликаются с изгибами карниза.',
+Moika:'Четыре колонны на рустованных опорах образуют самостоятельный портик. Под балконом проходит ряд окон. Второй сквозной проезд в этом месте источниками не подтверждён.',
+Gate:'Две створки с медальонами развёрнуты вдоль стен. Входы под сводом отделены от неподвижной кладки.',
+Vault:'Свод проезда связывает Невский с замкнутым двором. Вдоль стен оставлены два отдельных дверных блока.',
+Garden:'Двор показан после спрямления южного корпуса. Частный сад с вазами и скульптурами существовал к 1908 году. Расположение дорожек, деревьев и постаментов условно.',
+Sphinx:'Пара сфинксов отмечает один из входов из двора. Детали поз и профиля постаментов интерпретированы.',
+Heraldry:'Над ризалитом размещён герб Строгановых с двумя соболями. Пластика восстановлена вручную по мотивам сохранившегося декора.',
+Roof:'Кровли сходятся по границам четырёх неодинаковых корпусов. Раскладка фальцев и число дымников оценочные.',
+Gate1912:'Только для этой камеры обе створки закрыты. Сопоставьте львиные медальоны, калитку и каменные опоры. В игре створки раскрыты. Положение калитки условно.'};
+const ref={
+Prospect:['Фотография 1900-х годов','https://culture.wikireading.ru/16322'],
+Corner:['Вид 1868 года','https://www.spbmuzei.ru/stroganovskiy.htm'],
+Gate1912:['Ворота дворца, 1912','https://storage.yandexcloud.net/wr4img/387654_20_i_041.jpg']};
+let active='',reload='';
+function split(){
+ const v=$('split').value;
+ $('old').style.clipPath='inset(0 '+(100-v)+'% 0 0)';
+ $('edge').style.left=v+'%';
+}
+function compare(on){for(const k of ['edge','compare','old'])$(k).hidden=!on;split()}
+$('split').oninput=split;
+function compareFile(url){
+ compare(false);
+ const token=reload=url||'';
+ if(!url)return;
+ const img=new Image();
+ img.onload=()=>{if(token===reload){$('old').src=url; compare(true)}};
+ img.src=url
+}
+$('photo').onchange=e=>{const f=e.target.files[0];if(f){const url=URL.createObjectURL(f);data.shots[active]=url;compareFile(url)}};
+function show(file,kind){
+ const k=active=file.replace(/^(Game|UE)_/,'');
+ const key=k==='Above'?'Roof':k==='Portal'?'Gate':k;
+ $('frame').src=$('open').href=file+'.png';
+ $('frame').alt=$('title').textContent=title[k];
+ $('mode').textContent=kind+'  ·  '+(file.startsWith('Game_')?'Стандартная камера, отдельный запуск':'Изолированный объект');
+ $('review').textContent=notes[key];$('photo').value='';
+ const has=!!ref[k]&&!file.startsWith('Game_');
+ $('source').hidden=$('upload').hidden=!has;
+ $('ref').textContent=has?'Сравнение по ракурсу. Высота съёмки и фокусное расстояние оценены. Ползунок меняет видимую долю снимка без геометрической подгонки деталей.':'';
+ if(has){
+ const check=data.projection[k];
+ $('ref').textContent+=' Среднее расхождение по '+check.markers.length+' точкам составляет '+check.mean_px.toFixed(1)+' пикс. на исходнике шириной '+check.source_px[0]+' пикс. Это невязка подбора камеры.';
+ $('source').textContent=ref[k][0];$('source').href=ref[k][1]}
+ compareFile(has&&data.shots[k]);
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(file===b.dataset.file)));
+}
+for(const [prefix,mode] of [['UE_','Unreal · Metal'],['Game_','Игра · UE 5.9'],['','Blender']]){
+ const label=document.createElement('small'),group=document.createElement('div');label.textContent=mode;$('tabs').append(label,group);
+ for(const file of data.files.filter(s=>prefix?s.startsWith(prefix):!s.includes('_'))){
+ const b=document.createElement('button');b.textContent=title[file.slice(prefix.length)];b.dataset.file=file;b.onclick=()=>show(file,mode);group.append(b)
+ }}
+const xy=p=>p.slice(0,2).join(',');
+const poly=pts=>'M'+pts.map(xy).join('L');
+$('shell').setAttribute('d',poly(data.site.survey)+'Z'+poly(data.site.court)+'Z');
+$('vault').setAttribute('d',poly(data.site.through));
+for(const [points,r,color] of [[data.columns,.45,'#63442e'],[Object.values(data.site.entries).map(v=>v.local_m),.74,'#126377']]){
+ for(const [x,y] of points){const m=document.createElementNS('http://www.w3.org/2000/svg','circle');for(const [k,v] of Object.entries({cx:x,cy:y,r,fill:color}))m.setAttribute(k,v);$('marks').append(m)}
+}
+const label={axis:'С Невского сквозь арку',west_lane:'У западной стены',east_lane:'У восточной стены',court:'Обход сада',sphinx:'У сфинксов',south:'Южный вход',lobbies:'Из двери в дверь под сводом',east:'К восточному флигелю',street:'Вдоль двух фасадов',street_door:'К парадному входу',street_east:'Ко второму уличному входу',gallery:'К галерее',court_stair:'К лестничной двери'};
+for(const k of Object.keys(data.routes))$('way').add(new Option(label[k],k));
+$('way').onchange=()=>{
+ const k=$('way').value,p=data.routes[k].local_m,t=data.movement[k];
+ $('track').setAttribute('points',p.map(xy).join(' '));
+ const dist=p.slice(1).reduce((a,q,i)=>a+Math.hypot(...q.map((v,j)=>v-p[i][j])),0);
+ $('stats').textContent=dist.toFixed(1)+' м · '+(t.inside+t.grade)+' проверок опоры в обе стороны. Капсула Ø 86 см. Внешняя отметка задана по CI17.';
+};
+$('way').onchange();
+$('timing').textContent=Object.entries(data.stats).map(([k,v])=>title[k]+' — '+v.median_ms.toFixed(1)+' мс').join(' · ')+'. Медиана 100 кадров на Apple M4 в изолированном уровне.';
+$('level').textContent=data.level+'  ·  '+data.count+' модулей  ·  LOD 0–3  '+data.lod.join(' / ')+' треугольников';
+show('UE_Prospect','Unreal · Metal')
+</script>
+</html>

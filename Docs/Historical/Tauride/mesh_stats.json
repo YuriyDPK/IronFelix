@@ -1,0 +1,760 @@
+{
+  "Corps": {
+    "lods": [
+      1104,
+      586,
+      226
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Lime_d01d9f8a0b",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Sash_a61b38ba57",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "Propylaea": {
+    "lods": [
+      6168,
+      3270,
+      1264
+    ],
+    "nanite": false,
+    "hulls": 10,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Lime_d01d9f8a0b",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Sash_a61b38ba57",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Shadow_5ab76cf19e",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "PortalCaps": {
+    "lods": [
+      560,
+      296,
+      114
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Shadow_5ab76cf19e",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "Doric": {
+    "lods": [
+      2208,
+      1170,
+      450
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c"
+    ]
+  },
+  "Mutules": {
+    "lods": [
+      2544,
+      1348,
+      522
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Lime_d01d9f8a0b",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "Gallery": {
+    "lods": [
+      432,
+      228,
+      88
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Sash_a61b38ba57",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "GalleryDoor": {
+    "lods": [
+      788,
+      418,
+      162
+    ],
+    "nanite": false,
+    "hulls": 6,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Shadow_5ab76cf19e",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "Pavilion": {
+    "lods": [
+      684,
+      362,
+      140
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Sash_a61b38ba57",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "SidePorch": {
+    "lods": [
+      968,
+      514,
+      198
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Sash_a61b38ba57",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Shadow_5ab76cf19e",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "ServiceWindow": {
+    "lods": [
+      432,
+      228,
+      88
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Sash_a61b38ba57",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "CoachDoor": {
+    "lods": [
+      788,
+      418,
+      162
+    ],
+    "nanite": false,
+    "hulls": 6,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Shadow_5ab76cf19e",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "CourtDoric": {
+    "lods": [
+      2208,
+      1170,
+      448
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c"
+    ]
+  },
+  "Chimney": {
+    "lods": [
+      72
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Roof_2f85d053ca",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "EastRange": {
+    "lods": [
+      5548,
+      2940,
+      1138
+    ],
+    "nanite": false,
+    "hulls": 5,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Roof_2f85d053ca",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Track_d137c1c81c"
+    ]
+  },
+  "WestRange": {
+    "lods": [
+      5452,
+      2890,
+      1118
+    ],
+    "nanite": false,
+    "hulls": 5,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Roof_2f85d053ca",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Track_d137c1c81c"
+    ]
+  },
+  "Ministerial": {
+    "lods": [
+      1656,
+      878,
+      340
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Roof_2f85d053ca",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "MainRoof": {
+    "lods": [
+      1408,
+      746,
+      288
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Roof_2f85d053ca",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "Lantern": {
+    "lods": [
+      5056,
+      2680,
+      1034
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "Clerestory": {
+    "lods": [
+      216,
+      114,
+      64
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Sash_a61b38ba57",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "CopperDome": {
+    "lods": [
+      14644,
+      7762,
+      3002
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Roof_2f85d053ca",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "GalleryApsis": {
+    "lods": [
+      2044,
+      1080,
+      414
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Sash_a61b38ba57",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "GardenRoofs": {
+    "lods": [
+      5340,
+      2830,
+      1094
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Roof_2f85d053ca",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_SkyPane_0ee7a92be8",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "Interlace": {
+    "lods": [
+      4196,
+      2224,
+      860
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "Gate": {
+    "lods": [
+      5204,
+      2756,
+      1064
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron"
+    ]
+  },
+  "Wicket": {
+    "lods": [
+      1908,
+      1010,
+      392
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron"
+    ]
+  },
+  "Urn": {
+    "lods": [
+      2524,
+      1338,
+      518
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "GuardPylon": {
+    "lods": [
+      2892,
+      1528,
+      592
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ochre_1c8e6a3e42",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Roof_2f85d053ca",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "Snow": {
+    "lods": [
+      48
+    ],
+    "nanite": false,
+    "hulls": 4,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "Drive": {
+    "lods": [
+      52267,
+      47562,
+      40246
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_PackedSnow_32b5e6f328",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rut_84b880d4ca"
+    ]
+  },
+  "Parterre": {
+    "lods": [
+      672,
+      612,
+      518
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be"
+    ]
+  },
+  "Drift": {
+    "lods": [
+      732,
+      388,
+      150
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Snow_a1eb4b37fb"
+    ]
+  },
+  "LindenOak0": {
+    "lods": [
+      13572,
+      5022,
+      1534
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bark",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be"
+    ]
+  },
+  "LindenOak1": {
+    "lods": [
+      13268,
+      4910,
+      1500
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bark",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be"
+    ]
+  },
+  "LindenOak2": {
+    "lods": [
+      13652,
+      5052,
+      1542
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bark",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be"
+    ]
+  },
+  "LindenOak3": {
+    "lods": [
+      13140,
+      4862,
+      1484
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bark",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be"
+    ]
+  },
+  "LindenOak4": {
+    "lods": [
+      13636,
+      5046,
+      1540
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bark",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Rime_af538274be"
+    ]
+  },
+  "I_Vestibule": {
+    "lods": [
+      1668,
+      884,
+      342
+    ],
+    "nanite": false,
+    "hulls": 14,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Lime_d01d9f8a0b",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Marble_d9b136ab96",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "I_Rotunda": {
+    "lods": [
+      6272,
+      3325,
+      1285
+    ],
+    "nanite": false,
+    "hulls": 20,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Celadon_3bba3f5d7d",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Marble_d9b136ab96",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Oak_cf653395c0",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_SkyPane_0ee7a92be8",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "I_Pendant": {
+    "lods": [
+      5856,
+      3104,
+      1200
+    ],
+    "nanite": false,
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_SkyPane_0ee7a92be8"
+    ]
+  },
+  "I_Ionic": {
+    "lods": [
+      3304,
+      1752,
+      678
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Marble_d9b136ab96"
+    ]
+  },
+  "I_Corridors": {
+    "lods": [
+      3120,
+      1654,
+      640
+    ],
+    "nanite": false,
+    "hulls": 44,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Marble_d9b136ab96",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Oak_cf653395c0",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "I_SideRooms": {
+    "lods": [
+      2016,
+      1068,
+      414
+    ],
+    "nanite": false,
+    "hulls": 6,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Marble_d9b136ab96",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_SkyPane_0ee7a92be8",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "I_Staircases": {
+    "lods": [
+      5960,
+      3158,
+      1222
+    ],
+    "nanite": false,
+    "hulls": 46,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Marble_d9b136ab96",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "I_PanelDoor": {
+    "lods": [
+      512,
+      272,
+      104
+    ],
+    "nanite": false,
+    "hulls": 2,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Marble_d9b136ab96",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Oak_cf653395c0",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "I_Catherine": {
+    "lods": [
+      25872,
+      13708,
+      5301
+    ],
+    "nanite": false,
+    "hulls": 79,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Marble_d9b136ab96",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Oak_cf653395c0",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_SkyPane_0ee7a92be8",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "I_Duma": {
+    "lods": [
+      26252,
+      13914,
+      5382
+    ],
+    "nanite": false,
+    "hulls": 28,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Celadon_3bba3f5d7d",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Marble_d9b136ab96",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Oak_cf653395c0",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Shadow_5ab76cf19e",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_SkyPane_0ee7a92be8",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Velvet_cdddfd2f34",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "I_Balcony": {
+    "lods": [
+      3304,
+      1752,
+      678
+    ],
+    "nanite": false,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ashlar_19b88c974a",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Ivory_8c0f5c0a6c",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Marble_d9b136ab96"
+    ]
+  },
+  "I_Presidium": {
+    "lods": [
+      924,
+      490,
+      190
+    ],
+    "nanite": false,
+    "hulls": 31,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Oak_cf653395c0",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  },
+  "I_Deputy": {
+    "lods": [
+      180
+    ],
+    "nanite": true,
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Oak_cf653395c0",
+      "/Game/Environment/PalaceArt/Tauride/Materials/MI_TP17_Velvet_cdddfd2f34",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+    ]
+  }
+}

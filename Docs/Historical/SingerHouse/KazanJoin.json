@@ -1,0 +1,75 @@
+{
+  "units": "UE cm",
+  "branch": "feat/kazan-cathedral",
+  "input": "Saved/KazanCathedral/layout.json",
+  "layout_sha256": "ab03849ba2b6ea8ae5f11972ec61c9184e7e1719d5c1ac8165ac79fa2071bf4e",
+  "source": "ac7f5fc7ac392db936527429586149c2ea4050b5",
+  "controls": {
+    "Nevsky": [
+      -15372.920676034792,
+      55979.323055207395,
+      16.5
+    ],
+    "KazanStreet": [
+      -23713.213785921784,
+      43694.737621804255,
+      5.5
+    ],
+    "CatherineCanal": [
+      -24180.852994707056,
+      57136.21082010274,
+      16.5
+    ],
+    "EKazan": [
+      -23551.335790273744,
+      51732.91976769219,
+      0
+    ]
+  },
+  "seams_sha256": "2930a5512904501614920afd6c0bf64309ac6b08e89acaa037529927775da2d5",
+  "city_sha256": "0fc0efabb44dc79b2ce3152fb21a9692579c4f82e9076ea3e39ad6bf448ba5a8",
+  "schema": "CI17.1",
+  "walk_m": 0.165,
+  "road_m": 0.055,
+  "surveyed_nodes": 17,
+  "city_error_cm": 1.4999770885397668e-11,
+  "nevsky_ports": [
+    {
+      "road": "Nevsky",
+      "en": [
+        -21,
+        -28
+      ],
+      "xyz": [
+        4331.26,
+        -20965.448,
+        5.5
+      ]
+    },
+    {
+      "road": "Nevsky",
+      "en": [
+        401,
+        -121
+      ],
+      "xyz": [
+        -4968.74,
+        21234.552,
+        5.5
+      ]
+    }
+  ],
+  "residuals_cm": {
+    "Nevsky": 0.0,
+    "CatherineCanal": 7.275957614183426e-12,
+    "KazanStreet": 7.275957614183426e-12,
+    "EKazan": 0.0
+  },
+  "source_east_sha256": "089a7789c8d991c4591925f80a4f647fe41915c247ffbcd0fd7234e9ea744981",
+  "bank_axis_cm": [
+    -11391.7426364437,
+    56534.08359062301,
+    0
+  ],
+  "distance_bank_to_nevsky_control_m": 40.19677858308672
+}

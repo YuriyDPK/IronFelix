@@ -1,0 +1,331 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1110" viewBox="0 0 1560 1110">
+  <rect x="0" y="0" width="1560" height="1110" fill="#faf7f0" />
+  <text x="60" y="63" font-family="Helvetica Neue,Arial,sans-serif" font-size="40" font-weight="700" fill="#21394b">Аничков дворец</text>
+  <text x="60" y="99" font-family="Helvetica Neue,Arial,sans-serif" font-size="21" font-weight="400" fill="#536578">Петроград   /   декабрь 1917 года   /   схема ансамбля и проверяемые пути</text>
+  <text x="1321" y="62" font-family="Helvetica Neue,Arial,sans-serif" font-size="22" font-weight="600" fill="#c37324">AP17    /    01</text>
+  <rect x="60" y="117" width="1440" height="2" fill="#acb8b6" />
+  <path d="M78.00,141.75 L1004.25,141.75 L1001.00,255.50 L78.00,252.25 Z" fill="#ede5d9" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M920.96,857.43 L1000.30,266.19 L1049.75,132.00 L1049.75,915.25 Z" fill="#c0d8dd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M920.96,857.43 L1000.30,266.19" fill="none" stroke="#246c95" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M1000.35,266.23 L1009.12,124.85 L1049.75,125.50 L1049.75,258.75 Z" fill="#e4ded2" stroke="#536578" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M418.39,297.96 L401.89,296.81 L390.91,292.01 L383.86,284.78 L376.90,272.89 L375.44,260.43 L353.34,260.31 L187.68,259.24 L143.13,259.93 L144.01,324.21 L143.57,432.03 L143.37,554.13 L143.13,624.55 L142.95,637.91 L148.79,839.62 L447.49,836.69 L448.36,804.26 L471.79,782.78 L490.35,762.01 L503.25,730.38 L504.05,712.26 L504.83,694.58 L491.55,654.75 L469.40,623.49 L436.69,596.19 L436.94,574.36 L413.15,574.12 L413.60,531.48 L435.82,531.69 L436.85,435.89 L437.86,340.50 L417.93,340.31 Z" fill="#dbe5d1" stroke="#809184" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <circle cx="165.75000010258304" cy="645.4999998656114" r="7" fill="#a0b49b" />
+  <circle cx="165.75000010258304" cy="645.4999998656114" r="1.8" fill="#3d6652" />
+  <circle cx="168.93499991274018" cy="674.7499999190437" r="7" fill="#a0b49b" />
+  <circle cx="168.93499991274018" cy="674.7499999190437" r="1.8" fill="#3d6652" />
+  <circle cx="172.12000003918075" cy="703.9999998977099" r="7" fill="#a0b49b" />
+  <circle cx="172.12000003918075" cy="703.9999998977099" r="1.8" fill="#3d6652" />
+  <circle cx="175.3049998493379" cy="733.2499999511424" r="7" fill="#a0b49b" />
+  <circle cx="175.3049998493379" cy="733.2499999511424" r="1.8" fill="#3d6652" />
+  <circle cx="168.74000004240423" cy="762.4999999526791" r="7" fill="#a0b49b" />
+  <circle cx="168.74000004240423" cy="762.4999999526791" r="1.8" fill="#3d6652" />
+  <circle cx="171.92499985256137" cy="791.7500000061116" r="7" fill="#a0b49b" />
+  <circle cx="171.92499985256137" cy="791.7500000061116" r="1.8" fill="#3d6652" />
+  <circle cx="175.10999997900194" cy="820.9999999847776" r="7" fill="#a0b49b" />
+  <circle cx="175.10999997900194" cy="820.9999999847776" r="1.8" fill="#3d6652" />
+  <circle cx="204.74999996008262" cy="813.6481951100102" r="7" fill="#a0b49b" />
+  <circle cx="204.74999996008262" cy="813.6481951100102" r="1.8" fill="#3d6652" />
+  <circle cx="234.00000016605196" cy="813.5192674651084" r="7" fill="#a0b49b" />
+  <circle cx="234.00000016605196" cy="813.5192674651084" r="1.8" fill="#3d6652" />
+  <circle cx="263.25000009492663" cy="814.1388439586774" r="7" fill="#a0b49b" />
+  <circle cx="263.25000009492663" cy="814.1388439586774" r="1.8" fill="#3d6652" />
+  <circle cx="292.4999999815599" cy="812.4523190734955" r="7" fill="#a0b49b" />
+  <circle cx="292.4999999815599" cy="812.4523190734955" r="1.8" fill="#3d6652" />
+  <circle cx="321.7500000395937" cy="811.533194181737" r="7" fill="#a0b49b" />
+  <circle cx="321.7500000395937" cy="811.533194181737" r="1.8" fill="#3d6652" />
+  <circle cx="350.9999998308747" cy="815.7378837303157" r="7" fill="#a0b49b" />
+  <circle cx="350.9999998308747" cy="815.7378837303157" r="1.8" fill="#3d6652" />
+  <circle cx="380.2499999483316" cy="812.039902079211" r="7" fill="#a0b49b" />
+  <circle cx="380.2499999483316" cy="812.039902079211" r="1.8" fill="#3d6652" />
+  <circle cx="409.499999975425" cy="815.4317469890739" r="7" fill="#a0b49b" />
+  <circle cx="409.499999975425" cy="815.4317469890739" r="1.8" fill="#3d6652" />
+  <circle cx="217.74999998181852" cy="278.85564389249396" r="7" fill="#a0b49b" />
+  <circle cx="217.74999998181852" cy="278.85564389249396" r="1.8" fill="#3d6652" />
+  <circle cx="247.00000008130382" cy="278.5373863046011" r="7" fill="#a0b49b" />
+  <circle cx="247.00000008130382" cy="278.5373863046011" r="1.8" fill="#3d6652" />
+  <circle cx="276.25000011547354" cy="276.4907975157084" r="7" fill="#a0b49b" />
+  <circle cx="276.25000011547354" cy="276.4907975157084" r="1.8" fill="#3d6652" />
+  <circle cx="305.50000017980335" cy="275.2377522517159" r="7" fill="#a0b49b" />
+  <circle cx="305.50000017980335" cy="275.2377522517159" r="1.8" fill="#3d6652" />
+  <circle cx="334.7500001037728" cy="275.64740998873674" r="7" fill="#a0b49b" />
+  <circle cx="334.7500001037728" cy="275.64740998873674" r="1.8" fill="#3d6652" />
+  <circle cx="165.7500000318272" cy="346.4999998672827" r="7" fill="#a0b49b" />
+  <circle cx="165.7500000318272" cy="346.4999998672827" r="1.8" fill="#3d6652" />
+  <circle cx="165.75000003723125" cy="372.49999992539415" r="7" fill="#a0b49b" />
+  <circle cx="165.75000003723125" cy="372.49999992539415" r="1.8" fill="#3d6652" />
+  <circle cx="165.74999986432465" cy="401.75000011656886" r="7" fill="#a0b49b" />
+  <circle cx="165.74999986432465" cy="401.75000011656886" r="1.8" fill="#3d6652" />
+  <circle cx="165.74999998408197" cy="476.49999984155534" r="7" fill="#a0b49b" />
+  <circle cx="165.74999998408197" cy="476.49999984155534" r="1.8" fill="#3d6652" />
+  <circle cx="165.7499999491489" cy="509.0000000910273" r="7" fill="#a0b49b" />
+  <circle cx="165.7499999491489" cy="509.0000000910273" r="1.8" fill="#3d6652" />
+  <circle cx="165.75000013286285" cy="531.7500000160751" r="7" fill="#a0b49b" />
+  <circle cx="165.75000013286285" cy="531.7500000160751" r="1.8" fill="#3d6652" />
+  <circle cx="224.25000004599758" cy="356.2499999049529" r="7" fill="#a0b49b" />
+  <circle cx="224.25000004599758" cy="356.2499999049529" r="1.8" fill="#3d6652" />
+  <circle cx="250.25000006377115" cy="362.7500000909096" r="7" fill="#a0b49b" />
+  <circle cx="250.25000006377115" cy="362.7500000909096" r="1.8" fill="#3d6652" />
+  <circle cx="266.49999986682013" cy="336.75000012503097" r="7" fill="#a0b49b" />
+  <circle cx="266.49999986682013" cy="336.75000012503097" r="1.8" fill="#3d6652" />
+  <circle cx="325.00000004183426" cy="359.5000001543732" r="7" fill="#a0b49b" />
+  <circle cx="325.00000004183426" cy="359.5000001543732" r="1.8" fill="#3d6652" />
+  <circle cx="350.99999996197215" cy="356.2500000906717" r="7" fill="#a0b49b" />
+  <circle cx="350.99999996197215" cy="356.2500000906717" r="1.8" fill="#3d6652" />
+  <circle cx="373.7500001683701" cy="388.75000008166353" r="7" fill="#a0b49b" />
+  <circle cx="373.7500001683701" cy="388.75000008166353" r="1.8" fill="#3d6652" />
+  <circle cx="383.50000005059985" cy="343.25000013393196" r="7" fill="#a0b49b" />
+  <circle cx="383.50000005059985" cy="343.25000013393196" r="1.8" fill="#3d6652" />
+  <circle cx="234.0000000804082" cy="541.5000000308743" r="7" fill="#a0b49b" />
+  <circle cx="234.0000000804082" cy="541.5000000308743" r="1.8" fill="#3d6652" />
+  <circle cx="247.0000000438058" cy="505.74999987854454" r="7" fill="#a0b49b" />
+  <circle cx="247.0000000438058" cy="505.74999987854454" r="1.8" fill="#3d6652" />
+  <circle cx="328.25000010353114" cy="534.9999999155336" r="7" fill="#a0b49b" />
+  <circle cx="328.25000010353114" cy="534.9999999155336" r="1.8" fill="#3d6652" />
+  <circle cx="373.74999984467854" cy="512.249999939341" r="7" fill="#a0b49b" />
+  <circle cx="373.74999984467854" cy="512.249999939341" r="1.8" fill="#3d6652" />
+  <circle cx="406.25000004640475" cy="642.2499999485458" r="7" fill="#a0b49b" />
+  <circle cx="406.25000004640475" cy="642.2499999485458" r="1.8" fill="#3d6652" />
+  <circle cx="416.0000000188628" cy="730.0000000333838" r="7" fill="#a0b49b" />
+  <circle cx="416.0000000188628" cy="730.0000000333838" r="1.8" fill="#3d6652" />
+  <circle cx="376.9999999811409" cy="687.7500000167845" r="7" fill="#a0b49b" />
+  <circle cx="376.9999999811409" cy="687.7500000167845" r="1.8" fill="#3d6652" />
+  <circle cx="292.499999926326" cy="661.749999859783" r="7" fill="#a0b49b" />
+  <circle cx="292.499999926326" cy="661.749999859783" r="1.8" fill="#3d6652" />
+  <circle cx="263.24999997616544" cy="700.7500000529438" r="7" fill="#a0b49b" />
+  <circle cx="263.24999997616544" cy="700.7500000529438" r="1.8" fill="#3d6652" />
+  <circle cx="282.7499998886558" cy="720.2499998739534" r="7" fill="#a0b49b" />
+  <circle cx="282.7499998886558" cy="720.2499998739534" r="1.8" fill="#3d6652" />
+  <circle cx="243.7499999552291" cy="619.4999998660539" r="7" fill="#a0b49b" />
+  <circle cx="243.7499999552291" cy="619.4999998660539" r="1.8" fill="#3d6652" />
+  <circle cx="211.25000003284845" cy="671.4999998725777" r="7" fill="#a0b49b" />
+  <circle cx="211.25000003284845" cy="671.4999998725777" r="1.8" fill="#3d6652" />
+  <circle cx="230.74999989294105" cy="739.7500000677949" r="7" fill="#a0b49b" />
+  <circle cx="230.74999989294105" cy="739.7500000677949" r="1.8" fill="#3d6652" />
+  <circle cx="315.2500000109633" cy="768.999999966811" r="7" fill="#a0b49b" />
+  <circle cx="315.2500000109633" cy="768.999999966811" r="1.8" fill="#3d6652" />
+  <circle cx="438.7499998698942" cy="674.7499999914337" r="7" fill="#a0b49b" />
+  <circle cx="438.7499998698942" cy="674.7499999914337" r="1.8" fill="#3d6652" />
+  <circle cx="438.74999988610637" cy="752.7500001657671" r="7" fill="#a0b49b" />
+  <circle cx="438.74999988610637" cy="752.7500001657671" r="1.8" fill="#3d6652" />
+  <circle cx="422.4999999450846" cy="775.5000000733481" r="7" fill="#a0b49b" />
+  <circle cx="422.4999999450846" cy="775.5000000733481" r="1.8" fill="#3d6652" />
+  <circle cx="409.4999998502311" cy="320.4999998871969" r="7" fill="#a0b49b" />
+  <circle cx="409.4999998502311" cy="320.4999998871969" r="1.8" fill="#3d6652" />
+  <circle cx="373.75000001092485" cy="551.2499999891247" r="7" fill="#a0b49b" />
+  <circle cx="373.75000001092485" cy="551.2499999891247" r="1.8" fill="#3d6652" />
+  <circle cx="403.0000000924016" cy="583.7500000952193" r="7" fill="#a0b49b" />
+  <circle cx="403.0000000924016" cy="583.7500000952193" r="1.8" fill="#3d6652" />
+  <path d="M470.91,596.53 L471.15,574.67 L559.67,575.25 L560.12,532.91 L509.62,532.40 L510.31,468.35 L547.31,468.70 L547.92,410.73 L510.92,410.38 L511.66,341.22 L560.31,341.71 L560.78,299.37 L418.39,297.96 L417.93,340.31 L437.86,340.50 L435.82,531.69 L413.60,531.48 L413.15,574.12 L436.94,574.36 L436.69,596.19 Z" fill="#d0ac83" stroke="#21394b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M143.37,554.13 L143.13,624.55 L190.02,624.01 L190.16,608.69 L196.83,608.04 L200.76,606.44 L207.14,600.87 L210.71,591.21 L209.41,582.62 L205.41,576.46 L199.48,572.32 L190.50,570.69 L190.65,554.02 Z" fill="#dcc9a9" stroke="#21394b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M187.68,259.24 L143.13,259.93 L144.01,324.21 L188.50,323.61 L188.34,311.18 L195.18,309.22 L200.55,305.65 L205.29,299.65 L207.41,291.89 L205.42,283.54 L200.94,276.94 L194.10,273.53 L187.85,272.37 Z" fill="#dcc9a9" stroke="#21394b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M885.06,660.72 L807.68,649.24 L802.23,683.79 L823.61,686.54 L822.45,694.34 L834.96,695.95 L818.03,809.29 L786.32,806.08 L789.19,776.41 L703.80,773.75 L705.38,685.04 L739.51,685.07 L741.65,648.39 L659.75,645.43 L659.83,656.65 L655.57,835.45 L655.92,837.74 L783.17,838.97 L860.65,850.80 Z" fill="#dcc9a9" stroke="#21394b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M511.45,787.98 L530.18,754.37 L537.03,724.39 L536.37,679.75 L522.49,641.39 L498.69,608.63 L484.53,596.32 L470.91,596.53 L436.69,596.19 L469.40,623.49 L491.55,654.75 L504.83,694.58 L503.25,730.38 L490.35,762.01 L471.79,782.78 L448.36,804.26 L447.49,836.69 L476.45,837.16 L477.89,820.30 Z" fill="#dcc9a9" stroke="#21394b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M745.05,981.51 L783.28,1000.70 L837.37,899.07 L838.15,896.06 L837.28,893.36 L835.27,891.23 L805.80,885.71 L774.22,882.17 L658.79,880.38 L657.78,914.66 L681.33,916.86 L744.91,916.50 L754.60,904.83 L767.49,903.68 L780.69,912.34 Z" fill="#dcc9a9" stroke="#21394b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M887.00,473.38 L890.31,443.88 L893.39,415.57 L916.33,416.02 L913.23,444.14 L909.94,473.79 Z" fill="#dcc9a9" stroke="#21394b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M478.04,794.44 L478.04,837.64 L632.35,837.64 L632.35,794.44 Z" fill="#cfa487" stroke="#21394b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M463.51,880.18 L463.51,944.16 L621.66,944.16 L621.66,880.18 Z" fill="#cfa487" stroke="#21394b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M659.75,411.18 L700.70,411.82 L701.68,313.35 L877.50,317.90 L866.78,415.24 L916.18,416.05 L933.40,261.35 L660.72,257.12 Z" fill="#dcc9a9" stroke="#21394b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M655.26,625.71 L892.48,631.79 L910.00,473.90 L860.31,472.57 L847.28,578.55 L692.25,572.05 L701.68,468.63 L663.42,467.76 Z" fill="#dcc9a9" stroke="#21394b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <circle cx="916.2560224909067" cy="414.88179108958593" r="2.25" fill="#21394b" />
+  <circle cx="917.8490493502978" cy="400.57460525271705" r="2.25" fill="#21394b" />
+  <circle cx="919.5715494837629" cy="385.10460513336733" r="2.25" fill="#21394b" />
+  <circle cx="921.2940493757106" cy="369.6346054050672" r="2.25" fill="#21394b" />
+  <circle cx="923.0165495091757" cy="354.16460528571747" r="2.25" fill="#21394b" />
+  <circle cx="924.7390493263572" cy="338.6946052411339" r="2.25" fill="#21394b" />
+  <circle cx="926.4615494598222" cy="323.2246051217845" r="2.25" fill="#21394b" />
+  <circle cx="928.1840493517693" cy="307.75460539348404" r="2.25" fill="#21394b" />
+  <circle cx="929.906549485235" cy="292.28460527413466" r="2.25" fill="#21394b" />
+  <circle cx="931.6290493024167" cy="276.8146052295513" r="2.25" fill="#21394b" />
+  <circle cx="933.2220764780919" cy="262.5074193179157" r="2.25" fill="#21394b" />
+  <circle cx="932.229385194443" cy="261.3806176201368" r="2.25" fill="#21394b" />
+  <circle cx="918.2506335849877" cy="261.16402181033936" r="2.25" fill="#21394b" />
+  <circle cx="903.1020223477562" cy="260.92929970785644" r="2.25" fill="#21394b" />
+  <circle cx="887.953411426806" cy="260.6945775306077" r="2.25" fill="#21394b" />
+  <circle cx="872.8048001895731" cy="260.45985542812537" r="2.25" fill="#21394b" />
+  <circle cx="857.6561891938575" cy="260.22513293459355" r="2.25" fill="#21394b" />
+  <circle cx="842.5075779566253" cy="259.99041083211097" r="2.25" fill="#21394b" />
+  <circle cx="827.3589670356766" cy="259.75568865486184" r="2.25" fill="#21394b" />
+  <circle cx="812.2103557236767" cy="259.52096623609646" r="2.25" fill="#21394b" />
+  <circle cx="797.0617448027281" cy="259.2862440588475" r="2.25" fill="#21394b" />
+  <circle cx="781.9131335654944" cy="259.05152195636475" r="2.25" fill="#21394b" />
+  <circle cx="766.7645226445457" cy="258.81679977911637" r="2.25" fill="#21394b" />
+  <circle cx="751.6159113325458" cy="258.5820773603506" r="2.25" fill="#21394b" />
+  <circle cx="736.4673004115971" cy="258.3473551831018" r="2.25" fill="#21394b" />
+  <circle cx="721.3186891743642" cy="258.1126330806193" r="2.25" fill="#21394b" />
+  <circle cx="706.170077937132" cy="257.8779109781365" r="2.25" fill="#21394b" />
+  <circle cx="691.0214669414163" cy="257.6431884846047" r="2.25" fill="#21394b" />
+  <circle cx="675.8728557041842" cy="257.4084663821221" r="2.25" fill="#21394b" />
+  <circle cx="661.8941044857785" cy="257.19187081384143" r="2.25" fill="#21394b" />
+  <circle cx="658.4019134779754" cy="259.58034644620153" r="2.25" fill="#21394b" />
+  <circle cx="658.3494621271749" cy="267.86768053253684" r="2.25" fill="#21394b" />
+  <circle cx="658.2420907993238" cy="284.83234060950826" r="2.25" fill="#21394b" />
+  <circle cx="658.1896394485218" cy="293.1196746958438" r="2.25" fill="#21394b" />
+  <circle cx="657.6704529328837" cy="375.1511171465679" r="2.25" fill="#21394b" />
+  <circle cx="657.6180015820831" cy="383.4384512329031" r="2.25" fill="#21394b" />
+  <circle cx="657.5106302542299" cy="400.4031113098749" r="2.25" fill="#21394b" />
+  <circle cx="657.4581789034294" cy="408.6904453962104" r="2.25" fill="#21394b" />
+  <circle cx="892.5630684002762" cy="630.6167598704478" r="2.25" fill="#21394b" />
+  <circle cx="894.0265473229979" cy="617.4264424471753" r="2.25" fill="#21394b" />
+  <circle cx="895.6190471274775" cy="603.073260388637" r="2.25" fill="#21394b" />
+  <circle cx="897.2115473230047" cy="588.7200785716158" r="2.25" fill="#21394b" />
+  <circle cx="898.8040472022496" cy="574.3668968293608" r="2.25" fill="#21394b" />
+  <circle cx="900.3965473977782" cy="560.0137150123395" r="2.25" fill="#21394b" />
+  <circle cx="901.9890472770234" cy="545.6605332700847" r="2.25" fill="#21394b" />
+  <circle cx="903.5815474725505" cy="531.3073514530638" r="2.25" fill="#21394b" />
+  <circle cx="905.1740473517955" cy="516.9541697108086" r="2.25" fill="#21394b" />
+  <circle cx="906.7665471562736" cy="502.60098765227076" r="2.25" fill="#21394b" />
+  <circle cx="908.3590473518022" cy="488.24780583524944" r="2.25" fill="#21394b" />
+  <circle cx="909.8225262745254" cy="475.05748841197635" r="2.25" fill="#21394b" />
+  <circle cx="660.990675137849" cy="470.1051975980329" r="2.25" fill="#21394b" />
+  <circle cx="660.5632278779367" cy="478.3816670941494" r="2.25" fill="#21394b" />
+  <circle cx="659.6882181381328" cy="495.3240867221343" r="2.25" fill="#21394b" />
+  <circle cx="659.2607708782205" cy="503.6005562182507" r="2.25" fill="#21394b" />
+  <circle cx="654.8178717636966" cy="589.6264144294429" r="2.25" fill="#21394b" />
+  <circle cx="654.3904245037843" cy="597.9028839255594" r="2.25" fill="#21394b" />
+  <circle cx="653.5154147639804" cy="614.8453035535443" r="2.25" fill="#21394b" />
+  <circle cx="653.0879674293019" cy="623.1217727333776" r="2.25" fill="#21394b" />
+  <circle cx="906.1619714616659" cy="469.437429365964" r="2.25" fill="#21394b" />
+  <circle cx="907.4918522433571" cy="456.9785474086111" r="2.25" fill="#21394b" />
+  <circle cx="908.8217326339973" cy="444.51966520974156" r="2.25" fill="#21394b" />
+  <circle cx="910.1516134156877" cy="432.0607832523887" r="2.25" fill="#21394b" />
+  <circle cx="911.4814941973783" cy="419.601901295036" r="2.25" fill="#21394b" />
+  <circle cx="891.5549502453788" cy="467.8782530926835" r="2.25" fill="#21394b" />
+  <circle cx="892.8848309523031" cy="455.41937081904734" r="2.25" fill="#21394b" />
+  <circle cx="894.2147114177094" cy="442.9604889364613" r="2.25" fill="#21394b" />
+  <circle cx="895.5445921994" cy="430.5016069791084" r="2.25" fill="#21394b" />
+  <circle cx="896.8744729063235" cy="418.0427247054722" r="2.25" fill="#21394b" />
+  <path d="M481.33,419.56 L507.33,419.56 L507.33,458.56 L481.33,458.56 Z" fill="#a65242" stroke="#864333" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.54" />
+  <path d="M440.73,418.49 L466.73,418.49 L466.73,454.24 L440.73,454.24 Z" fill="#a65242" stroke="#864333" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.54" />
+  <path d="M449.15,349.75 L497.90,349.75 L497.90,518.75 L449.15,518.75 Z" fill="#a65242" stroke="#864333" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.54" />
+  <path d="M513.57,414.85 L543.47,414.85 L543.47,464.25 L513.57,464.25 Z" fill="#a65242" stroke="#864333" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.54" />
+  <path d="M738.07,265.32 L842.07,265.32 L842.07,308.87 L738.07,308.87 Z" fill="#a65242" stroke="#864333" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.54" />
+  <path d="M143.13,259.93 L144.01,324.21 L143.57,432.03 L143.37,554.13 L143.13,624.55 L142.95,637.91 L148.79,839.62" fill="none" stroke="#21394b" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M560.30,300.35 L575.44,270.87 L590.10,261.15 L630.50,261.06 L661.90,258.69" fill="none" stroke="#21394b" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M418.39,297.96 L401.89,296.81 L390.91,292.01 L383.86,284.78 L376.90,272.89 L375.44,260.43 L353.34,260.31 L187.68,259.24" fill="none" stroke="#21394b" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M559.32,574.88 L586.40,608.48 L627.09,608.25 L657.80,607.70" fill="none" stroke="#21394b" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M610.28,216.50 L610.28,340.00 L592.80,438.18 L606.68,564.25 L606.68,668.25 L624.00,765.75" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M610.28,216.50 L610.28,340.00 L592.80,438.18 L606.68,564.25 L606.68,668.25 L624.00,765.75" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M945.75,437.56 L887.25,437.56 L832.00,437.73 L574.28,437.79 L573.30,388.75 L529.16,388.75 L528.61,439.12" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M945.75,437.56 L887.25,437.56 L832.00,437.73 L574.28,437.79 L573.30,388.75 L529.16,388.75 L528.61,439.12" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M529.75,362.75 L529.16,410.69 L528.61,468.60 L529.75,512.25" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M529.75,362.75 L529.16,410.69 L528.61,468.60 L529.75,512.25" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M717.60,437.50 L718.25,340.03 L848.25,340.03 L848.25,429.83" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M717.60,437.50 L718.25,340.03 L848.25,340.03 L848.25,429.83" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M718.25,437.50 L718.25,554.50 L825.50,554.50 L825.50,437.50" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M718.25,437.50 L718.25,554.50 L825.50,554.50 L825.50,437.50" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M936.00,648.30 L887.54,645.93 L848.25,640.92 L773.50,639.42 L611.00,636.01" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M936.00,648.30 L887.54,645.93 L848.25,640.92 L773.50,639.42 L611.00,636.01" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M773.50,638.51 L770.25,710.50 L721.50,713.75 L721.50,756.00 L806.00,756.00 L806.00,707.25 L770.25,710.50" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M773.50,638.51 L770.25,710.50 L721.50,713.75 L721.50,756.00 L806.00,756.00 L806.00,707.25 L770.25,710.50" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M624.00,765.75 L643.60,788.50 L643.60,856.75 L760.50,858.54 L861.25,867.25" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M624.00,765.75 L643.60,788.50 L643.60,856.75 L760.50,858.54 L861.25,867.25" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M643.60,856.75 L643.18,921.75 L640.25,960.75 L520.00,960.75" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M643.60,856.75 L643.18,921.75 L640.25,960.75 L520.00,960.75" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M581.75,439.29 L528.61,439.29" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M581.75,439.29 L528.61,439.29" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M380.25,239.25 L373.36,266.11 L360.75,297.75 L315.25,297.75 L240.50,314.00 L199.03,330.25 L196.85,438.35" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M380.25,239.25 L373.36,266.11 L360.75,297.75 L315.25,297.75 L240.50,314.00 L199.03,330.25 L196.85,438.35" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M100.75,438.21 L143.39,438.21 L196.85,438.35 L357.50,436.98 L414.54,436.23" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M100.75,438.21 L143.39,438.21 L196.85,438.35 L357.50,436.98 L414.54,436.23" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M196.85,438.35 L196.30,536.07 L228.47,552.71 L228.41,615.21 L195.75,650.96 L191.03,717.00 L211.25,746.25 L269.75,785.25 L334.75,795.00 L393.25,778.75 L458.25,723.50 L451.75,661.75 L393.25,603.25 L228.41,594.15" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M196.85,438.35 L196.30,536.07 L228.47,552.71 L228.41,615.21 L195.75,650.96 L191.03,717.00 L211.25,746.25 L269.75,785.25 L334.75,795.00 L393.25,778.75 L458.25,723.50 L451.75,661.75 L393.25,603.25 L228.41,594.15" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M414.54,436.23 L425.33,436.23 L426.40,436.23 L430.20,436.23" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M414.54,436.23 L425.33,436.23 L426.40,436.23 L430.20,436.23" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M528.87,439.16 L519.67,439.16 L516.21,439.16 L513.50,439.16" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M528.87,439.16 L519.67,439.16 L516.21,439.16 L513.50,439.16" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M221.95,291.84 L214.16,291.84 L208.56,291.84" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M221.95,291.84 L214.16,291.84 L208.56,291.84" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M224.03,589.31 L216.24,589.31 L210.64,589.31" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <path d="M224.03,589.31 L216.24,589.31 L210.64,589.31" fill="none" stroke="#246c95" stroke-width="3.55" stroke-linejoin="round" stroke-linecap="round" opacity="1" />
+  <circle cx="610.2849998845522" cy="261.14525017980156" r="8.35" fill="white" />
+  <circle cx="610.2849998845522" cy="261.14525017980156" r="5.7" fill="#c37324" />
+  <circle cx="901.5499999036231" cy="437.5650001827856" r="8.35" fill="white" />
+  <circle cx="901.5499999036231" cy="437.5650001827856" r="5.7" fill="#c37324" />
+  <circle cx="887.5424998610877" cy="645.9290001120098" r="8.35" fill="white" />
+  <circle cx="887.5424998610877" cy="645.9290001120098" r="5.7" fill="#c37324" />
+  <circle cx="373.3600000759016" cy="266.1144999493448" r="8.35" fill="white" />
+  <circle cx="373.3600000759016" cy="266.1144999493448" r="5.7" fill="#c37324" />
+  <circle cx="143.39000012243423" cy="438.21499985282645" r="8.35" fill="white" />
+  <circle cx="143.39000012243423" cy="438.21499985282645" r="5.7" fill="#c37324" />
+  <circle cx="606.6774999625096" cy="608.1770000011213" r="8.35" fill="white" />
+  <circle cx="606.6774999625096" cy="608.1770000011213" r="5.7" fill="#c37324" />
+  <text x="1114" y="177" font-family="Helvetica Neue,Arial,sans-serif" font-size="26" font-weight="600" fill="#21394b">Корпуса и сад</text>
+  <circle cx="468.0" cy="372.5" r="14" fill="#21394b" />
+  <text x="459.0" y="377.5" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">01</text>
+  <text x="1114" y="219" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">01</text>
+  <text x="1151" y="219" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Главный корпус</text>
+  <circle cx="539.5" cy="421.25" r="14" fill="#21394b" />
+  <text x="530.5" y="426.25" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">02</text>
+  <text x="1114" y="252" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">02</text>
+  <text x="1151" y="252" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Парадный подъезд и зимний сад</text>
+  <circle cx="487.5" cy="752.75" r="14" fill="#21394b" />
+  <text x="478.5" y="757.75" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">03</text>
+  <text x="1114" y="285" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">03</text>
+  <text x="1151" y="285" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Сервизный корпус</text>
+  <circle cx="763.75" cy="284.75" r="14" fill="#21394b" />
+  <text x="754.75" y="289.75" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">04</text>
+  <text x="1114" y="318" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">04</text>
+  <text x="1151" y="318" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Кабинет, северный корпус</text>
+  <circle cx="780.0" cy="600.0" r="14" fill="#21394b" />
+  <text x="771.0" y="605.0" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">05</text>
+  <text x="1114" y="351" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">05</text>
+  <text x="1151" y="351" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Кабинет, южный корпус</text>
+  <circle cx="900.25" cy="457.0" r="14" fill="#21394b" />
+  <text x="891.25" y="462.0" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">06</text>
+  <text x="1114" y="384" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">06</text>
+  <text x="1151" y="384" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Колоннада на Фонтанке</text>
+  <circle cx="679.25" cy="717.0" r="14" fill="#21394b" />
+  <text x="670.25" y="722.0" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">07</text>
+  <text x="1114" y="417" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">07</text>
+  <text x="1151" y="417" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Конюшни</text>
+  <circle cx="698.75" cy="895.75" r="14" fill="#21394b" />
+  <text x="689.75" y="900.75" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">08</text>
+  <text x="1114" y="450" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">08</text>
+  <text x="1151" y="450" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Служебный флигель З</text>
+  <circle cx="169.0" cy="294.5" r="14" fill="#21394b" />
+  <text x="160.0" y="299.5" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">09</text>
+  <text x="1114" y="483" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">09</text>
+  <text x="1151" y="483" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Северный павильон</text>
+  <circle cx="169.0" cy="587.0" r="14" fill="#21394b" />
+  <text x="160.0" y="592.0" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">10</text>
+  <text x="1114" y="516" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">10</text>
+  <text x="1151" y="516" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Южный павильон</text>
+  <circle cx="325.0" cy="691.0" r="14" fill="#21394b" />
+  <text x="316.0" y="696.0" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">11</text>
+  <text x="1114" y="549" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">11</text>
+  <text x="1151" y="549" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Дворцовый сад</text>
+  <circle cx="552.5" cy="817.75" r="14" fill="#21394b" />
+  <text x="543.5" y="822.75" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">12</text>
+  <text x="1114" y="582" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">12</text>
+  <text x="1151" y="582" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Прачечный корпус</text>
+  <circle cx="529.75" cy="908.75" r="14" fill="#21394b" />
+  <text x="520.75" y="913.75" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">13</text>
+  <text x="1114" y="615" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="600" fill="#c37324">13</text>
+  <text x="1151" y="615" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Электростанция</text>
+  <text x="308.75" y="184.0" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500" fill="#536578">Н Е В С К І Й   П Р О С П Е К Т Ъ</text>
+  <text x="880.75" y="947.75" font-family="Helvetica Neue,Arial,sans-serif" font-size="19" font-weight="400" fill="#246c95">Фонтанка</text>
+  <text x="1114" y="681" font-family="Helvetica Neue,Arial,sans-serif" font-size="23" font-weight="600" fill="#21394b">Условные обозначения</text>
+  <rect x="1115" y="708" width="17" height="16" fill="#246c95" />
+  <text x="1151" y="722" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">17 маршрутов капсулы</text>
+  <rect x="1115" y="743" width="17" height="16" fill="#c37324" />
+  <text x="1151" y="757" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Ворота и точки стыковки</text>
+  <rect x="1115" y="778" width="17" height="16" fill="#a65242" />
+  <text x="1151" y="792" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Резерв для интерьеров</text>
+  <rect x="1115" y="813" width="17" height="16" fill="#a0b49b" />
+  <text x="1151" y="827" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Зимние посадки</text>
+  <rect x="1115" y="848" width="17" height="16" fill="#dcc9a9" />
+  <text x="1151" y="862" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#21394b">Архитектурный контур</text>
+  <text x="1115" y="943" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500" fill="#21394b">Система координат Nevsky</text>
+  <text x="1115" y="971" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#536578">1 м = 100 см UE</text>
+  <rect x="83.0" y="972" width="32.5" height="7" fill="#21394b" />
+  <rect x="115.5" y="972" width="32.5" height="7" fill="#b8aa91" />
+  <rect x="148.0" y="972" width="32.5" height="7" fill="#21394b" />
+  <rect x="180.5" y="972" width="32.5" height="7" fill="#b8aa91" />
+  <rect x="213.0" y="972" width="32.5" height="7" fill="#21394b" />
+  <text x="83" y="962" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="400" fill="#21394b">0</text>
+  <text x="222" y="962" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="400" fill="#21394b">50 м</text>
+  <rect x="60" y="1004" width="1440" height="1" fill="#acb8b6" />
+  <text x="60" y="1040" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400" fill="#536578">Линия берега и край моста даны для стыковки. Размеры и оговорки к историческим источникам приведены в ведомости AP17.</text>
+  <text x="60" y="1072" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="400" fill="#536578">Основа привязки © OpenStreetMap contributors · ODbL 1.0   /   IronFelix · Continuous   /   Параметрическая реконструкция фасадов и дворов</text>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "actors": 38,
+  "instances": 377,
+  "checks": {
+    "E28": {
+      "SouthL": true,
+      "SouthR": true,
+      "Corner": true,
+      "OutsideNevsky": true,
+      "OutsideCanal": true,
+      "GateNorthPier": true,
+      "GateSouthPier": true,
+      "Court": true,
+      "CourtWest": true,
+      "GateHeader": true,
+      "Glass0": true,
+      "Glass1": true,
+      "Glass3": true,
+      "Glass4": true,
+      "Glass5": true,
+      "Glass7": true,
+      "Glass8": true,
+      "Glass9": true,
+      "Glass10": true,
+      "Glass11": true,
+      "Glass12": true,
+      "Glass13": true,
+      "Glass14": true,
+      "Glass15": true,
+      "Passage-1": true,
+      "Passage0": true,
+      "Passage1": true,
+      "Floor0": true,
+      "Floor1": true,
+      "Floor2": true,
+      "Floor3": true,
+      "BankSocketClear": true,
+      "CornerSocketClear": true,
+      "Restored": true
+    }
+  }
+}

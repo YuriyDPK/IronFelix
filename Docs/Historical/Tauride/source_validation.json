@@ -1,0 +1,198 @@
+{
+  "SM_TP17_Chimney": {
+    "bad": 0,
+    "triangles": 72
+  },
+  "SM_TP17_Clerestory": {
+    "bad": 0,
+    "triangles": 216
+  },
+  "SM_TP17_CoachDoor": {
+    "bad": 0,
+    "triangles": 788
+  },
+  "SM_TP17_CopperDome": {
+    "bad": 0,
+    "triangles": 14644
+  },
+  "SM_TP17_Corps": {
+    "bad": 0,
+    "triangles": 1104
+  },
+  "SM_TP17_CourtDoric": {
+    "bad": 0,
+    "triangles": 2208
+  },
+  "SM_TP17_Doric": {
+    "bad": 0,
+    "triangles": 2208
+  },
+  "SM_TP17_Drift": {
+    "bad": 0,
+    "triangles": 732
+  },
+  "SM_TP17_Drive": {
+    "bad": 0,
+    "triangles": 52267
+  },
+  "SM_TP17_EastRange": {
+    "bad": 0,
+    "triangles": 5548
+  },
+  "SM_TP17_Gallery": {
+    "bad": 0,
+    "triangles": 432
+  },
+  "SM_TP17_GalleryApsis": {
+    "bad": 0,
+    "triangles": 2044
+  },
+  "SM_TP17_GalleryDoor": {
+    "bad": 0,
+    "triangles": 788
+  },
+  "SM_TP17_GardenRoofs": {
+    "bad": 0,
+    "triangles": 5340
+  },
+  "SM_TP17_Gate": {
+    "bad": 0,
+    "triangles": 5204
+  },
+  "SM_TP17_GuardPylon": {
+    "bad": 0,
+    "triangles": 2892
+  },
+  "SM_TP17_I_Balcony": {
+    "bad": 0,
+    "triangles": 3304
+  },
+  "SM_TP17_I_Catherine": {
+    "bad": 0,
+    "triangles": 25872
+  },
+  "SM_TP17_I_Corridors": {
+    "bad": 0,
+    "triangles": 3120
+  },
+  "SM_TP17_I_Deputy": {
+    "bad": 0,
+    "triangles": 180
+  },
+  "SM_TP17_I_Duma": {
+    "bad": 0,
+    "triangles": 26252
+  },
+  "SM_TP17_I_Ionic": {
+    "bad": 0,
+    "triangles": 3304
+  },
+  "SM_TP17_I_PanelDoor": {
+    "bad": 0,
+    "triangles": 512
+  },
+  "SM_TP17_I_Pendant": {
+    "bad": 0,
+    "triangles": 5856
+  },
+  "SM_TP17_I_Presidium": {
+    "bad": 0,
+    "triangles": 924
+  },
+  "SM_TP17_I_Rotunda": {
+    "bad": 0,
+    "triangles": 6272
+  },
+  "SM_TP17_I_SideRooms": {
+    "bad": 0,
+    "triangles": 2016
+  },
+  "SM_TP17_I_Staircases": {
+    "bad": 0,
+    "triangles": 5960
+  },
+  "SM_TP17_I_Vestibule": {
+    "bad": 0,
+    "triangles": 1668
+  },
+  "SM_TP17_Interlace": {
+    "bad": 0,
+    "triangles": 4196
+  },
+  "SM_TP17_Lantern": {
+    "bad": 0,
+    "triangles": 5056
+  },
+  "SM_TP17_LindenOak0": {
+    "bad": 0,
+    "triangles": 13572
+  },
+  "SM_TP17_LindenOak1": {
+    "bad": 0,
+    "triangles": 13268
+  },
+  "SM_TP17_LindenOak2": {
+    "bad": 0,
+    "triangles": 13652
+  },
+  "SM_TP17_LindenOak3": {
+    "bad": 0,
+    "triangles": 13140
+  },
+  "SM_TP17_LindenOak4": {
+    "bad": 0,
+    "triangles": 13636
+  },
+  "SM_TP17_MainRoof": {
+    "bad": 0,
+    "triangles": 1408
+  },
+  "SM_TP17_Ministerial": {
+    "bad": 0,
+    "triangles": 1656
+  },
+  "SM_TP17_Mutules": {
+    "bad": 0,
+    "triangles": 2544
+  },
+  "SM_TP17_Parterre": {
+    "bad": 0,
+    "triangles": 672
+  },
+  "SM_TP17_Pavilion": {
+    "bad": 0,
+    "triangles": 684
+  },
+  "SM_TP17_PortalCaps": {
+    "bad": 0,
+    "triangles": 560
+  },
+  "SM_TP17_Propylaea": {
+    "bad": 0,
+    "triangles": 6168
+  },
+  "SM_TP17_ServiceWindow": {
+    "bad": 0,
+    "triangles": 432
+  },
+  "SM_TP17_SidePorch": {
+    "bad": 0,
+    "triangles": 968
+  },
+  "SM_TP17_Snow": {
+    "bad": 0,
+    "triangles": 48
+  },
+  "SM_TP17_Urn": {
+    "bad": 0,
+    "triangles": 2524
+  },
+  "SM_TP17_WestRange": {
+    "bad": 0,
+    "triangles": 5452
+  },
+  "SM_TP17_Wicket": {
+    "bad": 0,
+    "triangles": 1908
+  }
+}

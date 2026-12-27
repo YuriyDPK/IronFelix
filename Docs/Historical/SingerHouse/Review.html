@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Дом компании «Зингер» · Петроград</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f6f2e7;color:#233936;max-width:1450px;padding:3.1vw 4vw;font:16px/1.48 -apple-system,sans-serif}
+header,footer,.legend,#nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{border-bottom:1px solid #827250;padding-bottom:15px}
+.brand{font-weight:680;letter-spacing:.13em;font-size:12px;text-transform:uppercase}
+a{color:inherit;text-underline-offset:4px}h1{font:normal clamp(38px,4.35vw,76px)/1.04 Georgia,serif;letter-spacing:-.04em;margin:28px 0 9px}
+small,.slate{color:#705c37}.layout{display:grid;grid-template-columns:1fr minmax(210px,23%);gap:2.2vw;margin-top:27px}
+figure{min-width:0;margin:0}figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#203d39}
+figcaption{margin-top:11px;min-height:48px}aside{border-top:3px double #877347;padding-top:5px}
+button{color:inherit;border:0;background:none;font:inherit;cursor:pointer;text-align:left}aside button{display:flex;width:100%;padding:10px 8px;align-items:baseline;border-bottom:1px solid #bdb399;line-height:1.26;gap:10px}
+button[aria-pressed=true]{color:white;background:#234b43}button:hover{background:#e5ddc8}button:focus-visible{outline:2px solid #a74821}
+i{font:italic 16px Georgia;color:#927a4d}button[aria-pressed=true] i{color:#e7ce99}#nav{margin:12px 0 8px}#nav strong{font:24px Georgia,serif}
+#nav button{padding:1px 14px;border:1px solid #928466;font-size:20px}footer{margin-top:22px;border-top:1px solid #827250;padding-top:12px;font-size:14px}
+.legend{border-top:1px solid #bbb298;padding:12px 0;font-size:14px;font-variant-numeric:tabular-nums}nav a{margin-left:14px}
+@media(max-width:850px){.layout{grid-template-columns:100%}aside{display:grid;grid-template-columns:1fr 1fr}#nav strong{font-size:20px}nav a{margin:0 12px 0 0}}
+</style>
+<header><div class="brand">IronFelix &nbsp; / &nbsp; Петроград</div><div class="slate">Декабрь 1917 · Невский проспект, 28</div></header>
+<h1>Дом компании «Зингер»</h1>
+<div>П. Ю. Сюзор &nbsp; · &nbsp; 1902–1904 &nbsp; · &nbsp; Екатерининский канал, 21</div>
+<main class="layout"><figure><a id="zoom"><img id="shot" alt=""></a>
+<div id="nav"><strong id="title"></strong><div><button id="prev" aria-label="Назад">←</button> <button id="next" aria-label="Вперёд">→</button></div></div>
+<figcaption id="caption" aria-live="polite"></figcaption><div class="legend"><span>Apple M4 · Metal</span><span id="timing"></span></div>
+<small>Изолированный уровень UE 5.9 · 1280 × 720 · 100 кадров на точку. Нажмите на кадр для просмотра оригинала.</small></figure><aside id="index" aria-label="Ракурсы"></aside></main>
+<footer><span>SG17 &nbsp; / &nbsp; 1:1 &nbsp; / &nbsp; NEV_E28</span><nav><a href="Sources.md">Источники</a><a href="Manifest.json">Манифест</a><a href="Collisions.json">Коллизии</a><a href="Performance.json">Профиль</a></nav></footer>
+<script>
+const frames=[{"key": "Profile", "label": "Угол двух фасадов", "note": "Три высокие арки, фонарь и стеклянная сфера.", "ms": 14.232, "fps": 70.27, "p95": 16.709, "pose": "-14483 59862 153 19 -24.078 0"}, {"key": "Nevsky", "label": "Противоположный тротуар", "note": "Пять осей Невского. Над средней аркой видны фигуры на рострах.", "ms": 28.069, "fps": 35.63, "p95": 72.828, "pose": "-15077 56521 130 21 3.922 0"}, {"key": "Canal", "label": "Екатерининский канал", "note": "Восточное крыло. Проезд на десятой оси открывается в северный двор.", "ms": 18.196, "fps": 54.96, "p95": 22.084, "pose": "-12870 61086 130 22 -47.078 0"}, {"key": "Entrance", "label": "Главный вход", "note": "Две створки, гранитный портал и бра. Набор букв мозаики реконструирован.", "ms": 20.272, "fps": 49.33, "p95": 35.447, "pose": "-11894 56266 130 8 23.922 0"}, {"key": "Corner", "label": "Угловая дверь", "note": "Отдельная створка в скруглённом угловом пролёте.", "ms": 23.366, "fps": 42.8, "p95": 44.419, "pose": "-12076 58305 130 12 -31.078 0"}, {"key": "Window", "label": "Витрина", "note": "Швейные машинки и ткань. Расстановка товаров условна.", "ms": 16.828, "fps": 59.42, "p95": 23.094, "pose": "-11401 55887 144 2 34.922 0"}, {"key": "Tower", "label": "Орлан и глобус", "note": "Орлан по изображению 1906 года. Рисунок остекления реконструирован.", "ms": 17.41, "fps": 57.44, "p95": 21.618, "pose": "-12771 58710 2810 8 -31.078 0"}, {"key": "Roof", "label": "План сверху", "note": "Северный двор, поперечный корпус и фонарь над залом.", "ms": 14.137, "fps": 70.73, "p95": 19.156, "pose": "-9637 57766 9021 -83 -9.078 0"}, {"key": "Passage", "label": "Ворота", "note": "Открытые створки, изразцы и проход во двор.", "ms": 21.586, "fps": 46.33, "p95": 29.244, "pose": "-7154 59412 130 6 283.922 0"}, {"key": "Court", "label": "Северный двор", "note": "Полихромная отделка и выступающие эркеры.", "ms": 17.783, "fps": 56.23, "p95": 24.059, "pose": "-6483 57930 169 26 228.922 0"}], el=id=>document.getElementById(id)
+let current=0
+function show(t){
+ current=(t+frames.length)%frames.length
+ const f=frames[current]
+ el("zoom").href=el("shot").src="Views/"+f.key+".png"
+ el("shot").alt=el("title").textContent=f.label
+ el("caption").textContent=f.note
+ el("timing").textContent=f.fps+" FPS   ·   "+f.ms+" мс   ·   p95 "+f.p95+" мс"
+ Array.from(el("index").children).forEach((b,i)=>b.setAttribute("aria-pressed",i===current))
+}
+frames.forEach((f,i)=>{
+ const b=document.createElement("button"),n=document.createElement("i")
+ n.textContent=String(i+1).padStart(2,"0")
+ b.append(n,f.label)
+ b.onclick=()=>show(i)
+ el("index").append(b)
+})
+el("prev").onclick=()=>show(current-1)
+el("next").onclick=()=>show(current+1)
+document.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(current-1);if(e.key==="ArrowRight")show(current+1)})
+show(0)
+</script></html>

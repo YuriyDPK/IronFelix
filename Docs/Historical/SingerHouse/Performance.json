@@ -1,0 +1,217 @@
+{
+  "camera_frames": {
+    "Profile": {
+      "run": "Views01",
+      "sha256": "b207ddd889885a247c997814d004cf6a692419b0cc82a0c6a06ab28102656b74"
+    },
+    "Nevsky": {
+      "run": "Ground02",
+      "sha256": "0076b431ddc25720bf3c704df9333a3f927e0e3d63a83a90841c63e4633254a5"
+    },
+    "Canal": {
+      "run": "Ground02",
+      "sha256": "c9481e12cec7c591ee926d7faa184f159e2510a653d60f68087926cca72dd954"
+    },
+    "Entrance": {
+      "run": "Ground02",
+      "sha256": "cc2966745e633365f9ed309186752f60a4417fba6f7706d55483f0bd292987ba"
+    },
+    "Corner": {
+      "run": "Ground02",
+      "sha256": "1d828e4b6faed5c8b6cbc5d1a2b6e32b3b0b10d7068d50d1435cf4ab3949d6d0"
+    },
+    "Window": {
+      "run": "Views01",
+      "sha256": "809e3387a22e25843fcdc0b6a203efe5edd42c8d7503594d00a6d892399d4087"
+    },
+    "Tower": {
+      "run": "Views01",
+      "sha256": "1a9052e8133643aa7f8f2e2909dc8bcbb54e982b23fec1da20a803a9cab3c665"
+    },
+    "Roof": {
+      "run": "Views01",
+      "sha256": "a8d30bdf919d8d4dc8142f0189908ab545a494accb2cc14ddea2290d2ab1e48a"
+    },
+    "Passage": {
+      "run": "Ground02",
+      "sha256": "98afddd4b1004b1433c9a649ec924d2b0250b93a37ec2ac83460bed417def8a2"
+    },
+    "Court": {
+      "run": "Views01",
+      "sha256": "f684669663937acea03b001121d325752f53be92cfed6e9930c2e2e0d0405289"
+    }
+  },
+  "capture": "UnrealEditor -game Metal, offscreen, 1280 × 720, IronFelix_M4_Development",
+  "runs": {
+    "Ground02": {
+      "views": {
+        "Nevsky": {
+          "FrameTime": 28.069,
+          "GPUTime": 20.058,
+          "GameThreadTime": 4.342,
+          "RenderThreadTime": 26.783,
+          "PhysicalUsedMB": 6528.176,
+          "frames": 100,
+          "fps": 35.63,
+          "p95_ms": 72.828,
+          "over_budget_percent": 59.0,
+          "camera": "-15077 56521 130 21 3.922 0"
+        },
+        "Canal": {
+          "FrameTime": 18.196,
+          "GPUTime": 17.735,
+          "GameThreadTime": 2.722,
+          "RenderThreadTime": 18.187,
+          "PhysicalUsedMB": 6394.477,
+          "frames": 100,
+          "fps": 54.96,
+          "p95_ms": 22.084,
+          "over_budget_percent": 73.0,
+          "camera": "-12870 61086 130 22 -47.078 0"
+        },
+        "Entrance": {
+          "FrameTime": 20.272,
+          "GPUTime": 15.226,
+          "GameThreadTime": 2.934,
+          "RenderThreadTime": 19.144,
+          "PhysicalUsedMB": 6290.223,
+          "frames": 100,
+          "fps": 49.33,
+          "p95_ms": 35.447,
+          "over_budget_percent": 58.0,
+          "camera": "-11894 56266 130 8 23.922 0"
+        },
+        "Corner": {
+          "FrameTime": 23.366,
+          "GPUTime": 17.008,
+          "GameThreadTime": 3.448,
+          "RenderThreadTime": 22.36,
+          "PhysicalUsedMB": 6265.074,
+          "frames": 100,
+          "fps": 42.8,
+          "p95_ms": 44.419,
+          "over_budget_percent": 60.0,
+          "camera": "-12076 58305 130 12 -31.078 0"
+        },
+        "Passage": {
+          "FrameTime": 21.586,
+          "GPUTime": 17.07,
+          "GameThreadTime": 2.564,
+          "RenderThreadTime": 20.507,
+          "PhysicalUsedMB": 6315.289,
+          "frames": 100,
+          "fps": 46.33,
+          "p95_ms": 29.244,
+          "over_budget_percent": 84.0,
+          "camera": "-7154 59412 130 6 283.922 0"
+        }
+      },
+      "rss_peak_mib": 2521.39,
+      "overlap": [],
+      "elapsed": 48.13799786567688,
+      "pooled": {
+        "FrameTime": 22.298,
+        "GPUTime": 17.42,
+        "GameThreadTime": 3.202,
+        "RenderThreadTime": 21.396,
+        "PhysicalUsedMB": 6358.648,
+        "frames": 500,
+        "fps": 44.85,
+        "p95_ms": 36.586,
+        "over_budget_percent": 66.8
+      },
+      "raw_csv_sha256": "8cecc82fb0faef8221fc5e9169aea7853a7741310e01fc65e2e0ec62d0298c4d"
+    },
+    "Views01": {
+      "views": {
+        "Front": {
+          "FrameTime": 19.375,
+          "GPUTime": 18.5,
+          "GameThreadTime": 2.34,
+          "RenderThreadTime": 19.364,
+          "PhysicalUsedMB": 6554.219,
+          "frames": 100,
+          "fps": 51.61,
+          "p95_ms": 28.382,
+          "over_budget_percent": 60.0,
+          "camera": "-15073 56006 164 18 9.922 0"
+        },
+        "Tower": {
+          "FrameTime": 17.41,
+          "GPUTime": 16.511,
+          "GameThreadTime": 2.94,
+          "RenderThreadTime": 17.24,
+          "PhysicalUsedMB": 6558.614,
+          "frames": 100,
+          "fps": 57.44,
+          "p95_ms": 21.618,
+          "over_budget_percent": 60.0,
+          "camera": "-12771 58710 2810 8 -31.078 0"
+        },
+        "Profile": {
+          "FrameTime": 14.232,
+          "GPUTime": 13.723,
+          "GameThreadTime": 2.506,
+          "RenderThreadTime": 14.223,
+          "PhysicalUsedMB": 6300.826,
+          "frames": 100,
+          "fps": 70.27,
+          "p95_ms": 16.709,
+          "over_budget_percent": 8.0,
+          "camera": "-14483 59862 153 19 -24.078 0"
+        },
+        "Roof": {
+          "FrameTime": 14.137,
+          "GPUTime": 13.451,
+          "GameThreadTime": 2.493,
+          "RenderThreadTime": 14.066,
+          "PhysicalUsedMB": 6310.609,
+          "frames": 100,
+          "fps": 70.73,
+          "p95_ms": 19.156,
+          "over_budget_percent": 14.0,
+          "camera": "-9637 57766 9021 -83 -9.078 0"
+        },
+        "Window": {
+          "FrameTime": 16.828,
+          "GPUTime": 15.807,
+          "GameThreadTime": 2.632,
+          "RenderThreadTime": 16.73,
+          "PhysicalUsedMB": 6404.693,
+          "frames": 100,
+          "fps": 59.42,
+          "p95_ms": 23.094,
+          "over_budget_percent": 34.0,
+          "camera": "-11401 55887 144 2 34.922 0"
+        },
+        "Court": {
+          "FrameTime": 17.783,
+          "GPUTime": 16.905,
+          "GameThreadTime": 2.716,
+          "RenderThreadTime": 17.768,
+          "PhysicalUsedMB": 6467.965,
+          "frames": 100,
+          "fps": 56.23,
+          "p95_ms": 24.059,
+          "over_budget_percent": 50.0,
+          "camera": "-6483 57930 169 26 228.922 0"
+        }
+      },
+      "rss_peak_mib": 1643.47,
+      "overlap": [],
+      "elapsed": 47.88347506523132,
+      "pooled": {
+        "FrameTime": 16.628,
+        "GPUTime": 15.816,
+        "GameThreadTime": 2.605,
+        "RenderThreadTime": 16.565,
+        "PhysicalUsedMB": 6432.821,
+        "frames": 600,
+        "fps": 60.14,
+        "p95_ms": 25.374,
+        "over_budget_percent": 37.67
+      },
+      "raw_csv_sha256": "064947377e41579a1243c20b8eb1455916f13f52c0e4a280f114fc1c3a9780e1"
+    }
+  }
+}

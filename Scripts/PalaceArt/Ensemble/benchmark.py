@@ -110,7 +110,7 @@ def quiet():
         raise RuntimeError("busy")
 
 
-def capture(folder, cmds, shots, n, extra):
+def capture(folder, cmds, shots, n, extra, *, cold_cache=False):
     quiet()
     folder.mkdir(exist_ok=False)
     log = folder / "game.log"
@@ -139,6 +139,8 @@ def capture(folder, cmds, shots, n, extra):
         f"-csvCaptureFrames={n}",
         "-csvExecCmds=" + ",".join(cmds),
     ] + extra
+    if cold_cache:
+        args.append("-ExitAfterCsvProfiling")
     hashes = {
         p.name: hashlib.sha256(p.read_bytes()).hexdigest()
         for p in (
@@ -169,10 +171,10 @@ def capture(folder, cmds, shots, n, extra):
         try:
             while proc.poll() is None:
                 text = log.read_text(errors="replace") if log.exists() else ""
-                if "CSV finalize time" in text:
+                if "CSV finalize time" in text and not cold_cache:
                     time.sleep(2)
                     break
-                if time.time() - t > max(360, n / 18 + 90):
+                if time.time() - t > max(1800 if cold_cache else 360, n / 18 + 90):
                     raise TimeoutError(folder)
                 state = load()
                 print(
@@ -184,11 +186,11 @@ def capture(folder, cmds, shots, n, extra):
                 # Keep logging startup and enforce the CPU guard from the first
                 # move, 255 frames before the first measured frame.
                 measuring = bool(shots) and "BugItGo to:" in text
-                if state["unreal"] > 1 or (
+                if not cold_cache and (state["unreal"] > 1 or (
                     shots and state["blender"] > 15
                 ) or (
                     measuring and state["build_cpu"] > 35
-                ):
+                )):
                     raise RuntimeError("Discard capture: concurrent task detected")
                 time.sleep(2)
         finally:

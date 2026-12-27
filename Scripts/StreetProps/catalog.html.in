@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Петроград · Предметы городской среды · IronFelix</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#242b28;background:#eeeae0;font:15px/1.5 system-ui,sans-serif}
+main,nav,.hero{max-width:1536px;margin:auto;padding:0 4vw}nav,.tools,header,footer,.links{display:flex;align-items:center;gap:15px;justify-content:space-between;flex-wrap:wrap}
+nav{padding-block:20px;letter-spacing:2px;text-transform:uppercase;font-size:12px;border-bottom:1px solid #bfb4a3}
+nav b{font:700 19px Georgia;letter-spacing:2px}a{color:inherit;text-underline-offset:4px}a:hover{color:#8f3727}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;padding-block:36px;gap:4vw;align-items:center}
+.hero img{width:100%;display:block;border:1px solid #bcaf99}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;margin:0;line-height:1.04}
+h1{font-size:clamp(34px,4.7vw,82px);letter-spacing:-.03em;margin:19px 0}
+h2{font-size:23px;margin-top:8px}h3{font-size:27px}
+.hero p{max-width:480px;color:#56504a}small,header{font:12px system-ui;letter-spacing:1px;text-transform:uppercase;color:#7f4025}
+header small{border:1px solid #c0a986;padding:2px 6px}
+.links{justify-content:flex-start;font-size:14px}.tools{background:#19332f;color:#f5f2e7;padding:15px 20px;position:sticky;top:0;z-index:2;box-shadow:0 2px 8px #0001}
+input,select{background:#fcfbf7;color:#27372e;border:0;border-radius:2px;font:inherit;padding:9px 13px;min-width:0}input{flex:1}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(275px,100%),1fr));gap:1px;background:#d3cbbb;border:1px solid #d3cbbb;margin:16px 0 42px}
+article{background:#faf8f2;padding:20px;min-width:0}
+article p{margin:11px 0 8px}article code{overflow-wrap:anywhere;display:block;margin-top:8px;color:#706350;font-size:13px}
+button{color:inherit;cursor:pointer;background:transparent;border:0;font:inherit}
+.zoom{display:block;width:100%;padding:0;cursor:zoom-in}.zoom img{display:block;width:100%;max-height:300px;object-fit:contain;height:auto;filter:drop-shadow(0 11px 8px #28170518)}
+footer,summary{font-size:12px;color:#52605b}footer{border-block:1px solid #dfdbd1;padding:9px 0;gap:3px}summary{cursor:pointer;padding-top:10px}
+dialog{background:#faf8f2;color:#25332f;border:0;padding:24px;width:min(560px,92vw)}dialog::backdrop{background:#162622bd}dialog img{max-width:100%;display:block;margin:auto;max-height:60vh}dialog button{font-size:27px}
+@media(max-width:780px){.hero{grid-template-columns:1fr}.tools{position:static}.tools input{flex:auto;width:100%}nav{gap:7px}.hero{padding-block:22px}}
+</style>
+<nav><b>IronFelix</b>Петроград &nbsp; / &nbsp; Декабрь 1917<span>SP17 &nbsp; · &nbsp; UE 5.9</span></nav>
+<div class="hero"><div><small>Коллекция городской среды</small>
+<h1>На улицах<br>Петрограда</h1>
+<p>53 предмета в натуральную величину. В карточках показана форма в Blender, на снимках — материалы в игре. Буква в углу отсылает к реестру источников.</p>
+<div class="links"><a href="Frames/Market.png">Рынок</a><a href="Frames/Carriage.png">Карета</a><a href="Frames/States.png">Четыре состояния</a><a href="Frames/Top.png">Площадка сверху</a></div>
+</div><a href="Frames/Press.png"><img src="Frames/Press.png" alt="Киоск и афишная тумба на демонстрационном уровне"></a></div>
+<main><div class="tools"><strong id="total" aria-live="polite">53 предмета</strong>
+<input type="search" aria-label="Поиск по названию или идентификатору" placeholder="Название или код меша">
+<select aria-label="Категория"><option value="">Все категории</option>##OPTIONS##</select>
+<a href="Sources.md">Источники</a><a href="manifest.json">Манифест</a>
+</div><section>##CARDS##</section></main>
+<dialog><header><h3></h3><button aria-label="Закрыть">×</button></header><img alt=""><p></p></dialog>
+<script>
+const input=document.querySelector('input'),filter=document.querySelector('select'),dialog=document.querySelector('dialog'),cards=[...document.querySelectorAll('article')];
+function search(){
+ let n=0;
+ for(const el of cards){el.hidden=(filter.value!==''&&el.dataset.group!==filter.value)||!el.textContent.toLowerCase().includes(input.value.toLowerCase().trim());if(!el.hidden)n++}
+ document.querySelector('#total').textContent='Найдено '+n+' из '+cards.length;
+}
+filter.onchange=input.oninput=search;
+for(const el of cards)el.querySelector('button').onclick=()=>{
+ dialog.querySelector('h3').textContent=el.querySelector('h2').textContent;
+ dialog.querySelector('img').src=el.querySelector('img').src;
+ dialog.querySelector('p').textContent=el.id+' · '+el.querySelector('p').textContent;
+ dialog.showModal();
+};
+dialog.querySelector('button').onclick=()=>dialog.close();
+</script></html>

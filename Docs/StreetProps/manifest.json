@@ -1,0 +1,5095 @@
+{
+  "schema": 1,
+  "collection": "SP17",
+  "study": "/Game/Environment/StreetProps/Stages/L_SP17_RailingStudy",
+  "base": "8c0d955aeca78f53d0d2fee24ffd646d4a445640",
+  "engine": "5.9.0-61469031",
+  "month_julian": "1917-12",
+  "reference": "Sources.md",
+  "system": "Nevsky / palace_kit.ue, metres on plan, centimetres in UE, actor scale 1, X along, +Y front",
+  "placement_target": null,
+  "replaces": [],
+  "demo": "/Game/Environment/StreetProps/Demo/L_SP17_Collection",
+  "instance_actor": "/Game/Environment/StreetProps/BP_SP17_Instances",
+  "master": "/Game/Environment/StreetProps/Materials/M_SP17_Atlas",
+  "textures": [
+    "/Game/Environment/StreetProps/Materials/T_SP17_C",
+    "/Game/Environment/StreetProps/Materials/T_SP17_N",
+    "/Game/Environment/StreetProps/Materials/T_SP17_ORM"
+  ],
+  "states": {
+    "New": "/Game/Environment/StreetProps/Materials/MI_SP17_New",
+    "Worn": "/Game/Environment/StreetProps/Materials/MI_SP17_Worn",
+    "Dirty": "/Game/Environment/StreetProps/Materials/MI_SP17_Dirty",
+    "Snow": "/Game/Environment/StreetProps/Materials/MI_SP17_Snow"
+  },
+  "scripts_sha256": {
+    "Preview.command": "2a8227bd0a957052e7f19c0a00e9100136736922ac4b5413c1f56f2871e29b6c",
+    "atlas.py": "a41b30d159cbff3d9d495e4f0dcbcbb25e824350529dc7720024f7e8a2d4f8d2",
+    "build.py": "86d21b7a3ac0861be25f510ff2a067b3bf5d5b8b1a54ec9e66ff7aaa5ddc9790",
+    "capture.py": "fc4d83e7d95e9746af17d988623d0f1e0c4ebd53fab622180c3bc9e8f58cfaf5",
+    "catalog.html.in": "434dc05b8894c59bf8c18649b3088262d390d6e95162dc1bf15fe39ea3f89076",
+    "catalog.py": "f4d527a4eb5da8cf5857460522e4796f0f6cd5bdab90a7b9e37523b7d6145063",
+    "demo.py": "c0c87bd6f534a8e479a0b1719b8fbb6cb90c86f603765816d259e3e95782b12a",
+    "forms.py": "94e1dceab6100f0df7646e949077762f78250db2752d37b7bb113d52fd5cf77a",
+    "handoff.py": "a25bbe182c05645c0ca9569e480f918a4ce1a5f3bbdeefec7e104c3f898a48fd",
+    "install.py": "659ae1b68614321bdfd6741abddbf45e2de5b90688ec7f68c9248210b111b729",
+    "integrate.py": "ae3566703049f46f80e0fba72303a213ff8df8e770a2c3bc40dfce7628a42fcc",
+    "layout.py": "32751423e009c66051b84f3a57c16e73cd336afb7b82d27e315370abd4659214",
+    "measure.py": "51b188b93291772e595cf899010084e725060702a5f5d77130649b67bd8641a5",
+    "surface.usf": "0168810b49a5dae204da755136c37b168af607078b9250df4d7b40d6da7ba2cc"
+  },
+  "packages_sha256": {
+    "Content/Environment/StreetProps/BP_SP17_Instances.uasset": "a9e9ffe8f1c143d4281ca4969c5cab60598354cb545f4cac81f118451d96f641",
+    "Content/Environment/StreetProps/Demo/L_SP17_Collection.umap": "8459b8383b1312b1f4003c9c934cbd135bdc02723d4bf31eca9d7c7b72018a79",
+    "Content/Environment/StreetProps/Demo/SM_SP17_Front.uasset": "b326ba3115a380cc4f56c5af1657338a0907e808cd28a9f4ecd94f47712c20eb",
+    "Content/Environment/StreetProps/Demo/SM_SP17_Road.uasset": "c4e24959c842cc91f3ae458ac74089440a0e3c8640be0533a5cb3bb9b76acda3",
+    "Content/Environment/StreetProps/Demo/SM_SP17_Walk.uasset": "94c869ea7aca88a37ef2ff1f8fe840540910add6f0a5c9516827768872d63dc1",
+    "Content/Environment/StreetProps/Materials/MI_SP17_Dirty.uasset": "dc6901ed2c33d3d110467d9fca8e6895d145469c92046e044fe12b55255e1818",
+    "Content/Environment/StreetProps/Materials/MI_SP17_New.uasset": "50513b90002f4a757356306b318bfb4c91aee729a54713c45f2ed4e821e2fa67",
+    "Content/Environment/StreetProps/Materials/MI_SP17_Snow.uasset": "1c56ae3eee7cb30e070bd288d73df4ac24e7938fac983d8eb24f4debb27855f9",
+    "Content/Environment/StreetProps/Materials/MI_SP17_Worn.uasset": "379a2710a266b76b9649b1cfca9587bae0f1a45890842ef8a8929d5e3177c8a5",
+    "Content/Environment/StreetProps/Materials/M_SP17_Atlas.uasset": "d966d9a07d732ef706c16165a474c0d630b9bbd6890650adf4b81262f2c434a3",
+    "Content/Environment/StreetProps/Materials/T_SP17_C.uasset": "d852b1282aeb22353065da5ccd03460740673160e050abe8f38aa896805ebc28",
+    "Content/Environment/StreetProps/Materials/T_SP17_N.uasset": "832e3d4b9a78ad5224b85e9ab62e33f0af56a75554f48d901d4c2a558be437de",
+    "Content/Environment/StreetProps/Materials/T_SP17_ORM.uasset": "27a87669bd0935738d3d559245e900af490fca1e0e27c370a04240972a5705fc",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_ArcLight.uasset": "db6cb36b4fb75a1009c4c42ce73e39f7bfd20ef6ef279abf3aa052c60355e7dd",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Backless.uasset": "86f1a6a09f0e21ea57e50ec7045152c70feeab29403144df89fd4282bf36eae4",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Bakery.uasset": "b955724eced8ab2253329c727b029d952fc9c283674979a1d3378fe837fb4fea",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Basket.uasset": "a95d9715c237165dae9e06bbcbc8a1cb93b4acf7b4626e2bc2c102289b7df989",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_BillColumn.uasset": "321f637ea7cce5df0a1b90d207c9ea779d6a38f2bb963722db63e01b39e2775f",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Bitts.uasset": "b04fb9829e8b8ebca1100c7cb5ceeb0236c0af7de13c3a7cf810d4c2056e31b8",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Broom.uasset": "b33da02d53c548aa239b09538dd00088582a3bb98bacc2ceb828e8211e587c4d",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Brougham.uasset": "7417c2f1f3cf88e6edb3c13d84444921001be45d7ff0174cff324ac536c6275f",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Candelabra.uasset": "ec0858a42a6c7fa60c8d0b187b699d621c0cd86023bb46e181d9d8b45eabfb7e",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Cask.uasset": "728ad08193341d0c25db4886e1b3216cea73a23d9b20cabef9634d929fd0e80e",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Chain.uasset": "490c27fcf607419241a54c9fc63e53dc48b48ba1772008c64446799784c1de6a",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Chest.uasset": "7522c6520ce3acc6628d66bd7196a743c6f03410cbc0bf2aed597c5492f25da8",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Contact.uasset": "eb8a018ea441d77a726c82ab20eb4b9834bb36276f503ec8c4878b05615f27a1",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Counter.uasset": "2e52eec40ad05c34f25a13b53d861269c6f06f27bc6c4b80a74e5c1383b7c1be",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Crate.uasset": "f3d0576c20651f4762cfc0295f57206c04c515dc36b67dd8969808f4046e0811",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Downpipe.uasset": "94d826e5bed7bf18d9981d0d0b512daa3c68c1a0cfbbfdfbc472205fac9ce709",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Garden.uasset": "4356217c0670e763dfda87d9c081fbffd55f1396be5d32bd3ede6b3a28a6aad7",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Gas.uasset": "358bdea164fb1d1e9086369960b0b322c22b8169e9ff5917eac17a785d082e47",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Gate.uasset": "f774aebd0442661a4099637d4b102b0fcbb1cf47719f1a612b24fe783abdf98b",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Grate.uasset": "893669a5a1196cbc98c4d1351a1c60f6ddc2b67730794f66476e52f9b52e400c",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Grit.uasset": "42adcc32ad614b76789b297f00110079987d2657de6ed4bfc2c517db198193cb",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_GuardPost.uasset": "7e5f619c88d19792ee0cd4aa87400460254ba3ae3ced2968e14621e580834041",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Hamper.uasset": "e6ebf47e0b1d05f69530442d64a9916ab73810e32e3642eeaf8a13bd2956d25a",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Handcart.uasset": "57291bb65a9d637846859bbca622087f42443da09d96c428cdad49a44eb9b710",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Hanging.uasset": "2328ce21e2b0c3f2ca2e4fff4f2b874db614eda9b7a0dcae14973076bd07c34f",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Hatch.uasset": "b5acb73f971a26395b82053b4323db09a5a7a4bb96f0e8e6f85c3971ff6263de",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Hawser.uasset": "959ce2bfa71b82780ef19bceae912b7982fb94cf939caee2dda41126d7399fb7",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_HouseLight.uasset": "8b891c494ee60e3dd304d49b7853fcd00378d5e8b2334b1f22b552c82e980d8f",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Kiosk.uasset": "6b43e7d35c3613bb937c0b5beaa4a399e27c90cf827b8dda7938af3a6c0fe82c",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Landing.uasset": "db32afcbbcc8b68ca81e3c05433a4115d2513e40c666e9f0c40fbde6ce6f4a22",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Music.uasset": "c6a0f5b721bbd4ab8c78e5992f14097aeb3bb1e8ecb519acf45d62fcd091ea68",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Nevsky.uasset": "8d7f467ef62d830dff11af4b8d2f5228ce4dd5c6f44d98aec4af9aae5de7327e",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_NewsStand.uasset": "219db4da9e2e09f48865ec15ba934c55586a1d75f56dc6260015b2dbc9d63135",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Number.uasset": "99c376bb1033be87768ba75448d2c2a05d4df730f56e38c3d5942f6840d7d6b3",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Pail.uasset": "c217f7887323df677021c718bbbff877cd965f2307da67686af00d5c3672d14d",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Pharmacy.uasset": "d9ca54cfab1c7997d5baf6e4677957268fc17f2eb2677b1bae8efd508226281a",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Playbill.uasset": "b1c76e2a31f81cb56e281830b6d2b656ab55234bc2dd72dd48f648232618b2d7",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Promenade.uasset": "91664817c1c14cbefa32987d63bf363da29a59cd6bda6cdf9f88784a898c7884",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_QuayFence.uasset": "c7e3e41dd595159c4afcebd391516b855f1b7eadde1ca89463e713c1e1f813f9",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Railing.uasset": "a8eb312df940291e8f3eee65e18ca273fea5b3c95f62b9286ad78caa152f4563",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Ring.uasset": "88a9e2a95ee8263f41086eeb42d4d0da937becbf28d4b88af809a30906b7c0da",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Sconce.uasset": "7d752beaaac72f7ad720b47d2e4f6ad9fb6a87e2b5995c8d1366262b0e3cae7e",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Shovel.uasset": "b565aff1d68f7b8b41920ceb2573d59a2b635cc8f410e1b4a2ea8b3423429c5b",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Slats.uasset": "80d9c8bd7fb3d6dfc15aa49b2962c5c77e08174cd6f142ead5d0cebc5dd76e1d",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Sled.uasset": "d1127a0520fd51a1e03a9cd61575b59cf8cedebe139ff06feac12f643e842569",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Sleigh.uasset": "05b0b5d17644bf8df1ce7d6094969c61f6261e0edb14ec801ff637886c2609f9",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Span.uasset": "7e775312c89293acf85da62c651e402c05f72254c3b2412bc700fbf1610e830a",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Spout.uasset": "cff8f013cd92582d9475de53d0f6c64aaf92db1722ee260e9a6b60ef1cb62610",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Track.uasset": "50029c270a4adf08f1cf7db191ecf097ed3840a4fdbf0e73d7f6a13fff34c648",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_TramMast.uasset": "066752f77d7ffcf873f82bb4008f90d37ef27bae61ff6f0ba395da67bf477ded",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Trestle.uasset": "c1b0b86f7f13df7af273a40f762583bcc1e64ca8a7bf4953dbf9ddf04cd93fff",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Tub.uasset": "b7ce3f277cfca25e6cbae2e2dd90fca14a01ec335358c4931bc304dfa302e283",
+    "Content/Environment/StreetProps/Meshes/SM_SP17_Wagon.uasset": "4f312b66cd4ef0198afe9bca433ed6cc8a41eaf4b2b8e177781317989e5d71c9",
+    "Content/Environment/StreetProps/Stages/L_SP17_RailingStudy.umap": "15e4a796574045f57a184baec8ec044c2f1723cd23dab617830f29129158052d"
+  },
+  "assets": {
+    "Gas": {
+      "title": "Гранёный уличный фонарь",
+      "category": "light",
+      "ref": "B",
+      "geometry_sha256": "70171f5be17d62fe0bf14b452dd8a0fa7aa9b0bcaa32e7c1d5e140782a7a3329",
+      "bounds_cm": [
+        [
+          -49.7,
+          -25.5,
+          0
+        ],
+        [
+          49.7,
+          25.5,
+          458.26
+        ]
+      ],
+      "size_cm": [
+        99.4,
+        51.0,
+        458.26
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Gas",
+      "lod": [
+        1728,
+        950,
+        414
+      ],
+      "ucx": 2,
+      "revision": "8b36c2c6e6fca1f6788201660457e00b13e1922985b1796d4c818e3883c3760f",
+      "vertices": [
+        3486,
+        2042,
+        1052
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            878.0724,
+            -489.1184,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            193.22,
+            18.58,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -670.7138,
+            -909.6966,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Snow",
+          "survey_m": [
+            192.69,
+            34.62,
+            0
+          ]
+        }
+      ]
+    },
+    "Candelabra": {
+      "title": "Трёхрожковый канделябр",
+      "category": "light",
+      "ref": "A",
+      "geometry_sha256": "b27c26093972e417cba8dae4d2fdd8c1e705dd2898fc2cbc9f87c7a0bad389bd",
+      "bounds_cm": [
+        [
+          -102.4,
+          -25.5,
+          0
+        ],
+        [
+          102.4,
+          25.5,
+          482.26
+        ]
+      ],
+      "size_cm": [
+        204.8,
+        51.0,
+        482.26
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Candelabra",
+      "lod": [
+        3476,
+        1912,
+        834
+      ],
+      "ucx": 2,
+      "revision": "48dda583329399847d4a41995e53d7739c959d83388e9c81e65a76e80e182733",
+      "vertices": [
+        6931,
+        4242,
+        2052
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            678.2261,
+            512.779,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            203.43,
+            18.22,
+            0
+          ]
+        }
+      ]
+    },
+    "ArcLight": {
+      "title": "Дуговая лампа на выносе",
+      "category": "light",
+      "ref": "E",
+      "geometry_sha256": "8b841d71a0699be89434766e26fafb6394d19850de81ea839522879ea5b91d5f",
+      "bounds_cm": [
+        [
+          -25.5,
+          -35.0,
+          0
+        ],
+        [
+          203.0,
+          35.0,
+          559.0
+        ]
+      ],
+      "size_cm": [
+        228.5,
+        70.0,
+        559.0
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_ArcLight",
+      "lod": [
+        1680,
+        924,
+        404
+      ],
+      "ucx": 2,
+      "revision": "90114f4083021aec879baaca5b243d4a0178d74b9f2092711e1f865f724983b6",
+      "vertices": [
+        3232,
+        2042,
+        997
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            423.0341,
+            1435.8294,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            213,
+            18.58,
+            0
+          ]
+        }
+      ]
+    },
+    "Sconce": {
+      "title": "Фонарь на стеновом кронштейне",
+      "category": "wall",
+      "ref": "B",
+      "geometry_sha256": "2d74aaa4af6f35539bea8447dcf2a6b0344b6987a16e8dd4a896973b487ac85d",
+      "bounds_cm": [
+        [
+          -29.4,
+          -1.6921,
+          0.0
+        ],
+        [
+          29.4,
+          87.4611,
+          164.26
+        ]
+      ],
+      "size_cm": [
+        58.8,
+        89.153,
+        164.26
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Sconce",
+      "lod": [
+        748,
+        412,
+        180
+      ],
+      "ucx": 0,
+      "revision": "6f0e7c97fe8a134da311524ac826a5fcdd666d11ab1cb782da0c30435706aad9",
+      "vertices": [
+        1463,
+        912,
+        438
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1123.5266,
+            246.0668,
+            216.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            199.81,
+            14.5,
+            2.16
+          ]
+        }
+      ]
+    },
+    "Garden": {
+      "title": "Садовая скамья",
+      "category": "seat",
+      "ref": "A",
+      "geometry_sha256": "87e2bc21299dbaa0b8c4a586282988adda59d67ede7ff5c8a61897e0aa01ea68",
+      "bounds_cm": [
+        [
+          -93.0,
+          -38.2846,
+          0.0
+        ],
+        [
+          93.0,
+          28.8,
+          99.1
+        ]
+      ],
+      "size_cm": [
+        186.0,
+        67.085,
+        99.1
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Garden",
+      "lod": [
+        2028,
+        1116,
+        486
+      ],
+      "ucx": 2,
+      "revision": "9a3b3a0393da5a6f9fc2bac9da90c5eafc1b9c4192b32023ee9d672727d21829",
+      "vertices": [
+        4581,
+        2339,
+        1106
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            910.3602,
+            -317.0762,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Snow",
+          "survey_m": [
+            194.82,
+            17.869999999999997,
+            0
+          ]
+        }
+      ]
+    },
+    "Backless": {
+      "title": "Скамья на козлах",
+      "category": "seat",
+      "ref": "A",
+      "geometry_sha256": "28e5ec3e718ebf7f8c4a502bb08b8c61f877b341d3131306a7ba1147f7c49597",
+      "bounds_cm": [
+        [
+          -74.0,
+          -28.8,
+          0.0
+        ],
+        [
+          74.0,
+          28.8,
+          46.25
+        ]
+      ],
+      "size_cm": [
+        148.0,
+        57.6,
+        46.25
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Backless",
+      "lod": [
+        320,
+        176,
+        76
+      ],
+      "ucx": 1,
+      "revision": "741c0cf05a214cdfaf9f3644c07f1688042456560c3c8e7d3a0e480f1749b596",
+      "vertices": [
+        624,
+        408,
+        176
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -592.0745,
+            -1151.0798,
+            0
+          ],
+          "yaw_deg": 283.3,
+          "state": "Worn",
+          "survey_m": [
+            190.16,
+            34.41,
+            0
+          ]
+        }
+      ]
+    },
+    "Promenade": {
+      "title": "Скамья с подлокотниками",
+      "category": "seat",
+      "ref": "A",
+      "geometry_sha256": "fa70510c75e9429f005046da89104d8516b1355235a8108f9e25da4c75f8eacc",
+      "bounds_cm": [
+        [
+          -109.0,
+          -38.2846,
+          0.0
+        ],
+        [
+          109.0,
+          28.8,
+          99.1
+        ]
+      ],
+      "size_cm": [
+        218.0,
+        67.085,
+        99.1
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Promenade",
+      "lod": [
+        2580,
+        1418,
+        620
+      ],
+      "ucx": 4,
+      "revision": "dba8ed7d3b4fb1005c9c77069f10581157dffbe37b1bdfa588327a315f7c5301",
+      "vertices": [
+        5640,
+        3054,
+        1494
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -732.0507,
+            -567.6326,
+            0
+          ],
+          "yaw_deg": 283.3,
+          "state": "Snow",
+          "survey_m": [
+            196.16,
+            34.43,
+            0
+          ]
+        }
+      ]
+    },
+    "Railing": {
+      "title": "Решётка с кольцами",
+      "category": "fence",
+      "ref": "A",
+      "geometry_sha256": "e2fb5415d0bcd7389a09b4e0f42af804f43f5d052e85add468e28491154dc216",
+      "bounds_cm": [
+        [
+          -122.2,
+          -9.0,
+          0.0
+        ],
+        [
+          122.2,
+          9.0,
+          154.29
+        ]
+      ],
+      "size_cm": [
+        244.4,
+        18.0,
+        154.29
+      ],
+      "anchors_local_cm": [
+        [
+          -120.0,
+          0,
+          0
+        ],
+        [
+          120.0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Railing",
+      "lod": [
+        3284,
+        1806,
+        788
+      ],
+      "ucx": 1,
+      "revision": "cdd9aa66e30f6cd18e319e73c15e9ed1cf0d3f21c98dcefb7ada9de51171facb",
+      "vertices": [
+        6924,
+        4588,
+        1824
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -984.7789,
+            -528.7292,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            197.12,
+            36.8,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -1117.2875,
+            31.8218,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            202.88,
+            36.8,
+            0
+          ]
+        }
+      ]
+    },
+    "Gate": {
+      "title": "Двустворчатые ворота",
+      "category": "fence",
+      "ref": "A",
+      "geometry_sha256": "c0897e1dfd5231f6e13a22e91acaada95a5eaef9f3d2936e57aa43114e145128",
+      "bounds_cm": [
+        [
+          -170.2,
+          -9.0,
+          0.0
+        ],
+        [
+          170.2,
+          9.0,
+          262.73
+        ]
+      ],
+      "size_cm": [
+        340.4,
+        18.0,
+        262.73
+      ],
+      "anchors_local_cm": [
+        [
+          -168.0,
+          0,
+          0
+        ],
+        [
+          168.0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Gate",
+      "lod": [
+        5580,
+        3068,
+        1340
+      ],
+      "ucx": 1,
+      "revision": "8be1f014e7f4e3739a345d4390d287db348274baa9fbe53c360a37875fbab76f",
+      "vertices": [
+        11702,
+        7568,
+        3131
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -1051.0332,
+            -248.4537,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            200,
+            36.8,
+            0
+          ]
+        }
+      ]
+    },
+    "QuayFence": {
+      "title": "Набережная · секция перил",
+      "category": "fence",
+      "ref": "A",
+      "geometry_sha256": "bc957df5654983165b0db54c8d2a86dbf9e74711906f28ce67504920bb907bc8",
+      "bounds_cm": [
+        [
+          -132.2,
+          -9.0,
+          0.0
+        ],
+        [
+          132.2,
+          9.0,
+          117.29
+        ]
+      ],
+      "size_cm": [
+        264.4,
+        18.0,
+        117.29
+      ],
+      "anchors_local_cm": [
+        [
+          -130.0,
+          0,
+          0
+        ],
+        [
+          130.0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_QuayFence",
+      "lod": [
+        3168,
+        1742,
+        760
+      ],
+      "ucx": 1,
+      "revision": "84f3c8c5602bb3d7e725f667dda658de9203fb0c69609a1dad484d5ec015875e",
+      "vertices": [
+        6340,
+        4222,
+        1958
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -1184.9221,
+            317.9364,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            205.82,
+            36.8,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -1244.7351,
+            570.9629,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            208.42,
+            36.8,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -1304.548,
+            823.9894,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            211.02,
+            36.8,
+            0
+          ]
+        }
+      ]
+    },
+    "GuardPost": {
+      "title": "Чугунная колесоотбойная тумба",
+      "category": "fence",
+      "ref": "A",
+      "geometry_sha256": "200798b2db41078b83ddac371d34a343856e1721f082d6c7670af85f7b849fd0",
+      "bounds_cm": [
+        [
+          -16.0,
+          -16.0,
+          0
+        ],
+        [
+          16.0,
+          16.0,
+          84.8
+        ]
+      ],
+      "size_cm": [
+        32.0,
+        32.0,
+        84.8
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_GuardPost",
+      "lod": [
+        356,
+        196,
+        86
+      ],
+      "ucx": 1,
+      "revision": "821f27450f4ccf65d8d5550b1f7c3f753e5307db1c69ced0577c2fecc11b1aec",
+      "vertices": [
+        734,
+        476,
+        236
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -940.714,
+            -349.9984,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            198.758,
+            35.96,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -997.8583,
+            -108.2607,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            201.242,
+            35.96,
+            0
+          ]
+        }
+      ]
+    },
+    "Chain": {
+      "title": "Цепь на гранитных столбиках",
+      "category": "fence",
+      "ref": "Q",
+      "geometry_sha256": "2b212a3f0260aa88157a21a4d614660e2e653130de4ca651075341c5902b8471",
+      "bounds_cm": [
+        [
+          -118.0,
+          -18.0,
+          0
+        ],
+        [
+          118.0,
+          18.0,
+          86.0
+        ]
+      ],
+      "size_cm": [
+        236.0,
+        36.0,
+        86.0
+      ],
+      "anchors_local_cm": [
+        [
+          -100,
+          0,
+          0
+        ],
+        [
+          100,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Chain",
+      "lod": [
+        3216,
+        1768,
+        772
+      ],
+      "ucx": 3,
+      "revision": "803dc3fa2892745c49404e5d4c0e5ce14bf2fd64f14560ccbd04bfa18f481a93",
+      "vertices": [
+        6448,
+        4540,
+        2084
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -901.8745,
+            -796.8484,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            194.32,
+            36.61,
+            0
+          ]
+        }
+      ]
+    },
+    "BillColumn": {
+      "title": "Цилиндрическая афишная тумба",
+      "category": "press",
+      "ref": "N",
+      "geometry_sha256": "38cabad296f9b3bcfa65bac98a96c08da9d689b2bcf77922200e5ce3b5fc4504",
+      "bounds_cm": [
+        [
+          -73.0,
+          -73.0,
+          0
+        ],
+        [
+          73.0,
+          73.0,
+          330.52
+        ]
+      ],
+      "size_cm": [
+        146.0,
+        146.0,
+        330.52
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_BillColumn",
+      "lod": [
+        1508,
+        830,
+        362
+      ],
+      "ucx": 1,
+      "revision": "e69ac6642733a0120c92b7fa9092affce7450ff98b5f203607098e2e2d0306a0",
+      "vertices": [
+        2840,
+        1660,
+        880
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            681.557,
+            337.8536,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            201.72,
+            18.59,
+            0
+          ]
+        }
+      ]
+    },
+    "Playbill": {
+      "title": "Доска объявлений под козырьком",
+      "category": "press",
+      "ref": "N",
+      "geometry_sha256": "22a3f89c9d3ae9d66f3d8b1ee0841971c34c90dfc90263539b9bd881aca33c56",
+      "bounds_cm": [
+        [
+          -85.0,
+          -17.5,
+          0
+        ],
+        [
+          85.0,
+          17.5,
+          254.0
+        ]
+      ],
+      "size_cm": [
+        170.0,
+        35.0,
+        254.0
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Playbill",
+      "lod": [
+        316,
+        174,
+        76
+      ],
+      "ucx": 1,
+      "revision": "d03f52abda744276341a0801734bc57c4a32e7f301e55e1ed493ab45e56ac560",
+      "vertices": [
+        640,
+        330,
+        164
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1098.3735,
+            -786.4119,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            189.82,
+            17.119999999999997,
+            0
+          ]
+        }
+      ]
+    },
+    "Kiosk": {
+      "title": "Газетный киоск с витринами",
+      "category": "press",
+      "ref": "K",
+      "geometry_sha256": "a5daff05538e4326d1f8fb9221a7427e8d6b819a2ecfd9b27b52130e59bfcfd7",
+      "bounds_cm": [
+        [
+          -127.0,
+          -106.0,
+          0.0
+        ],
+        [
+          127.0,
+          115.1,
+          382.0
+        ]
+      ],
+      "size_cm": [
+        254.0,
+        221.1,
+        382.0
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Kiosk",
+      "lod": [
+        1672,
+        920,
+        402
+      ],
+      "ucx": 2,
+      "revision": "7c33f26fc84fff7e4f884ebd573e71c68cb7316e0289ea6a22d149792720f5c4",
+      "vertices": [
+        3248,
+        1866,
+        854
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            889.5093,
+            -33.2607,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Snow",
+          "survey_m": [
+            197.63,
+            17.42,
+            0
+          ]
+        }
+      ]
+    },
+    "NewsStand": {
+      "title": "Открытая газетная стойка",
+      "category": "press",
+      "ref": "K",
+      "geometry_sha256": "6a9dbdc11da4e08349f08c87068418dee8ab7683b361cb3cab9741efd7d42729",
+      "bounds_cm": [
+        [
+          -76.2,
+          -38.0,
+          0.0
+        ],
+        [
+          76.2,
+          38.0,
+          182.0
+        ]
+      ],
+      "size_cm": [
+        152.4,
+        76.0,
+        182.0
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_NewsStand",
+      "lod": [
+        516,
+        284,
+        124
+      ],
+      "ucx": 1,
+      "revision": "f73c89a5f4feb6c051c9efbbaf27d18dc86dd297420d7b21cea7667de52f5b5c",
+      "vertices": [
+        1011,
+        632,
+        256
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            801.2636,
+            140.0878,
+            0
+          ],
+          "yaw_deg": 90.3,
+          "state": "Worn",
+          "survey_m": [
+            199.52,
+            17.880000000000003,
+            0
+          ]
+        }
+      ]
+    },
+    "Music": {
+      "title": "Нотная торговля",
+      "category": "sign",
+      "ref": "B",
+      "geometry_sha256": "22f120a1e7434a75de00ac5c790acfb2f0986d9b03a2e4c6f6d6cb3f00e21ade",
+      "bounds_cm": [
+        [
+          -155.0,
+          0.65,
+          0.84
+        ],
+        [
+          155.0,
+          7.45,
+          45.76
+        ]
+      ],
+      "size_cm": [
+        310.0,
+        6.8,
+        44.92
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Music",
+      "lod": [
+        180,
+        98,
+        64
+      ],
+      "ucx": 0,
+      "revision": "4a530fc65bea95acc2a0b78f09a7e6922469e371d3d45703eba9ef790fcd1ede",
+      "vertices": [
+        336,
+        234,
+        138
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1257.1855,
+            -319.3501,
+            318.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "New",
+          "survey_m": [
+            194,
+            14.5,
+            3.18
+          ]
+        }
+      ]
+    },
+    "Bakery": {
+      "title": "Булочная",
+      "category": "sign",
+      "ref": "B",
+      "geometry_sha256": "c1cf70b1b2f23f7079ff53da0fcdada10737e627427a2d28f8bc114896b94cf2",
+      "bounds_cm": [
+        [
+          -90.0,
+          0.65,
+          0.91
+        ],
+        [
+          90.0,
+          7.45,
+          52.69
+        ]
+      ],
+      "size_cm": [
+        180.0,
+        6.8,
+        51.78
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Bakery",
+      "lod": [
+        180,
+        98,
+        64
+      ],
+      "ucx": 0,
+      "revision": "deb4a8a287957cc4c5653ed07ff0160d9ded1d4b46b2ad7161036630af08ecb7",
+      "vertices": [
+        318,
+        216,
+        122
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1073.1458,
+            459.193,
+            316.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            202,
+            14.5,
+            3.16
+          ]
+        }
+      ]
+    },
+    "Pharmacy": {
+      "title": "Аптечный щит",
+      "category": "sign",
+      "ref": "B",
+      "geometry_sha256": "bbae2387e0add839d56f98c5304f969a85e06016a76027edeb1e906d48ec7130",
+      "bounds_cm": [
+        [
+          -77.0,
+          0.45,
+          0.884
+        ],
+        [
+          77.0,
+          14.2966,
+          70.45
+        ]
+      ],
+      "size_cm": [
+        154.0,
+        13.847,
+        69.566
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Pharmacy",
+      "lod": [
+        376,
+        206,
+        90
+      ],
+      "ucx": 0,
+      "revision": "65a544415edb49e9623c6de68b5baa99b57d39feec7131f8b7e411a824719dfc",
+      "vertices": [
+        779,
+        452,
+        198
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            889.106,
+            1237.7361,
+            305.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            210,
+            14.5,
+            3.05
+          ]
+        }
+      ]
+    },
+    "Nevsky": {
+      "title": "Указатель Невского",
+      "category": "sign",
+      "ref": "D",
+      "geometry_sha256": "fd8ac42f04d36778ffc59119f2ca9b8ec22a6e7433344468cdc2839cf216574a",
+      "bounds_cm": [
+        [
+          -58.0,
+          0.65,
+          0.69
+        ],
+        [
+          58.0,
+          7.45,
+          30.91
+        ]
+      ],
+      "size_cm": [
+        116.0,
+        6.8,
+        30.22
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Nevsky",
+      "lod": [
+        180,
+        98,
+        64
+      ],
+      "ucx": 0,
+      "revision": "8122c314ca8be95cfc62e3be2c715d4f13320384ee51e57629e52c9d1eb02d81",
+      "vertices": [
+        328,
+        226,
+        128
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1441.2253,
+            -1097.8932,
+            323.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "New",
+          "survey_m": [
+            186,
+            14.5,
+            3.23
+          ]
+        }
+      ]
+    },
+    "Number": {
+      "title": "Эмалевый номер 10",
+      "category": "sign",
+      "ref": "D",
+      "geometry_sha256": "b76d0e0711bd4df56354084456d06af20c8303aeac26db86c795bf21583da5c1",
+      "bounds_cm": [
+        [
+          -16.5,
+          0.65,
+          0.667
+        ],
+        [
+          16.5,
+          7.45,
+          28.633
+        ]
+      ],
+      "size_cm": [
+        33.0,
+        6.8,
+        27.966
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Number",
+      "lod": [
+        180,
+        98,
+        64
+      ],
+      "ucx": 0,
+      "revision": "9913d8a50d7035ae421907eee398b322388fb46a1b0ab5d5bae93f979fd3c765",
+      "vertices": [
+        312,
+        214,
+        156
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            848.3872,
+            1409.9887,
+            162.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            211.77,
+            14.5,
+            1.62
+          ]
+        }
+      ]
+    },
+    "HouseLight": {
+      "title": "Номерной фонарь 54",
+      "category": "sign",
+      "ref": "D",
+      "geometry_sha256": "a7d38215f4b512dfd4df8e2bc685f17fcf213d1b503748fdece3a9bee56bc117",
+      "bounds_cm": [
+        [
+          -22.9,
+          -3.2,
+          0.3
+        ],
+        [
+          22.9,
+          29.65,
+          47.7
+        ]
+      ],
+      "size_cm": [
+        45.8,
+        32.85,
+        47.4
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_HouseLight",
+      "lod": [
+        216,
+        118,
+        64
+      ],
+      "ucx": 0,
+      "revision": "77e5a02cfc324075204d8cc641ffb4651b7251e4c02520bed8545b3a4001de8a",
+      "vertices": [
+        384,
+        268,
+        136
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1215.5465,
+            -143.2047,
+            167.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            195.81,
+            14.5,
+            1.67
+          ]
+        }
+      ]
+    },
+    "Hanging": {
+      "title": "Подвесная вывеска чайной",
+      "category": "sign",
+      "ref": "B",
+      "geometry_sha256": "0532b040efeacb2396dc8aa79d069acdb19c35c64b2b00de21dd706459c65374",
+      "bounds_cm": [
+        [
+          -7.5,
+          -0.0,
+          0.0
+        ],
+        [
+          7.5,
+          114.3,
+          117.0
+        ]
+      ],
+      "size_cm": [
+        15.0,
+        114.3,
+        117.0
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Hanging",
+      "lod": [
+        360,
+        198,
+        86
+      ],
+      "ucx": 0,
+      "revision": "0114c3248eb17566af6efb0961cc93c99cc8997107ba3e6d735f1956c91eed50",
+      "vertices": [
+        696,
+        474,
+        214
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1032.657,
+            630.4725,
+            238.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            203.76,
+            14.5,
+            2.38
+          ]
+        }
+      ]
+    },
+    "Counter": {
+      "title": "Лоток под навесом",
+      "category": "market",
+      "ref": "M",
+      "geometry_sha256": "9a9ed582ad92ab91f93dd3fc10d01546d73b0d475be60ab3b77bde89e694359d",
+      "bounds_cm": [
+        [
+          -108.5,
+          -67.5,
+          0.0
+        ],
+        [
+          108.5,
+          67.5,
+          235.35
+        ]
+      ],
+      "size_cm": [
+        217.0,
+        135.0,
+        235.35
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Counter",
+      "lod": [
+        1360,
+        748,
+        326
+      ],
+      "ucx": 3,
+      "revision": "a343ecd3556189d6d19929b48887fab129f97d54fff58c56639e9c8a9e33543a",
+      "vertices": [
+        2472,
+        1592,
+        694
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            730.8767,
+            816.0247,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            206.26,
+            17.009999999999998,
+            0
+          ]
+        }
+      ]
+    },
+    "Trestle": {
+      "title": "Разборный прилавок",
+      "category": "market",
+      "ref": "M",
+      "geometry_sha256": "5974a0634c563415ac3a90ac8f85fe4d8db601c6d5d6054e97c500ba36fceddd",
+      "bounds_cm": [
+        [
+          -98.9,
+          -43.45,
+          0.0
+        ],
+        [
+          98.9,
+          43.45,
+          92.7
+        ]
+      ],
+      "size_cm": [
+        197.8,
+        86.9,
+        92.7
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Trestle",
+      "lod": [
+        308,
+        170,
+        74
+      ],
+      "ucx": 1,
+      "revision": "e0ed19caa84ba7b6c95ba99d13c33de4ac44911bfa190800b6da074e08c5bdad",
+      "vertices": [
+        552,
+        358,
+        158
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            651.3339,
+            1100.3519,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "New",
+          "survey_m": [
+            209.21,
+            17.130000000000003,
+            0
+          ]
+        }
+      ]
+    },
+    "Cask": {
+      "title": "Дубовая бочка",
+      "category": "cargo",
+      "ref": "M",
+      "geometry_sha256": "c657b359e93bdd7b55a53e328c4448a318cfe785eaa2e633a4476b81512396e8",
+      "bounds_cm": [
+        [
+          -32.16,
+          -32.16,
+          -0.049
+        ],
+        [
+          32.16,
+          32.16,
+          96.0
+        ]
+      ],
+      "size_cm": [
+        64.32,
+        64.32,
+        96.049
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Cask",
+      "lod": [
+        1340,
+        736,
+        322
+      ],
+      "ucx": 1,
+      "revision": "74282e639f35bfe4f7911d7bf442b87f98eb1da29534421d67dd83cb2f21ae54",
+      "vertices": [
+        2632,
+        1560,
+        738
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            691.5146,
+            652.1748,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            204.756,
+            17.77,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            766.201,
+            693.9776,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            204.99099999999999,
+            16.947,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -884.8016,
+            65.5086,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "New",
+          "survey_m": [
+            202.673,
+            34.46,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -862.9239,
+            -27.0407,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            201.722,
+            34.46,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -841.0462,
+            -119.59,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            200.771,
+            34.46,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -819.1684,
+            -212.1393,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Snow",
+          "survey_m": [
+            199.82,
+            34.46,
+            0
+          ]
+        }
+      ]
+    },
+    "Tub": {
+      "title": "Открытая кадка",
+      "category": "cargo",
+      "ref": "M",
+      "geometry_sha256": "df08038d5111ebf8658d678cf3298083ddcf07e442ce58da1642fd3acdca5d0e",
+      "bounds_cm": [
+        [
+          -35.3581,
+          -35.3581,
+          -0.0366
+        ],
+        [
+          35.3581,
+          35.3581,
+          48.0366
+        ]
+      ],
+      "size_cm": [
+        70.716,
+        70.716,
+        48.073
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Tub",
+      "lod": [
+        548,
+        302,
+        132
+      ],
+      "ucx": 1,
+      "revision": "7d818a74c7d808f3eb5c56339e860d925ec253178c4fdc0564d48baf5483cdc4",
+      "vertices": [
+        1088,
+        592,
+        320
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            638.1612,
+            717.0407,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            205.51,
+            18.14,
+            0
+          ]
+        }
+      ]
+    },
+    "Pail": {
+      "title": "Ведро с дужкой",
+      "category": "cargo",
+      "ref": "M",
+      "geometry_sha256": "aeab7791a5bc9d52aaefebbf1fc24777c3a77e782534d65f8fa4b1cb2a15522a",
+      "bounds_cm": [
+        [
+          -17.177,
+          -16.8934,
+          -0.0244
+        ],
+        [
+          17.177,
+          16.8934,
+          45.5714
+        ]
+      ],
+      "size_cm": [
+        34.354,
+        33.787,
+        45.596
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Pail",
+      "lod": [
+        568,
+        312,
+        136
+      ],
+      "ucx": 1,
+      "revision": "c2a272130893e391adb535c6f6c1fab0a01b0ef4228314038f00f81c14818882",
+      "vertices": [
+        1036,
+        568,
+        288
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            637.0359,
+            1139.1019,
+            92.8
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            209.62,
+            17.18,
+            0.928
+          ]
+        }
+      ]
+    },
+    "Crate": {
+      "title": "Заколоченный ящик",
+      "category": "cargo",
+      "ref": "M",
+      "geometry_sha256": "e835d496d7f6dc88705abcc3b6cb0f3b616d385f05e2c6a9ba397534748f05c3",
+      "bounds_cm": [
+        [
+          -41.7,
+          -36.3,
+          0.0
+        ],
+        [
+          41.7,
+          36.3,
+          64.15
+        ]
+      ],
+      "size_cm": [
+        83.4,
+        72.6,
+        64.15
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Crate",
+      "lod": [
+        1860,
+        1022,
+        446
+      ],
+      "ucx": 1,
+      "revision": "2c4cc22f7958b0f3bb9a371673f4ba7a91940a456ab0830ac2eb81fb8dd66353",
+      "vertices": [
+        4084,
+        2222,
+        892
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            591.8849,
+            947.5781,
+            0
+          ],
+          "yaw_deg": 89.3,
+          "state": "Worn",
+          "survey_m": [
+            207.86,
+            18.06,
+            0
+          ]
+        }
+      ]
+    },
+    "Slats": {
+      "title": "Решётчатая тара",
+      "category": "cargo",
+      "ref": "M",
+      "geometry_sha256": "e99acc28e935ed8513a503755df41d58d127d58abef6bd2f15293324f12df362",
+      "bounds_cm": [
+        [
+          -36.5,
+          -22.45,
+          0.0
+        ],
+        [
+          36.5,
+          22.45,
+          36.5
+        ]
+      ],
+      "size_cm": [
+        73.0,
+        44.9,
+        36.5
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Slats",
+      "lod": [
+        508,
+        280,
+        122
+      ],
+      "ucx": 1,
+      "revision": "f4f5e41be6772328289b61989d7916f4e07849caa30927b7572851e2bb425988",
+      "vertices": [
+        888,
+        560,
+        284
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            659.1555,
+            1067.2638,
+            92.8
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            208.87,
+            17.130000000000003,
+            0.928
+          ]
+        }
+      ]
+    },
+    "Chest": {
+      "title": "Сундук с оковкой",
+      "category": "cargo",
+      "ref": "M",
+      "geometry_sha256": "81316f8bc16c2b26a72762b239a99534f0cc09a4775840351161433924336ae3",
+      "bounds_cm": [
+        [
+          -50.65,
+          -30.9962,
+          0.0
+        ],
+        [
+          50.65,
+          32.85,
+          56.75
+        ]
+      ],
+      "size_cm": [
+        101.3,
+        63.846,
+        56.75
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Chest",
+      "lod": [
+        2088,
+        1148,
+        502
+      ],
+      "ucx": 1,
+      "revision": "6a11e05c9bc8694a40bc691317f9f128a0d58cbdfe3becddf072c7148eeff761",
+      "vertices": [
+        4492,
+        2322,
+        1026
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            595.742,
+            1313.7876,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            211.415,
+            17.18,
+            0
+          ]
+        }
+      ]
+    },
+    "Basket": {
+      "title": "Корзина с ручкой",
+      "category": "cargo",
+      "ref": "M",
+      "geometry_sha256": "5238c43c57f45cb58cdb0d3428e6b2f65cf29b10dbf1abff815203e32392edb6",
+      "bounds_cm": [
+        [
+          -27.154,
+          -22.8899,
+          -0.2479
+        ],
+        [
+          27.154,
+          22.8899,
+          54.8588
+        ]
+      ],
+      "size_cm": [
+        54.308,
+        45.78,
+        55.107
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Basket",
+      "lod": [
+        3524,
+        1938,
+        846
+      ],
+      "ucx": 1,
+      "revision": "e1633ed8c2d4e7458ecfc957840589c1ab740d6a9366a06a51a5a309529df534",
+      "vertices": [
+        7092,
+        4854,
+        2314
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            725.6218,
+            803.4793,
+            92.8
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            206.15,
+            17.09,
+            0.928
+          ]
+        }
+      ]
+    },
+    "Hamper": {
+      "title": "Плетёный короб",
+      "category": "cargo",
+      "ref": "M",
+      "geometry_sha256": "a27c31d82e0df655f3d8d6d539e4c5fda68d9d754885e78432d7d018fb4851f1",
+      "bounds_cm": [
+        [
+          -37.8778,
+          -27.1586,
+          -0.1986
+        ],
+        [
+          37.8778,
+          27.1586,
+          61.6722
+        ]
+      ],
+      "size_cm": [
+        75.756,
+        54.317,
+        61.871
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Hamper",
+      "lod": [
+        3772,
+        2074,
+        906
+      ],
+      "ucx": 1,
+      "revision": "bb060d04d18191671774b46758de8ad024ae92133ca878057542b6e13140dc87",
+      "vertices": [
+        7583,
+        5115,
+        2378
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            598.1158,
+            847.3225,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            206.87,
+            18.23,
+            0
+          ]
+        }
+      ]
+    },
+    "Handcart": {
+      "title": "Двухколёсная ручная тележка",
+      "category": "transport",
+      "ref": "V",
+      "geometry_sha256": "0590b7a241880593ab6560245e6e00759daa20fdc5a9008cdadce6f11d05c9c3",
+      "bounds_cm": [
+        [
+          -68.55,
+          -60.9,
+          0.0
+        ],
+        [
+          180.5,
+          60.9,
+          116.3
+        ]
+      ],
+      "size_cm": [
+        249.05,
+        121.8,
+        116.3
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Handcart",
+      "lod": [
+        5076,
+        2792,
+        1218
+      ],
+      "ucx": 5,
+      "revision": "5d32cd8609bf2e50dc35df9802cd314d8b64449069497cc23254b7da988ea787",
+      "vertices": [
+        10915,
+        6068,
+        2932
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            632.0256,
+            1464.579,
+            0
+          ],
+          "yaw_deg": 110.3,
+          "state": "Worn",
+          "survey_m": [
+            212.799,
+            16.48,
+            0
+          ]
+        }
+      ]
+    },
+    "Wagon": {
+      "title": "Ломовая телега",
+      "category": "transport",
+      "ref": "V",
+      "geometry_sha256": "567917ae54666e5608c58bc9f5fc034e6f28774f4abe2a7ba5eefc2f73c0edc2",
+      "bounds_cm": [
+        [
+          -142.9124,
+          -75.9,
+          0.1876
+        ],
+        [
+          320.0,
+          75.9,
+          134.9
+        ]
+      ],
+      "size_cm": [
+        462.912,
+        151.8,
+        134.712
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Wagon",
+      "lod": [
+        7784,
+        4282,
+        1868
+      ],
+      "ucx": 7,
+      "revision": "15a31697bfd5b513966a0cb4a052a5cad5ed8dd8c90e782d848e902831b1a4a1",
+      "vertices": [
+        16528,
+        9906,
+        4654
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -15.5901,
+            -1005.5567,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            190.25,
+            28.465,
+            -0.12
+          ]
+        }
+      ]
+    },
+    "Brougham": {
+      "title": "Закрытая городская карета",
+      "category": "transport",
+      "ref": "E",
+      "geometry_sha256": "237c90df80af214a2d8847166463b74de798aece86757cab5a6f9e59b4528d7a",
+      "bounds_cm": [
+        [
+          -145.5,
+          -91.25,
+          0.1876
+        ],
+        [
+          318.5,
+          91.25,
+          244.7
+        ]
+      ],
+      "size_cm": [
+        464.0,
+        182.5,
+        244.512
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Brougham",
+      "lod": [
+        9296,
+        5112,
+        2232
+      ],
+      "ucx": 10,
+      "revision": "ab7b745ca600149798c297acb07ccfcc2e737b0fac46c7be3d98d2ca1a3782b1",
+      "vertices": [
+        18479,
+        12466,
+        5494
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -219.7056,
+            -165.9954,
+            -12.0
+          ],
+          "yaw_deg": 99.3,
+          "state": "New",
+          "survey_m": [
+            198.89,
+            28.52,
+            -0.12
+          ]
+        }
+      ]
+    },
+    "Sled": {
+      "title": "Ручные санки",
+      "category": "winter",
+      "ref": "V",
+      "geometry_sha256": "5e67e84d2c0c97067820edda950f86e9862c3551694c0aafbbcdb661721887e8",
+      "bounds_cm": [
+        [
+          -52.0,
+          -23.2136,
+          -1.7568
+        ],
+        [
+          78.7185,
+          23.2136,
+          36.8957
+        ]
+      ],
+      "size_cm": [
+        130.719,
+        46.427,
+        38.652
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Sled",
+      "lod": [
+        664,
+        366,
+        160
+      ],
+      "ucx": 1,
+      "revision": "cddeea54a5ef73edb020794917f2744b10748069a9d292ff7e0f19dbf04b74d5",
+      "vertices": [
+        1236,
+        784,
+        380
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            820.6297,
+            -202.6496,
+            0
+          ],
+          "yaw_deg": 126.3,
+          "state": "Dirty",
+          "survey_m": [
+            196.14,
+            18.48,
+            0
+          ]
+        }
+      ]
+    },
+    "Sleigh": {
+      "title": "Розвальни",
+      "category": "winter",
+      "ref": "V",
+      "geometry_sha256": "16eb42c7026874cc9a0e74690a74c38f1aa0b83f229dfeaba7110e6426fdf5a1",
+      "bounds_cm": [
+        [
+          -128.7,
+          -67.6458,
+          -0.6168
+        ],
+        [
+          171.0245,
+          67.6458,
+          91.2
+        ]
+      ],
+      "size_cm": [
+        299.724,
+        135.292,
+        91.817
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Sleigh",
+      "lod": [
+        1056,
+        580,
+        254
+      ],
+      "ucx": 3,
+      "revision": "5250e6504d63e31084c91bfe0f1bc704d3fd1d6c1b2875bd8670d6e601f74844",
+      "vertices": [
+        1912,
+        1316,
+        612
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -420.2985,
+            617.369,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Snow",
+          "survey_m": [
+            206.975,
+            28.67,
+            -0.12
+          ]
+        }
+      ]
+    },
+    "TramMast": {
+      "title": "Опора контактной сети",
+      "category": "tram",
+      "ref": "T",
+      "geometry_sha256": "deac004cf58d8ada94d911a634360a108087bce3f0bb7dbe4cd3b39d8bfe4fc1",
+      "bounds_cm": [
+        [
+          -25.5,
+          -36.9,
+          0
+        ],
+        [
+          25.5,
+          36.9,
+          648.1
+        ]
+      ],
+      "size_cm": [
+        51.0,
+        73.8,
+        648.1
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          588.0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_TramMast",
+      "lod": [
+        1312,
+        722,
+        314
+      ],
+      "ucx": 2,
+      "revision": "75e6f701fb2197d9b37a565c5c9cd29b24a2ebc968e2a06c17288f9d480db64f",
+      "vertices": [
+        2410,
+        1484,
+        776
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            762.6491,
+            -1052.7898,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            188,
+            21,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -210.5298,
+            -1282.8395,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            188,
+            31,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            256.5397,
+            1088.2037,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            210,
+            21,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -716.6392,
+            858.154,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            210,
+            31,
+            0
+          ]
+        }
+      ]
+    },
+    "Track": {
+      "title": "Пара желобчатых рельсов",
+      "category": "tram",
+      "ref": "T",
+      "geometry_sha256": "3f0adbcc289e447ab322b2acdaaede089297574088cb3246bf7c1406c09ae5f0",
+      "bounds_cm": [
+        [
+          -200.0,
+          -87.7,
+          -0.8
+        ],
+        [
+          200.0,
+          87.7,
+          1.8
+        ]
+      ],
+      "size_cm": [
+        400.0,
+        175.4,
+        2.6
+      ],
+      "anchors_local_cm": [
+        [
+          -200,
+          0,
+          0
+        ],
+        [
+          200,
+          0,
+          0
+        ]
+      ],
+      "placement": "flush",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Track",
+      "lod": [
+        184,
+        102,
+        64
+      ],
+      "ucx": 0,
+      "revision": "e7d9ab07a42e291957f09e776b5eebac1862fbaa2c8b5f10da8248d879784d16",
+      "vertices": [
+        352,
+        222,
+        132
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            322.0696,
+            -1362.4504,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            186,
+            26,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            230.0497,
+            -973.1789,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            190,
+            26,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            138.0298,
+            -583.9073,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            194,
+            26,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            46.0099,
+            -194.6358,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            198,
+            26,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -46.0099,
+            194.6358,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            202,
+            26,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -138.0298,
+            583.9073,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            206,
+            26,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -230.0497,
+            973.1789,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            210,
+            26,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -322.0696,
+            1362.4504,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            214,
+            26,
+            -0.12
+          ]
+        }
+      ]
+    },
+    "Span": {
+      "title": "Поперечина с изоляторами",
+      "category": "tram",
+      "ref": "T",
+      "geometry_sha256": "4a9615a2f0e9084cbc774a941ffbf0eb0d8b8a491ab849f545e771a3624ea675",
+      "bounds_cm": [
+        [
+          -18.5,
+          -500.0534,
+          -39.9
+        ],
+        [
+          18.5,
+          500.0534,
+          1.7
+        ]
+      ],
+      "size_cm": [
+        37.0,
+        1000.107,
+        41.6
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          -500,
+          0
+        ],
+        [
+          0,
+          500,
+          0
+        ]
+      ],
+      "placement": "overhead",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Span",
+      "lod": [
+        408,
+        224,
+        98
+      ],
+      "ucx": 0,
+      "revision": "f6dfb71579b6b3e8a574be270f28bc6c5cbde028e765495b118cb85ee29b3407",
+      "vertices": [
+        714,
+        450,
+        236
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            276.0597,
+            -1167.8146,
+            588.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            188,
+            26,
+            5.88
+          ]
+        },
+        {
+          "position_cm": [
+            -230.0497,
+            973.1789,
+            588.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            210,
+            26,
+            5.88
+          ]
+        }
+      ]
+    },
+    "Contact": {
+      "title": "Контактный провод между опорами",
+      "category": "tram",
+      "ref": "T",
+      "geometry_sha256": "3fad24f75d567b3d062b8d9927a1976997d9835a7392c34a120291af1bf7ac70",
+      "bounds_cm": [
+        [
+          -1100.0106,
+          -0.9,
+          -8.5794
+        ],
+        [
+          1100.0106,
+          0.9,
+          0.7794
+        ]
+      ],
+      "size_cm": [
+        2200.021,
+        1.8,
+        9.359
+      ],
+      "anchors_local_cm": [
+        [
+          -1100,
+          0,
+          0
+        ],
+        [
+          1100,
+          0,
+          0
+        ]
+      ],
+      "placement": "overhead",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Contact",
+      "lod": [
+        272,
+        150,
+        66
+      ],
+      "ucx": 0,
+      "revision": "90c0c86d5df3cab74ff7f7e4817a89476272f0a4b11ae6edccfecaa4d271e337",
+      "vertices": [
+        540,
+        392,
+        198
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            23.005,
+            -97.3179,
+            550.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            199,
+            26,
+            5.5
+          ]
+        }
+      ]
+    },
+    "Bitts": {
+      "title": "Парный причальный кнехт",
+      "category": "pier",
+      "ref": "Q",
+      "geometry_sha256": "7552da103e4d922fafbcd825a9ec23190c6608deba10515888f4634e94faa616",
+      "bounds_cm": [
+        [
+          -49.05,
+          -20.65,
+          0.0
+        ],
+        [
+          49.05,
+          20.65,
+          75.9
+        ]
+      ],
+      "size_cm": [
+        98.1,
+        41.3,
+        75.9
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Bitts",
+      "lod": [
+        484,
+        266,
+        116
+      ],
+      "ucx": 3,
+      "revision": "3904db7e51eb66d7633bb67388b10efe1f9b423334b7a5dcfa0ff2f18221024e",
+      "vertices": [
+        896,
+        624,
+        298
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -1076.9956,
+            656.855,
+            19.7
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            208.87,
+            34.97,
+            0.197
+          ]
+        }
+      ]
+    },
+    "Ring": {
+      "title": "Швартовный рым",
+      "category": "pier",
+      "ref": "Q",
+      "geometry_sha256": "d50f0e6b95ab118241dd836256ded1b26096a1e11fa1ad4496033f8d5d71b22b",
+      "bounds_cm": [
+        [
+          -21.8249,
+          -40.6249,
+          -1.7713
+        ],
+        [
+          21.8249,
+          16.4,
+          20.5713
+        ]
+      ],
+      "size_cm": [
+        43.65,
+        57.025,
+        22.343
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "flush",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Ring",
+      "lod": [
+        524,
+        288,
+        126
+      ],
+      "ucx": 0,
+      "revision": "b3b77b15c53d284ab229c4b4c9813ef352a146960a7e0489bc835bb394bf0402",
+      "vertices": [
+        1032,
+        704,
+        336
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -1108.2656,
+            828.2586,
+            19.7
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            210.61,
+            34.88,
+            0.197
+          ]
+        }
+      ]
+    },
+    "Hawser": {
+      "title": "Бухта пенькового каната",
+      "category": "pier",
+      "ref": "Q",
+      "geometry_sha256": "b801c880f6bf59d9baba9fe7c91b07d66f1f6f4d64633785c4be255a8bbdbbfc",
+      "bounds_cm": [
+        [
+          -36.7115,
+          -43.6267,
+          -0.1
+        ],
+        [
+          75.4692,
+          36.7115,
+          6.0999
+        ]
+      ],
+      "size_cm": [
+        112.181,
+        80.338,
+        6.2
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "flush",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Hawser",
+      "lod": [
+        1484,
+        816,
+        356
+      ],
+      "ucx": 0,
+      "revision": "993bf75a77568319f3da0710d81be5be19bc9a71a699692420004905a2783452",
+      "vertices": [
+        2964,
+        2110,
+        1022
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -1027.4833,
+            508.2598,
+            19.7
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            207.31,
+            34.83,
+            0.197
+          ]
+        }
+      ]
+    },
+    "Landing": {
+      "title": "Модуль пристанного настила",
+      "category": "pier",
+      "ref": "Q",
+      "geometry_sha256": "96366685c69f324e35360a7dca1477673b86f77f9bfd58bb8857cd1bb3ed17b5",
+      "bounds_cm": [
+        [
+          -120.0,
+          -81.8,
+          0.0
+        ],
+        [
+          120.0,
+          81.8,
+          20.2
+        ]
+      ],
+      "size_cm": [
+        240.0,
+        163.6,
+        20.2
+      ],
+      "anchors_local_cm": [
+        [
+          -120.0,
+          0,
+          19.7
+        ],
+        [
+          120.0,
+          0,
+          19.7
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Landing",
+      "lod": [
+        1044,
+        574,
+        250
+      ],
+      "ucx": 1,
+      "revision": "7d282e503902ce00d2644ed3ee9053ca3982466e2811b592103a5220235bb291",
+      "vertices": [
+        1848,
+        1116,
+        500
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            -1020.1036,
+            459.6539,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            206.82,
+            34.87,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -1075.3155,
+            693.2168,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            209.22,
+            34.87,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -1130.5275,
+            926.7797,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            211.62,
+            34.87,
+            0
+          ]
+        }
+      ]
+    },
+    "Downpipe": {
+      "title": "Фальцевая труба",
+      "category": "drain",
+      "ref": "B",
+      "geometry_sha256": "f9de4f69af4521978e514f84c4b63ae8f9c964235b82bd1562ed0c91458e091e",
+      "bounds_cm": [
+        [
+          -8.9,
+          -0.0,
+          0
+        ],
+        [
+          8.9,
+          20.3,
+          300
+        ]
+      ],
+      "size_cm": [
+        17.8,
+        20.3,
+        300
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          11.4,
+          0
+        ],
+        [
+          0,
+          11.4,
+          300
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Downpipe",
+      "lod": [
+        228,
+        126,
+        64
+      ],
+      "ucx": 0,
+      "revision": "637635f0ccf3e1cf82e6292a188fa433985ba3e1901a92e7314ee6e2daf617a7",
+      "vertices": [
+        389,
+        252,
+        148
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1305.6731,
+            -528.8136,
+            85.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            191.85,
+            14.51,
+            0.85
+          ]
+        },
+        {
+          "position_cm": [
+            1305.6731,
+            -528.8136,
+            385.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            191.85,
+            14.51,
+            3.85
+          ]
+        },
+        {
+          "position_cm": [
+            930.2319,
+            1059.4143,
+            85.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            208.17,
+            14.51,
+            0.85
+          ]
+        },
+        {
+          "position_cm": [
+            930.2319,
+            1059.4143,
+            385.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            208.17,
+            14.51,
+            3.85
+          ]
+        }
+      ]
+    },
+    "Spout": {
+      "title": "Колено водостока",
+      "category": "drain",
+      "ref": "B",
+      "geometry_sha256": "aa40379df5aeddb33af9cb120289dce2cea9bc4468b05000ff07266cbb2c0a1b",
+      "bounds_cm": [
+        [
+          -10.9,
+          3.5,
+          3.2681
+        ],
+        [
+          10.9,
+          57.6616,
+          85.0
+        ]
+      ],
+      "size_cm": [
+        21.8,
+        54.162,
+        81.732
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          11.4,
+          85.0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Spout",
+      "lod": [
+        240,
+        132,
+        64
+      ],
+      "ucx": 0,
+      "revision": "b840e693362e9a4e362db9c23bb50e33ce14a5d9e8e2878455de2fc1e27d27df",
+      "vertices": [
+        384,
+        244,
+        152
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1305.6731,
+            -528.8136,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            191.85,
+            14.51,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            930.2319,
+            1059.4143,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            208.17,
+            14.51,
+            0
+          ]
+        }
+      ]
+    },
+    "Hatch": {
+      "title": "Смотровой люк водостока",
+      "category": "drain",
+      "ref": "W",
+      "geometry_sha256": "82267a460cf00428a83edde36c229acc466d90b475c263806b17a777439b9588",
+      "bounds_cm": [
+        [
+          -37.8,
+          -37.8,
+          -2.9
+        ],
+        [
+          37.8,
+          37.8,
+          2.0794
+        ]
+      ],
+      "size_cm": [
+        75.6,
+        75.6,
+        4.979
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "flush",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Hatch",
+      "lod": [
+        1980,
+        1088,
+        476
+      ],
+      "ucx": 0,
+      "revision": "e3fa91bcd58f176b3fe6b089d8850fcbda4b559afe6bdb7fcae519c82ad9f380",
+      "vertices": [
+        3840,
+        2632,
+        1184
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            245.9633,
+            189.671,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            201.28,
+            23.17,
+            -0.12
+          ]
+        }
+      ]
+    },
+    "Grate": {
+      "title": "Щелевая решётка стока",
+      "category": "drain",
+      "ref": "W",
+      "geometry_sha256": "042bf25fc90c7af290f945940d9863032763722de4cfb194f7f7e59c40a6830f",
+      "bounds_cm": [
+        [
+          -36.55,
+          -22.65,
+          -0.5
+        ],
+        [
+          36.55,
+          22.65,
+          2.45
+        ]
+      ],
+      "size_cm": [
+        73.1,
+        45.3,
+        2.95
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "flush",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Grate",
+      "lod": [
+        344,
+        190,
+        82
+      ],
+      "ucx": 0,
+      "revision": "00d909bab04dd2ceeaae2a7785e2817907b5a5dd3603d64749e121f1e1e6a154",
+      "vertices": [
+        602,
+        380,
+        194
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            515.0781,
+            -631.4424,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            192.67,
+            22.44,
+            -0.12
+          ]
+        }
+      ]
+    },
+    "Shovel": {
+      "title": "Деревянная снеговая лопата",
+      "category": "winter",
+      "ref": "V",
+      "geometry_sha256": "197faf365c8fced46558174c82e1acd201529ad8250afccfcd48037edaf9eadc",
+      "bounds_cm": [
+        [
+          -24.35,
+          -6.05,
+          0.0
+        ],
+        [
+          24.35,
+          6.05,
+          160.9
+        ]
+      ],
+      "size_cm": [
+        48.7,
+        12.1,
+        160.9
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Shovel",
+      "lod": [
+        108,
+        64,
+        64
+      ],
+      "ucx": 0,
+      "revision": "bbb87eac8de5b412582017dc3d44cd7647726080712710f7bde21ba91b8ec444",
+      "vertices": [
+        196,
+        136,
+        136
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1408.9668,
+            -1022.2864,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            186.81,
+            14.64,
+            0
+          ]
+        }
+      ]
+    },
+    "Broom": {
+      "title": "Дворницкая метла",
+      "category": "winter",
+      "ref": "V",
+      "geometry_sha256": "9068589e0555d635648a94931264fcc87e678c2b229bead4333551cd73967d0d",
+      "bounds_cm": [
+        [
+          -16.5299,
+          -7.8,
+          -0.2422
+        ],
+        [
+          16.9706,
+          7.8,
+          175.0
+        ]
+      ],
+      "size_cm": [
+        33.501,
+        15.6,
+        175.242
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "mounted",
+      "profile": "NoCollision",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Broom",
+      "lod": [
+        804,
+        442,
+        192
+      ],
+      "ucx": 0,
+      "revision": "d352e6c1a186537a961e78075d73365b91277b2f0977afcfca19735e6e8308c9",
+      "vertices": [
+        1564,
+        1122,
+        518
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1421.0005,
+            -1086.2332,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            186.16,
+            14.67,
+            0
+          ]
+        }
+      ]
+    },
+    "Grit": {
+      "title": "Ящик с песком и откидной крышкой",
+      "category": "winter",
+      "ref": "V",
+      "geometry_sha256": "027d45cab004ae67d1d90b5b9efbeb6148a435dbf5db19096eb2eca3f856ec0e",
+      "bounds_cm": [
+        [
+          -65.0,
+          -37.05,
+          -0.05
+        ],
+        [
+          65.0,
+          37.3,
+          80.35
+        ]
+      ],
+      "size_cm": [
+        130.0,
+        74.35,
+        80.4
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "solid",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Meshes/SM_SP17_Grit",
+      "lod": [
+        512,
+        282,
+        122
+      ],
+      "ucx": 1,
+      "revision": "1bcafbbc4b8eb16d17f236e817af955f7c7fc080c3bf93d36ed0876ac13c4e6d",
+      "vertices": [
+        939,
+        574,
+        274
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1130.7617,
+            -1097.2994,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Snow",
+          "survey_m": [
+            186.72,
+            17.52,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "demo_only": {
+    "Road": {
+      "title": "Мостовая",
+      "category": "set",
+      "ref": "-",
+      "geometry_sha256": "863bf2bde9848eeda4cf1dc56705dd6f6425b3dc5d5042227ef1e2276738c72c",
+      "bounds_cm": [
+        [
+          -200.0,
+          -200.0,
+          -21.2
+        ],
+        [
+          200.0,
+          200.0,
+          0.0
+        ]
+      ],
+      "size_cm": [
+        400.0,
+        400.0,
+        21.2
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "support",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Demo/SM_SP17_Road",
+      "lod": [
+        192,
+        106,
+        62
+      ],
+      "ucx": 1,
+      "revision": "5783030f1d14fdeb3afe2d7caab06b0852f5f6ebc75af97b2d33b3c9ad080f48",
+      "vertices": [
+        384,
+        246,
+        154
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            516.7054,
+            -1316.4405,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            186,
+            24,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            127.4339,
+            -1408.4604,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            186,
+            28,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            424.6855,
+            -927.1689,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            190,
+            24,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            35.414,
+            -1019.1888,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            190,
+            28,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            332.6656,
+            -537.8974,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            194,
+            24,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -56.6059,
+            -629.9173,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            194,
+            28,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            240.6457,
+            -148.6258,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            198,
+            24,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -148.6258,
+            -240.6457,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            198,
+            28,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            148.6258,
+            240.6457,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            202,
+            24,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -240.6457,
+            148.6258,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            202,
+            28,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            56.6059,
+            629.9173,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            206,
+            24,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -332.6656,
+            537.8974,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            206,
+            28,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -35.414,
+            1019.1888,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            210,
+            24,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -424.6855,
+            927.1689,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            210,
+            28,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -127.4339,
+            1408.4604,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            214,
+            24,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -516.7054,
+            1316.4405,
+            -12.0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            214,
+            28,
+            -0.12
+          ]
+        }
+      ]
+    },
+    "Walk": {
+      "title": "Тротуар",
+      "category": "set",
+      "ref": "-",
+      "geometry_sha256": "03d12132781b0c2bba17edcdb0b2d9fbfe9e1b10e6cca102881b9912a60b4a07",
+      "bounds_cm": [
+        [
+          -199.75,
+          -199.8,
+          -18.2
+        ],
+        [
+          199.75,
+          199.8,
+          0.0
+        ]
+      ],
+      "size_cm": [
+        399.5,
+        399.6,
+        18.2
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "support",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Demo/SM_SP17_Walk",
+      "lod": [
+        560,
+        308,
+        134
+      ],
+      "ucx": 1,
+      "revision": "b1a7644f0c8d03e3bbefcfd74f37891d1f025c5a6fc256468204287f27e5f8ac",
+      "vertices": [
+        960,
+        616,
+        322
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1295.2485,
+            -1132.4007,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            186,
+            16,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            905.977,
+            -1224.4206,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            186,
+            20,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -261.8377,
+            -1500.4803,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            186,
+            32,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -651.1092,
+            -1592.5002,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            186,
+            36,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            1203.2286,
+            -743.1291,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            190,
+            16,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            813.9571,
+            -835.149,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            190,
+            20,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -353.8576,
+            -1111.2087,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            190,
+            32,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -743.1291,
+            -1203.2286,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            190,
+            36,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            1111.2087,
+            -353.8576,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            194,
+            16,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            721.9372,
+            -445.8775,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            194,
+            20,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -445.8775,
+            -721.9372,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            194,
+            32,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -835.149,
+            -813.9571,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            194,
+            36,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            1019.1888,
+            35.414,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            198,
+            16,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            629.9173,
+            -56.6059,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            198,
+            20,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -537.8974,
+            -332.6656,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            198,
+            32,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -927.1689,
+            -424.6855,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            198,
+            36,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            927.1689,
+            424.6855,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            202,
+            16,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            537.8974,
+            332.6656,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            202,
+            20,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -629.9173,
+            56.6059,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            202,
+            32,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -1019.1888,
+            -35.414,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            202,
+            36,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            835.149,
+            813.9571,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            206,
+            16,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            445.8775,
+            721.9372,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            206,
+            20,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -721.9372,
+            445.8775,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            206,
+            32,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -1111.2087,
+            353.8576,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            206,
+            36,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            743.1291,
+            1203.2286,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            210,
+            16,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            353.8576,
+            1111.2087,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            210,
+            20,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -813.9571,
+            835.149,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            210,
+            32,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -1203.2286,
+            743.1291,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            210,
+            36,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            651.1092,
+            1592.5002,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            214,
+            16,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            261.8377,
+            1500.4803,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Dirty",
+          "survey_m": [
+            214,
+            20,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -905.977,
+            1224.4206,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            214,
+            32,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -1295.2485,
+            1132.4007,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            214,
+            36,
+            0
+          ]
+        }
+      ]
+    },
+    "Front": {
+      "title": "Витринный стенд",
+      "category": "set",
+      "ref": "-",
+      "geometry_sha256": "089727526915f16b4d479b4be530f252d66eaba4170131d7af03920d8eff21b7",
+      "bounds_cm": [
+        [
+          -200.4,
+          -99.1,
+          0.0
+        ],
+        [
+          200.4,
+          8.6,
+          759.0
+        ]
+      ],
+      "size_cm": [
+        400.8,
+        107.7,
+        759.0
+      ],
+      "anchors_local_cm": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "placement": "support",
+      "profile": "BlockAll",
+      "path": "/Game/Environment/StreetProps/Demo/SM_SP17_Front",
+      "lod": [
+        1364,
+        750,
+        328
+      ],
+      "ucx": 1,
+      "revision": "41e7b1f9502407c4b6ff840fae9344aab8cfad399297f9f66c55de52cfb5c1d4",
+      "vertices": [
+        2544,
+        1578,
+        684
+      ],
+      "demo_instances": [
+        {
+          "position_cm": [
+            1446.0912,
+            -1096.743,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            186,
+            14.45,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            1354.0713,
+            -707.4714,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            190,
+            14.45,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            1262.0514,
+            -318.1999,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            194,
+            14.45,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            1170.0315,
+            71.0717,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            198,
+            14.45,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            1078.0117,
+            460.3432,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            202,
+            14.45,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            985.9918,
+            849.6148,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            206,
+            14.45,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            893.9719,
+            1238.8863,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            210,
+            14.45,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            801.952,
+            1628.1579,
+            0
+          ],
+          "yaw_deg": 103.3,
+          "state": "Worn",
+          "survey_m": [
+            214,
+            14.45,
+            0
+          ]
+        },
+        {
+          "position_cm": [
+            -843.7987,
+            -1638.05,
+            -4.0
+          ],
+          "yaw_deg": 283.3,
+          "state": "Worn",
+          "survey_m": [
+            186,
+            37.980000000000004,
+            -0.04
+          ]
+        },
+        {
+          "position_cm": [
+            -935.8186,
+            -1248.7785,
+            -4.0
+          ],
+          "yaw_deg": 283.3,
+          "state": "Worn",
+          "survey_m": [
+            190,
+            37.980000000000004,
+            -0.04
+          ]
+        },
+        {
+          "position_cm": [
+            -1027.8384,
+            -859.5069,
+            -4.0
+          ],
+          "yaw_deg": 283.3,
+          "state": "Worn",
+          "survey_m": [
+            194,
+            37.980000000000004,
+            -0.04
+          ]
+        },
+        {
+          "position_cm": [
+            -1119.8583,
+            -470.2354,
+            -4.0
+          ],
+          "yaw_deg": 283.3,
+          "state": "Worn",
+          "survey_m": [
+            198,
+            37.980000000000004,
+            -0.04
+          ]
+        },
+        {
+          "position_cm": [
+            -1211.8782,
+            -80.9638,
+            -4.0
+          ],
+          "yaw_deg": 283.3,
+          "state": "Worn",
+          "survey_m": [
+            202,
+            37.980000000000004,
+            -0.04
+          ]
+        },
+        {
+          "position_cm": [
+            -1303.8981,
+            308.3077,
+            -4.0
+          ],
+          "yaw_deg": 283.3,
+          "state": "Worn",
+          "survey_m": [
+            206,
+            37.980000000000004,
+            -0.04
+          ]
+        },
+        {
+          "position_cm": [
+            -1395.918,
+            697.5793,
+            -4.0
+          ],
+          "yaw_deg": 283.3,
+          "state": "Worn",
+          "survey_m": [
+            210,
+            37.980000000000004,
+            -0.04
+          ]
+        },
+        {
+          "position_cm": [
+            -1487.9379,
+            1086.8508,
+            -4.0
+          ],
+          "yaw_deg": 283.3,
+          "state": "Worn",
+          "survey_m": [
+            214,
+            37.980000000000004,
+            -0.04
+          ]
+        },
+        {
+          "position_cm": [
+            1340.7984,
+            -1325.0901,
+            -12.0
+          ],
+          "yaw_deg": 13.299999999999997,
+          "state": "Worn",
+          "survey_m": [
+            184.02,
+            16,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            605.5594,
+            1785.1896,
+            -12.0
+          ],
+          "yaw_deg": 193.3,
+          "state": "Worn",
+          "survey_m": [
+            215.98,
+            16,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            951.5268,
+            -1417.11,
+            -12.0
+          ],
+          "yaw_deg": 13.299999999999997,
+          "state": "Worn",
+          "survey_m": [
+            184.02,
+            20,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            216.2878,
+            1693.1697,
+            -12.0
+          ],
+          "yaw_deg": 193.3,
+          "state": "Worn",
+          "survey_m": [
+            215.98,
+            20,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            562.2553,
+            -1509.1299,
+            -12.0
+          ],
+          "yaw_deg": 13.299999999999997,
+          "state": "Worn",
+          "survey_m": [
+            184.02,
+            24,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -172.9837,
+            1601.1498,
+            -12.0
+          ],
+          "yaw_deg": 193.3,
+          "state": "Worn",
+          "survey_m": [
+            215.98,
+            24,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            172.9837,
+            -1601.1498,
+            -12.0
+          ],
+          "yaw_deg": 13.299999999999997,
+          "state": "Worn",
+          "survey_m": [
+            184.02,
+            28,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -562.2553,
+            1509.1299,
+            -12.0
+          ],
+          "yaw_deg": 193.3,
+          "state": "Worn",
+          "survey_m": [
+            215.98,
+            28,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -216.2878,
+            -1693.1697,
+            -12.0
+          ],
+          "yaw_deg": 13.299999999999997,
+          "state": "Worn",
+          "survey_m": [
+            184.02,
+            32,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -951.5268,
+            1417.11,
+            -12.0
+          ],
+          "yaw_deg": 193.3,
+          "state": "Worn",
+          "survey_m": [
+            215.98,
+            32,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -605.5594,
+            -1785.1896,
+            -12.0
+          ],
+          "yaw_deg": 13.299999999999997,
+          "state": "Worn",
+          "survey_m": [
+            184.02,
+            36,
+            -0.12
+          ]
+        },
+        {
+          "position_cm": [
+            -1340.7984,
+            1325.0901,
+            -12.0
+          ],
+          "yaw_deg": 193.3,
+          "state": "Worn",
+          "survey_m": [
+            215.98,
+            36,
+            -0.12
+          ]
+        }
+      ]
+    }
+  },
+  "checks": {
+    "blocked": [
+      "SP17_TramMast_Worn",
+      "SP17_Kiosk_Snow",
+      "SP17_NewsStand_Worn",
+      "SP17_BillColumn_Worn",
+      "SP17_Garden_Snow",
+      "SP17_Gas_Worn",
+      "SP17_Candelabra_Worn",
+      "SP17_ArcLight_Worn",
+      "SP17_Playbill_Worn",
+      "SP17_Sled_Dirty",
+      "SP17_Grit_Snow",
+      "SP17_Counter_Worn",
+      "SP17_Trestle_New",
+      "SP17_Basket_Worn",
+      "SP17_Slats_Worn",
+      "SP17_Pail_Worn",
+      "SP17_Cask_Dirty",
+      "SP17_Cask_Worn",
+      "SP17_Crate_Worn",
+      "SP17_Chest_Worn",
+      "SP17_Hamper_Worn",
+      "SP17_Tub_Dirty",
+      "SP17_Handcart_Worn",
+      "SP17_Wagon_Dirty",
+      "SP17_Brougham_New",
+      "SP17_Sleigh_Snow",
+      "SP17_Railing_Worn",
+      "SP17_Gate_Worn",
+      "SP17_GuardPost_Worn",
+      "SP17_QuayFence_Worn",
+      "SP17_Chain_Worn",
+      "SP17_Backless_Worn",
+      "SP17_Promenade_Snow",
+      "SP17_Gas_Snow",
+      "SP17_Cask_New",
+      "SP17_Cask_Snow",
+      "SP17_Landing_Worn",
+      "SP17_Bitts_Worn"
+    ],
+    "supports": 177,
+    "clear_corridors": 3,
+    "instance_groups": 61,
+    "instances": 156,
+    "cameras": {
+      "Press": {
+        "at": [
+          190.0459,
+          330.5867,
+          151.0
+        ],
+        "yaw": -20.502205631563427,
+        "pitch": 0.4373166069430976,
+        "fov": 70,
+        "object": "CameraActor_0"
+      },
+      "Market": {
+        "at": [
+          250.7509,
+          917.0824,
+          163.0
+        ],
+        "yaw": -0.5514190138050168,
+        "pitch": -2.956664676502045,
+        "fov": 74,
+        "object": "CameraActor_1"
+      },
+      "Carriage": {
+        "at": [
+          -663.2368,
+          106.2729,
+          163.0
+        ],
+        "yaw": -28.187941319140734,
+        "pitch": -5.222411171174492,
+        "fov": 71,
+        "object": "CameraActor_2"
+      },
+      "States": {
+        "at": [
+          -527.086,
+          14.1228,
+          163.0
+        ],
+        "yaw": 195.1568609117475,
+        "pitch": -15.72767653140222,
+        "fov": 62,
+        "object": "CameraActor_3"
+      },
+      "Top": {
+        "at": [
+          -0.0973,
+          -0.023,
+          4380.0
+        ],
+        "yaw": 13.299999999999997,
+        "pitch": -89.99869187718029,
+        "fov": 68,
+        "object": "CameraActor_4"
+      }
+    }
+  },
+  "input_sha256": {
+    "Sources.md": "c6f7d97c741c0ed8a9be7e002b3fffdbe1111a59c772e1a805e95aba56fb53bd",
+    "sample.json": "4f362b13e90e03af25d6fb272d8cd0dc78481f6efaec2d972e81eeda0f6e0ce2"
+  },
+  "frames_sha256": {
+    "Press": "7a79c8ac118a982cd67134b37894786067c153f369299042c03d82820c649b43",
+    "Market": "ef0fafd385f1abaf37ba99634fdfec8d501070b6683ddcfcbc2f5716265ad072",
+    "Carriage": "b3ec7a0c5126f09ba36173117bcd86c661929e22890328bfd3c6f99f864eafc5",
+    "States": "d18facb5047bdcdc6ebcc6a41760087c7115d5b20317d74001b9afd7874235d6",
+    "Top": "fe1ac746f387bda0dd54f387d66b44adacd017800f469a00ed5973543b1f4652"
+  },
+  "texture_inputs": {
+    "T_SP17_C.png": "7f40b33bc9a908044789c54d6a3c76edb92a5b2a144eb1c052e7e28d17802751",
+    "T_SP17_N.png": "ee8ab59a4e73fae0ab19fe9728e6984f621856a56e44373c5c9c2494b12c8095",
+    "T_SP17_ORM.png": "58dff37f97da5376751e1a85d89f5ba4b00cfef8deaa3cbc5723de866896b3ae"
+  }
+}

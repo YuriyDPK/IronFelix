@@ -1,0 +1,2667 @@
+{
+  "engine": "5.9",
+  "base": "8c0d955a",
+  "scale": 1,
+  "axis": "UE cm. Z up. Yaw degrees. Placement at identity.",
+  "plugin": "PalaceEmbankment",
+  "level": "/PalaceEmbankment/Levels/L_PE17_Buildings",
+  "review": "/PalaceEmbankment/Levels/L_PE17_Review",
+  "instance_transform": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "joints": [
+    {
+      "pair": [
+        "36",
+        "34"
+      ],
+      "end": [
+        58594.693,
+        -2828.377,
+        0
+      ],
+      "start": [
+        58845.391,
+        -2291.206,
+        0
+      ],
+      "gap_cm": 592.791,
+      "role": "existing_interbuilding_passage"
+    },
+    {
+      "pair": [
+        "34",
+        "32"
+      ],
+      "end": [
+        65242.016,
+        6489.33,
+        0
+      ],
+      "start": [
+        66589.139,
+        8797.215,
+        0
+      ],
+      "gap_cm": 2672.279,
+      "role": "Winter_Canal_keep_open"
+    },
+    {
+      "pair": [
+        "32",
+        "30"
+      ],
+      "end": [
+        70656.127,
+        14505.559,
+        0
+      ],
+      "start": [
+        70656.127,
+        14505.559,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "30",
+        "28"
+      ],
+      "end": [
+        72781.037,
+        17633.848,
+        0
+      ],
+      "start": [
+        72781.037,
+        17633.848,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "28",
+        "26"
+      ],
+      "end": [
+        74334.384,
+        20303.817,
+        0
+      ],
+      "start": [
+        74334.384,
+        20303.817,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "26",
+        "24"
+      ],
+      "end": [
+        76705.642,
+        24131.825,
+        0
+      ],
+      "start": [
+        76705.642,
+        24131.825,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "24",
+        "22"
+      ],
+      "end": [
+        78208.9,
+        26774.91,
+        0
+      ],
+      "start": [
+        78208.9,
+        26774.91,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "22",
+        "20"
+      ],
+      "end": [
+        80000.775,
+        29815.359,
+        0
+      ],
+      "start": [
+        80716.118,
+        30369.732,
+        0
+      ],
+      "gap_cm": 905.011,
+      "role": "Moshkov_lane_keep_open"
+    },
+    {
+      "pair": [
+        "20",
+        "18"
+      ],
+      "end": [
+        81677.812,
+        31997.251,
+        0
+      ],
+      "start": [
+        81677.812,
+        31997.251,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "18",
+        "16"
+      ],
+      "end": [
+        85970.477,
+        39451.201,
+        0
+      ],
+      "start": [
+        85970.477,
+        39451.201,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "16",
+        "14"
+      ],
+      "end": [
+        87164.024,
+        41521.299,
+        0
+      ],
+      "start": [
+        87164.024,
+        41521.299,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "14",
+        "12"
+      ],
+      "end": [
+        88612.79,
+        44034.586,
+        0
+      ],
+      "start": [
+        88612.79,
+        44034.586,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "12",
+        "08"
+      ],
+      "end": [
+        92604.758,
+        50797.476,
+        0
+      ],
+      "start": [
+        92604.758,
+        50797.476,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "08",
+        "06A"
+      ],
+      "end": [
+        94762.385,
+        54435.658,
+        0
+      ],
+      "start": [
+        95886.914,
+        56363.163,
+        0
+      ],
+      "gap_cm": 2231.556,
+      "role": "Marble_lane_keep_open"
+    },
+    {
+      "pair": [
+        "06A",
+        "06G"
+      ],
+      "end": [
+        100236.949,
+        64085.92,
+        0
+      ],
+      "start": [
+        100236.949,
+        64085.92,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    },
+    {
+      "pair": [
+        "06G",
+        "06"
+      ],
+      "end": [
+        101774.083,
+        67447.992,
+        0
+      ],
+      "start": [
+        101774.083,
+        67447.992,
+        0
+      ],
+      "gap_cm": 0.0,
+      "role": "abutment"
+    }
+  ],
+  "materials": {
+    "Ashlar": "/PalaceEmbankment/Materials/MI_PE17_Ashlar_aaebfe0788ef16.MI_PE17_Ashlar_aaebfe0788ef16",
+    "Blush": "/PalaceEmbankment/Materials/MI_PE17_Blush_e46be04411e1e7.MI_PE17_Blush_e46be04411e1e7",
+    "Bronze": "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze.MI_PA_Bronze",
+    "Butter": "/PalaceEmbankment/Materials/MI_PE17_Butter_f3a8e7c77b1104.MI_PE17_Butter_f3a8e7c77b1104",
+    "Club": "/PalaceEmbankment/Materials/MI_PE17_Club_7570a3966bdf10.MI_PE17_Club_7570a3966bdf10",
+    "Column": "/Game/Environment/PalaceArt/Finishes/MI_PA_Column.MI_PA_Column",
+    "Glass": "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass.MI_PA_Glass",
+    "Granite": "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite.MI_PA_Granite",
+    "Grey": "/PalaceEmbankment/Materials/MI_PE17_Grey_7c61b9dfc39d82.MI_PE17_Grey_7c61b9dfc39d82",
+    "Iron": "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron.MI_PA_Iron",
+    "Limestone": "/Game/Environment/PalaceArt/Finishes/MI_PA_Limestone.MI_PA_Limestone",
+    "Marble": "/Game/Environment/PalaceArt/Finishes/MI_PA_Marble.MI_PA_Marble",
+    "Milk": "/PalaceEmbankment/Materials/MI_PE17_Milk_3c2dbdc598dfaa.MI_PE17_Milk_3c2dbdc598dfaa",
+    "Museum": "/Game/Environment/PalaceArt/Finishes/MI_PA_Museum.MI_PA_Museum",
+    "OldLime": "/Game/Environment/PalaceArt/Finishes/MI_PA_OldLime.MI_PA_OldLime",
+    "Painted": "/Game/Environment/PalaceArt/Finishes/MI_PA_Painted.MI_PA_Painted",
+    "Pavilion": "/Game/Environment/PalaceArt/Finishes/MI_PA_Pavilion.MI_PA_Pavilion",
+    "Pearl": "/PalaceEmbankment/Materials/MI_PE17_Pearl_f6fc23eae0872e.MI_PE17_Pearl_f6fc23eae0872e",
+    "Quay": "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay.MI_PA_Quay",
+    "Roof": "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof.MI_PA_Roof",
+    "Theatre": "/PalaceEmbankment/Materials/MI_PE17_Theatre_cf3084cd0ae813.MI_PE17_Theatre_cf3084cd0ae813",
+    "Wood": "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood.MI_PA_Wood"
+  },
+  "dependencies": [
+    "/Game/Environment/Nevsky/BP_NevskyInstances",
+    "/Game/Environment/PalaceArt/M_PA_Masonry"
+  ],
+  "survey_sha256": "53a68de5b3a80b4831cf4911a3edd3be9712a24f4ae4bfa05a622429ca9cb856",
+  "addresses": {
+    "36": {
+      "pivot_cm": [
+        58154.6368639248,
+        -2489.6120320653354,
+        0
+      ],
+      "yaw": 0,
+      "edge_cm": [
+        [
+          56434.31828814009,
+          -5740.568425495584,
+          0
+        ],
+        [
+          58594.69299116489,
+          -2828.3765233314225,
+          0
+        ]
+      ],
+      "width_m": 36.26028203489325,
+      "osm": "r1067948",
+      "NEV_ID": "PSmall",
+      "number": "36",
+      "entrances_cm": [],
+      "mode": "existing",
+      "asset": "/Game/Environment/Nevsky/Meshes/080769c0f13a/SM_Nev_PSmall",
+      "legacy_label": "NEV_PSmall",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/080769c0f13a/SM_Nev_PSmall"
+      ],
+      "requires_overlap_review": false,
+      "instances": {}
+    },
+    "34": {
+      "pivot_cm": [
+        63930.77128004467,
+        7437.436756780615,
+        0
+      ],
+      "yaw": 0,
+      "edge_cm": [
+        [
+          58845.391053585285,
+          -2291.2059804880414,
+          0
+        ],
+        [
+          65242.015807707154,
+          6489.329728422629,
+          0
+        ]
+      ],
+      "width_m": 108.6345320699178,
+      "osm": "r270634",
+      "NEV_ID": "POld",
+      "number": "34",
+      "entrances_cm": [],
+      "mode": "existing",
+      "asset": "/Game/Environment/Nevsky/Meshes/086576b74287/SM_Nev_POld",
+      "legacy_label": "NEV_POld",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/086576b74287/SM_Nev_POld"
+      ],
+      "requires_overlap_review": false,
+      "instances": {}
+    },
+    "32": {
+      "pivot_cm": [
+        66589.13874187758,
+        8797.21509235041,
+        0
+      ],
+      "yaw": 54.531504138107806,
+      "edge_cm": [
+        [
+          66589.13874187758,
+          8797.21509235041,
+          0
+        ],
+        [
+          70656.12696255534,
+          14505.55887858722,
+          0
+        ]
+      ],
+      "width_m": 70.08964400608694,
+      "osm": "r1084724",
+      "NEV_ID": "PTheatre",
+      "number": "32",
+      "entrances_cm": [
+        [
+          69755.81589391547,
+          13240.71809837631,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 17.7,
+      "courts": 1,
+      "axes": 15,
+      "levels_m": [
+        5.35,
+        7.1,
+        5.25
+      ],
+      "projected_area_m2": 3120.413845235,
+      "passage_cm": [
+        [
+          67766.13615416505,
+          14704.81143069045,
+          0
+        ],
+        [
+          69755.81589391547,
+          13240.718098376312,
+          0
+        ]
+      ],
+      "model": "B32",
+      "size_m": [
+        74.01561210319089,
+        48.93318639210142,
+        23.352999999999998
+      ],
+      "world_bounds_cm": [
+        [
+          62583.117675578906,
+          70739.1993014797
+        ],
+        [
+          8738.029059322036,
+          17214.700576681826
+        ],
+        [
+          -16.3,
+          2319.0
+        ]
+      ],
+      "legacy_label": "NEV_PTheatre",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/0bc28fc03c60/SM_Nev_PTheatre"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/f7c57ddd12fb57/SM_PE17_B32",
+      "instances": {
+        "Fan": 31,
+        "Sash": 167,
+        "Console": 38,
+        "Dentil": 285,
+        "Muse": 5,
+        "Swag": 10
+      }
+    },
+    "30": {
+      "pivot_cm": [
+        70656.12696255534,
+        14505.55887858722,
+        0
+      ],
+      "yaw": 55.813443932877114,
+      "edge_cm": [
+        [
+          70656.12696255534,
+          14505.55887858722,
+          0
+        ],
+        [
+          72781.03731886024,
+          17633.848193303525,
+          0
+        ]
+      ],
+      "width_m": 37.81724217721331,
+      "osm": "r1435535",
+      "NEV_ID": "PReserve",
+      "number": "30",
+      "entrances_cm": [
+        [
+          71718.58214070779,
+          16069.703535945373,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 17.95,
+      "courts": 3,
+      "axes": 11,
+      "levels_m": [
+        4.7,
+        5.1,
+        4.35,
+        3.8
+      ],
+      "projected_area_m2": 3020.239455495,
+      "passage_cm": [],
+      "model": "B30",
+      "size_m": [
+        38.994548871599626,
+        136.01155944909547,
+        21.873
+      ],
+      "world_bounds_cm": [
+        [
+          59964.573608968414,
+          72829.84285277606
+        ],
+        [
+          14457.433358965012,
+          24177.474382269713
+        ],
+        [
+          -16.3,
+          2171.0
+        ]
+      ],
+      "legacy_label": "NEV_PReserve",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/e53e5cbb7005/SM_Nev_PReserve"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/bfcb389301e259/SM_PE17_B30",
+      "instances": {
+        "Sash": 499,
+        "Console": 22,
+        "Dentil": 92,
+        "Scroll": 32
+      }
+    },
+    "28": {
+      "pivot_cm": [
+        72781.03731886024,
+        17633.848193303525,
+        0
+      ],
+      "yaw": 59.80980959695437,
+      "edge_cm": [
+        [
+          72781.03731886024,
+          17633.848193303525,
+          0
+        ],
+        [
+          74334.38425474986,
+          20303.816815771268,
+          0
+        ]
+      ],
+      "width_m": 30.889511404682327,
+      "osm": "r1435505",
+      "NEV_ID": "-",
+      "number": "28",
+      "entrances_cm": [
+        [
+          73557.71078680505,
+          18968.832504537397,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 18.12,
+      "courts": 1,
+      "axes": 9,
+      "levels_m": [
+        4.8,
+        5.05,
+        4.32,
+        3.95
+      ],
+      "projected_area_m2": 1593.0764293749992,
+      "passage_cm": [],
+      "model": "B28",
+      "size_m": [
+        33.620448516914735,
+        72.02903812895607,
+        21.823
+      ],
+      "world_bounds_cm": [
+        [
+          66829.99127087607,
+          74385.38154851143
+        ],
+        [
+          17582.162914326123,
+          23750.28980062233
+        ],
+        [
+          -16.3,
+          2166.0
+        ]
+      ],
+      "legacy_label": null,
+      "legacy_candidates": [],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/b60b5b82f967fc/SM_PE17_B28",
+      "instances": {
+        "Fan": 17,
+        "Sash": 298,
+        "Dentil": 75,
+        "Spindle": 24
+      }
+    },
+    "26": {
+      "pivot_cm": [
+        74334.38425474986,
+        20303.816815771268,
+        0
+      ],
+      "yaw": 58.223883028347494,
+      "edge_cm": [
+        [
+          74334.38425474986,
+          20303.816815771268,
+          0
+        ],
+        [
+          76705.64166723347,
+          24131.8254673735,
+          0
+        ]
+      ],
+      "width_m": 45.02944809011096,
+      "osm": "r1435420",
+      "NEV_ID": "FMil27",
+      "number": "26",
+      "entrances_cm": [
+        [
+          75520.01296099166,
+          22217.82114157238,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 17.29,
+      "courts": 1,
+      "axes": 13,
+      "levels_m": [
+        5.44,
+        6.42,
+        5.43
+      ],
+      "projected_area_m2": 1888.8909407399992,
+      "passage_cm": [],
+      "model": "B26",
+      "size_m": [
+        48.70230860562178,
+        72.67995633801104,
+        20.903
+      ],
+      "world_bounds_cm": [
+        [
+          68329.63917106247,
+          76755.79829140363
+        ],
+        [
+          20252.563110961342,
+          26490.31263251943
+        ],
+        [
+          -16.3,
+          2074.0
+        ]
+      ],
+      "legacy_label": "NEV_FMil27",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/94a130456721/SM_Nev_FMil27"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/f2ad5ea60dd4c3/SM_PE17_B26",
+      "instances": {
+        "Fan": 38,
+        "Dentil": 110,
+        "Lamp": 4,
+        "Swag": 4,
+        "Scroll": 29,
+        "Sash": 201
+      }
+    },
+    "24": {
+      "pivot_cm": [
+        76705.64166723347,
+        24131.8254673735,
+        0
+      ],
+      "yaw": 60.37088412293639,
+      "edge_cm": [
+        [
+          76705.64166723347,
+          24131.8254673735,
+          0
+        ],
+        [
+          78208.89981579388,
+          26774.910119080043,
+          0
+        ]
+      ],
+      "width_m": 30.406712313730953,
+      "osm": "w100345508",
+      "NEV_ID": "FMil25B",
+      "number": "24",
+      "entrances_cm": [
+        [
+          77723.39321923665,
+          25690.684129285757,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 22.32,
+      "courts": 0,
+      "axes": 9,
+      "levels_m": [
+        4.79,
+        4.98,
+        4.47,
+        4.06,
+        4.02
+      ],
+      "projected_area_m2": 846.5504583149984,
+      "passage_cm": [],
+      "model": "B24",
+      "size_m": [
+        31.612355084875368,
+        58.98937736392253,
+        25.933
+      ],
+      "world_bounds_cm": [
+        [
+          71809.48379539496,
+          78260.18520069236
+        ],
+        [
+          24080.614509538234,
+          27517.062984321066
+        ],
+        [
+          -16.3,
+          2577.0
+        ]
+      ],
+      "legacy_label": "NEV_FMil25B",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/be1a0d89c107/SM_Nev_FMil25B"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/993c9ad52e2d98/SM_PE17_B24",
+      "instances": {
+        "Sash": 224,
+        "Console": 18,
+        "Dentil": 75,
+        "Scroll": 42
+      }
+    },
+    "22": {
+      "pivot_cm": [
+        78208.89981579388,
+        26774.910119080043,
+        0
+      ],
+      "yaw": 59.48720800432777,
+      "edge_cm": [
+        [
+          78208.89981579388,
+          26774.910119080043,
+          0
+        ],
+        [
+          80000.77549558177,
+          29815.35891218358,
+          0
+        ]
+      ],
+      "width_m": 35.29185078073981,
+      "osm": "w69121307",
+      "NEV_ID": "FMil23D",
+      "number": "22",
+      "entrances_cm": [
+        [
+          79257.32595666211,
+          28205.266178237747,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 14.4,
+      "courts": 0,
+      "axes": 11,
+      "levels_m": [
+        4.61,
+        5.53,
+        4.26
+      ],
+      "projected_area_m2": 574.6965466849998,
+      "passage_cm": [],
+      "model": "B22",
+      "size_m": [
+        36.67610734127,
+        25.486998052732275,
+        18.283
+      ],
+      "world_bounds_cm": [
+        [
+          76811.95735875737,
+          80193.75504031758
+        ],
+        [
+          26604.31259724724,
+          30900.04940719356
+        ],
+        [
+          -16.3,
+          1812.0
+        ]
+      ],
+      "legacy_label": "NEV_FMil23D",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/ab93b5a09c6a/SM_Nev_FMil23D"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/f9475cdad41f62/SM_PE17_B22",
+      "instances": {
+        "Fan": 16,
+        "Sash": 79,
+        "Console": 34,
+        "Dentil": 139,
+        "Scroll": 21
+      }
+    },
+    "20": {
+      "pivot_cm": [
+        80716.11835283821,
+        30369.73226676709,
+        0
+      ],
+      "yaw": 59.421361655818735,
+      "edge_cm": [
+        [
+          80716.11835283821,
+          30369.73226676709,
+          0
+        ],
+        [
+          81677.81168824215,
+          31997.251465314286,
+          0
+        ]
+      ],
+      "width_m": 18.904160423039194,
+      "osm": "r7854706",
+      "NEV_ID": "FMosh02",
+      "number": "20",
+      "entrances_cm": [
+        [
+          81004.62635345939,
+          30857.988026331244,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 10.09,
+      "courts": 1,
+      "axes": 5,
+      "levels_m": [
+        4.47,
+        5.62
+      ],
+      "projected_area_m2": 855.8640943199994,
+      "passage_cm": [],
+      "model": "B20",
+      "size_m": [
+        20.94739437089696,
+        53.72034011723497,
+        13.740000000000002
+      ],
+      "world_bounds_cm": [
+        [
+          76134.95379516164,
+          81728.60666171118
+        ],
+        [
+          30318.44697323807,
+          34530.040897484054
+        ],
+        [
+          -16.3,
+          1357.7000000000003
+        ]
+      ],
+      "legacy_label": "NEV_FMosh02",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/8222cbe0f60e/SM_Nev_FMosh02"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/dee402940e792f/SM_PE17_B20",
+      "instances": {
+        "Sash": 79,
+        "Console": 38,
+        "Dentil": 173,
+        "Fan": 14
+      }
+    },
+    "18": {
+      "pivot_cm": [
+        81677.81168824215,
+        31997.251465314286,
+        0
+      ],
+      "yaw": 60.062733608620405,
+      "edge_cm": [
+        [
+          81677.81168824215,
+          31997.251465314286,
+          0
+        ],
+        [
+          85970.47661400604,
+          39451.20123850275,
+          0
+        ]
+      ],
+      "width_m": 86.01647480924798,
+      "osm": "r17343294",
+      "NEV_ID": "DNewMichael",
+      "number": "18",
+      "entrances_cm": [
+        [
+          83754.69309004601,
+          35367.18028606702,
+          0
+        ],
+        [
+          83926.39968707657,
+          35665.33827699456,
+          0
+        ],
+        [
+          84098.10628410714,
+          35963.4962679221,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 16.23,
+      "courts": 1,
+      "axes": 25,
+      "levels_m": [
+        5.3,
+        6.23,
+        4.7
+      ],
+      "projected_area_m2": 4549.242867840001,
+      "passage_cm": [],
+      "model": "B18",
+      "size_m": [
+        89.16056922740391,
+        87.36730879552746,
+        20.723000000000003
+      ],
+      "world_bounds_cm": [
+        [
+          75321.9438622256,
+          86158.95365313871
+        ],
+        [
+          31835.3094320035,
+          42384.48235282182
+        ],
+        [
+          -16.3,
+          2056.0
+        ]
+      ],
+      "legacy_label": "NEV_DNewMichael",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/ccd95c5ad2bc/SM_Nev_DNewMichael"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/a4e82857be9a49/SM_PE17_B18",
+      "instances": {
+        "Fan": 22,
+        "Sash": 377,
+        "Console": 50,
+        "Swag": 84,
+        "Dentil": 210,
+        "Muse": 6,
+        "Lamp": 2,
+        "Scroll": 28
+      }
+    },
+    "16": {
+      "pivot_cm": [
+        85970.47661400604,
+        39451.20123850275,
+        0
+      ],
+      "yaw": 60.033732561445646,
+      "edge_cm": [
+        [
+          85970.47661400604,
+          39451.20123850275,
+          0
+        ],
+        [
+          87164.02350197815,
+          41521.29873471207,
+          0
+        ]
+      ],
+      "width_m": 23.895308781432437,
+      "osm": "r22661552",
+      "NEV_ID": "DMil17",
+      "number": "16",
+      "entrances_cm": [
+        [
+          86434.6337371063,
+          40256.239153695264,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 13.96,
+      "courts": 3,
+      "axes": 9,
+      "levels_m": [
+        4.75,
+        4.86,
+        4.35
+      ],
+      "projected_area_m2": 1964.6946347950038,
+      "passage_cm": [],
+      "model": "B16",
+      "size_m": [
+        27.50149623593169,
+        99.9716589832983,
+        17.9
+      ],
+      "world_bounds_cm": [
+        [
+          77608.6324274644,
+          87236.18792680794
+        ],
+        [
+          39399.38351804436,
+          46428.286775569584
+        ],
+        [
+          -16.3,
+          1773.6999999999998
+        ]
+      ],
+      "legacy_label": "NEV_DMil17",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/89aba3dda15c/SM_Nev_DMil17"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/5d38537325e2c7/SM_PE17_B16",
+      "instances": {
+        "Fan": 26,
+        "Dentil": 58,
+        "Scroll": 21,
+        "Sash": 246
+      }
+    },
+    "14": {
+      "pivot_cm": [
+        87164.02350197815,
+        41521.29873471207,
+        0
+      ],
+      "yaw": 60.039012548453314,
+      "edge_cm": [
+        [
+          87164.02350197815,
+          41521.29873471207,
+          0
+        ],
+        [
+          88612.78991287133,
+          44034.58627155852,
+          0
+        ]
+      ],
+      "width_m": 29.009547318426048,
+      "osm": "w98945341",
+      "NEV_ID": "FMil15B",
+      "number": "14",
+      "entrances_cm": [
+        [
+          87888.40670742474,
+          42777.942503135295,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 14.36,
+      "courts": 0,
+      "axes": 9,
+      "levels_m": [
+        4.65,
+        5.32,
+        4.39
+      ],
+      "projected_area_m2": 442.43028066000045,
+      "passage_cm": [],
+      "model": "B14",
+      "size_m": [
+        30.19114485512369,
+        17.921832589195795,
+        18.273
+      ],
+      "world_bounds_cm": [
+        [
+          85790.44987961213,
+          88663.90548632247
+        ],
+        [
+          41470.17987597601,
+          44829.85553783705
+        ],
+        [
+          -16.3,
+          1811.0
+        ]
+      ],
+      "legacy_label": "NEV_FMil15B",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/f7b55ca585d0/SM_Nev_FMil15B"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/652560457bb72f/SM_PE17_B14",
+      "instances": {
+        "Sash": 71,
+        "Console": 18,
+        "Swag": 9,
+        "Dentil": 71,
+        "Scroll": 21
+      }
+    },
+    "12": {
+      "pivot_cm": [
+        88612.78991287133,
+        44034.58627155852,
+        0
+      ],
+      "yaw": 59.447686744414106,
+      "edge_cm": [
+        [
+          88612.78991287133,
+          44034.58627155852,
+          0
+        ],
+        [
+          92604.7580368328,
+          50797.4758100454,
+          0
+        ]
+      ],
+      "width_m": 78.53183075193137,
+      "osm": "r1417763",
+      "NEV_ID": "DMil11Quay",
+      "number": "12",
+      "entrances_cm": [
+        [
+          88995.84899772672,
+          44683.53591172248,
+          0
+        ],
+        [
+          91178.64214422113,
+          48304.73586780582,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 14.51,
+      "courts": 5,
+      "axes": 22,
+      "levels_m": [
+        4.81,
+        5.48,
+        4.22
+      ],
+      "projected_area_m2": 2974.4180017900003,
+      "passage_cm": [],
+      "split_cm": [
+        89685.3553504664,
+        45851.64526401762,
+        0
+      ],
+      "model": "B12",
+      "size_m": [
+        80.78581048377232,
+        56.2374137738777,
+        19.103
+      ],
+      "world_bounds_cm": [
+        [
+          84104.65559662213,
+          92655.56679538974
+        ],
+        [
+          43982.92576009944,
+          53534.08646722915
+        ],
+        [
+          -16.3,
+          1894.0000000000002
+        ]
+      ],
+      "legacy_label": "NEV_DMil11Quay",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/25d48abf191b/SM_Nev_DMil11Quay",
+        "/Game/Environment/Nevsky/Meshes/4bb4e75b587e/SM_Nev_DMil11Quay"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/0f34c995e16525/SM_PE17_B12",
+      "instances": {
+        "Sash": 394,
+        "Console": 44,
+        "Dentil": 193,
+        "Lamp": 2,
+        "Scroll": 56,
+        "Swag": 30,
+        "Spindle": 171
+      },
+      "addresses": [
+        "12",
+        "10"
+      ]
+    },
+    "08": {
+      "pivot_cm": [
+        92604.7580368328,
+        50797.4758100454,
+        0
+      ],
+      "yaw": 59.32989799461164,
+      "edge_cm": [
+        [
+          92604.7580368328,
+          50797.4758100454,
+          0
+        ],
+        [
+          94762.38528415724,
+          54435.65752590336,
+          0
+        ]
+      ],
+      "width_m": 42.29860699361149,
+      "osm": "w98932259",
+      "NEV_ID": "DMil07Quay",
+      "number": "08",
+      "entrances_cm": [
+        [
+          93054.26371335873,
+          51555.43033418248,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 14.73,
+      "courts": 0,
+      "axes": 12,
+      "levels_m": [
+        5.03,
+        5.39,
+        4.31
+      ],
+      "projected_area_m2": 1203.3743170699993,
+      "passage_cm": [],
+      "model": "B08",
+      "size_m": [
+        43.92936426439983,
+        39.32407883883748,
+        18.983
+      ],
+      "world_bounds_cm": [
+        [
+          90265.14981983544,
+          94813.13227950581
+        ],
+        [
+          50746.564753206534,
+          56346.193527934636
+        ],
+        [
+          -16.3,
+          1882.0
+        ]
+      ],
+      "legacy_label": "NEV_DMil07Quay",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/4969031970db/SM_Nev_DMil07Quay"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/ea00a78570de7e/SM_PE17_B08",
+      "instances": {
+        "Fan": 21,
+        "Sash": 113,
+        "Console": 44,
+        "Dentil": 192,
+        "Scroll": 34,
+        "Swag": 2
+      }
+    },
+    "06A": {
+      "pivot_cm": [
+        95886.91429242086,
+        56363.16299821042,
+        0
+      ],
+      "yaw": 60.608535358814855,
+      "edge_cm": [
+        [
+          95886.91429242086,
+          56363.16299821042,
+          0
+        ],
+        [
+          100236.94882142691,
+          64085.92035597164,
+          0
+        ]
+      ],
+      "width_m": 88.6362124700734,
+      "osm": "r969622",
+      "NEV_ID": "DMarble",
+      "number": "06A",
+      "entrances_cm": [
+        [
+          95787.45202242388,
+          62811.46238742709,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 16.59,
+      "courts": 3,
+      "axes": 23,
+      "levels_m": [
+        5.24,
+        6.6,
+        4.75
+      ],
+      "projected_area_m2": 4644.92803894,
+      "passage_cm": [],
+      "model": "B06A",
+      "size_m": [
+        89.91950899698392,
+        79.76234470454622,
+        22.823
+      ],
+      "world_bounds_cm": [
+        [
+          89637.68990795466,
+          100339.62489171623
+        ],
+        [
+          56260.58416941003,
+          67010.86307844242
+        ],
+        [
+          -16.3,
+          2266.0
+        ]
+      ],
+      "legacy_label": "NEV_DMarble",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/7413454359c2/SM_Nev_DMarble",
+        "/Game/Environment/Nevsky/Meshes/e8c2f4476b94/SM_Nev_DMarble"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/f7f92bd989440a/SM_PE17_B06A",
+      "instances": {
+        "Sash": 422,
+        "Console": 194,
+        "Swag": 188,
+        "Dentil": 905,
+        "Urn": 88,
+        "Spindle": 53,
+        "Scroll": 27
+      }
+    },
+    "06": {
+      "pivot_cm": [
+        101774.0827493223,
+        67447.99216790739,
+        0
+      ],
+      "yaw": 66.07822618664656,
+      "edge_cm": [
+        [
+          101774.0827493223,
+          67447.99216790739,
+          0
+        ],
+        [
+          104912.03150186242,
+          74521.91709415111,
+          0
+        ]
+      ],
+      "width_m": 77.38677938491824,
+      "osm": "r1413513",
+      "NEV_ID": "DService",
+      "number": "06",
+      "entrances_cm": [
+        [
+          103384.19162223522,
+          70966.70762618078,
+          0
+        ],
+        [
+          96324.31642329833,
+          74046.20640023837,
+          0
+        ]
+      ],
+      "mode": "candidate",
+      "height_eaves_m": 14.15,
+      "courts": 1,
+      "axes": 21,
+      "levels_m": [
+        4.6,
+        5.4,
+        4.15
+      ],
+      "projected_area_m2": 4436.22364677,
+      "passage_cm": [
+        [
+          97883.90637432667,
+          73349.96569814502,
+          0
+        ],
+        [
+          96324.31642329833,
+          74046.20640023836,
+          0
+        ]
+      ],
+      "model": "B06",
+      "size_m": [
+        81.30395533973109,
+        79.15007241820706,
+        18.243000000000002
+      ],
+      "world_bounds_cm": [
+        [
+          94536.39744631755,
+          104993.38639522271
+        ],
+        [
+          67362.32588108284,
+          77644.41049514464
+        ],
+        [
+          -16.3,
+          1808.0000000000002
+        ]
+      ],
+      "legacy_label": "NEV_DService",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/0c73a055c570/SM_Nev_DService",
+        "/Game/Environment/Nevsky/Meshes/714bcecd4211/SM_Nev_DService"
+      ],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/49f3e6ef101dd2/SM_PE17_B06",
+      "instances": {
+        "Fan": 80,
+        "Sash": 349,
+        "Console": 164,
+        "Dentil": 758,
+        "Swag": 21,
+        "Urn": 14
+      }
+    },
+    "06G": {
+      "pivot_cm": [
+        100236.94882142691,
+        64085.92035597164,
+        0
+      ],
+      "yaw": 65.4301954016828,
+      "edge_cm": [
+        [
+          100236.94882142691,
+          64085.92035597164,
+          0
+        ],
+        [
+          101774.0827493223,
+          67447.99216790739,
+          0
+        ]
+      ],
+      "width_m": 36.96796935307654,
+      "NEV_ID": null,
+      "mode": "candidate",
+      "number": "06G",
+      "passage_cm": [
+        [
+          101278.35239534566,
+          65642.21579432975,
+          0
+        ],
+        [
+          100732.67917540355,
+          65891.69672954928,
+          0
+        ]
+      ],
+      "model": "B06G",
+      "size_m": [
+        37.00336973616308,
+        1.346,
+        6.17
+      ],
+      "world_bounds_cm": [
+        [
+          100209.6651604298,
+          101801.09357370944
+        ],
+        [
+          64073.57104967828,
+          67460.46621466837
+        ],
+        [
+          -8.0,
+          609.0
+        ]
+      ],
+      "legacy_label": null,
+      "legacy_candidates": [],
+      "requires_overlap_review": true,
+      "asset": "/PalaceEmbankment/Meshes/07b04be151a1a2/SM_PE17_B06G",
+      "instances": {
+        "Urn": 8,
+        "Scroll": 80,
+        "Swag": 2
+      }
+    },
+    "Link": {
+      "pivot_cm": [
+        63930.77469273239,
+        7437.438397774276,
+        0
+      ],
+      "yaw": 53.19178759255877,
+      "edge_cm": [
+        [
+          63930.77469273239,
+          7437.438397774276,
+          0
+        ],
+        [
+          65419.372824184975,
+          9426.694086602614,
+          0
+        ]
+      ],
+      "width_m": 24.845648698514673,
+      "NEV_ID": "PQuay",
+      "number": "Link",
+      "mode": "preview",
+      "model": "BLink",
+      "size_m": [
+        25.525648698514672,
+        12.77,
+        15.389999999999997
+      ],
+      "world_bounds_cm": [
+        [
+          62955.588470632356,
+          65466.610908835144
+        ],
+        [
+          7401.648772082091,
+          10156.444613992806
+        ],
+        [
+          216.0,
+          1754.9999999999998
+        ]
+      ],
+      "legacy_label": "NEV_PQuay",
+      "legacy_candidates": [
+        "/Game/Environment/Nevsky/Meshes/092aa0bc15ea/SM_Nev_PQuay",
+        "/Game/Environment/Nevsky/Meshes/4998ceb888c8/SM_Nev_PQuay"
+      ],
+      "requires_overlap_review": false,
+      "asset": "/PalaceEmbankment/Meshes/94840331430f0b/SM_PE17_BLink",
+      "instances": {
+        "Fan": 14,
+        "Dentil": 122
+      }
+    }
+  },
+  "models": {
+    "Sash": {
+      "name": "SM_PE17_Sash",
+      "signature": "3c434bb1bfe448f2eb729f97d67a7b0828d8b64be98a1e98176a826e46607b24",
+      "slots": [
+        "Glass",
+        "Painted"
+      ],
+      "collision": 0,
+      "triangles": 96,
+      "bounds_m": [
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          0.117,
+          0.23
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/c9cc39b49458de/SM_PE17_Sash",
+      "rev": "c9cc39b49458de",
+      "ue_lods": [
+        96
+      ],
+      "fbx_sha256": "d5873c3ef16add7e269231f78a15627968c91f3d781af7c2595141b0f357f34b"
+    },
+    "Fan": {
+      "name": "SM_PE17_Fan",
+      "signature": "d4623f0826381a0d95d75cc761dc5778f7ce8eaa722009dd766175ca89663b6d",
+      "slots": [
+        "Glass",
+        "Painted"
+      ],
+      "collision": 0,
+      "triangles": 412,
+      "bounds_m": [
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          0.113,
+          0.23
+        ],
+        [
+          0,
+          1.005
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/e7f9a1e87fa11f/SM_PE17_Fan",
+      "rev": "e7f9a1e87fa11f",
+      "ue_lods": [
+        412,
+        230,
+        98
+      ],
+      "fbx_sha256": "322e52037749b8ee1927b601eda2d22ea35ee5ae742dadc2aefd1f1cb6e42ebd"
+    },
+    "Dentil": {
+      "name": "SM_PE17_Dentil",
+      "signature": "61ad43690feac6275dfd19297c83c0a294d75b1404972cb5fa5919a597b8cc76",
+      "slots": [
+        "Limestone"
+      ],
+      "collision": 0,
+      "triangles": 12,
+      "bounds_m": [
+        [
+          -0.085,
+          0.085
+        ],
+        [
+          -0.24,
+          0.025
+        ],
+        [
+          -0.18,
+          0.06
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/4d7c651cb0f8c2/SM_PE17_Dentil",
+      "rev": "4d7c651cb0f8c2",
+      "ue_lods": [
+        12
+      ],
+      "fbx_sha256": "16bfd75b113f8c3a0fff573adbf1cb8e134232c645c27549e3cdee0f0abe58ab"
+    },
+    "Console": {
+      "name": "SM_PE17_Console",
+      "signature": "ccd70756a70d266fa33552bbaf1f43b2bd0cc8ea66c2fcb8983af47eb35464f7",
+      "slots": [
+        "Limestone",
+        "Marble"
+      ],
+      "collision": 0,
+      "triangles": 156,
+      "bounds_m": [
+        [
+          -0.13,
+          0.13
+        ],
+        [
+          -0.265,
+          0.02
+        ],
+        [
+          -0.32,
+          0
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/700ec52d4a3d80/SM_PE17_Console",
+      "rev": "700ec52d4a3d80",
+      "ue_lods": [
+        156,
+        88,
+        64
+      ],
+      "fbx_sha256": "17bb72d79a4d31f15b039bcd8deafd117c8196395ecc212db3af9caef715ace5"
+    },
+    "Spindle": {
+      "name": "SM_PE17_Spindle",
+      "signature": "c4a9bf5e505181066f73c3448d182c8babaa682d030923b9a1c2ae2addf6d0fb",
+      "slots": [
+        "Limestone"
+      ],
+      "collision": 0,
+      "triangles": 176,
+      "bounds_m": [
+        [
+          -0.10336618828644993,
+          0.11
+        ],
+        [
+          -0.1083288528313429,
+          0.10832885283134289
+        ],
+        [
+          0,
+          0.82
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/1d3616ec235849/SM_PE17_Spindle",
+      "rev": "1d3616ec235849",
+      "ue_lods": [
+        176,
+        98,
+        64
+      ],
+      "fbx_sha256": "7b18ac435f443875b3f3fb13d165c6017f701b428860bcaf9043d1a8570b1ca4"
+    },
+    "Urn": {
+      "name": "SM_PE17_Urn",
+      "signature": "d342942f7b1f4287ff7a423106b19ae1d2e75139f33f8faa5600ec43abacce90",
+      "slots": [
+        "Bronze",
+        "Marble"
+      ],
+      "collision": 0,
+      "triangles": 680,
+      "bounds_m": [
+        [
+          -0.43799999999999994,
+          0.43799999999999994
+        ],
+        [
+          -0.33147549014182015,
+          0.33147549014182004
+        ],
+        [
+          0,
+          1.25
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/e3bb6994e9f837/SM_PE17_Urn",
+      "rev": "e3bb6994e9f837",
+      "ue_lods": [
+        680,
+        380,
+        164
+      ],
+      "fbx_sha256": "9d9fc90d0a91348af53ea2113f1cf652e550082ae1e7a6a49655b53893075058"
+    },
+    "Scroll": {
+      "name": "SM_PE17_Scroll",
+      "signature": "41a14d62cb85eb4b88088908bf7318ab79964ccd88315a47e88b41a01af603f5",
+      "slots": [
+        "Bronze",
+        "Iron"
+      ],
+      "collision": 0,
+      "triangles": 720,
+      "bounds_m": [
+        [
+          -0.203,
+          0.203
+        ],
+        [
+          -0.04,
+          0.038
+        ],
+        [
+          0.0,
+          1.08
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/dd53f457adfeaa/SM_PE17_Scroll",
+      "rev": "dd53f457adfeaa",
+      "ue_lods": [
+        720,
+        404,
+        172
+      ],
+      "fbx_sha256": "c8b6c18a719d1f922fa03c1c06322255c0f27f03b089b7e63706108d24b71861"
+    },
+    "Swag": {
+      "name": "SM_PE17_Swag",
+      "signature": "b0cd1d089591bdc181282e8caa8c294ccadd94d4f9c9df079a24203bf784e32e",
+      "slots": [
+        "Marble"
+      ],
+      "collision": 0,
+      "triangles": 456,
+      "bounds_m": [
+        [
+          -0.7800223142179349,
+          0.7800223142179349
+        ],
+        [
+          -0.16,
+          0.045999999999999985
+        ],
+        [
+          -0.3357230520141887,
+          0.07999999999999999
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/2db41930a4092e/SM_PE17_Swag",
+      "rev": "2db41930a4092e",
+      "ue_lods": [
+        456,
+        256,
+        110
+      ],
+      "fbx_sha256": "0789c53982d82db7ae41cca2146c5f222c3db9bcaac42bf325a2bc46ba6c50e8"
+    },
+    "Lamp": {
+      "name": "SM_PE17_Lamp",
+      "signature": "c2cfd9da6abe7d7824520c49f4c33ca45080c02c64a7c5bc92bcd36fc91eba09",
+      "slots": [
+        "Bronze",
+        "Iron",
+        "Milk"
+      ],
+      "collision": 0,
+      "triangles": 156,
+      "bounds_m": [
+        [
+          -0.26,
+          0.26
+        ],
+        [
+          -0.22516660498395405,
+          0.22516660498395408
+        ],
+        [
+          0,
+          1.32
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/35f7d39aa13d2a/SM_PE17_Lamp",
+      "rev": "35f7d39aa13d2a",
+      "ue_lods": [
+        156,
+        88,
+        64
+      ],
+      "fbx_sha256": "1784c08333f1b45126c2d508e3d901268bbdfb307c2960554863742d0000d580"
+    },
+    "Muse": {
+      "name": "SM_PE17_Muse",
+      "signature": "5a7073cfd7e11b1af8ea93c3a563499f11f8b7796f0517d53bfb61d3d69b59e1",
+      "slots": [
+        "Limestone",
+        "Marble"
+      ],
+      "collision": 0,
+      "triangles": 828,
+      "bounds_m": [
+        [
+          -0.5465680970211725,
+          0.5465680970211725
+        ],
+        [
+          -0.46,
+          0.46
+        ],
+        [
+          0,
+          2.61
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/d08d04ff12fdab/SM_PE17_Muse",
+      "rev": "d08d04ff12fdab",
+      "ue_lods": [
+        828,
+        463,
+        198
+      ],
+      "fbx_sha256": "ad0d10445f83222946c6ade35cc5b3f75559013f821ddea6bf588ad21cdc97e8"
+    },
+    "B32": {
+      "name": "SM_PE17_B32",
+      "signature": "eba5a144967e3c54be5aad1cdf970cc559b46af15769cb05e43f9d37aba76cdf",
+      "slots": [
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Quay",
+        "Roof",
+        "Theatre"
+      ],
+      "collision": 30,
+      "triangles": 46910,
+      "bounds_m": [
+        [
+          -3.335969474838172,
+          70.67964262835272
+        ],
+        [
+          -1.3367200000000001,
+          47.59646639210142
+        ],
+        [
+          -0.163,
+          23.189999999999998
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/f7c57ddd12fb57/SM_PE17_B32",
+      "rev": "f7c57ddd12fb57",
+      "ue_lods": [
+        17871
+      ],
+      "fbx_sha256": "d5737b0134544b09d510c4086a636f2a83a312c70cd2e8019efd86dae0d15331"
+    },
+    "B30": {
+      "name": "SM_PE17_B30",
+      "signature": "6f5ac6f3b83fa67de357621cf8d3c6546dc96e2248836834651876d74b85a80f",
+      "slots": [
+        "Blush",
+        "Bronze",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 25,
+      "triangles": 42671,
+      "bounds_m": [
+        [
+          -0.589879477492788,
+          38.40466939410684
+        ],
+        [
+          -1.48,
+          134.53155944909548
+        ],
+        [
+          -0.163,
+          21.71
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/bfcb389301e259/SM_PE17_B30",
+      "rev": "bfcb389301e259",
+      "ue_lods": [
+        27331
+      ],
+      "fbx_sha256": "3dc9c6d826c30c66c46082ee54b89619a99916f9e52fbc25992d2432c274ffcf"
+    },
+    "B28": {
+      "name": "SM_PE17_B28",
+      "signature": "0c5a4c384c9dc09313320af9881da91188c9b75b6902c85fef0d8b6e6aa0f76e",
+      "slots": [
+        "Bronze",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "Museum",
+        "OldLime",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 20,
+      "triangles": 32866,
+      "bounds_m": [
+        [
+          -2.140959479317058,
+          31.479489037597673
+        ],
+        [
+          -1.9400000000000002,
+          70.08070927612474
+        ],
+        [
+          -0.163,
+          21.66
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/b60b5b82f967fc/SM_PE17_B28",
+      "rev": "b60b5b82f967fc",
+      "ue_lods": [
+        21375
+      ],
+      "fbx_sha256": "c9b2e5801fa7ca5c3eff3d83381c0c1a0e7070f4484b5c1b2141b87f0c384548"
+    },
+    "B26": {
+      "name": "SM_PE17_B26",
+      "signature": "f0188a18f67af9db89cff62bd3e73d14c88f46a00cf43569f02e30000ec4359e",
+      "slots": [
+        "Ashlar",
+        "Bronze",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 36,
+      "triangles": 59370,
+      "bounds_m": [
+        [
+          -3.083220334057268,
+          45.619088271564515
+        ],
+        [
+          -3.47,
+          69.09233971452227
+        ],
+        [
+          -0.163,
+          20.74
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/f2ad5ea60dd4c3/SM_PE17_B26",
+      "rev": "f2ad5ea60dd4c3",
+      "ue_lods": [
+        18720
+      ],
+      "fbx_sha256": "beddacd9d41d2c6641ffde47b6e8e9d9df50efa8eab6ec11764d30165e009fed"
+    },
+    "B24": {
+      "name": "SM_PE17_B24",
+      "signature": "07d2aa7729ea3927f870ce9a32fd2241c88dae82e953b9b323c89b49eaee3ab0",
+      "slots": [
+        "Bronze",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 19,
+      "triangles": 22399,
+      "bounds_m": [
+        [
+          -0.5899980879009492,
+          31.02235699697442
+        ],
+        [
+          -2.62,
+          56.36937736392253
+        ],
+        [
+          -0.163,
+          25.77
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/993c9ad52e2d98/SM_PE17_B24",
+      "rev": "993c9ad52e2d98",
+      "ue_lods": [
+        16124
+      ],
+      "fbx_sha256": "44c4b1a01bba94590ed341d689e85363b3de35a6518590924712a62bc49e769f"
+    },
+    "B22": {
+      "name": "SM_PE17_B22",
+      "signature": "4c3ff210db761d6cb6d8de6b653c1d4ec3c1860c0f00c8061fa8b8c83da2724c",
+      "slots": [
+        "Blush",
+        "Bronze",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 20,
+      "triangles": 20209,
+      "bounds_m": [
+        [
+          -0.794416917984436,
+          35.88169042328556
+        ],
+        [
+          -3.71,
+          21.776998052732274
+        ],
+        [
+          -0.163,
+          18.12
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/f9475cdad41f62/SM_PE17_B22",
+      "rev": "f9475cdad41f62",
+      "ue_lods": [
+        10441
+      ],
+      "fbx_sha256": "4cac540d2c56590494e97910d8df5cc660bdea2a0cd9a443214fb40f851f22be"
+    },
+    "B20": {
+      "name": "SM_PE17_B20",
+      "signature": "d6d3cecbdd100e5d6c94879f3d89a744ec88961a15239b995bcfd65972360cf4",
+      "slots": [
+        "Bronze",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Pavilion",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 14,
+      "triangles": 16002,
+      "bounds_m": [
+        [
+          -1.4533014601709158,
+          19.494092910726042
+        ],
+        [
+          -0.59,
+          53.130340117234965
+        ],
+        [
+          -0.163,
+          13.577000000000002
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/dee402940e792f/SM_PE17_B20",
+      "rev": "dee402940e792f",
+      "ue_lods": [
+        9440
+      ],
+      "fbx_sha256": "bc1b025021f28a6ec3b187b0a35abb8422674f076f04b55bc390a021412fa2ad"
+    },
+    "B18": {
+      "name": "SM_PE17_B18",
+      "signature": "b15f5a51ce40372e1cc1520c5aaaa0767948f4319b4cb0f4bef3a81bf9bb1ce3",
+      "slots": [
+        "Bronze",
+        "Butter",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Painted",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 49,
+      "triangles": 74190,
+      "bounds_m": [
+        [
+          -2.2220944181559377,
+          86.93847480924798
+        ],
+        [
+          -4.84,
+          82.52730879552746
+        ],
+        [
+          -0.163,
+          20.560000000000002
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/a4e82857be9a49/SM_PE17_B18",
+      "rev": "a4e82857be9a49",
+      "ue_lods": [
+        25208
+      ],
+      "fbx_sha256": "640194d616e1b782a226df9e33f957a13f91303573c1e4ff8d5555d14cd73312"
+    },
+    "B16": {
+      "name": "SM_PE17_B16",
+      "signature": "5c7ab1d0f74b8094d35d5f71386cf2f3ea931b790a7e1086efffaacaf02790ae",
+      "slots": [
+        "Bronze",
+        "Club",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 33,
+      "triangles": 31966,
+      "bounds_m": [
+        [
+          -1.423113823435922,
+          26.078382412495767
+        ],
+        [
+          -1.9400000000000002,
+          98.0316589832983
+        ],
+        [
+          -0.163,
+          17.737
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/5d38537325e2c7/SM_PE17_B16",
+      "rev": "5d38537325e2c7",
+      "ue_lods": [
+        19463
+      ],
+      "fbx_sha256": "8efccb5534c8b4ddfa085f78f3ebc75c13800a900f1f25b6225c5e21dd647983"
+    },
+    "B14": {
+      "name": "SM_PE17_B14",
+      "signature": "521e72560598ca60d0e9b5b98030d27ce26c71314d866a23cf9dc8db470e4e2e",
+      "slots": [
+        "Blush",
+        "Bronze",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 4,
+      "triangles": 11110,
+      "bounds_m": [
+        [
+          -0.5917018208884811,
+          29.599443034235208
+        ],
+        [
+          -1.9400000000000002,
+          15.981832589195793
+        ],
+        [
+          -0.163,
+          18.11
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/652560457bb72f/SM_PE17_B14",
+      "rev": "652560457bb72f",
+      "ue_lods": [
+        6114
+      ],
+      "fbx_sha256": "545b0dfdf05c33cacef32d47330e3261b87ea98f6cda8b70e475bb0da198becf"
+    },
+    "B12": {
+      "name": "SM_PE17_B12",
+      "signature": "0e66422f53939a09dbd405e04441f1502b41d855f157536e545350933b2000ab",
+      "slots": [
+        "Bronze",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Painted",
+        "Pearl",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 60,
+      "triangles": 45896,
+      "bounds_m": [
+        [
+          -1.608759849143358,
+          79.17705063462897
+        ],
+        [
+          -2.3200000000000003,
+          53.9174137738777
+        ],
+        [
+          -0.163,
+          18.94
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/0f34c995e16525/SM_PE17_B12",
+      "rev": "0f34c995e16525",
+      "ue_lods": [
+        29632
+      ],
+      "fbx_sha256": "c4f9c0e946fedc559d4c8ad948bed468af020eedd55ce7c713039f15e9d582a2"
+    },
+    "B08": {
+      "name": "SM_PE17_B08",
+      "signature": "c719e884be3b3e3c0fc63424e050d67c57ba1f24c96e520e554083be49da4175",
+      "slots": [
+        "Bronze",
+        "Club",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 22,
+      "triangles": 26259,
+      "bounds_m": [
+        [
+          -0.7352849956836842,
+          43.194079268716145
+        ],
+        [
+          -0.59,
+          38.734078838837476
+        ],
+        [
+          -0.163,
+          18.82
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/ea00a78570de7e/SM_PE17_B08",
+      "rev": "ea00a78570de7e",
+      "ue_lods": [
+        12677
+      ],
+      "fbx_sha256": "9bd550e2c3467f84d5283a626d3935590f27fd1a42c2cdb83e98f605d684cabe"
+    },
+    "B06A": {
+      "name": "SM_PE17_B06A",
+      "signature": "eaa6009c4e76a482e2e3403a800dcf88bf80288d4b9b56ecd49dcdb860220b1a",
+      "slots": [
+        "Bronze",
+        "Column",
+        "Glass",
+        "Granite",
+        "Grey",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 31,
+      "triangles": 88252,
+      "bounds_m": [
+        [
+          -0.6885950113365423,
+          89.21949535645167
+        ],
+        [
+          -2.375,
+          77.37901585171488
+        ],
+        [
+          -0.163,
+          22.66
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/f7f92bd989440a/SM_PE17_B06A",
+      "rev": "f7f92bd989440a",
+      "ue_lods": [
+        31055
+      ],
+      "fbx_sha256": "3acb34463710209bb38b0d6ffd49c14874afb8153e939869be75093b04f7accd"
+    },
+    "B06": {
+      "name": "SM_PE17_B06",
+      "signature": "a5e4f166311080a3b4f535e97d94d2bade9e3622da1607d87c8a0e8ab1fdbb9d",
+      "slots": [
+        "Bronze",
+        "Glass",
+        "Granite",
+        "Iron",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Painted",
+        "Pavilion",
+        "Quay",
+        "Roof",
+        "Wood"
+      ],
+      "collision": 35,
+      "triangles": 85939,
+      "bounds_m": [
+        [
+          -3.327176114799935,
+          77.97677922493115
+        ],
+        [
+          -1.15468,
+          77.96907241820706
+        ],
+        [
+          -0.163,
+          18.080000000000002
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/49f3e6ef101dd2/SM_PE17_B06",
+      "rev": "49f3e6ef101dd2",
+      "ue_lods": [
+        32548
+      ],
+      "fbx_sha256": "eb219983cf825bcc7197e155a4c2f3a17a0f247716789370b1276bb5b931ba74"
+    },
+    "B06G": {
+      "name": "SM_PE17_B06G",
+      "signature": "3d67cb0369f62efb0e059636d22afc3a372d4a808f2d17d63e9b56860b007d1b",
+      "slots": [
+        "Bronze",
+        "Granite",
+        "Iron",
+        "Marble"
+      ],
+      "collision": 4,
+      "triangles": 696,
+      "bounds_m": [
+        [
+          0.0,
+          36.96796935307654
+        ],
+        [
+          -0.673,
+          0.673
+        ],
+        [
+          -0.08,
+          5.063540606728994
+        ]
+      ],
+      "nanite": false,
+      "path": "/PalaceEmbankment/Meshes/07b04be151a1a2/SM_PE17_B06G",
+      "rev": "07b04be151a1a2",
+      "ue_lods": [
+        696,
+        390,
+        168
+      ],
+      "fbx_sha256": "f43aaa41b79bfffdad94cb23e596859e377fa93b640413d9c1e6c3b46cc8c9c4"
+    },
+    "BLink": {
+      "name": "SM_PE17_BLink",
+      "signature": "9c617f0133bba7bb6b2a887d10c1944a437a31da1999a9c81350a65c4a104e92",
+      "slots": [
+        "Granite",
+        "Limestone",
+        "Marble",
+        "OldLime",
+        "Roof",
+        "Theatre"
+      ],
+      "collision": 1,
+      "triangles": 6492,
+      "bounds_m": [
+        [
+          -0.33999999999999986,
+          25.185648698514672
+        ],
+        [
+          -0.59,
+          12.18
+        ],
+        [
+          2.16,
+          17.549999999999997
+        ]
+      ],
+      "nanite": true,
+      "path": "/PalaceEmbankment/Meshes/94840331430f0b/SM_PE17_BLink",
+      "rev": "94840331430f0b",
+      "ue_lods": [
+        3528
+      ],
+      "fbx_sha256": "3d9e7c1ab2317efaf9b2c246d1d6fe63a6f9cee0c4f3a7d8960cf0459d69e755"
+    }
+  },
+  "sources": {
+    "blocks.py": "6ad900a6a4b8c92e9a20929b0f87e6108459cb813f06ce57d69fa4bad46972b7",
+    "build.py": "fadd67c63e8a84e5a54ec5c73f6cbc1b0e4cb8358390b2ed198c1d64b7f0def8",
+    "fabric.py": "097a531247c3002c2a76ca698d46122125f619a04978f9062972adafc9750571",
+    "fronts.py": "a2850760a8feeac989feeb45a2521233dbd1daf0821961fa1d8343576698311d",
+    "handoff.py": "bc94550671b0ec1fd193dfe1f51a53408363acf700fab9a58b4a72d5fc045874",
+    "install.py": "5167a0f8d06d9bd950ba6453458f4ca6398cff1eeb2f3d1f2102db27dff9fe55",
+    "integrate.py": "ab9a1065669431ec737c80f2391d1d8796326991533bb141573ed470620a5516",
+    "plan.py": "376ca9204a8f02edb3a5f0e967f790b4cb900a883aa34483756123875e86af47",
+    "profile.py": "4893f5b7ce9bc9dbd31c174ffa451f9cb0ec0a7770d7c599d426d971e3b03f5d",
+    "session.py": "e080541769d0550bc15744a57ae4bf47e929575e1e4be82c4d12fc7b1b0f92f6",
+    "survey.json": "53a68de5b3a80b4831cf4911a3edd3be9712a24f4ae4bfa05a622429ca9cb856",
+    "test_geometry.py": "2488939412cf28eb17b524513b49a982437f1fd82fe33a433f388e854a295f69"
+  },
+  "dependency_hashes": {
+    "/Game/Environment/Nevsky/BP_NevskyInstances": "15e8b5d6755dc384d6d60e2649c8f38c751df0e33c258f2d31ed4094ad97de9c",
+    "/Game/Environment/Nevsky/Meshes/080769c0f13a/SM_Nev_PSmall": "d20488654f7f9f4b9e025d83093101b2bf95480c70d7ad930fdf8b7e1ffe160f",
+    "/Game/Environment/Nevsky/Meshes/086576b74287/SM_Nev_POld": "0b456959a7041a83d86980600de3dfcbe675637f6f4ec29bc88fa7c0d45c358c",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze": "f3314b776622c237e040046aa7719f8981b58a5f88f224603fe18b61034f3fec",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Column": "50616c5315d420533309ba22c236771768ca5b65018e43144d38af2723564868",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass": "b8bebb95b48e17aac00cb0ec106c069f8e1ddec2c92a40f4f64987121c3eb7cf",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite": "9a742ad4254fce6f9d7ee0a1543547d1fafbd1033ad11dab445e53816ea766fa",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron": "44770018de587357a9984744dc3f49efb8eb0c663e4f27b87a1eb47032fc2e8a",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Limestone": "e49402c7b5e13b028f11fb8ceb711b18489d94514c5e1037f1dda091b3cc4305",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Marble": "cf18dfcdb099552ad97aeca0ee6affb4fbc93e510c9151cb4b6ac0558289df51",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Museum": "3a90f0ba2538c751c8e214a85522c07426ab5b10457939880ddafd290910d1f8",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_OldLime": "1aacb37a93b8decb5fd92a5b38bee70e0336a8df3ba4393097ef491a5c7ee0e5",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Painted": "cd83bfd9b98a9f079aee7b11844ef7767da8e71fbc47b7e1b84ce8e84d0fd56a",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Pavilion": "b8cdefcececf018564ad06e7ec0ebc73a539732fc62ab1cde0f02591a60c3f91",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay": "e94e4b8081bfc5b39b4a4f214771fc988ed3413b2b332f8aaef602b3a884edff",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof": "55eaaff2fe99839d8721dba7147fd01870888b0a38f122d996ba53bfb3009021",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood": "a3079e1f483703266b4f71aec93ce0576977e22431ab712c881d8826aa520592",
+    "/Game/Environment/PalaceArt/M_PA_Masonry": "102dde7c530abc9a75336f03a3bb1ec7c68fa901fd21501af5c6d5123f80de87"
+  },
+  "files": {
+    "Content/Levels/L_PE17_Buildings.umap": "328e3dd367e5c6061c528d856c26294ddb77a959f9a4f2a7016797be9f3eeb0b",
+    "Content/Levels/L_PE17_Review.umap": "01a25da584d50ec542233e3924ccc330a5ccfa08a57fd0e7e16c58d8be8077ff",
+    "Content/Materials/MI_PE17_Ashlar_aaebfe0788ef16.uasset": "b591ac6445299b094ed3c06dca8f87b004cffab560f6b5c3066805bb500560a1",
+    "Content/Materials/MI_PE17_Blush_e46be04411e1e7.uasset": "cc365ace249fa65e9570bdeac6f592819b8172870389daf4624e8a9574324290",
+    "Content/Materials/MI_PE17_Butter_f3a8e7c77b1104.uasset": "367ae774e8c4f9de5b3e27fa00d5e9aae8e5af4c6ccf424a87e296c9105a69c9",
+    "Content/Materials/MI_PE17_Club_7570a3966bdf10.uasset": "1b085b5fa7064e57c98403ed921a34ac6d3255f0b6aac17fde5abce02e09d093",
+    "Content/Materials/MI_PE17_Grey_7c61b9dfc39d82.uasset": "b783ebabd877bf19d5098896be15121ae6d4fa40be8e54ce460cc0c21c11fdf7",
+    "Content/Materials/MI_PE17_Milk_3c2dbdc598dfaa.uasset": "d766e527d8c0a3b1f5cb11703617e7f757bc206cbcc536e4243c962354cae412",
+    "Content/Materials/MI_PE17_Pearl_f6fc23eae0872e.uasset": "5fc388ea90f6a5fa59ae291e60ce6fbe02add47561ab57bd049641194462b4e0",
+    "Content/Materials/MI_PE17_Theatre_cf3084cd0ae813.uasset": "dd61feb0ec6f924b35a7b9c8bdfcab66032fe02bb1e5f7d10ab28b291b84d89c",
+    "Content/Meshes/07b04be151a1a2/SM_PE17_B06G.uasset": "458206bac82e45963efc97a20323e9fbde246ea65afe93de58c31ff831185594",
+    "Content/Meshes/0f34c995e16525/SM_PE17_B12.uasset": "3015a6a65d2014af899c99c5c67279157e2340d96593316e58e716a8f238fc55",
+    "Content/Meshes/1d3616ec235849/SM_PE17_Spindle.uasset": "3acd2965001990aeba4bc6ac3b3b4eb30804f8231c63f65313b1174957ecb679",
+    "Content/Meshes/2db41930a4092e/SM_PE17_Swag.uasset": "a7e110c26def9a642337c65ca6033f14e61e7b4495078ccab434cdf54318a740",
+    "Content/Meshes/35f7d39aa13d2a/SM_PE17_Lamp.uasset": "6894df558082949018132e1302e162a8e21064451c2bc86048488f7cda7fec8f",
+    "Content/Meshes/49f3e6ef101dd2/SM_PE17_B06.uasset": "6a92d59aec96a9269b77d7145f8fc6c10ef1f81ce3d33a6f13b00e78e40b0bfb",
+    "Content/Meshes/4d7c651cb0f8c2/SM_PE17_Dentil.uasset": "7be2b821015fa4fcca0ab5fec027a2fbc523681457162cf932e076f995c29b8c",
+    "Content/Meshes/5d38537325e2c7/SM_PE17_B16.uasset": "2bc35b36037940b62b9b77985cb26fa78ee52bbd5ca01cec5a15d8e803dab023",
+    "Content/Meshes/652560457bb72f/SM_PE17_B14.uasset": "5cc37350904193922422a4007977bc84ade36d92e517e25f4af8a88b23ea855e",
+    "Content/Meshes/700ec52d4a3d80/SM_PE17_Console.uasset": "a5f9f39ad9d7bc498a83f4f5a991abba81fba6aa0c3bee303e95fd86c18d28f7",
+    "Content/Meshes/94840331430f0b/SM_PE17_BLink.uasset": "cd1a46c1b358e8897bda82bf0a68878d523f6f4c7da6ac409501dd174f40ba3c",
+    "Content/Meshes/993c9ad52e2d98/SM_PE17_B24.uasset": "afb85d893cd7b8e631629273e671a80ce519a4bf4294d218cbf5eeaafef7cc63",
+    "Content/Meshes/a4e82857be9a49/SM_PE17_B18.uasset": "daaca144ccaeff8d93f9b058ab9b9d8befb605cd76f768ca1d3228d15a5b7543",
+    "Content/Meshes/b60b5b82f967fc/SM_PE17_B28.uasset": "617d2400be2d64ce5b4ccc6f2e07ca5104580ff61d152711f8a6705277974249",
+    "Content/Meshes/bfcb389301e259/SM_PE17_B30.uasset": "51a18b3493fc6ca0509c58eb433927d7302dd0e986ff6678ac15f3d0f8d04954",
+    "Content/Meshes/c9cc39b49458de/SM_PE17_Sash.uasset": "20a8a14dd00edd350bd343de4cb75117812c0e0eb91a99b6e5604bb0a69b01f3",
+    "Content/Meshes/d08d04ff12fdab/SM_PE17_Muse.uasset": "8d0a71b5778b10db74acfccc150c80a7bc7632cd6276657d8cbb03aa2d2ef0f7",
+    "Content/Meshes/dd53f457adfeaa/SM_PE17_Scroll.uasset": "72468affec3214ab47c9d47047e277834427dfa2bcf58fa7fdd23c11313baec0",
+    "Content/Meshes/dee402940e792f/SM_PE17_B20.uasset": "e42c010f4f4e5cff2dd38a06904d7dc146e7072ac940040067d5bfe50f447091",
+    "Content/Meshes/e3bb6994e9f837/SM_PE17_Urn.uasset": "3491d7d43b4b9fcd7c5e3fea47b8571aacd066977f456572cf9d0933e8fa3a8c",
+    "Content/Meshes/e7f9a1e87fa11f/SM_PE17_Fan.uasset": "05a3f401a1842a02d642ab0dc8633026353187b2f3c07ee3a84eb76a2995a644",
+    "Content/Meshes/ea00a78570de7e/SM_PE17_B08.uasset": "f34c319127b59df54657d1acf14c0d34511b6162e6663daf587edee4fbf1062b",
+    "Content/Meshes/f2ad5ea60dd4c3/SM_PE17_B26.uasset": "be8892f7bd06a26280078f5db021dd794011845ba8a97423cc2d9d02de4be560",
+    "Content/Meshes/f7c57ddd12fb57/SM_PE17_B32.uasset": "1afb718acc5c03094f14e1fbc9dcb538bd883638f34961d2bd539fcbf89740e5",
+    "Content/Meshes/f7f92bd989440a/SM_PE17_B06A.uasset": "f8d31a95bd40e126f4deb07e1e639930d608b1518d4cdcf89e4181c9b2dde66c",
+    "Content/Meshes/f9475cdad41f62/SM_PE17_B22.uasset": "e12040bf817dc7fa02cd3452c350e37e96ed2732dfa98f61298c502a6a5cb66b",
+    "PalaceEmbankment.uplugin": "d7c94a4e363a87146696302cc0a19f79076b6c5c3fbe028e07f7e525e7771e34"
+  }
+}

@@ -1,0 +1,57 @@
+// CI: UV1 interpolates distance from the quay. Local noise softens the transition.
+float2 city=PosCm.xy*.01;
+float drift=sin(dot(city,float2(.064,.021))+.48*macro);
+float grit=Texture2DSample(Tile,TileSampler,city*.061+macro*.023).g;
+if (Kind==2){
+    float2 other=Texture2DSample(Bump,BumpSampler,uv.yx*1.65-ClockSec*float2(.018,.022)).rg*2.-1.;
+    xy=xy*.82+other*.41;
+    // A broad lead downriver. Rotate and bend the coordinates at every octave.
+    // Avoid the regular high-frequency dot grid from thresholding the paving tile.
+    float2 lead=float2(dot(city,float2(.73,.684)),dot(city,float2(-.684,.73)));
+    float2 uIce=lead*float2(.008,.015);
+    float field=0.;
+    float weight=.54;
+    [unroll] for (int oct=0;oct<4;oct++){
+        float2 ip=floor(uIce);
+        float2 f=frac(uIce);
+        f=f*f*(3.-2.*f);
+        float4 X=frac((ip.x+float4(0,1,0,1))*.1031);
+        float4 Y=frac((ip.y+float4(0,0,1,1))*.11369);
+        float4 Z=frac((ip.x+ip.y+float4(0,1,1,2))*.13787);
+        float4 H=X*(Y+33.33)+Y*(Z+33.33)+Z*(X+33.33);
+        float4 values=frac((X+Y+2.*H)*(Z+H));
+        float cellNoise=lerp(lerp(values.x,values.y,f.x),lerp(values.z,values.w,f.x),f.y);
+        field+=weight*cellNoise;
+        weight*=.5;
+        uIce=float2(1.71*uIce.x-1.42*uIce.y,1.42*uIce.x+1.71*uIce.y)+float2(12.245,9.17)+cellNoise*.51;
+    }
+    float shore=1.-saturate(BankUV.x);
+    float rim=field+.46*shore;
+    float floe=smoothstep(.435,.502,rim);
+    float snowFilm=smoothstep(.50,.74,rim);
+    float3 river=float3(.024,.068,.083)*(.78+.18*base.g+.37*field);
+    float3 crust=lerp(float3(.092,.16,.19),float3(.43,.50,.53),snowFilm);
+    painted=lerp(river,crust*(.94+.08*grit),floe);
+    relief=lerp(.39,.052,floe);
+    rough=lerp(.164,.35+.38*snowFilm,floe);
+    met=0.;
+    arm.r=1.;
+
+}
+if (Kind==16) {
+    float2 paver=float2(dot(city,float2(.973,.231)),dot(city,float2(-.231,.973)))*float2(6.6,8.2);
+    paver.x+=floor(paver.y)*.5;
+    float2 rim=abs(frac(paver)-.5);
+    float seam=smoothstep(.43,.49,max(rim.x,rim.y))*(1-saturate(length(fwidth(paver))*.65));
+    float tone=frac(sin(dot(floor(paver),float2(37.19,17.13)))*8122.);
+    painted*=1.+(.36*tone-.18)*(1-saturate(length(fwidth(paver))))-.41*seam;
+    rough+=.11*seam;
+}
+if (top && Kind>=15){
+    float film=smoothstep(.22,.51,grit+.12*drift+.08*macro);
+    float snow=(Kind==18?.68:Kind==17?.31:.063)*smoothstep(.17,.48,grit+.26*macro+.17*drift);
+    painted=lerp(painted*(1.-film*.23),float3(.56,.60,.65)*(.85+.26*grit),snow);
+    rough=lerp(rough-.14*film,.85,snow);
+    relief*=1.-.56*snow;
+}
+

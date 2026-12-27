@@ -1,0 +1,691 @@
+{
+  "/Game/Environment/Nevsky/BP_NevskyInstances": [],
+  "/Game/Environment/Nevsky/Materials/MI_Nev_Earth": [
+    "/Game/Environment/Nevsky/Materials/M_Nev_Masonry"
+  ],
+  "/Game/Environment/Nevsky/Materials/MI_Nev_Lime": [
+    "/Game/Environment/Nevsky/Materials/M_Nev_Masonry"
+  ],
+  "/Game/Environment/Nevsky/Materials/MI_Nev_Paving": [
+    "/Game/Environment/Nevsky/Materials/M_Nev_Masonry"
+  ],
+  "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal": [
+    "/Game/Environment/Nevsky/Materials/M_Nev_Masonry"
+  ],
+  "/Game/Environment/Nevsky/Materials/MI_Nev_Street": [
+    "/Game/Environment/Nevsky/Materials/M_Nev_Masonry"
+  ],
+  "/Game/Environment/Nevsky/Materials/MI_Nev_Trim": [
+    "/Game/Environment/Nevsky/Materials/M_Nev_Masonry"
+  ],
+  "/Game/Environment/Nevsky/Materials/MI_Nev_Water": [
+    "/Game/Environment/Nevsky/Materials/M_Nev_Masonry"
+  ],
+  "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc": [
+    "/Game/Environment/Nevsky/Materials/M_Nev_Masonry"
+  ],
+  "/Game/Environment/Nevsky/Materials/M_Nev_Masonry": [],
+  "/Game/Environment/Nevsky/Meshes/080769c0f13a/SM_Nev_PSmall": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/086576b74287/SM_Nev_POld": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/092aa0bc15ea/SM_Nev_PQuay": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Street",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Water",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/09e73a726138/SM_Nev_FExtVw28566717": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/23151ec65e42/SM_Nev_FExtVBlock13_10": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/23359f21509e/SM_Nev_PAlexander": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/2e54a5171708/SM_Nev_PArch": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/2ef7f4346d02/SM_Nev_FExtVSpit": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/2faa53958cb9/SM_Nev_FPadExtVN1_2": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Street",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/329406b7c528/SM_Nev_FExtVBlock15_9": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/36170ee4b05b/SM_Nev_PWinter": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/36ebd3c6b4c9/SM_Nev_PStaffWest": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/3783675ec83d/SM_Nev_FPadExtVN3_3": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Paving",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Street",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/3b41c0e52e78/SM_Nev_FExtVCollegia": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/48eb506f2ddc/SM_Nev_FExtVBlock12_11": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Earth",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Paving",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/4b99cc1f2f19/SM_Nev_FExtVBlock12_8": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Earth",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Paving",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/54668369fbe2/SM_Nev_FStreetExtVWater": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Water"
+  ],
+  "/Game/Environment/Nevsky/Meshes/5fb3bacf805e/SM_Nev_FExtVBlock14_10": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Paving",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/629e65b28d70/SM_Nev_FExtVBlock14_11": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/64ed578c1d95/SM_Nev_PStaffReturn": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/65eff75b8b50/SM_Nev_FExtVBlock14_9": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/6c82cd5d77e4/SM_Nev_PStaffEast": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/6e2991bd9bca/SM_Nev_FExtVWarehouseSouth": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/74f1883bcf04/SM_Nev_FPadExtVN2_1": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Paving",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Street",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/7da4bb11860d/SM_Nev_FExtVWarehouseNorth": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/94632a324fd2/SM_Nev_FExtVAcademy": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/9ef2ed999aab/SM_Nev_I01": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/9fe3f168ee0c/SM_Nev_FPadExtVN2_2": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Earth",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Paving",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Street",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/ad4fe4794cbb/SM_Nev_FExtVExchange": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/b7ecd95d0017/SM_Nev_FExtVBlock12_10": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/bb3a4e365d4d/SM_Nev_FPadExtVN3_0": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Street",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/bcab9e3a4a8c/SM_Nev_PGuard": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/be4f68951a0c/SM_Nev_FExtVr1579977": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Earth",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Paving",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/c419a34f8289/SM_Nev_FExtVBlock13_8": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/cb81de96f782/SM_Nev_PAdmiralty": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/cfb196b5149e/SM_Nev_FPadExtVN2_3": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Earth",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Paving",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Street",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/d715b3e1e3a1/SM_Nev_FPadExtVN3_1": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Paving",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Street",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/d71e3c32f80c/SM_Nev_FPadExtVN3_2": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Paving",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Street"
+  ],
+  "/Game/Environment/Nevsky/Meshes/e09656cc8294/SM_Nev_FExtVBlock15_10": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/e7d5c0436b6a/SM_Nev_FExtVKunstkamera": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/e97b7234d6f8/SM_Nev_FExtVBlock13_12": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/f0c06b56c15c/SM_Nev_FExtVCustoms": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/f3f6c66a021f/SM_Nev_PGarden": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Water",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/Nevsky/Meshes/fce90d6d5e9f/SM_Nev_PNew": [
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Lime",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Trim",
+    "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Earth": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Grain_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Grain_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Grain_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Limestone": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Pavilion": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_granite_tile_03_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_granite_tile_03_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_granite_tile_03_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_River": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Neva_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Neva_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Neva_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Sets": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_floor_08_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_floor_08_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_floor_08_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Square": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Winter": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_WinterFrame": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_ORM"
+  ],
+  "/Game/Environment/PalaceArt/M_PA_Masonry": [
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/BP_PB17_Leaf": [],
+  "/Game/Environment/PalaceArt/PalaceBridge/L_PB17_Study": [
+    "/Game/Environment/Nevsky/BP_NevskyInstances",
+    "/Game/Environment/Nevsky/Meshes/080769c0f13a/SM_Nev_PSmall",
+    "/Game/Environment/Nevsky/Meshes/086576b74287/SM_Nev_POld",
+    "/Game/Environment/Nevsky/Meshes/092aa0bc15ea/SM_Nev_PQuay",
+    "/Game/Environment/Nevsky/Meshes/09e73a726138/SM_Nev_FExtVw28566717",
+    "/Game/Environment/Nevsky/Meshes/23151ec65e42/SM_Nev_FExtVBlock13_10",
+    "/Game/Environment/Nevsky/Meshes/23359f21509e/SM_Nev_PAlexander",
+    "/Game/Environment/Nevsky/Meshes/2e54a5171708/SM_Nev_PArch",
+    "/Game/Environment/Nevsky/Meshes/2ef7f4346d02/SM_Nev_FExtVSpit",
+    "/Game/Environment/Nevsky/Meshes/2faa53958cb9/SM_Nev_FPadExtVN1_2",
+    "/Game/Environment/Nevsky/Meshes/329406b7c528/SM_Nev_FExtVBlock15_9",
+    "/Game/Environment/Nevsky/Meshes/36170ee4b05b/SM_Nev_PWinter",
+    "/Game/Environment/Nevsky/Meshes/36ebd3c6b4c9/SM_Nev_PStaffWest",
+    "/Game/Environment/Nevsky/Meshes/3783675ec83d/SM_Nev_FPadExtVN3_3",
+    "/Game/Environment/Nevsky/Meshes/3b41c0e52e78/SM_Nev_FExtVCollegia",
+    "/Game/Environment/Nevsky/Meshes/48eb506f2ddc/SM_Nev_FExtVBlock12_11",
+    "/Game/Environment/Nevsky/Meshes/4b99cc1f2f19/SM_Nev_FExtVBlock12_8",
+    "/Game/Environment/Nevsky/Meshes/54668369fbe2/SM_Nev_FStreetExtVWater",
+    "/Game/Environment/Nevsky/Meshes/5fb3bacf805e/SM_Nev_FExtVBlock14_10",
+    "/Game/Environment/Nevsky/Meshes/629e65b28d70/SM_Nev_FExtVBlock14_11",
+    "/Game/Environment/Nevsky/Meshes/64ed578c1d95/SM_Nev_PStaffReturn",
+    "/Game/Environment/Nevsky/Meshes/65eff75b8b50/SM_Nev_FExtVBlock14_9",
+    "/Game/Environment/Nevsky/Meshes/6c82cd5d77e4/SM_Nev_PStaffEast",
+    "/Game/Environment/Nevsky/Meshes/6e2991bd9bca/SM_Nev_FExtVWarehouseSouth",
+    "/Game/Environment/Nevsky/Meshes/74f1883bcf04/SM_Nev_FPadExtVN2_1",
+    "/Game/Environment/Nevsky/Meshes/7da4bb11860d/SM_Nev_FExtVWarehouseNorth",
+    "/Game/Environment/Nevsky/Meshes/94632a324fd2/SM_Nev_FExtVAcademy",
+    "/Game/Environment/Nevsky/Meshes/9ef2ed999aab/SM_Nev_I01",
+    "/Game/Environment/Nevsky/Meshes/9fe3f168ee0c/SM_Nev_FPadExtVN2_2",
+    "/Game/Environment/Nevsky/Meshes/ad4fe4794cbb/SM_Nev_FExtVExchange",
+    "/Game/Environment/Nevsky/Meshes/b7ecd95d0017/SM_Nev_FExtVBlock12_10",
+    "/Game/Environment/Nevsky/Meshes/bb3a4e365d4d/SM_Nev_FPadExtVN3_0",
+    "/Game/Environment/Nevsky/Meshes/bcab9e3a4a8c/SM_Nev_PGuard",
+    "/Game/Environment/Nevsky/Meshes/be4f68951a0c/SM_Nev_FExtVr1579977",
+    "/Game/Environment/Nevsky/Meshes/c419a34f8289/SM_Nev_FExtVBlock13_8",
+    "/Game/Environment/Nevsky/Meshes/cb81de96f782/SM_Nev_PAdmiralty",
+    "/Game/Environment/Nevsky/Meshes/cfb196b5149e/SM_Nev_FPadExtVN2_3",
+    "/Game/Environment/Nevsky/Meshes/d715b3e1e3a1/SM_Nev_FPadExtVN3_1",
+    "/Game/Environment/Nevsky/Meshes/d71e3c32f80c/SM_Nev_FPadExtVN3_2",
+    "/Game/Environment/Nevsky/Meshes/e09656cc8294/SM_Nev_FExtVBlock15_10",
+    "/Game/Environment/Nevsky/Meshes/e7d5c0436b6a/SM_Nev_FExtVKunstkamera",
+    "/Game/Environment/Nevsky/Meshes/e97b7234d6f8/SM_Nev_FExtVBlock13_12",
+    "/Game/Environment/Nevsky/Meshes/f0c06b56c15c/SM_Nev_FExtVCustoms",
+    "/Game/Environment/Nevsky/Meshes/f3f6c66a021f/SM_Nev_PGarden",
+    "/Game/Environment/Nevsky/Meshes/fce90d6d5e9f/SM_Nev_PNew",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Earth",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Limestone",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Pavilion",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_River",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Sets",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Square",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Winter",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_WinterFrame",
+    "/Game/Environment/PalaceArt/PalaceBridge/BP_PB17_Leaf",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/0233d8f7b7337b/SM_PB17_Abutment",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/11d9c9fceb9aae/SM_PB17_ReturnWalk",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/18c4132b33c70c/SM_PB17_Brace",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/18db0c5121de9a/SM_PB17_ChannelCatenary",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/19ca39da1e9722/SM_PB17_HeelDeck",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/1ec1f78ed51129/SM_PB17_HeelWalk",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/20ed45e37befcc/SM_PB17_Caisson",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/2b6e7b4d662a92/SM_PB17_Screen",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/31460a496b854a/SM_PB17_ChannelSpan",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/415623f0b287cd/SM_PB17_ChannelDeck",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/42675a8bb6d5f1/SM_PB17_BankCatenary",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/6104a3ab9bd562/SM_PB17_BankSpan",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/64ad3900a42ff8/SM_PB17_Fence",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/7ff950567a4ae5/SM_PB17_Leaf",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/80927a320b6bae/SM_PB17_BankWalk",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/a1b39108acd16e/SM_PB17_ReturnDeck",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/b1dd913b3a72a5/SM_PB17_HeelCatenary",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/b5b04532a66985/SM_PB17_ReturnCatenary",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/ba13feab1bee43/SM_PB17_Drive",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/ba958ca9fe5e79/SM_PB17_Pier",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/c5ae99d687813d/SM_PB17_BankDeck",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/f1d9391d278f44/SM_PB17_Standard",
+    "/Game/Environment/PalaceArt/PalaceBridge/Meshes/f72ae809197cdf/SM_PB17_ChannelWalk"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_EndGrain_2caf4469b7": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_EndGrain_C",
+    "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_EndGrain_N",
+    "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_EndGrain_ORM"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Green_1a109c666b": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_Plank_C",
+    "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_Plank_N",
+    "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_Plank_ORM"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Ply_3d7dc7f72a": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Porcelain_cb89a4db97": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/0233d8f7b7337b/SM_PB17_Abutment": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/11d9c9fceb9aae/SM_PB17_ReturnWalk": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/18c4132b33c70c/SM_PB17_Brace": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/18db0c5121de9a/SM_PB17_ChannelCatenary": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Porcelain_cb89a4db97"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/19ca39da1e9722/SM_PB17_HeelDeck": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_EndGrain_2caf4469b7",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/1ec1f78ed51129/SM_PB17_HeelWalk": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/20ed45e37befcc/SM_PB17_Caisson": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Ply_3d7dc7f72a",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/2b6e7b4d662a92/SM_PB17_Screen": [
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Ply_3d7dc7f72a",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/31460a496b854a/SM_PB17_ChannelSpan": [
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Green_1a109c666b"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/415623f0b287cd/SM_PB17_ChannelDeck": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_EndGrain_2caf4469b7",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/42675a8bb6d5f1/SM_PB17_BankCatenary": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Porcelain_cb89a4db97"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/6104a3ab9bd562/SM_PB17_BankSpan": [
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Green_1a109c666b"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/64ad3900a42ff8/SM_PB17_Fence": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/7ff950567a4ae5/SM_PB17_Leaf": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Green_1a109c666b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/80927a320b6bae/SM_PB17_BankWalk": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/a1b39108acd16e/SM_PB17_ReturnDeck": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_EndGrain_2caf4469b7",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/b1dd913b3a72a5/SM_PB17_HeelCatenary": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Porcelain_cb89a4db97"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/b5b04532a66985/SM_PB17_ReturnCatenary": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/ba13feab1bee43/SM_PB17_Drive": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/ba958ca9fe5e79/SM_PB17_Pier": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/c5ae99d687813d/SM_PB17_BankDeck": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_EndGrain_2caf4469b7",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/f1d9391d278f44/SM_PB17_Standard": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Green_1a109c666b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Porcelain_cb89a4db97"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Meshes/f72ae809197cdf/SM_PB17_ChannelWalk": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d",
+    "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+  ],
+  "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_EndGrain_C": [],
+  "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_EndGrain_N": [],
+  "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_EndGrain_ORM": [],
+  "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_Plank_C": [],
+  "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_Plank_N": [],
+  "/Game/Environment/PalaceArt/PalaceBridge/Tiles/7de2fae77238/T_PB17_Plank_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Grain_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Grain_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Grain_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Neva_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Neva_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Neva_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_floor_08_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_floor_08_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_floor_08_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_granite_tile_03_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_granite_tile_03_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_granite_tile_03_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_ORM": []
+}

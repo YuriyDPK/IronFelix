@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SD17 · Сенатская площадь</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1370px;padding:3.5vw 5vw;color:#293d3d;background:#f7f5ef;font:16px/1.5 system-ui,sans-serif}
+header,nav,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+small{font:600 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.6px}
+h1,h2{font:normal clamp(27px,4vw,63px)/1.07 Georgia,serif;margin:23px 0 15px}
+h2{font-size:clamp(23px,3vw,42px)}
+nav{justify-content:flex-start;gap:6px;margin:26px 0 14px}
+button,select{font:inherit;border:1px solid #b1b8ae;border-radius:4px;padding:7px 13px;background:transparent;color:inherit;cursor:pointer}
+button[aria-pressed=true],button:hover{background:#234e4b;color:white}
+main{position:relative;background:#d3d3cc;overflow:hidden;border-radius:6px}
+img{display:block;width:100%}#rule{position:absolute;top:0;bottom:0;width:2px;background:#fff9de;box-shadow:0 0 3px #152b2f80;pointer-events:none}
+#detail{height:260px}#openings{font-size:14px;list-style-type:square;padding-left:17px}
+#old{position:absolute;inset:0;clip-path:inset(0 60% 0 0)}
+input{width:100%;margin:12px 0;accent-color:#934b30}
+article{display:grid;grid-template-columns:1.2fr 1fr;gap:3vw;padding:10px 0}
+svg{width:100%;max-height:620px;border:1px solid #b9bfba;border-radius:6px;background:#ece9de}
+path{fill:#4b6c71;cursor:pointer;stroke:#ece9de;stroke-width:1}
+path.on,path:hover{fill:#b8512c}
+line{stroke:#65746b;stroke-width:1}polyline{fill:none;stroke-width:2.2}
+aside{padding:0 6px}aside strong{display:block;font:26px Georgia;margin:25px 0 10px}
+#key{display:block;font-size:12px;overflow-wrap:anywhere;letter-spacing:0}
+a{color:#295d66}footer{margin-top:32px;padding:18px 0;border-top:1px solid #b8beb8}
+#links a{margin-right:20px}p{max-width:78ch}.warn{color:#934b30}
+[hidden]{display:none!important}
+@media(max-width:700px){article{display:block}button{font-size:14px}select{max-width:100%}}
+</style>
+<header><small>IronFelix &nbsp; / &nbsp; SD17</small><small>Петроград · декабрь 1917</small></header>
+<h1>Сенатская площадь и набережная</h1>
+<p>Изолированный архитектурный слой в масштабе 1:1. Серый фон служит для оценки теней. Городские покрытия и соседние памятники остаются в своих пакетах.</p>
+<nav id="tabs"></nav>
+<main><img id="after" alt="Реконструкция"><img id="old" alt="Предыдущий объём"><span id="rule"></span></main>
+<section id="compare"><input id="split" type="range" min="0" max="100" value="38" aria-label="Граница сравнения">
+<div class="row"><small>Исходный объём</small><small>Реконструкция SD17</small></div></section>
+<p id="caption"></p>
+<h2>Привязка и проезды</h2>
+<article><svg id="map" viewBox="-772 -250 690 808" aria-label="План района, север вверху"></svg>
+<aside><select id="lots" aria-label="Участок"></select><strong id="name"></strong><small id="key"></small><p id="desc"></p>
+<svg id="detail" aria-label="Фрагмент плана с входами и осями первого этажа"></svg>
+<ul id="openings"></ul>
+<p>Белые точки показывают оси модульного фасада первого этажа, тёмные круги — закрытые двери. Жёлтые линии показывают проходы. Коричневая линия обозначает ось бульвара CI17.1, пунктирная зелёная — возможную корректировку.</p>
+<p class="warn">Ось бульвара пересекает Манеж на 58,76 м. Обход требует решения интегратора.</p>
+<p>Положение большинства окон и входов оценочное. Ведомость содержит координаты и различает исходные и предполагаемые проходы.</p>
+<a href="SD17.json">Манифест интеграции</a> · <a href="checks.json">Протокол FBX</a></aside></article>
+<footer id="links"><a href="https://www.litfund.ru/auction/554s1/63/">А. Фелиш · арка</a><a href="https://manege.spb.ru/about/">Архив Манежа</a><a href="https://gmgs.ru/post/23228">Каталог ГМГС</a><a href="https://etoretro.ru/pic51146.htm">Набережная · 1910</a><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors · ODbL</a></footer>
+<script>
+const data=/*MANIFEST*/, el=id=>document.getElementById(id)
+const plates=[/*CAPTURES*/['Galernaya','Арка',true],['Manege','Манеж',true],['Banks','Банки',true],['Horseman','Медный всадник'],['River','Дворец'],['Senate','Сенат'],['Court','Двор'],['Plan','Сверху']]
+function split(){el('rule').style.left=el('split').value+'%';el('old').style.clipPath='inset(0 '+(100-el('split').value)+'% 0 0)'}
+el('split').oninput=split
+for(const [file,title,pair] of plates){
+ const b=document.createElement('button');b.textContent=title
+ b.onclick=()=>{ for(const child of el('tabs').children) child.setAttribute('aria-pressed',child===b)
+ el('after').src=file+'.png';el('rule').hidden=el('old').hidden=el('compare').hidden=!pair
+ if(pair){el('old').src='Legacy'+file+'.png';split()}
+ el('caption').textContent=file.startsWith('UE_')?'UE 5.9 · Metal. Временно освещённая копия загруженного уровня в памяти.':pair?'Сдвиньте границу для сравнения. Обе модели сняты в Blender с одной камеры и освещены одинаково. Для предыдущей версии показаны только выбранные корпуса.':'Контрольный ракурс из сцены Blender. Исторические допущения перечислены в отчёте.'}
+ el('tabs').appendChild(b)
+}
+el('tabs').children[plates.findIndex(a=>a[0]==='Galernaya')].click()
+const map=el('map'), ns=map.namespaceURI
+function add(tag,props){const a=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(props))a.setAttribute(k,v);map.appendChild(a);return a}
+const line=r=>r.map(([x,y])=>x+','+(-y)).join(' ')
+function closeup(k,v) {
+ const detail=el('detail'), openings=el('openings'), outline=el(k).cloneNode()
+ outline.removeAttribute('id'); outline.removeAttribute('class'); outline.style.cursor='auto'
+ detail.replaceChildren(outline); openings.replaceChildren()
+ const {x,y,width,height}=outline.getBBox(), span=Math.max(width,height), p=span*.08
+ detail.setAttribute('viewBox',[x-p,y-p,width+p*2,height+p*2].join(' '))
+ const draw=(tag,props)=>{const a=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(props))a.setAttribute(k,v);detail.appendChild(a)}
+ for (const r of v.rows||[]) if (r.floor===0) {
+  const [a,b]=r.start,dx=r.end[0]-a,dy=r.end[1]-b,L=Math.hypot(dx,dy)
+  if(L>0)for(const [s] of r.centers)draw('circle',{cx:a+dx*s/L,cy:-b-dy*s/L,r:span*.0058,fill:'white'})
+ }
+ const info=text=>{const li=document.createElement('li');li.textContent=text;openings.appendChild(li)}
+ for (const t of v.entrances||[]) {
+  draw('circle',{cx:t.en[0],cy:-t.en[1],r:span*.014,stroke:'white',fill:'#172829'})
+  info('Дверь · E, N в метрах  '+t.en.map(n=>n.toFixed(2)).join(' / ')+' · '+t.confidence)
+ }
+ for(const t of v.passages||[]){
+  draw('polyline',{points:line(t.en),stroke:'#ffbd4a',style:'stroke-width:'+span*.014})
+  info('Проезд '+t.width.toFixed(2).replace('.',',')+' м · '+(t.origin==='estimated'?'гипотеза':t.origin==='survey piers'?'по опорам':'по проекту'))
+ }
+ if(!v.rings_en)info('Условное обозначение на плане')
+}
+function select(k){
+ const v=data.lots[k];el('lots').value=k;closeup(k,v)
+ for(const a of map.querySelectorAll('path'))a.classList.toggle('on',a.id===k)
+ el('key').textContent=k+'  ·  UE '+v.pivot_cm.map(x=>Math.round(x)).join(' / ')+' см'
+ el('name').textContent=v.address
+ el('desc').textContent='Входов в модели — '+(v.entrances||[]).length+'. Сквозных проходов — '+(v.passages||[]).length+'. Внутренних колец — '+Math.max(0,(v.rings_en||[]).length-1)+'.'
+}
+for(const [k,v] of Object.entries(data.lots)){
+ const option=new Option(v.address+' · '+k,k);el('lots').add(option)
+ const [x,y]=v.center_en||v.rings_en?.[0][0]||v.passages[0].en[0].map((n,i)=>(n+v.passages[0].en[1][i])/2)
+ const loops=v.rings_en||[[[x-5,y-6],[x+5,y-6],[x+5,y+6],[x-5,y+6]]]
+ const a=add('path',{id:k,d:loops.map(r=>'M '+line(r)+' Z').join(' '),'fill-rule':'evenodd'})
+ a.onclick=()=>select(k)
+ for(const p of v.passages||[])add('polyline',{points:line(p.en),stroke:'#ffbd4a','pointer-events':'none'})
+}
+el('lots').onchange=()=>select(el('lots').value)
+add('polyline',{points:line(data.seams.roads.Guards.axis),stroke:'#9d3e2f'})
+add('polyline',{points:line(data.seams.suggestion_only.axis),stroke:'#227558','stroke-dasharray':'7 4'})
+add('line',{x1:-742,x2:-642,y1:-216,y2:-216})
+add('text',{x:-742,y:-225,fill:'#284740'}).textContent='100 м'
+select('FExtASenate')
+</script></html>

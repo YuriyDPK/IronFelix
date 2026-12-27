@@ -1,0 +1,321 @@
+{
+  "profile": "IronFelix_M4_Development",
+  "platform": "macOS 26.6.2 · M4 Metal",
+  "resolution": [
+    1280,
+    720
+  ],
+  "physics": {
+    "actors": 105,
+    "instances": 9038,
+    "checks": {
+      "32": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true,
+        "gate-89": true,
+        "gate0": true,
+        "gate89": true
+      },
+      "30": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "28": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "26": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "24": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "22": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "20": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "18": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "16": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "14": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "12": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "08": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "06A": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true
+      },
+      "06": {
+        "wall0": true,
+        "wall1": true,
+        "wall2": true,
+        "frontage": true,
+        "gate-89": true,
+        "gate0": true,
+        "gate89": true
+      },
+      "06G": {
+        "gate-89": true,
+        "gate0": true,
+        "gate89": true
+      }
+    }
+  },
+  "measurements": {
+    "Ground01": {
+      "views": {
+        "Theatre": {
+          "FrameTime": 10.594,
+          "GPUTime": 9.955,
+          "GameThreadTime": 1.007,
+          "RenderThreadTime": 10.591,
+          "PhysicalUsedMB": 6346.215,
+          "frames": 100,
+          "fps": 94.39,
+          "p95_ms": 11.861,
+          "over_budget_percent": 0.0,
+          "camera": "68184 6556 122 12 93.532 0"
+        },
+        "Vladimir": {
+          "FrameTime": 10.528,
+          "GPUTime": 9.752,
+          "GameThreadTime": 1.063,
+          "RenderThreadTime": 10.525,
+          "PhysicalUsedMB": 6354.813,
+          "frames": 100,
+          "fps": 94.98,
+          "p95_ms": 12.566,
+          "over_budget_percent": 0.0,
+          "camera": "76711 19773 122 13 128.224 0"
+        },
+        "Michael": {
+          "FrameTime": 10.339,
+          "GPUTime": 9.385,
+          "GameThreadTime": 1.036,
+          "RenderThreadTime": 10.335,
+          "PhysicalUsedMB": 6367.873,
+          "frames": 100,
+          "fps": 96.72,
+          "p95_ms": 11.628,
+          "over_budget_percent": 0.0,
+          "camera": "85092 32916 122 13 124.063 0"
+        },
+        "Marble": {
+          "FrameTime": 10.726,
+          "GPUTime": 9.946,
+          "GameThreadTime": 1.056,
+          "RenderThreadTime": 10.722,
+          "PhysicalUsedMB": 6388.774,
+          "frames": 100,
+          "fps": 93.23,
+          "p95_ms": 13.136,
+          "over_budget_percent": 0.0,
+          "camera": "103223 63479 122 12 193.609 0"
+        },
+        "Court": {
+          "FrameTime": 10.727,
+          "GPUTime": 9.922,
+          "GameThreadTime": 1.118,
+          "RenderThreadTime": 10.723,
+          "PhysicalUsedMB": 6395.498,
+          "frames": 100,
+          "fps": 93.23,
+          "p95_ms": 12.594,
+          "over_budget_percent": 0.0,
+          "camera": "98382 67243 122 9 226.430 0"
+        },
+        "Street": {
+          "FrameTime": 10.709,
+          "GPUTime": 9.758,
+          "GameThreadTime": 1.147,
+          "RenderThreadTime": 10.706,
+          "PhysicalUsedMB": 6478.44,
+          "frames": 100,
+          "fps": 93.38,
+          "p95_ms": 12.317,
+          "over_budget_percent": 0.0,
+          "camera": "91383 45186 122 13 85.448 0"
+        }
+      },
+      "rss_peak_mib": 2193.62,
+      "overlap": [],
+      "elapsed": 30.462621927261353,
+      "pooled": {
+        "FrameTime": 10.604,
+        "GPUTime": 9.787,
+        "GameThreadTime": 1.071,
+        "RenderThreadTime": 10.6,
+        "PhysicalUsedMB": 6388.602,
+        "frames": 600,
+        "fps": 94.3,
+        "p95_ms": 12.317,
+        "over_budget_percent": 0.0
+      }
+    },
+    "Metal01": {
+      "views": {
+        "Theatre": {
+          "FrameTime": 10.438,
+          "GPUTime": 9.797,
+          "GameThreadTime": 1.1,
+          "RenderThreadTime": 10.435,
+          "PhysicalUsedMB": 6511.069,
+          "frames": 100,
+          "fps": 95.8,
+          "p95_ms": 11.547,
+          "over_budget_percent": 0.0,
+          "camera": "67627 6462 146 14 93.532 0"
+        },
+        "Vladimir": {
+          "FrameTime": 10.616,
+          "GPUTime": 9.847,
+          "GameThreadTime": 1.145,
+          "RenderThreadTime": 10.612,
+          "PhysicalUsedMB": 6566.729,
+          "frames": 100,
+          "fps": 94.2,
+          "p95_ms": 12.807,
+          "over_budget_percent": 0.0,
+          "camera": "77323 20570 146 15 138.224 0"
+        },
+        "Michael": {
+          "FrameTime": 11.057,
+          "GPUTime": 10.164,
+          "GameThreadTime": 1.19,
+          "RenderThreadTime": 11.053,
+          "PhysicalUsedMB": 6535.664,
+          "frames": 100,
+          "fps": 90.44,
+          "p95_ms": 12.545,
+          "over_budget_percent": 0.0,
+          "camera": "84233 32026 146 16 103.063 0"
+        },
+        "Marble": {
+          "FrameTime": 11.129,
+          "GPUTime": 10.344,
+          "GameThreadTime": 1.28,
+          "RenderThreadTime": 11.125,
+          "PhysicalUsedMB": 6551.056,
+          "frames": 100,
+          "fps": 89.86,
+          "p95_ms": 12.941,
+          "over_budget_percent": 0.0,
+          "camera": "102864 63452 146 13 196.609 0"
+        },
+        "Court": {
+          "FrameTime": 10.96,
+          "GPUTime": 10.077,
+          "GameThreadTime": 1.33,
+          "RenderThreadTime": 10.956,
+          "PhysicalUsedMB": 6542.995,
+          "frames": 100,
+          "fps": 91.24,
+          "p95_ms": 12.684,
+          "over_budget_percent": 0.0,
+          "camera": "99382 66786 146 12 267.430 0"
+        },
+        "Aerial": {
+          "FrameTime": 8.963,
+          "GPUTime": 8.652,
+          "GameThreadTime": 1.626,
+          "RenderThreadTime": 8.959,
+          "PhysicalUsedMB": 6533.821,
+          "frames": 100,
+          "fps": 111.57,
+          "p95_ms": 9.692,
+          "over_budget_percent": 0.0,
+          "camera": "96712 28647 48400 -70 150.063 0"
+        }
+      },
+      "rss_peak_mib": 3094.89,
+      "overlap": [],
+      "elapsed": 44.709813833236694,
+      "pooled": {
+        "FrameTime": 10.527,
+        "GPUTime": 9.814,
+        "GameThreadTime": 1.278,
+        "RenderThreadTime": 10.523,
+        "PhysicalUsedMB": 6540.222,
+        "frames": 600,
+        "fps": 94.99,
+        "p95_ms": 12.621,
+        "over_budget_percent": 0.0
+      }
+    },
+    "Spawn01": {
+      "views": {
+        "PlayerStart": {
+          "FrameTime": 10.042,
+          "GPUTime": 8.953,
+          "GameThreadTime": 1.141,
+          "RenderThreadTime": 10.039,
+          "PhysicalUsedMB": 6407.429,
+          "frames": 400,
+          "fps": 99.58,
+          "p95_ms": 11.673,
+          "over_budget_percent": 0.0,
+          "camera": "default"
+        }
+      },
+      "rss_peak_mib": 3016.3,
+      "overlap": [],
+      "elapsed": 32.44983220100403,
+      "pooled": {
+        "FrameTime": 10.042,
+        "GPUTime": 8.953,
+        "GameThreadTime": 1.141,
+        "RenderThreadTime": 10.039,
+        "PhysicalUsedMB": 6407.429,
+        "frames": 400,
+        "fps": 99.58,
+        "p95_ms": 11.673,
+        "over_budget_percent": 0.0
+      }
+    }
+  }
+}

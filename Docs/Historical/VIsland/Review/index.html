@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Стрелка Васильевского острова · IronFelix</title>
+<style>
+  :root {color-scheme:dark; background:#151b20; color:#f0ece4; font:16px/1.45 system-ui,sans-serif}
+  * {box-sizing:border-box}
+  body {margin:0 auto; max-width:1376px; padding:24px clamp(14px,3vw,48px)}
+  header, figcaption, nav, footer {display:flex; align-items:baseline; gap:12px; flex-wrap:wrap}
+  header, figcaption, footer {justify-content:space-between}
+  h1 {margin:0; font:normal clamp(24px,3.8vw,48px)/1.16 Georgia,serif}
+  small, nav, footer {font-size:14px; color:#b9c3c6}
+  small {letter-spacing:.08em}
+  nav {margin:20px 0 12px; gap:4px 8px}
+  a {color:inherit; text-underline-offset:4px}
+  nav a {padding:8px 12px; border-bottom:2px solid #394349; text-decoration:none}
+  nav a:hover, nav a[aria-current] {color:#ffd4a5; border-color:currentColor}
+  figure {margin:0}
+  img {width:100%; display:block; height:auto}
+  figcaption {margin:12px 0 20px}
+  output {font-size:13px; font-variant-numeric:tabular-nums; color:#b9c3c6}
+  footer {border-top:1px solid #394349; padding-top:12px}
+  a:hover {color:#ffd4a5}
+</style>
+<header><h1>Стрелка Васильевского острова</h1><small>ПЕТРОГРАД · ДЕКАБРЬ 1917</small></header>
+<nav aria-label="Ракурс">
+  <a href="Winter.png" data-caption="Биржа и обе Ростральные колонны с Дворцовой набережной" aria-current="true">От Зимнего дворца</a>
+  <a href="Admiralty.png" data-caption="Вдоль Университетской набережной видны портик Академии наук и башня Кунсткамеры">От Адмиралтейства</a>
+  <a href="Bridge.png" data-caption="Подход к острову по существующему настилу сектора V">С Дворцового моста</a>
+  <a href="Square.png" data-caption="Биржа с уровня персонажа на площади">С площади</a>
+  <a href="Aerial.png" data-caption="Планировка ансамбля, сквер и границы изолированного участка">С высоты</a>
+</nav>
+<figure>
+  <a id="open" href="Winter.png"><img src="Winter.png" width="1280" height="720" alt="Вид от Зимнего дворца"></a>
+  <figcaption><span id="caption">Биржа и обе Ростральные колонны с Дворцовой набережной</span><output>1 / 5</output></figcaption>
+</figure>
+<footer>
+  <span>IronFelix · VI17 · Изолированный уровень UE 5.9 · 1280 × 720</span>
+  <span>Переключение ← → · Нажмите на кадр для открытия оригинала</span>
+</footer>
+<script>
+  const tabs = Array.from(document.querySelectorAll('nav a'))
+  const img = document.querySelector('img')
+  let current = 0
+  function select(index) {
+    tabs[current].removeAttribute('aria-current')
+    current = (index + tabs.length) % tabs.length
+    const tab = tabs[current]
+    tab.setAttribute('aria-current', 'true')
+    document.querySelector('#open').href = img.src = tab.href
+    document.querySelector('#caption').textContent = img.alt = tab.dataset.caption
+    document.querySelector('output').textContent = (current+1) + ' / ' + tabs.length
+  }
+  tabs.forEach((tab,i) => tab.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey) return
+    event.preventDefault()
+    select(i)
+  }))
+  window.addEventListener('keydown', event => {
+    if (event.altKey || event.metaKey || event.ctrlKey) return
+    if (event.key === 'ArrowLeft') select(current-1)
+    if (event.key === 'ArrowRight') select(current+1)
+  })
+</script>
+</html>

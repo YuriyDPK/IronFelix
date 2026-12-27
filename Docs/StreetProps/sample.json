@@ -1,0 +1,10 @@
+{
+  "zone": "RailingStudy",
+  "month_julian": "1917-12",
+  "reserved": [{"id":"pedestrian","bounds_cm":[[-600,-500,-10],[-260,500,240]]}],
+  "entries": [
+    {"key":"SP17_Run_01","id":"Railing","state":"Worn","survey_m":[200,26,0],"angle":0,"support_id":"STUDY","evidence":"Монтажная проба секции ограды"},
+    {"key":"SP17_Run_02","id":"Railing","state":"Worn","survey_m":[202.4,26,0],"angle":0,"join_previous":"SP17_Run_01","support_id":"STUDY","evidence":"Проверка шага по торцам"},
+    {"key":"SP17_Run_03","id":"Garden","state":"Snow","survey_m":[201.2,27.15,0],"angle":0,"support_id":"STUDY","evidence":"Проба отступа от ограды"}
+  ]
+}

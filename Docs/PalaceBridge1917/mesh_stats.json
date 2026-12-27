@@ -1,0 +1,304 @@
+{
+  "Fence": {
+    "lods": [
+      312,
+      194,
+      100
+    ],
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+    ]
+  },
+  "Brace": {
+    "lods": [
+      324,
+      200,
+      104
+    ],
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+    ]
+  },
+  "Standard": {
+    "lods": [
+      1812,
+      1122,
+      578
+    ],
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Green_1a109c666b",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Porcelain_cb89a4db97"
+    ]
+  },
+  "Screen": {
+    "lods": [
+      108
+    ],
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Ply_3d7dc7f72a",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362"
+    ]
+  },
+  "ReturnDeck": {
+    "lods": [
+      372,
+      230,
+      120
+    ],
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_EndGrain_2caf4469b7",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8"
+    ]
+  },
+  "ReturnWalk": {
+    "lods": [
+      96
+    ],
+    "hulls": 4,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay"
+    ]
+  },
+  "ReturnCatenary": {
+    "lods": [
+      240,
+      148,
+      76
+    ],
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron"
+    ]
+  },
+  "BankDeck": {
+    "lods": [
+      3060,
+      1898,
+      980
+    ],
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_EndGrain_2caf4469b7",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8"
+    ]
+  },
+  "BankWalk": {
+    "lods": [
+      96
+    ],
+    "hulls": 4,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay"
+    ]
+  },
+  "BankSpan": {
+    "lods": [
+      25188,
+      15616,
+      8060
+    ],
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Green_1a109c666b"
+    ]
+  },
+  "BankCatenary": {
+    "lods": [
+      472,
+      292,
+      152
+    ],
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Porcelain_cb89a4db97"
+    ]
+  },
+  "ChannelDeck": {
+    "lods": [
+      3636,
+      2254,
+      1164
+    ],
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_EndGrain_2caf4469b7",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8"
+    ]
+  },
+  "ChannelWalk": {
+    "lods": [
+      96
+    ],
+    "hulls": 4,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay"
+    ]
+  },
+  "ChannelSpan": {
+    "lods": [
+      29064,
+      18020,
+      9300
+    ],
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Green_1a109c666b"
+    ]
+  },
+  "ChannelCatenary": {
+    "lods": [
+      472,
+      292,
+      152
+    ],
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Porcelain_cb89a4db97"
+    ]
+  },
+  "HeelDeck": {
+    "lods": [
+      756,
+      468,
+      242
+    ],
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_EndGrain_2caf4469b7",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8"
+    ]
+  },
+  "HeelWalk": {
+    "lods": [
+      96
+    ],
+    "hulls": 4,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay"
+    ]
+  },
+  "HeelCatenary": {
+    "lods": [
+      356,
+      220,
+      114
+    ],
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Porcelain_cb89a4db97"
+    ]
+  },
+  "Leaf": {
+    "lods": [
+      29292,
+      18162,
+      9374
+    ],
+    "hulls": 5,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Green_1a109c666b",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Plank_6c11e2c12d",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Polished_7b7d05a2e8",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay"
+    ]
+  },
+  "Abutment": {
+    "lods": [
+      252,
+      156,
+      80
+    ],
+    "hulls": 3,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay"
+    ]
+  },
+  "Pier": {
+    "lods": [
+      1184,
+      734,
+      378
+    ],
+    "hulls": 1,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay"
+    ]
+  },
+  "Caisson": {
+    "lods": [
+      3776,
+      2342,
+      1208
+    ],
+    "hulls": 7,
+    "materials": [
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Oak_09638de508",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Ply_3d7dc7f72a",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Post_a058cc1362",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Quay"
+    ]
+  },
+  "Drive": {
+    "lods": [
+      1528,
+      948,
+      488
+    ],
+    "hulls": 0,
+    "materials": [
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+      "/Game/Environment/PalaceArt/PalaceBridge/Materials/MI_PB17_Edge_a5e70d708b",
+      "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron"
+    ]
+  }
+}

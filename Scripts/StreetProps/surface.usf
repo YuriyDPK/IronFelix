@@ -1,0 +1,25 @@
+// SP17 opaque atlas, mask channels = variation, roughness, metallic.
+float3 base = Texture2DSample(Colour,ColourSampler,SheetUV).rgb;
+float3 pack = Texture2DSample(Packed,PackedSampler,SheetUV).rgb;
+float2 bump = Texture2DSample(Bump,BumpSampler,SheetUV).rg*2-1;
+float3 n = normalize(Parameters.TangentToWorld[2]);
+float grain = pack.r;
+float3 pos = Location*.01;
+float2 projection = abs(n.z)>.65 ? pos.xy : float2(pos.x+.73*pos.y,pos.z);
+float2 mottlingUV = frac(projection*float2(.21,.24)+.19)*.232 + float2(.259,.509);
+float stain = (Texture2DSample(Packed,PackedSampler,mottlingUV).r-.5)*2.1;
+float weather = saturate(.62+1.24*(grain-.52)+.42*stain);
+float rust = saturate((grain-.5)*3.9+stain*.48)*Wear;
+float mud = Dirt*saturate(.95+stain*.57-grain*.77-n.z*.21);
+float cover = Snow*smoothstep(.26,.65,n.z+.49*(grain-.5)+.16*stain);
+float3 patina = lerp(base*.73+.034,float3(.196,.081,.039),pack.b);
+float3 c = lerp(base,patina,rust*.9);
+c=lerp(c,c*.57+float3(.041,.045,.045),Wear*weather*(1-pack.b));
+c=lerp(c,c*.095+float3(.019,.012,.008),mud);
+c*=1.0+(.42*grain-.21)*Wear;
+c=lerp(c,float3(.71,.79,.87)*(.91+.14*grain),cover);
+OutMetal=pack.b*(1-cover)*(1-mud)*(1-.9*rust);
+OutRough=lerp(clamp(pack.g+.21*rust+.24*mud,.16,.96),.87,cover);
+bump*=lerp(.81,.49,cover);
+OutNormal=float3(bump,sqrt(saturate(1-dot(bump,bump))));
+return c;

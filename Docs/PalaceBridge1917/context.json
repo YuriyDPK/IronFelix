@@ -1,0 +1,354 @@
+{
+  "PWinter": [
+    "/Game/Environment/Nevsky/Meshes/36170ee4b05b/SM_Nev_PWinter",
+    [
+      55228.856632773684,
+      -5461.5950962942,
+      0.0
+    ]
+  ],
+  "PAdmiralty": [
+    "/Game/Environment/Nevsky/Meshes/cb81de96f782/SM_Nev_PAdmiralty",
+    [
+      29386.89807541927,
+      -28650.010615136296,
+      0.0
+    ]
+  ],
+  "PGuard": [
+    "/Game/Environment/Nevsky/Meshes/bcab9e3a4a8c/SM_Nev_PGuard",
+    [
+      43658.317559630916,
+      6652.364128774731,
+      0.0
+    ]
+  ],
+  "PStaffWest": [
+    "/Game/Environment/Nevsky/Meshes/36ebd3c6b4c9/SM_Nev_PStaffWest",
+    [
+      7734.383762256339,
+      -1891.428394325483,
+      0.0
+    ]
+  ],
+  "PStaffEast": [
+    "/Game/Environment/Nevsky/Meshes/6c82cd5d77e4/SM_Nev_PStaffEast",
+    [
+      16774.991210375003,
+      9533.27944808,
+      0.0
+    ]
+  ],
+  "PStaffReturn": [
+    "/Game/Environment/Nevsky/Meshes/64ed578c1d95/SM_Nev_PStaffReturn",
+    [
+      7403.113092320617,
+      -16158.50270965478,
+      0.0
+    ]
+  ],
+  "PArch": [
+    "/Game/Environment/Nevsky/Meshes/2e54a5171708/SM_Nev_PArch",
+    [
+      16002.957210897644,
+      10124.805383477784,
+      0.0
+    ]
+  ],
+  "PGarden": [
+    "/Game/Environment/Nevsky/Meshes/f3f6c66a021f/SM_Nev_PGarden",
+    [
+      5445.631854544104,
+      -44336.38566352443,
+      0.0
+    ]
+  ],
+  "PSmall": [
+    "/Game/Environment/Nevsky/Meshes/080769c0f13a/SM_Nev_PSmall",
+    [
+      58154.6368639248,
+      -2489.6120320653354,
+      0.0
+    ]
+  ],
+  "POld": [
+    "/Game/Environment/Nevsky/Meshes/086576b74287/SM_Nev_POld",
+    [
+      63930.77128004467,
+      7437.436756780615,
+      0.0
+    ]
+  ],
+  "PNew": [
+    "/Game/Environment/Nevsky/Meshes/fce90d6d5e9f/SM_Nev_PNew",
+    [
+      48227.23288692176,
+      5747.5974800736485,
+      0.0
+    ]
+  ],
+  "PAlexander": [
+    "/Game/Environment/Nevsky/Meshes/23359f21509e/SM_Nev_PAlexander",
+    [
+      25911.259758633547,
+      792.7459502939108,
+      0.0
+    ]
+  ],
+  "I01": [
+    "/Game/Environment/Nevsky/Meshes/9ef2ed999aab/SM_Nev_I01",
+    [
+      -28634.631968086076,
+      -53111.910877431845,
+      0.0
+    ]
+  ],
+  "FExtVAcademy": [
+    "/Game/Environment/Nevsky/Meshes/94632a324fd2/SM_Nev_FExtVAcademy",
+    [
+      43307.39981298251,
+      -74976.28813885269,
+      0
+    ]
+  ],
+  "FExtVCollegia": [
+    "/Game/Environment/Nevsky/Meshes/3b41c0e52e78/SM_Nev_FExtVCollegia",
+    [
+      54828.73981298253,
+      -89698.7281388527,
+      0
+    ]
+  ],
+  "FExtVCustoms": [
+    "/Game/Environment/Nevsky/Meshes/f0c06b56c15c/SM_Nev_FExtVCustoms",
+    [
+      90529.23981298252,
+      -82758.37813885268,
+      0
+    ]
+  ],
+  "FExtVExchange": [
+    "/Game/Environment/Nevsky/Meshes/ad4fe4794cbb/SM_Nev_FExtVExchange",
+    [
+      70844.66981298251,
+      -64991.33813885269,
+      0
+    ]
+  ],
+  "FExtVKunstkamera": [
+    "/Game/Environment/Nevsky/Meshes/e7d5c0436b6a/SM_Nev_FExtVKunstkamera",
+    [
+      52009.519812982515,
+      -65339.13813885269,
+      0
+    ]
+  ],
+  "FExtVWarehouseNorth": [
+    "/Game/Environment/Nevsky/Meshes/7da4bb11860d/SM_Nev_FExtVWarehouseNorth",
+    [
+      82041.51981298253,
+      -65108.438138852696,
+      0
+    ]
+  ],
+  "FExtVWarehouseSouth": [
+    "/Game/Environment/Nevsky/Meshes/6e2991bd9bca/SM_Nev_FExtVWarehouseSouth",
+    [
+      71573.40981298251,
+      -56095.98813885271,
+      0
+    ]
+  ],
+  "FExtVr1579977": [
+    "/Game/Environment/Nevsky/Meshes/be4f68951a0c/SM_Nev_FExtVr1579977",
+    [
+      71642.83981298252,
+      -83048.9381388527,
+      0
+    ]
+  ],
+  "FExtVBlock12_8": [
+    "/Game/Environment/Nevsky/Meshes/4b99cc1f2f19/SM_Nev_FExtVBlock12_8",
+    [
+      45948.51981298252,
+      -91632.3281388527,
+      0
+    ]
+  ],
+  "FExtVBlock12_11": [
+    "/Game/Environment/Nevsky/Meshes/48eb506f2ddc/SM_Nev_FExtVBlock12_11",
+    [
+      72018.98981298252,
+      -92761.87813885268,
+      0
+    ]
+  ],
+  "FExtVBlock13_10": [
+    "/Game/Environment/Nevsky/Meshes/23151ec65e42/SM_Nev_FExtVBlock13_10",
+    [
+      70899.63981298252,
+      -82568.3681388527,
+      0
+    ]
+  ],
+  "FExtVBlock14_10": [
+    "/Game/Environment/Nevsky/Meshes/5fb3bacf805e/SM_Nev_FExtVBlock14_10",
+    [
+      68177.53981298252,
+      -73590.2081388527,
+      0
+    ]
+  ],
+  "FExtVBlock14_9": [
+    "/Game/Environment/Nevsky/Meshes/65eff75b8b50/SM_Nev_FExtVBlock14_9",
+    [
+      56216.20981298252,
+      -72119.61813885269,
+      0
+    ]
+  ],
+  "FExtVBlock15_9": [
+    "/Game/Environment/Nevsky/Meshes/329406b7c528/SM_Nev_FExtVBlock15_9",
+    [
+      56221.99981298252,
+      -65501.828138852696,
+      0
+    ]
+  ],
+  "FExtVBlock12_10": [
+    "/Game/Environment/Nevsky/Meshes/b7ecd95d0017/SM_Nev_FExtVBlock12_10",
+    [
+      63046.54981298253,
+      -101021.9181388527,
+      0
+    ]
+  ],
+  "FExtVw28566717": [
+    "/Game/Environment/Nevsky/Meshes/09e73a726138/SM_Nev_FExtVw28566717",
+    [
+      82041.51981298253,
+      -65108.438138852696,
+      0
+    ]
+  ],
+  "FExtVBlock13_12": [
+    "/Game/Environment/Nevsky/Meshes/e97b7234d6f8/SM_Nev_FExtVBlock13_12",
+    [
+      86381.99981298253,
+      -79733.5681388527,
+      0
+    ]
+  ],
+  "FExtVBlock15_10": [
+    "/Game/Environment/Nevsky/Meshes/e09656cc8294/SM_Nev_FExtVBlock15_10",
+    [
+      63882.209812982524,
+      -61931.2881388527,
+      0
+    ]
+  ],
+  "FExtVBlock13_8": [
+    "/Game/Environment/Nevsky/Meshes/c419a34f8289/SM_Nev_FExtVBlock13_8",
+    [
+      38055.89981298252,
+      -84314.2181388527,
+      0
+    ]
+  ],
+  "FExtVBlock14_11": [
+    "/Game/Environment/Nevsky/Meshes/629e65b28d70/SM_Nev_FExtVBlock14_11",
+    [
+      72228.60981298251,
+      -74601.3181388527,
+      0
+    ]
+  ],
+  "FPadExtVN3_0": [
+    "/Game/Environment/Nevsky/Meshes/bb3a4e365d4d/SM_Nev_FPadExtVN3_0",
+    [
+      19931.25981298252,
+      -82865.44813885269,
+      0
+    ]
+  ],
+  "FPadExtVN3_1": [
+    "/Game/Environment/Nevsky/Meshes/d715b3e1e3a1/SM_Nev_FPadExtVN3_1",
+    [
+      45531.25981298252,
+      -82865.4481388527,
+      0
+    ]
+  ],
+  "FPadExtVN3_2": [
+    "/Game/Environment/Nevsky/Meshes/d71e3c32f80c/SM_Nev_FPadExtVN3_2",
+    [
+      71131.25981298252,
+      -82865.44813885269,
+      0
+    ]
+  ],
+  "FPadExtVN3_3": [
+    "/Game/Environment/Nevsky/Meshes/3783675ec83d/SM_Nev_FPadExtVN3_3",
+    [
+      96731.25981298252,
+      -82865.44813885269,
+      0
+    ]
+  ],
+  "FPadExtVN2_1": [
+    "/Game/Environment/Nevsky/Meshes/74f1883bcf04/SM_Nev_FPadExtVN2_1",
+    [
+      45531.25981298252,
+      -57265.448138852684,
+      0
+    ]
+  ],
+  "FPadExtVN2_2": [
+    "/Game/Environment/Nevsky/Meshes/9fe3f168ee0c/SM_Nev_FPadExtVN2_2",
+    [
+      71131.25981298252,
+      -57265.4481388527,
+      0
+    ]
+  ],
+  "FPadExtVN2_3": [
+    "/Game/Environment/Nevsky/Meshes/cfb196b5149e/SM_Nev_FPadExtVN2_3",
+    [
+      96731.2598129825,
+      -57265.4481388527,
+      0
+    ]
+  ],
+  "FPadExtVN1_2": [
+    "/Game/Environment/Nevsky/Meshes/2faa53958cb9/SM_Nev_FPadExtVN1_2",
+    [
+      71131.25981298252,
+      -31665.448138852695,
+      0
+    ]
+  ],
+  "FExtVSpit": [
+    "/Game/Environment/Nevsky/Meshes/2ef7f4346d02/SM_Nev_FExtVSpit",
+    [
+      80631.2598129825,
+      -54365.4481388527,
+      0
+    ]
+  ],
+  "PQuay": [
+    "/Game/Environment/Nevsky/Meshes/092aa0bc15ea/SM_Nev_PQuay",
+    [
+      26789.4730430797,
+      -14218.443447652982,
+      0
+    ]
+  ],
+  "FStreetExtVWater": [
+    "/Game/Environment/Nevsky/Meshes/54668369fbe2/SM_Nev_FStreetExtVWater",
+    [
+      51231.25981298252,
+      -110665.4481388527,
+      0
+    ]
+  ]
+}

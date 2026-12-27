@@ -453,6 +453,30 @@ def build(include_castle=True, collect=None):
                 poly(line_en(pier),monument)
             for title,pos in extension.PLACES:
                 label(en_point(*pos),title,'Декабрь 1917 года. Реконструкция, размеры ориентировочные.')
+    if latest=='X':
+        # The boulevard joins Senate at its bend. Keep all previously issued street IDs.
+        city = root / 'Docs/Historical/FullCity'
+        if (city / 'Streets.json').exists():
+            sheets = json.loads((city / 'Streets.json').read_text())
+            district = json.loads((city / 'SD17.json').read_text())
+            vector = lambda coords: [en_point(*p) for p in coords]
+            boulevard = sheets['roads']['Guards']
+            line = vector(boulevard['axis'])
+            stroke(line, boulevard['width']/2, street)
+            for a,b in zip(line,line[1:]):
+                roads.append([boulevard['name'],*project(a),*project(b)])
+            for key in district['new_lots']:
+                lot = district['lots'][key]
+                if key=='SD17Peter':
+                    x,y=lot['center_en']
+                    poly(vector([(x-5,y-3),(x+5,y-3),(x+5,y+3),(x-5,y+3)]),monument)
+                    label(en_point(x,y),'Медный всадник','Памятник Петру I на Сенатской площади.')
+                    continue
+                outer,*holes=map(vector,lot['rings_en'])
+                poly(outer,block)
+                stroke(outer+[outer[0]],.54,edge)
+                for hole in holes:poly(hole,court)
+                for passage in lot['passages']:stroke(vector(passage['en']),passage['width']/2,street)
     if collect is not None:
         return points, roads
     out=root/'Saved/Interface'

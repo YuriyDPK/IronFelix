@@ -1,0 +1,130 @@
+{
+  "03": {
+    "guid": "C3FA4357954BEC36F774CB91EC4FF843",
+    "path": "/Game/Environment/Nevsky/Meshes/ea0d61872f06/SM_Nev_03"
+  },
+  "04": {
+    "guid": "E53714615A4153AA5B789FBD274E21EF",
+    "path": "/Game/Environment/Nevsky/Meshes/86f78ee07871/SM_Nev_04"
+  },
+  "05": {
+    "guid": "1DF5DD757D455AF4FF4208874A55D2C2",
+    "path": "/Game/Environment/Nevsky/Meshes/c92e71c7868c/SM_Nev_05"
+  },
+  "06": {
+    "guid": "6E7E62EBFA44AB72B7061E9524577884",
+    "path": "/Game/Environment/Nevsky/Meshes/c61d062b8d49/SM_Nev_06"
+  },
+  "07-09": {
+    "guid": "10CC98A0FF4570B416E22EBE538078AD",
+    "path": "/Game/Environment/Nevsky/Meshes/bbb4024067fc/SM_Nev_07_09"
+  },
+  "08": {
+    "guid": "5F70D41F8D46D7A648C55793FF838D74",
+    "path": "/Game/Environment/Nevsky/Meshes/6c26cf24c70c/SM_Nev_08"
+  },
+  "10": {
+    "guid": "B7E876BBC146FB837A36819F5BE56068",
+    "path": "/Game/Environment/Nevsky/Meshes/7f074ae007cc/SM_Nev_10"
+  },
+  "11": {
+    "guid": "EF48026B4E4B5679AC73F382BE331DCC",
+    "path": "/Game/Environment/Nevsky/Meshes/4bf570694126/SM_Nev_11"
+  },
+  "12": {
+    "guid": "09E0CE40474709FAB7B56EB423BD7668",
+    "path": "/Game/Environment/Nevsky/Meshes/db7b275699bb/SM_Nev_12"
+  },
+  "13": {
+    "guid": "160D9F7F144E9E02DE65009A2DCA4FA4",
+    "path": "/Game/Environment/Nevsky/Meshes/346cd1d31cac/SM_Nev_13"
+  },
+  "15": {
+    "guid": "42B7CA43584C933032269B90BDD637DC",
+    "path": "/Game/Environment/Nevsky/Meshes/8ae1841b4046/SM_Nev_15"
+  },
+  "16": {
+    "guid": "FE603199284AEBD801E7C1855C164B12",
+    "path": "/Game/Environment/Nevsky/Meshes/e250ebf4e565/SM_Nev_16"
+  },
+  "18": {
+    "guid": "8B9C397B6349B7A56B9E79B560D4DBAC",
+    "path": "/Game/Environment/Nevsky/Meshes/a0905fbf62de/SM_Nev_18"
+  },
+  "FExtTBlock42_7": {
+    "guid": "C09399C18C4789A00177EDA13396E18B",
+    "path": "/Game/Environment/Nevsky/Meshes/7afaf40a99b2/SM_Nev_FExtTBlock42_7"
+  },
+  "FExtTCathedral": {
+    "guid": "5E4254FD7843E0AA25ACBF95AC863FA9",
+    "path": "/Game/Environment/Nevsky/Meshes/fd891a71068e/SM_Nev_FExtTCathedral"
+  },
+  "FExtTConvent": {
+    "guid": "5693AC9E80417F4E6E7BCF96720229DE",
+    "path": "/Game/Environment/Nevsky/Meshes/cf72b932665f/SM_Nev_FExtTConvent"
+  },
+  "FExtTInstitute": {
+    "guid": "48608A7B0D4EB738538B49BFA418BA35",
+    "path": "/Game/Environment/Nevsky/Meshes/0ac0d1560501/SM_Nev_FExtTInstitute"
+  },
+  "FExtXBlock10_9": {
+    "guid": "DFE02EF0704E1198F673578710790F87",
+    "path": "/Game/Environment/Nevsky/Meshes/013ec9412924/SM_Nev_FExtXBlock10_9"
+  },
+  "FExtXBlockN12_N26": {
+    "guid": "51FB85851F422F705691EE9C030A846B",
+    "path": "/Game/Environment/Nevsky/Meshes/536988779942/SM_Nev_FExtXBlockN12_N26"
+  },
+  "FExtXBlockN12_N27": {
+    "guid": "E65479ABB7469FC07A7C8783083879E4",
+    "path": "/Game/Environment/Nevsky/Meshes/39b247d23d63/SM_Nev_FExtXBlockN12_N27"
+  },
+  "FExtXBlockN13_N27": {
+    "guid": "2984693B8445F81ACA8FCF9EF3808656",
+    "path": "/Game/Environment/Nevsky/Meshes/642c47f5b666/SM_Nev_FExtXBlockN13_N27"
+  },
+  "FExtXBlockN14_N26": {
+    "guid": "DCCA26AC4242A9AA14A16A94F026FACD",
+    "path": "/Game/Environment/Nevsky/Meshes/2e65a760d789/SM_Nev_FExtXBlockN14_N26"
+  },
+  "FExtXBlockN14_N27": {
+    "guid": "184B8EC145426EBAB0CDFE8F81DADAE6",
+    "path": "/Game/Environment/Nevsky/Meshes/65eda033b887/SM_Nev_FExtXBlockN14_N27"
+  },
+  "FExtXBlockN15_N25": {
+    "guid": "E6475111274F1D3636845E8344FFDE18",
+    "path": "/Game/Environment/Nevsky/Meshes/f06f78be0a44/SM_Nev_FExtXBlockN15_N25"
+  },
+  "FExtXBlockN15_N26": {
+    "guid": "95EEE506D0493483922ECAB842742E83",
+    "path": "/Game/Environment/Nevsky/Meshes/e7e7bad39020/SM_Nev_FExtXBlockN15_N26"
+  },
+  "FExtXBlockN16_N25": {
+    "guid": "340599A906422836C4A9F6AAE602C50A",
+    "path": "/Game/Environment/Nevsky/Meshes/0056993362ef/SM_Nev_FExtXBlockN16_N25"
+  },
+  "FExtXBlockN16_N27": {
+    "guid": "74B30DAA3941BBCF21B3D493E08A6E5B",
+    "path": "/Game/Environment/Nevsky/Meshes/550113071f7b/SM_Nev_FExtXBlockN16_N27"
+  },
+  "FExtXFinland": {
+    "guid": "FBF70E467347288E2CF6229B1974E432",
+    "path": "/Game/Environment/Nevsky/Meshes/43495146cb9b/SM_Nev_FExtXFinland"
+  },
+  "FExtXWorks": {
+    "guid": "815AC5762644E6329E9532A5EF9677F8",
+    "path": "/Game/Environment/Nevsky/Meshes/260a21baf16d/SM_Nev_FExtXWorks"
+  },
+  "FPadExtX4_4": {
+    "guid": "77BDEC75D84BF25F6410ACAC6F85F7D3",
+    "path": "/Game/Environment/Nevsky/Meshes/ade69c83bfed/SM_Nev_FPadExtX4_4"
+  },
+  "FPadExtXN6_N12": {
+    "guid": "08656C4DFB4C73F9AAFAA5BF910EAB65",
+    "path": "/Game/Environment/Nevsky/Meshes/eff041348364/SM_Nev_FPadExtXN6_N12"
+  },
+  "FPadExtXN7_N12": {
+    "guid": "27D7FB2AD64F0CA3DBBCA49C2186755A",
+    "path": "/Game/Environment/Nevsky/Meshes/13225509e60b/SM_Nev_FPadExtXN7_N12"
+  }
+}

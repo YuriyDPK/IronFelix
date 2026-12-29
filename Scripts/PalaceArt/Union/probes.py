@@ -44,6 +44,15 @@ def probe():
         total += steps
         results[key] = dict(points=steps, length_cm=round(length, 1), issues=issues)
     walls = [k for k, (a, b) in plan["blocks"].items() if not test(a, b, 42)]
+    for key, (a, b) in plan.get("rays", {}).items():
+        hit = test(a, b)
+        expected = key.rsplit("_", 1)[0] if key.startswith("KC17") else key.rstrip("NS")
+        if (
+            not hit
+            or not describe(hit).startswith(expected + "_")
+            and describe(hit) != expected
+        ):
+            walls.append([key, describe(hit) if hit else "miss"])
     stairs = [
         (k, i)
         for k, line in plan["stairs"].items()

@@ -1,0 +1,522 @@
+[
+  {
+    "label": "PF17_watchman_01",
+    "role": "watchman",
+    "target": "Entrance",
+    "stance": "work anchor",
+    "mesh": "/Game/Characters/Petrograd1917/P10/SK_Street_P10",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P10_Patrol",
+    "scale": 0.9368418795514849,
+    "height": 178,
+    "pavement": [
+      [
+        -600482.10096,
+        -291730.61286,
+        12.0
+      ]
+    ],
+    "pace": 112,
+    "dwell": 5,
+    "start_seconds": 1.7,
+    "stride_length": 143.91,
+    "look_yaw": 110.71591249377875,
+    "facing_offset": -90.0,
+    "sole_offset": -2.079788972604297,
+    "stance_lift": 5.099230350398732
+  },
+  {
+    "label": "PF17_clerk_02",
+    "role": "clerk",
+    "target": "Office",
+    "stance": "lane",
+    "mesh": "/Game/Characters/Petrograd1917/P22/SK_Street_P22",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P22_Leisure",
+    "scale": 0.9526317319579648,
+    "height": 181,
+    "pavement": [
+      [
+        -602574.10389,
+        -296656.5771,
+        12.0
+      ],
+      [
+        -601905.1129,
+        -298110.00444,
+        12.0
+      ]
+    ],
+    "pace": 127,
+    "dwell": 3.1,
+    "start_seconds": 7.131,
+    "stride_length": 133.54,
+    "look_yaw": -90,
+    "facing_offset": -90.0,
+    "sole_offset": -1.2422317784731862,
+    "stance_lift": 4.190626988883087
+  },
+  {
+    "label": "PF17_porter_03",
+    "role": "porter",
+    "target": "Cart",
+    "stance": "lane",
+    "mesh": "/Game/Characters/Petrograd1917/P03/SK_Street_P03",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P03_Brisk",
+    "scale": 0.9105265351610369,
+    "height": 173,
+    "pavement": [
+      [
+        -598291.71047,
+        -295676.21667,
+        12.0
+      ],
+      [
+        -597288.22397,
+        -297856.35769,
+        12.0
+      ]
+    ],
+    "pace": 149,
+    "dwell": 2.1,
+    "start_seconds": 3.4619999999999997,
+    "stride_length": 144.28,
+    "look_yaw": 90,
+    "facing_offset": -90.0,
+    "sole_offset": -1.9075530911623724,
+    "stance_lift": 4.620011639407101
+  },
+  {
+    "label": "PF17_foreman_04",
+    "role": "foreman",
+    "target": "Machine",
+    "stance": "lane",
+    "mesh": "/Game/Characters/Petrograd1917/P12/SK_Street_P12",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P12_Leisure",
+    "scale": 0.9473684210526315,
+    "height": 180,
+    "pavement": [
+      [
+        -596569.94669,
+        -300277.86089,
+        18.0
+      ],
+      [
+        -595482.83632,
+        -302639.68032,
+        18.0
+      ]
+    ],
+    "pace": 124,
+    "dwell": 3.8,
+    "start_seconds": 4.393000000000001,
+    "stride_length": 130.68,
+    "look_yaw": 90,
+    "facing_offset": -90.0,
+    "sole_offset": -2.057684210526316,
+    "stance_lift": 5.411368421052631
+  },
+  {
+    "label": "PF17_turner_05",
+    "role": "turner",
+    "target": "Lathe",
+    "stance": "work anchor",
+    "mesh": "/Game/Characters/Petrograd1917/P15/SK_Street_P15",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P15_Brisk",
+    "scale": 0.9052633759982563,
+    "height": 172,
+    "pavement": [
+      [
+        -596898.64587,
+        -301173.32828,
+        18.0
+      ]
+    ],
+    "pace": 144,
+    "dwell": 2.6,
+    "start_seconds": 10.524,
+    "stride_length": 144.61,
+    "look_yaw": -155.28408750622125,
+    "facing_offset": -90.0,
+    "sole_offset": -1.5470951095810201,
+    "stance_lift": 4.499158978711335
+  },
+  {
+    "label": "PF17_turner_06",
+    "role": "turner",
+    "target": "Lathe",
+    "stance": "work anchor",
+    "mesh": "/Game/Characters/Petrograd1917/P03/SK_Street_P03",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P03_Brisk",
+    "scale": 0.9105265351610369,
+    "height": 173,
+    "pavement": [
+      [
+        -596411.4073,
+        -302241.45307,
+        18.0
+      ]
+    ],
+    "pace": 149,
+    "dwell": 2.1,
+    "start_seconds": 5.654999999999999,
+    "stride_length": 144.28,
+    "look_yaw": -155.28408750622125,
+    "facing_offset": -90.0,
+    "sole_offset": -1.9075530911623724,
+    "stance_lift": 4.620011639407101
+  },
+  {
+    "label": "PF17_operator_07",
+    "role": "operator",
+    "target": "Drill",
+    "stance": "work anchor",
+    "mesh": "/Game/Characters/Petrograd1917/P15/SK_Street_P15",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P15_Brisk",
+    "scale": 0.9052633759982563,
+    "height": 172,
+    "pavement": [
+      [
+        -594803.85301,
+        -304088.50836,
+        18.0
+      ]
+    ],
+    "pace": 144,
+    "dwell": 2.6,
+    "start_seconds": 11.986,
+    "stride_length": 144.61,
+    "look_yaw": 24.715912493778745,
+    "facing_offset": -90.0,
+    "sole_offset": -1.5470951095810201,
+    "stance_lift": 4.499158978711335
+  },
+  {
+    "label": "PF17_smith_08",
+    "role": "smith",
+    "target": "Hearth",
+    "stance": "work anchor",
+    "mesh": "/Game/Characters/Petrograd1917/P03/SK_Street_P03",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P03_Brisk",
+    "scale": 0.9105265351610369,
+    "height": 173,
+    "pavement": [
+      [
+        -588686.87203,
+        -297548.79019,
+        18.0
+      ]
+    ],
+    "pace": 149,
+    "dwell": 2.1,
+    "start_seconds": 7.117,
+    "stride_length": 144.28,
+    "look_yaw": 24.715912493778745,
+    "facing_offset": -90.0,
+    "sole_offset": -1.9075530911623724,
+    "stance_lift": 4.620011639407101
+  },
+  {
+    "label": "PF17_operator_09",
+    "role": "operator",
+    "target": "Press",
+    "stance": "work anchor",
+    "mesh": "/Game/Characters/Petrograd1917/P15/SK_Street_P15",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P15_Brisk",
+    "scale": 0.9052633759982563,
+    "height": 172,
+    "pavement": [
+      [
+        -589032.5772,
+        -298679.96035,
+        18.0
+      ]
+    ],
+    "pace": 144,
+    "dwell": 2.6,
+    "start_seconds": 13.448,
+    "stride_length": 144.61,
+    "look_yaw": -155.28408750622125,
+    "facing_offset": -90.0,
+    "sole_offset": -1.5470951095810201,
+    "stance_lift": 4.499158978711335
+  },
+  {
+    "label": "PF17_foreman_10",
+    "role": "foreman",
+    "target": "Smith",
+    "stance": "lane",
+    "mesh": "/Game/Characters/Petrograd1917/P12/SK_Street_P12",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P12_Leisure",
+    "scale": 0.9473684210526315,
+    "height": 180,
+    "pavement": [
+      [
+        -587586.75556,
+        -300436.33183,
+        18.0
+      ],
+      [
+        -588213.93462,
+        -299073.7437,
+        18.0
+      ]
+    ],
+    "pace": 124,
+    "dwell": 3.8,
+    "start_seconds": 8.779,
+    "stride_length": 130.68,
+    "look_yaw": -90,
+    "facing_offset": -90.0,
+    "sole_offset": -2.057684210526316,
+    "stance_lift": 5.411368421052631
+  },
+  {
+    "label": "PF17_moulder_11",
+    "role": "moulder",
+    "target": "Ladle",
+    "stance": "work anchor",
+    "mesh": "/Game/Characters/Petrograd1917/P15/SK_Street_P15",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P15_Brisk",
+    "scale": 0.9052633759982563,
+    "height": 172,
+    "pavement": [
+      [
+        -581211.93923,
+        -295002.07689,
+        18.0
+      ]
+    ],
+    "pace": 144,
+    "dwell": 2.6,
+    "start_seconds": 14.91,
+    "stride_length": 144.61,
+    "look_yaw": -155.28408750622125,
+    "facing_offset": -90.0,
+    "sole_offset": -1.5470951095810201,
+    "stance_lift": 4.499158978711335
+  },
+  {
+    "label": "PF17_moulder_12",
+    "role": "moulder",
+    "target": "Cupola",
+    "stance": "work anchor",
+    "mesh": "/Game/Characters/Petrograd1917/P03/SK_Street_P03",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P03_Brisk",
+    "scale": 0.9105265351610369,
+    "height": 173,
+    "pavement": [
+      [
+        -580514.14425,
+        -296630.49089,
+        18.0
+      ]
+    ],
+    "pace": 149,
+    "dwell": 2.1,
+    "start_seconds": 10.041,
+    "stride_length": 144.28,
+    "look_yaw": -155.28408750622125,
+    "facing_offset": -90.0,
+    "sole_offset": -1.9075530911623724,
+    "stance_lift": 4.620011639407101
+  },
+  {
+    "label": "PF17_porter_13",
+    "role": "porter",
+    "target": "Loading",
+    "stance": "lane",
+    "mesh": "/Game/Characters/Petrograd1917/P03/SK_Street_P03",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P03_Brisk",
+    "scale": 0.9105265351610369,
+    "height": 173,
+    "pavement": [
+      [
+        -584152.9576,
+        -303039.02133,
+        12.0
+      ],
+      [
+        -583149.47111,
+        -305219.16234,
+        12.0
+      ]
+    ],
+    "pace": 149,
+    "dwell": 2.1,
+    "start_seconds": 10.772,
+    "stride_length": 144.28,
+    "look_yaw": 90,
+    "facing_offset": -90.0,
+    "sole_offset": -1.9075530911623724,
+    "stance_lift": 4.620011639407101
+  },
+  {
+    "label": "PF17_watchman_14",
+    "role": "watchman",
+    "target": "Store",
+    "stance": "lane",
+    "mesh": "/Game/Characters/Petrograd1917/P10/SK_Street_P10",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P10_Patrol",
+    "scale": 0.9368418795514849,
+    "height": 178,
+    "pavement": [
+      [
+        -573964.37827,
+        -294716.57721,
+        12.0
+      ],
+      [
+        -573379.01114,
+        -295988.32614,
+        12.0
+      ]
+    ],
+    "pace": 112,
+    "dwell": 5,
+    "start_seconds": 11.203,
+    "stride_length": 143.91,
+    "look_yaw": 90,
+    "facing_offset": -90.0,
+    "sole_offset": -2.079788972604297,
+    "stance_lift": 5.099230350398732
+  },
+  {
+    "label": "PF17_clerk_15",
+    "role": "clerk",
+    "target": "Dispatch",
+    "stance": "lane",
+    "mesh": "/Game/Characters/Petrograd1917/P22/SK_Street_P22",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P22_Leisure",
+    "scale": 0.9526317319579648,
+    "height": 181,
+    "pavement": [
+      [
+        -572350.7335,
+        -287699.01705,
+        12.0
+      ],
+      [
+        -571347.247,
+        -289879.15807,
+        12.0
+      ]
+    ],
+    "pace": 127,
+    "dwell": 3.1,
+    "start_seconds": 16.634,
+    "stride_length": 133.54,
+    "look_yaw": 90,
+    "facing_offset": -90.0,
+    "sole_offset": -1.2422317784731862,
+    "stance_lift": 4.190626988883087
+  },
+  {
+    "label": "PF17_seller_16",
+    "role": "seller",
+    "target": "Counter",
+    "stance": "work anchor",
+    "mesh": "/Game/Characters/Petrograd1917/P22/SK_Street_P22",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P22_Leisure",
+    "scale": 0.9526317319579648,
+    "height": 181,
+    "pavement": [
+      [
+        -600657.8036,
+        -286709.06393,
+        12.0
+      ]
+    ],
+    "pace": 127,
+    "dwell": 3.1,
+    "start_seconds": 17.365000000000002,
+    "stride_length": 133.54,
+    "look_yaw": -65.28408750622125,
+    "facing_offset": -90.0,
+    "sole_offset": -1.2422317784731862,
+    "stance_lift": 4.190626988883087
+  },
+  {
+    "label": "PF17_buyer_17",
+    "role": "buyer",
+    "target": "Counter",
+    "stance": "work anchor",
+    "mesh": "/Game/Characters/Petrograd1917/P09/SK_Street_P09",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P09_Matron",
+    "scale": 0.873684421021573,
+    "height": 166,
+    "pavement": [
+      [
+        -601001.19801,
+        -287158.84752,
+        12.0
+      ]
+    ],
+    "pace": 101,
+    "dwell": 5.7,
+    "start_seconds": 15.495999999999999,
+    "stride_length": 94.79,
+    "look_yaw": 114.71591249377875,
+    "facing_offset": -90.0,
+    "sole_offset": -1.9954952176132725,
+    "stance_lift": 4.416474748264051
+  },
+  {
+    "label": "PF17_worker_18",
+    "role": "worker",
+    "target": "Court",
+    "stance": "lane",
+    "mesh": "/Game/Characters/Petrograd1917/P15/SK_Street_P15",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P15_Brisk",
+    "scale": 0.9052633759982563,
+    "height": 172,
+    "pavement": [
+      [
+        -603707.09639,
+        -284628.42978,
+        12.0
+      ],
+      [
+        -601526.95537,
+        -283624.94328,
+        12.0
+      ]
+    ],
+    "pace": 144,
+    "dwell": 2.6,
+    "start_seconds": 20.027,
+    "stride_length": 144.61,
+    "look_yaw": -90,
+    "facing_offset": -90.0,
+    "sole_offset": -1.5470951095810201,
+    "stance_lift": 4.499158978711335
+  },
+  {
+    "label": "PF17_porter_19",
+    "role": "porter",
+    "target": "Station",
+    "stance": "lane",
+    "mesh": "/Game/Characters/Petrograd1917/P03/SK_Street_P03",
+    "clip": "/Game/Characters/Petrograd1917/Cycles/A_P03_Brisk",
+    "scale": 0.9105265351610369,
+    "height": 173,
+    "pavement": [
+      [
+        -563497.8883,
+        -297604.93104,
+        12.0
+      ],
+      [
+        -562285.34212,
+        -300239.2681,
+        12.0
+      ]
+    ],
+    "pace": 149,
+    "dwell": 2.1,
+    "start_seconds": 15.158,
+    "stride_length": 144.28,
+    "look_yaw": -90,
+    "facing_offset": -90.0,
+    "sole_offset": -1.9075530911623724,
+    "stance_lift": 4.620011639407101
+  }
+]

@@ -61,6 +61,7 @@ public:
 	UPROPERTY(EditAnywhere, Category="Locomotion|Flight", meta=(ClampMin="1", Units="cm/s"))
 	float FlightSpeed = 5500.f;
 
+	void ApplyMovementMode();
 	bool IsInFlight() const { return bFlight; }
 
 protected:
@@ -76,7 +77,6 @@ private:
 	void ToggleWalk();
 	void StartSprint();
 	void StopSprint();
-	void ApplyMovementMode();
 	void CleanupInput();
 	void ToggleFlight();
 	void RestoreMovement();
@@ -85,7 +85,8 @@ private:
 	bool bArmCollision = true;
 	float SavedFlySpeed = 0.f;
 	float SavedAcceleration = 0.f;
-	uint32 FlightBinding = 0;
+	uint32 FlightBinding = 0, VaultBinding = 0;
+	UPROPERTY(Transient) TObjectPtr<UInputAction> VaultAction;
 	UPROPERTY(Transient)
 	TObjectPtr<UInputAction> FlightAction;
 

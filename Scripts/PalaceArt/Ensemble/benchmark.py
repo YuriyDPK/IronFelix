@@ -178,7 +178,7 @@ def capture(folder, cmds, shots, n, extra, *, cold_cache=False):
                     raise TimeoutError(folder)
                 state = load()
                 print(
-                    json.dumps(dict(elapsed=round(time.time() - t, 1), **state)),
+                    json.dumps(dict(start_unix=t, elapsed=round(time.time() - t, 1), **state)),
                     file=telemetry,
                     flush=True,
                 )

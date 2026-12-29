@@ -1,0 +1,6652 @@
+{
+  "code": "SB17",
+  "source": "ac7f5fc7ac392db936527429586149c2ea4050b5",
+  "epoch": "1917-12 OS",
+  "units": "UE cm, yaw degrees, scale XYZ. Geometry and UCX in Blender metres. Bounds enclose rotated local boxes.",
+  "demo": "/Game/Environment/PalaceArt/SaviorOnBlood/Demo/SB17_Church",
+  "source_levels": {
+    "Church": {
+      "level": "/Game/Environment/PalaceArt/SaviorOnBlood/Levels/LI_SB17_Church",
+      "zones": [
+        "C01"
+      ],
+      "groups": 22,
+      "instances": 57,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Sacristy": {
+      "level": "/Game/Environment/PalaceArt/SaviorOnBlood/Levels/LI_SB17_Sacristy",
+      "zones": [
+        "C06"
+      ],
+      "groups": 1,
+      "instances": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Fence": {
+      "level": "/Game/Environment/PalaceArt/SaviorOnBlood/Levels/LI_SB17_Fence",
+      "zones": [
+        "Garden",
+        "ReturnFence"
+      ],
+      "groups": 17,
+      "instances": 139,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "template": "/Game/Environment/PalaceArt/SaviorOnBlood/BP_SB17_Instances",
+  "dependent_on": "/Game/Environment/PalaceArt/M_PA_Masonry",
+  "published": false,
+  "source_anchor": {
+    "drawing_m": [
+      829.0,
+      -512.9
+    ],
+    "world_cm": [
+      37974.48098,
+      73610.33143,
+      0
+    ],
+    "yaw": 101.3
+  },
+  "legacy": {
+    "C01": {
+      "tag": "NEV_ID_C01",
+      "mesh": "SM_Nev_C01",
+      "pivot": [
+        37863.89,
+        73686.94,
+        0
+      ],
+      "keep_guid": true
+    },
+    "C06": {
+      "tag": "NEV_ID_C06",
+      "mesh": "SM_Nev_C06",
+      "pivot": [
+        47182.52,
+        75735.64,
+        0
+      ],
+      "keep_guid": true
+    },
+    "C03": {
+      "tag": "NEV_ID_C03",
+      "mesh": "SM_Nev_C03",
+      "pivot": [
+        36633.61,
+        94974.89,
+        0
+      ],
+      "keep_guid": true
+    }
+  },
+  "totals": {
+    "C01": {
+      "instances": 57,
+      "bounds_cm": {
+        "lo": [
+          36130.254,
+          70646.958,
+          0.0
+        ],
+        "hi": [
+          40323.322,
+          76917.615,
+          8098.772
+        ],
+        "size": [
+          4193.068,
+          6270.657,
+          8098.772
+        ]
+      },
+      "lod": [
+        328291,
+        157587,
+        55830
+      ],
+      "convex": 68
+    },
+    "ReturnFence": {
+      "instances": 25,
+      "bounds_cm": {
+        "lo": [
+          30586.662,
+          72825.054,
+          0
+        ],
+        "hi": [
+          52224.113,
+          82062.196,
+          569.782
+        ],
+        "size": [
+          21637.451,
+          9237.143,
+          569.782
+        ]
+      },
+      "lod": [
+        52904,
+        25398,
+        8998
+      ],
+      "convex": 25
+    },
+    "Garden": {
+      "instances": 114,
+      "bounds_cm": {
+        "lo": [
+          33180.175,
+          73482.941,
+          0
+        ],
+        "hi": [
+          49310.545,
+          81525.781,
+          761.038
+        ],
+        "size": [
+          16130.37,
+          8042.84,
+          761.038
+        ]
+      },
+      "lod": [
+        234548,
+        112600,
+        39890
+      ],
+      "convex": 112
+    },
+    "C06": {
+      "instances": 1,
+      "bounds_cm": {
+        "lo": [
+          46174.195,
+          74692.515,
+          0.0
+        ],
+        "hi": [
+          48197.806,
+          76743.971,
+          1702.637
+        ],
+        "size": [
+          2023.61,
+          2051.455,
+          1702.637
+        ]
+      },
+      "lod": [
+        12515,
+        6007,
+        2127
+      ],
+      "convex": 1
+    },
+    "Test": {
+      "instances": 1,
+      "bounds_cm": {
+        "lo": [
+          29191.158,
+          69228.363,
+          -35.0
+        ],
+        "hi": [
+          54234.519,
+          82423.229,
+          0.0
+        ],
+        "size": [
+          25043.36,
+          13194.866,
+          35.0
+        ]
+      },
+      "lod": [
+        36,
+        36,
+        36
+      ],
+      "convex": 3
+    }
+  },
+  "joins": {
+    "garden": {
+      "frame": "CI17.1",
+      "units": "UE cm",
+      "edge_range": "C03[0] 19..51 inclusive",
+      "points": [
+        [
+          52149.57928,
+          81987.66254,
+          16.5
+        ],
+        [
+          50125.13444,
+          81614.80816,
+          16.5
+        ],
+        [
+          49236.02864,
+          81451.26519,
+          16.5
+        ],
+        [
+          48649.97553,
+          81343.53848,
+          16.5
+        ],
+        [
+          45639.49339,
+          80789.26974,
+          16.5
+        ],
+        [
+          44818.29363,
+          80422.22849,
+          16.5
+        ],
+        [
+          44087.29811,
+          79909.26285,
+          16.5
+        ],
+        [
+          43698.35235,
+          79457.6944,
+          16.5
+        ],
+        [
+          43385.16258,
+          78988.21625,
+          16.5
+        ],
+        [
+          43101.98332,
+          78249.85012,
+          16.5
+        ],
+        [
+          42970.39856,
+          77794.29868,
+          16.5
+        ],
+        [
+          42897.86206,
+          77335.93689,
+          16.5
+        ],
+        [
+          42884.37611,
+          76887.0611,
+          16.5
+        ],
+        [
+          42912.11185,
+          76432.58617,
+          16.5
+        ],
+        [
+          43105.71094,
+          75432.48269,
+          16.5
+        ],
+        [
+          42200.99663,
+          75218.61523,
+          16.5
+        ],
+        [
+          41938.31628,
+          76195.26041,
+          16.5
+        ],
+        [
+          41468.36149,
+          76975.19208,
+          16.5
+        ],
+        [
+          40856.88905,
+          77648.95098,
+          16.5
+        ],
+        [
+          40125.05835,
+          78189.70002,
+          16.5
+        ],
+        [
+          39340.84557,
+          78656.11793,
+          16.5
+        ],
+        [
+          38442.94893,
+          78954.30578,
+          16.5
+        ],
+        [
+          37474.81305,
+          79060.21498,
+          16.5
+        ],
+        [
+          36907.72562,
+          79044.71185,
+          16.5
+        ],
+        [
+          36265.96111,
+          78908.48329,
+          16.5
+        ],
+        [
+          35668.72546,
+          78638.63783,
+          16.5
+        ],
+        [
+          34822.96094,
+          78056.36881,
+          16.5
+        ],
+        [
+          34158.75042,
+          77292.92801,
+          16.5
+        ],
+        [
+          33711.80316,
+          76568.00054,
+          16.5
+        ],
+        [
+          33380.70353,
+          75755.277,
+          16.5
+        ],
+        [
+          33247.89669,
+          74860.32623,
+          16.5
+        ],
+        [
+          33298.93089,
+          74010.60824,
+          16.5
+        ],
+        [
+          33400.1852,
+          73488.46222,
+          16.5
+        ],
+        [
+          30662.66436,
+          72901.05639,
+          16.5
+        ]
+      ],
+      "gate": [
+        42653.35379,
+        75325.54896,
+        16.5
+      ],
+      "axis_gate": [
+        36907.72562,
+        79044.71185,
+        16.5
+      ],
+      "parland_candidate": [
+        21,
+        51
+      ],
+      "length_m": 257.0033488924093,
+      "excluded": [
+        "C02",
+        "C04",
+        "C05",
+        "CCourt",
+        "CTrees",
+        "CPond",
+        "CEast",
+        "CWest",
+        "CWater"
+      ],
+      "handoff": "MP17 owns garden surface. Never combine with legacy C03 railing."
+    },
+    "bank_right_2_20": [
+      [
+        34949.23265,
+        70712.0137,
+        0
+      ],
+      [
+        35595.45117,
+        70846.5793,
+        0
+      ],
+      [
+        35625.49183,
+        70680.54595,
+        0
+      ],
+      [
+        35814.89676,
+        70704.53697,
+        0
+      ],
+      [
+        36008.73728,
+        70644.11741,
+        0
+      ],
+      [
+        36145.73292,
+        70474.14435,
+        0
+      ],
+      [
+        36199.15899,
+        70264.50216,
+        0
+      ],
+      [
+        40697.05648,
+        71189.68988,
+        0
+      ],
+      [
+        40688.19695,
+        71409.38111,
+        0
+      ],
+      [
+        40751.73692,
+        71554.70727,
+        0
+      ],
+      [
+        40880.99666,
+        71647.47046,
+        0
+      ],
+      [
+        41062.60681,
+        71687.67413,
+        0
+      ],
+      [
+        41021.44883,
+        71947.06182,
+        0
+      ],
+      [
+        42141.18852,
+        72177.65542,
+        0
+      ],
+      [
+        43274.2962,
+        72400.4183,
+        0
+      ],
+      [
+        44370.63793,
+        72624.30636,
+        0
+      ],
+      [
+        45053.62355,
+        72763.32773,
+        0
+      ],
+      [
+        46767.21588,
+        73112.83538,
+        0
+      ],
+      [
+        53340.8151,
+        74444.38276,
+        0
+      ]
+    ],
+    "bank_8_9": [
+      [
+        36199.15899,
+        70264.50216,
+        0
+      ],
+      [
+        40697.05648,
+        71189.68988,
+        0
+      ]
+    ],
+    "routes": {
+      "Circuit": [
+        [
+          36504.62184,
+          70397.0272,
+          0
+        ],
+        [
+          35257.81652,
+          76636.67827,
+          0
+        ],
+        [
+          39319.52244,
+          77448.2872,
+          0
+        ],
+        [
+          40566.32775,
+          71208.63613,
+          0
+        ],
+        [
+          36504.62184,
+          70397.0272,
+          0
+        ]
+      ],
+      "Clergy": [
+        [
+          37290.62894,
+          77032.67659,
+          0
+        ],
+        [
+          37339.22359,
+          76789.48416,
+          15.5
+        ],
+        [
+          37343.5344,
+          76767.91064,
+          31.0
+        ]
+      ],
+      "QuayS": [
+        [
+          36292.02381,
+          71481.39018,
+          0
+        ],
+        [
+          36433.23232,
+          71509.60643,
+          0
+        ],
+        [
+          36503.34627,
+          71523.61658,
+          23.0
+        ],
+        [
+          36576.40206,
+          71538.21457,
+          46.5
+        ],
+        [
+          36674.46352,
+          71557.80918,
+          91.0
+        ],
+        [
+          36689.17274,
+          71560.74837,
+          96.0
+        ],
+        [
+          36811.74958,
+          71585.24164,
+          96.0
+        ],
+        [
+          36958.84177,
+          71614.63356,
+          96.0
+        ],
+        [
+          37115.74012,
+          71645.98495,
+          96.0
+        ]
+      ],
+      "WestS": [
+        [
+          37153.21858,
+          70631.66578,
+          0
+        ],
+        [
+          37125.00234,
+          70772.87429,
+          0
+        ],
+        [
+          37110.99219,
+          70842.98824,
+          23.0
+        ],
+        [
+          37096.3942,
+          70916.04403,
+          46.5
+        ],
+        [
+          37076.79959,
+          71014.1055,
+          91.0
+        ],
+        [
+          37073.86039,
+          71028.81472,
+          96.0
+        ],
+        [
+          37049.36713,
+          71151.39155,
+          96.0
+        ],
+        [
+          37019.9752,
+          71298.48375,
+          96.0
+        ],
+        [
+          36988.62382,
+          71455.3821,
+          96.0
+        ]
+      ],
+      "QuayN": [
+        [
+          40345.88481,
+          72291.43155,
+          0
+        ],
+        [
+          40204.67629,
+          72263.2153,
+          0
+        ],
+        [
+          40134.56235,
+          72249.20515,
+          23.0
+        ],
+        [
+          40061.50655,
+          72234.60716,
+          46.5
+        ],
+        [
+          39963.44509,
+          72215.01255,
+          91.0
+        ],
+        [
+          39948.73587,
+          72212.07336,
+          96.0
+        ],
+        [
+          39826.15904,
+          72187.58009,
+          96.0
+        ],
+        [
+          39679.06684,
+          72158.18817,
+          96.0
+        ],
+        [
+          39522.16849,
+          72126.83678,
+          96.0
+        ]
+      ],
+      "WestN": [
+        [
+          39877.3661,
+          71176.00417,
+          0
+        ],
+        [
+          39849.14986,
+          71317.21268,
+          0
+        ],
+        [
+          39835.13971,
+          71387.32663,
+          23.0
+        ],
+        [
+          39820.54172,
+          71460.38242,
+          46.5
+        ],
+        [
+          39800.94711,
+          71558.44389,
+          91.0
+        ],
+        [
+          39798.00792,
+          71573.15311,
+          96.0
+        ],
+        [
+          39773.51465,
+          71695.72994,
+          96.0
+        ],
+        [
+          39744.12273,
+          71842.82214,
+          96.0
+        ],
+        [
+          39712.77134,
+          71999.72048,
+          96.0
+        ]
+      ],
+      "QuaySB": [
+        [
+          36355.51036,
+          71163.67104,
+          0
+        ],
+        [
+          36496.71887,
+          71191.88728,
+          0
+        ],
+        [
+          36566.83282,
+          71205.89743,
+          23.0
+        ],
+        [
+          36639.88861,
+          71220.49542,
+          46.5
+        ],
+        [
+          36737.95007,
+          71240.09003,
+          91.0
+        ],
+        [
+          36752.65929,
+          71243.02922,
+          96.0
+        ],
+        [
+          36875.23613,
+          71267.52249,
+          96.0
+        ],
+        [
+          37022.32833,
+          71296.91441,
+          96.0
+        ],
+        [
+          37179.22667,
+          71328.2658,
+          96.0
+        ]
+      ],
+      "WestSB": [
+        [
+          37470.93773,
+          70695.15233,
+          0
+        ],
+        [
+          37442.72149,
+          70836.36084,
+          0
+        ],
+        [
+          37428.71134,
+          70906.47479,
+          23.0
+        ],
+        [
+          37414.11335,
+          70979.53058,
+          46.5
+        ],
+        [
+          37394.51874,
+          71077.59205,
+          91.0
+        ],
+        [
+          37391.57954,
+          71092.30127,
+          96.0
+        ],
+        [
+          37367.08628,
+          71214.8781,
+          96.0
+        ],
+        [
+          37337.69435,
+          71361.9703,
+          96.0
+        ],
+        [
+          37306.34297,
+          71518.86865,
+          96.0
+        ]
+      ],
+      "QuayNB": [
+        [
+          40409.37136,
+          71973.7124,
+          0
+        ],
+        [
+          40268.16285,
+          71945.49615,
+          0
+        ],
+        [
+          40198.0489,
+          71931.486,
+          23.0
+        ],
+        [
+          40124.99311,
+          71916.88801,
+          46.5
+        ],
+        [
+          40026.93164,
+          71897.2934,
+          91.0
+        ],
+        [
+          40012.22242,
+          71894.35421,
+          96.0
+        ],
+        [
+          39889.64559,
+          71869.86094,
+          96.0
+        ],
+        [
+          39742.55339,
+          71840.46902,
+          96.0
+        ],
+        [
+          39585.65504,
+          71809.11763,
+          96.0
+        ]
+      ],
+      "WestNB": [
+        [
+          39559.64695,
+          71112.51762,
+          0
+        ],
+        [
+          39531.43071,
+          71253.72613,
+          0
+        ],
+        [
+          39517.42056,
+          71323.84008,
+          23.0
+        ],
+        [
+          39502.82257,
+          71396.89587,
+          46.5
+        ],
+        [
+          39483.22796,
+          71494.95734,
+          91.0
+        ],
+        [
+          39480.28877,
+          71509.66656,
+          96.0
+        ],
+        [
+          39455.7955,
+          71632.24339,
+          96.0
+        ],
+        [
+          39426.40358,
+          71779.33559,
+          96.0
+        ],
+        [
+          39395.05219,
+          71936.23393,
+          96.0
+        ]
+      ],
+      "GardenAxis": [
+        [
+          37288.66948,
+          77042.48274,
+          0
+        ],
+        [
+          36857.58796,
+          79199.83499,
+          0
+        ]
+      ],
+      "GardenNorth": [
+        [
+          42724.64911,
+          74967.41611,
+          0
+        ],
+        [
+          42587.4868,
+          75653.84637,
+          0
+        ]
+      ]
+    },
+    "road": {
+      "north": [
+        40005.33394,
+        74016.1359,
+        0
+      ],
+      "south": [
+        35943.62803,
+        73204.52697,
+        0
+      ],
+      "east": [
+        37288.66948,
+        77042.48274,
+        0
+      ],
+      "west": [
+        38535.4748,
+        70802.83167,
+        0
+      ]
+    }
+  },
+  "assets": {
+    "LowerLight": {
+      "geometry": "cf329f71e52f14baf44787168e308016fd367dbceedfecc6e8f344cf716d3a74",
+      "fbx": "3384ef1a31becf589304e9e9acf7ed16119dbdc749e23bcfb4c85b4b3259344b",
+      "mesh": "SM_SB17_LowerLight",
+      "triangles": 1720,
+      "ucx": 0,
+      "slots": [
+        "Brick",
+        "Glass",
+        "Marble",
+        "Copper",
+        "Granite",
+        "Iron",
+        "Smalt",
+        "Gilt",
+        "Frieze"
+      ],
+      "bounds": [
+        [
+          -150.0,
+          -100.0,
+          -111.0
+        ],
+        [
+          150.0,
+          57.725,
+          704.64
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/759c0b769b5a/SM_SB17_LowerLight",
+      "lod": [
+        1720,
+        826,
+        293
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Glass_bbaf2fe0c0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Frieze_87653d815e"
+      ],
+      "revision": "759c0b769b5acdd796ebd44b87a6d3347fc3d93408eaba1e7e32e91baebd4c3b",
+      "vertices": [
+        3589,
+        1934,
+        727
+      ],
+      "instances": 10,
+      "ucx_blender_m": []
+    },
+    "UpperLight": {
+      "geometry": "7658ce7bb6482c6b44e16d8e75367685b554b9847a254f4fd2ca6d7d6f2f454c",
+      "fbx": "c35e9a005e6f05d80b40836dfef30b3bc03235f3bccd3301c17abed6675ac088",
+      "mesh": "SM_SB17_UpperLight",
+      "triangles": 1995,
+      "ucx": 0,
+      "slots": [
+        "Brick",
+        "Glass",
+        "Marble",
+        "Copper",
+        "Granite",
+        "Iron",
+        "Smalt",
+        "Gilt",
+        "Frieze"
+      ],
+      "bounds": [
+        [
+          -150.0,
+          -100.0,
+          -111.0
+        ],
+        [
+          150.0,
+          57.725,
+          482.98
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/348bdd7a9dd1/SM_SB17_UpperLight",
+      "lod": [
+        1995,
+        957,
+        340
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Glass_bbaf2fe0c0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Frieze_87653d815e"
+      ],
+      "revision": "348bdd7a9dd1418cc626261950548d50fc98d01c7d4b62b575ddcfe8f52ba3fe",
+      "vertices": [
+        4255,
+        2261,
+        804
+      ],
+      "instances": 10,
+      "ucx_blender_m": []
+    },
+    "Lopata": {
+      "geometry": "117224ee13f5706f38fa4e9ec09419f7325f9245229a35a7ab07eecc770fa7d6",
+      "fbx": "0ab938980547f557ef98896caf3f11ee177a633272197b82c40e3b42c4b41d36",
+      "mesh": "SM_SB17_Lopata",
+      "triangles": 492,
+      "ucx": 0,
+      "slots": [
+        "Brick",
+        "Marble",
+        "RedStone",
+        "Frieze",
+        "Granite",
+        "Copper"
+      ],
+      "bounds": [
+        [
+          -141.5,
+          -27.275,
+          453.0
+        ],
+        [
+          141.5,
+          129.275,
+          2273.0
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/6bc7c389f4b8/SM_SB17_Lopata",
+      "lod": [
+        492,
+        237,
+        84
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_RedStone_069a26c312",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Frieze_87653d815e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134"
+      ],
+      "revision": "6bc7c389f4b81ee1938f5e73dce6da9ce506f2bcee9f30fb60066c82b4eae1a8",
+      "vertices": [
+        984,
+        475,
+        168
+      ],
+      "instances": 12,
+      "ucx_blender_m": []
+    },
+    "Nave": {
+      "geometry": "b7472642dcc72d6f2ba5c76a62bbe65af2df800a53d0ecf4ea0aa80956bf05ca",
+      "fbx": "a4be3b8f4a862b57ca3fa03e20d813bb3b2b58dc8f542129352661f8145221a6",
+      "mesh": "SM_SB17_Nave",
+      "triangles": 19414,
+      "ucx": 3,
+      "slots": [
+        "Brick",
+        "Roof",
+        "Copper",
+        "Granite",
+        "RedStone",
+        "Marble",
+        "Gilt",
+        "Frieze",
+        "Smalt"
+      ],
+      "bounds": [
+        [
+          -1521.575,
+          -1535.6,
+          0.0
+        ],
+        [
+          1521.575,
+          1535.6,
+          3506.0
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/13a900d45f93/SM_SB17_Nave",
+      "lod": [
+        19414,
+        9318,
+        3300
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_RedStone_069a26c312",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Frieze_87653d815e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275"
+      ],
+      "revision": "13a900d45f93e358677ccc15d968bc9c6525116993d728c5701fdcef31809988",
+      "vertices": [
+        42198,
+        21026,
+        7448
+      ],
+      "instances": 1,
+      "ucx_blender_m": [
+        [
+          0.0,
+          0.0,
+          12.755,
+          29.3,
+          25.9,
+          25.51,
+          4,
+          0,
+          0
+        ],
+        [
+          0.0,
+          -14.08,
+          9.9,
+          29.4,
+          1.64,
+          20,
+          4,
+          0,
+          0
+        ],
+        [
+          -1.8369701987210297e-17,
+          14.08,
+          9.9,
+          29.4,
+          1.64,
+          20,
+          4,
+          3.141592653589793,
+          0
+        ]
+      ]
+    },
+    "Apsidiole": {
+      "geometry": "3f5f2c5e597e76c4f486209fbde1cc4fa1bb9f2b3f9897d5d518773f0d5860ff",
+      "fbx": "49f2284ef4838e77bbe64f94f8f93d193fdc29d292069ff54878e87e90c70d06",
+      "mesh": "SM_SB17_Apsidiole",
+      "triangles": 16278,
+      "ucx": 1,
+      "slots": [
+        "Brick",
+        "Granite",
+        "Marble",
+        "Copper",
+        "Glass",
+        "Iron",
+        "RedStone",
+        "Gilt",
+        "Roof"
+      ],
+      "bounds": [
+        [
+          -456.0,
+          -470.3549,
+          0
+        ],
+        [
+          470.3549,
+          474.6,
+          2909.084
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/b7bf1776a8f3/SM_SB17_Apsidiole",
+      "lod": [
+        16278,
+        7814,
+        2768
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Glass_bbaf2fe0c0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_RedStone_069a26c312",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239"
+      ],
+      "revision": "b7bf1776a8f3abe07cee98178300650684b812ba3a84f9e4c65b90d9bd5ee0ab",
+      "vertices": [
+        32762,
+        16627,
+        5945
+      ],
+      "instances": 2,
+      "ucx_blender_m": [
+        [
+          0.0,
+          0.0,
+          6.92,
+          8.18,
+          8.18,
+          13.84,
+          24,
+          0,
+          0
+        ]
+      ]
+    },
+    "Sanctuary": {
+      "geometry": "00c3021b36d89bf15e0438b4e82d122584f47233e3eafa2a13a0ce3466de9649",
+      "fbx": "0670dac2f0a529e9ec676974dd75ffc0e29daff154c4660e0656756394fd7723",
+      "mesh": "SM_SB17_Sanctuary",
+      "triangles": 30255,
+      "ucx": 1,
+      "slots": [
+        "Brick",
+        "Granite",
+        "Marble",
+        "Copper",
+        "Glass",
+        "Iron",
+        "RedStone",
+        "Gilt",
+        "Smalt",
+        "Roof"
+      ],
+      "bounds": [
+        [
+          -1063.0,
+          -1077.3549,
+          0
+        ],
+        [
+          1085.3873,
+          1077.3549,
+          4331.0451
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/0c60cc1d1710/SM_SB17_Sanctuary",
+      "lod": [
+        30255,
+        14522,
+        5143
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Glass_bbaf2fe0c0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_RedStone_069a26c312",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239"
+      ],
+      "revision": "0c60cc1d1710afe58bb570ca03999321c8e533490587809601fabf708cee1d75",
+      "vertices": [
+        65255,
+        34063,
+        11678
+      ],
+      "instances": 1,
+      "ucx_blender_m": [
+        [
+          0.0,
+          0.0,
+          11.4,
+          20.32,
+          20.32,
+          22.8,
+          24,
+          0,
+          0
+        ]
+      ]
+    },
+    "Clergy": {
+      "geometry": "32f2495e063d10ea3faac6e0eacc29e122cb6d3412a5760f1ea7f60370308c0c",
+      "fbx": "fbc2fb51bfed23a4ba658e628e00973781cf7e75e3c9121acf893528cab1ac3a",
+      "mesh": "SM_SB17_Clergy",
+      "triangles": 3196,
+      "ucx": 4,
+      "slots": [
+        "Granite",
+        "Oak",
+        "Marble",
+        "Copper",
+        "Gilt",
+        "Smalt"
+      ],
+      "bounds": [
+        [
+          -195.5,
+          -36.5,
+          0.0
+        ],
+        [
+          195.5,
+          153.0,
+          530.0
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/a82cecf5168e/SM_SB17_Clergy",
+      "lod": [
+        3196,
+        1535,
+        543
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Oak_1a69f86116",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275"
+      ],
+      "revision": "a82cecf5168e8cde9c5a088eaca7fc2a8df1a75f8648f7b387a6959e3eb502b6",
+      "vertices": [
+        6184,
+        3535,
+        1191
+      ],
+      "instances": 1,
+      "ucx_blender_m": [
+        [
+          0.0,
+          -0.23,
+          2.48,
+          3.88,
+          1.16,
+          4.96,
+          4,
+          0,
+          0
+        ],
+        [
+          0.0,
+          -1.29,
+          0.0775,
+          3.29,
+          0.48,
+          0.155,
+          4,
+          0,
+          0
+        ],
+        [
+          0.0,
+          -0.8800000000000001,
+          0.155,
+          3.29,
+          0.48,
+          0.31,
+          4,
+          0,
+          0
+        ],
+        [
+          0.0,
+          -0.67,
+          0.155,
+          3.29,
+          0.88,
+          0.31,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "Memorial": {
+      "geometry": "14ee3d3ca663b71e6cf053f5aae128ad0a2ba2e6bb2e94465ed0e1bfaa257d1d",
+      "fbx": "186c2d0fb2f5d86c0b2ac36f2f1e3379a33dffeca5a4354c003ed7bbd082a95f",
+      "mesh": "SM_SB17_Memorial",
+      "triangles": 15106,
+      "ucx": 2,
+      "slots": [
+        "Brick",
+        "Granite",
+        "Marble",
+        "Copper",
+        "RedStone",
+        "Smalt",
+        "Frieze",
+        "Gilt"
+      ],
+      "bounds": [
+        [
+          -919.0,
+          -915.6,
+          0.0
+        ],
+        [
+          822.5,
+          915.6,
+          2412.0
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/c76277083036/SM_SB17_Memorial",
+      "lod": [
+        15106,
+        7250,
+        2568
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_RedStone_069a26c312",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Frieze_87653d815e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05"
+      ],
+      "revision": "c7627708303636ca5fa91cf215eafda2cd184d8ea366335d5bb1d971f248db4f",
+      "vertices": [
+        30025,
+        15890,
+        5918
+      ],
+      "instances": 1,
+      "ucx_blender_m": [
+        [
+          0.0,
+          0.0,
+          11.85,
+          15.48,
+          16.84,
+          23.7,
+          4,
+          0,
+          0
+        ],
+        [
+          -8.19,
+          -2.7554552980815448e-17,
+          2.41,
+          7.15,
+          0.88,
+          4.82,
+          4,
+          -1.5707963267948966,
+          0
+        ]
+      ]
+    },
+    "Porch": {
+      "geometry": "1d377b351a70126d2b112e6e65ee6788b65a91cbb324be4015fc0dbb0762148b",
+      "fbx": "1466d9e860c85a3af9cd3ffb0c3c0c9815a865dec96d26d519bc14dc85a71bf0",
+      "mesh": "SM_SB17_Porch",
+      "triangles": 12208,
+      "ucx": 3,
+      "slots": [
+        "Granite",
+        "Brick",
+        "Oak",
+        "Marble",
+        "Copper",
+        "Gilt",
+        "Smalt",
+        "Roof"
+      ],
+      "bounds": [
+        [
+          -410.5,
+          -413.0,
+          0.0
+        ],
+        [
+          410.5,
+          413.0,
+          2221.0
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/1d44d41ddf32/SM_SB17_Porch",
+      "lod": [
+        12208,
+        5859,
+        2075
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Oak_1a69f86116",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239"
+      ],
+      "revision": "1d44d41ddf32570c161c2fc3a48a7ce0032a876a3efbe233eb24dceed3cd744a",
+      "vertices": [
+        26289,
+        13781,
+        5145
+      ],
+      "instances": 2,
+      "ucx_blender_m": [
+        [
+          0.0,
+          0.0,
+          0.48,
+          8.05,
+          8.17,
+          0.96,
+          4,
+          0,
+          0
+        ],
+        [
+          0.0,
+          3.42,
+          5.09,
+          8,
+          1.22,
+          8.26,
+          4,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          7.67,
+          8.21,
+          8.26,
+          3.28,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "Passion1": {
+      "geometry": "fd9a8dd972d74b51ce1fdd618ef85ae6f2c183e2dc237152f14d87e9dc471549",
+      "fbx": "56c4167ee9a5c3f913cd9de03a164f0f7045dc9b49587b372b85973114412f87",
+      "mesh": "SM_SB17_Passion1",
+      "triangles": 3502,
+      "ucx": 12,
+      "slots": [
+        "Granite",
+        "Marble",
+        "Brick",
+        "Gilt",
+        "Copper",
+        "Smalt",
+        "Roof"
+      ],
+      "bounds": [
+        [
+          -441.0,
+          -113.575,
+          0.0
+        ],
+        [
+          441.0,
+          331.5,
+          1130.21
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/d922a8307f91/SM_SB17_Passion1",
+      "lod": [
+        3502,
+        1680,
+        596
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239"
+      ],
+      "revision": "d922a8307f91cee3031f90097b08203415e8203e949a8e872d23c8e095d6c6a1",
+      "vertices": [
+        6906,
+        3804,
+        1418
+      ],
+      "instances": 1,
+      "ucx_blender_m": [
+        [
+          -3.34,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          3.34,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          5.63,
+          7.95,
+          1.2,
+          2.26,
+          4,
+          0,
+          0
+        ],
+        [
+          0.0,
+          -2.015,
+          0.0,
+          7.14,
+          2.58,
+          1.12,
+          4,
+          0,
+          0.8
+        ],
+        [
+          0.0,
+          -0.48,
+          0.46,
+          7.14,
+          0.99,
+          1,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -2.82,
+          0.375,
+          0.46,
+          0.99,
+          0.75,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -1.8499999999999999,
+          0.55,
+          0.46,
+          0.99,
+          1.1,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -0.8799999999999999,
+          0.725,
+          0.46,
+          0.99,
+          1.45,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -2.82,
+          0.375,
+          0.46,
+          0.99,
+          0.75,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -1.8499999999999999,
+          0.55,
+          0.46,
+          0.99,
+          1.1,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -0.8799999999999999,
+          0.725,
+          0.46,
+          0.99,
+          1.45,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "Passion2": {
+      "geometry": "b29da4beb7710b5ae323c1815dc4d331f31484bc16638d190c75bd3038a620c7",
+      "fbx": "9394bf7a82b714001540a3166e8f7762b8423ff5c1aefa94d3d757aefb186b83",
+      "mesh": "SM_SB17_Passion2",
+      "triangles": 3502,
+      "ucx": 12,
+      "slots": [
+        "Granite",
+        "Marble",
+        "Brick",
+        "Gilt",
+        "Copper",
+        "Smalt",
+        "Roof"
+      ],
+      "bounds": [
+        [
+          -441.0,
+          -113.575,
+          0.0
+        ],
+        [
+          441.0,
+          331.5,
+          1130.21
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/6a730dbefa36/SM_SB17_Passion2",
+      "lod": [
+        3502,
+        1680,
+        596
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239"
+      ],
+      "revision": "6a730dbefa3603e9418d2dd9c7f9e93957fd262d92ec1dc4cf5bea3ab76b6643",
+      "vertices": [
+        6906,
+        3804,
+        1416
+      ],
+      "instances": 1,
+      "ucx_blender_m": [
+        [
+          -3.34,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          3.34,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          5.63,
+          7.95,
+          1.2,
+          2.26,
+          4,
+          0,
+          0
+        ],
+        [
+          0.0,
+          -2.015,
+          0.0,
+          7.14,
+          2.58,
+          1.12,
+          4,
+          0,
+          0.8
+        ],
+        [
+          0.0,
+          -0.48,
+          0.46,
+          7.14,
+          0.99,
+          1,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -2.82,
+          0.375,
+          0.46,
+          0.99,
+          0.75,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -1.8499999999999999,
+          0.55,
+          0.46,
+          0.99,
+          1.1,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -0.8799999999999999,
+          0.725,
+          0.46,
+          0.99,
+          1.45,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -2.82,
+          0.375,
+          0.46,
+          0.99,
+          0.75,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -1.8499999999999999,
+          0.55,
+          0.46,
+          0.99,
+          1.1,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -0.8799999999999999,
+          0.725,
+          0.46,
+          0.99,
+          1.45,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "Passion3": {
+      "geometry": "18e6d95ac88f745593aafa701d9146dd78dfa35fcb26ae868705c8c5be7ffb22",
+      "fbx": "c23834b25c7fe52c86697b44e1e3219432817cdcdb53ec3d6cd25805a719382c",
+      "mesh": "SM_SB17_Passion3",
+      "triangles": 3502,
+      "ucx": 12,
+      "slots": [
+        "Granite",
+        "Marble",
+        "Brick",
+        "Gilt",
+        "Copper",
+        "Smalt",
+        "Roof"
+      ],
+      "bounds": [
+        [
+          -441.0,
+          -113.575,
+          0.0
+        ],
+        [
+          441.0,
+          331.5,
+          1130.21
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/0744257afdd7/SM_SB17_Passion3",
+      "lod": [
+        3502,
+        1680,
+        596
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239"
+      ],
+      "revision": "0744257afdd728ba273237a61381f78c95ac87bd4ce34d40a39883ecab44cab0",
+      "vertices": [
+        6906,
+        3804,
+        1418
+      ],
+      "instances": 1,
+      "ucx_blender_m": [
+        [
+          -3.34,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          3.34,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          5.63,
+          7.95,
+          1.2,
+          2.26,
+          4,
+          0,
+          0
+        ],
+        [
+          0.0,
+          -2.015,
+          0.0,
+          7.14,
+          2.58,
+          1.12,
+          4,
+          0,
+          0.8
+        ],
+        [
+          0.0,
+          -0.48,
+          0.46,
+          7.14,
+          0.99,
+          1,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -2.82,
+          0.375,
+          0.46,
+          0.99,
+          0.75,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -1.8499999999999999,
+          0.55,
+          0.46,
+          0.99,
+          1.1,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -0.8799999999999999,
+          0.725,
+          0.46,
+          0.99,
+          1.45,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -2.82,
+          0.375,
+          0.46,
+          0.99,
+          0.75,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -1.8499999999999999,
+          0.55,
+          0.46,
+          0.99,
+          1.1,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -0.8799999999999999,
+          0.725,
+          0.46,
+          0.99,
+          1.45,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "Passion4": {
+      "geometry": "999a17b2fa17b918506c529b8adebb3751a080b4c59da92333439b76fcfccc00",
+      "fbx": "a0fbcc361a536964f2e8cbad24763c00fb2486a0488a5ea7b88aea7d7a108f85",
+      "mesh": "SM_SB17_Passion4",
+      "triangles": 3502,
+      "ucx": 12,
+      "slots": [
+        "Granite",
+        "Marble",
+        "Brick",
+        "Gilt",
+        "Copper",
+        "Smalt",
+        "Roof"
+      ],
+      "bounds": [
+        [
+          -441.0,
+          -113.575,
+          0.0
+        ],
+        [
+          441.0,
+          331.5,
+          1130.21
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/6d28004c27e7/SM_SB17_Passion4",
+      "lod": [
+        3502,
+        1680,
+        596
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239"
+      ],
+      "revision": "6d28004c27e75ea2303275c964cff00a2145465fb37e162e254816732a80261a",
+      "vertices": [
+        6906,
+        3804,
+        1418
+      ],
+      "instances": 1,
+      "ucx_blender_m": [
+        [
+          -3.34,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          3.34,
+          0.0,
+          2.51,
+          1.13,
+          1.13,
+          3.2,
+          10,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          5.63,
+          7.95,
+          1.2,
+          2.26,
+          4,
+          0,
+          0
+        ],
+        [
+          0.0,
+          -2.015,
+          0.0,
+          7.14,
+          2.58,
+          1.12,
+          4,
+          0,
+          0.8
+        ],
+        [
+          0.0,
+          -0.48,
+          0.46,
+          7.14,
+          0.99,
+          1,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -2.82,
+          0.375,
+          0.46,
+          0.99,
+          0.75,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -1.8499999999999999,
+          0.55,
+          0.46,
+          0.99,
+          1.1,
+          4,
+          0,
+          0
+        ],
+        [
+          -3.77,
+          -0.8799999999999999,
+          0.725,
+          0.46,
+          0.99,
+          1.45,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -2.82,
+          0.375,
+          0.46,
+          0.99,
+          0.75,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -1.8499999999999999,
+          0.55,
+          0.46,
+          0.99,
+          1.1,
+          4,
+          0,
+          0
+        ],
+        [
+          3.77,
+          -0.8799999999999999,
+          0.725,
+          0.46,
+          0.99,
+          1.45,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "Return": {
+      "geometry": "175e247a62c41bdbc07dda3809254e3008f389c7794114226edc7293367f6c3b",
+      "fbx": "332398e743f87d535e63924298f41de818e575aa9134c00b8271e65983e29a48",
+      "mesh": "SM_SB17_Return",
+      "triangles": 443,
+      "ucx": 1,
+      "slots": [
+        "Brick",
+        "Granite",
+        "Smalt",
+        "Gilt",
+        "Marble",
+        "Copper"
+      ],
+      "bounds": [
+        [
+          -408.0,
+          -59.5,
+          0.0
+        ],
+        [
+          408.0,
+          100.325,
+          762.0
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/36aa11351129/SM_SB17_Return",
+      "lod": [
+        443,
+        213,
+        76
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134"
+      ],
+      "revision": "36aa11351129e015d05b98f06f38ba639fa10386fa8ca0b8275c133ab1ec3e36",
+      "vertices": [
+        1001,
+        497,
+        160
+      ],
+      "instances": 2,
+      "ucx_blender_m": [
+        [
+          0.0,
+          0.0,
+          3.81,
+          7.78,
+          1.09,
+          7.62,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "SideDrum": {
+      "geometry": "6c04680e15d1d181adef9058f1aa9a4aa2580ffa3ff4739605cf16aa66217f9a",
+      "fbx": "ced6bd23cbce6a44b76d1b252ab98240bd98c79796a0c6304424e55d2009f74d",
+      "mesh": "SM_SB17_SideDrum",
+      "triangles": 15594,
+      "ucx": 0,
+      "slots": [
+        "Roof",
+        "Copper",
+        "Brick",
+        "Smalt",
+        "Gilt",
+        "Marble",
+        "Glass",
+        "Iron"
+      ],
+      "bounds": [
+        [
+          -493.3517,
+          -493.3517,
+          2550.0
+        ],
+        [
+          493.3517,
+          493.3517,
+          3628.0
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/c250edd1e380/SM_SB17_SideDrum",
+      "lod": [
+        15594,
+        7486,
+        2650
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Glass_bbaf2fe0c0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e"
+      ],
+      "revision": "c250edd1e38024609917cc705df59d1281b62377bd0fc494e4f3a5a73e6da0b6",
+      "vertices": [
+        36038,
+        18054,
+        6321
+      ],
+      "instances": 4,
+      "ucx_blender_m": []
+    },
+    "Braid": {
+      "geometry": "65af5788ed63ca20348497fb51c0756d11857f130e6bfbb4339c7ba568ecbf62",
+      "fbx": "1f6c4759f86e3e99b4bd3cb873f0d3159e635f533a3ed95e07c7f8d3158c08a0",
+      "mesh": "SM_SB17_Braid",
+      "triangles": 1904,
+      "ucx": 0,
+      "slots": [
+        "Azure",
+        "Jade",
+        "Amber",
+        "Ivory",
+        "Gilt"
+      ],
+      "bounds": [
+        [
+          -457.4177,
+          -477.6913,
+          3600.0
+        ],
+        [
+          477.6913,
+          468.3473,
+          5134.1239
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/c744bb153d38/SM_SB17_Braid",
+      "lod": [
+        1904,
+        914,
+        324
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Azure_ed01652271",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Jade_95838194ed",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Amber_3301ca171b",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Ivory_e268a565e9",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05"
+      ],
+      "revision": "c744bb153d38841b50283a30bb743264bfc8ce35771beb738634993ad956c44a",
+      "vertices": [
+        4793,
+        2452,
+        842
+      ],
+      "instances": 1,
+      "ucx_blender_m": []
+    },
+    "Checks": {
+      "geometry": "4d3cd58b099cc965a7730fd0a1453ba05c418129ed685613b1225f0590748f13",
+      "fbx": "492054825c0abcd993e55c7420a6c57539a45f3c563ceb984e6bef57f3548990",
+      "mesh": "SM_SB17_Checks",
+      "triangles": 2104,
+      "ucx": 0,
+      "slots": [
+        "Jade",
+        "Amber",
+        "Azure",
+        "Ivory",
+        "Gilt"
+      ],
+      "bounds": [
+        [
+          -476.089,
+          -476.089,
+          3600.0
+        ],
+        [
+          476.089,
+          476.089,
+          5134.1239
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/d68ecd248bd3/SM_SB17_Checks",
+      "lod": [
+        2104,
+        1010,
+        358
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Jade_95838194ed",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Amber_3301ca171b",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Azure_ed01652271",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Ivory_e268a565e9",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05"
+      ],
+      "revision": "d68ecd248bd3a680cd69199d05bb37eebc757b223e5ed72b6247bcfc8d11cd59",
+      "vertices": [
+        5593,
+        2972,
+        1074
+      ],
+      "instances": 1,
+      "ucx_blender_m": []
+    },
+    "Diamonds": {
+      "geometry": "d9d2a1fefec62ca69b14f01cb25523d42c220247978e363f77affbc37fb482f1",
+      "fbx": "7485781c3c1d315b8491d55a2bf23b03b9662a0da09ff4b8c7b2795cba868fbb",
+      "mesh": "SM_SB17_Diamonds",
+      "triangles": 2104,
+      "ucx": 0,
+      "slots": [
+        "Ivory",
+        "Jade",
+        "Azure",
+        "Gilt"
+      ],
+      "bounds": [
+        [
+          -476.089,
+          -476.089,
+          3600.0
+        ],
+        [
+          476.089,
+          476.089,
+          5134.1239
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/c490127b3c73/SM_SB17_Diamonds",
+      "lod": [
+        2104,
+        1010,
+        358
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Ivory_e268a565e9",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Jade_95838194ed",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Azure_ed01652271",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05"
+      ],
+      "revision": "c490127b3c73cce8952f975f027f31805740bcc1b77e8fc64a8660233d113cf7",
+      "vertices": [
+        5593,
+        2972,
+        1074
+      ],
+      "instances": 1,
+      "ucx_blender_m": []
+    },
+    "Melon": {
+      "geometry": "dac8aca0b51e849d27c1a1372b6c544cf033630be2c196a08f73232a0d4c4283",
+      "fbx": "c80ffd3127b810cff12b78ea4a1aa6416db640ee106918e8c2e8e44c027467c9",
+      "mesh": "SM_SB17_Melon",
+      "triangles": 1904,
+      "ucx": 0,
+      "slots": [
+        "Azure",
+        "Ivory",
+        "Jade",
+        "Amber",
+        "Gilt"
+      ],
+      "bounds": [
+        [
+          -476.089,
+          -464.1646,
+          3600.0
+        ],
+        [
+          476.089,
+          464.1646,
+          5134.1239
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/d6d157b0cfa3/SM_SB17_Melon",
+      "lod": [
+        1904,
+        914,
+        324
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Azure_ed01652271",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Ivory_e268a565e9",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Jade_95838194ed",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Amber_3301ca171b",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05"
+      ],
+      "revision": "d6d157b0cfa3cd335ba4871499109f3b0967d17e1226859729ec291cc0c5f258",
+      "vertices": [
+        4793,
+        2462,
+        824
+      ],
+      "instances": 1,
+      "ucx_blender_m": []
+    },
+    "Lantern": {
+      "geometry": "fbf2621362c029efdaad169c7da2328cdfb03d23bf26e3f11ef81c40dffc2ca4",
+      "fbx": "81a53aac2877795d4ee96f3e455f7017fcada56a5254ec4eac2e83e172b0d61c",
+      "mesh": "SM_SB17_Lantern",
+      "triangles": 32508,
+      "ucx": 0,
+      "slots": [
+        "Brick",
+        "Marble",
+        "Copper",
+        "Frieze",
+        "Glass",
+        "Iron",
+        "Gilt",
+        "Granite",
+        "Roof",
+        "Smalt"
+      ],
+      "bounds": [
+        [
+          -838.5032,
+          -838.5032,
+          2600
+        ],
+        [
+          838.5032,
+          838.5032,
+          6668.0
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/fe7d17ef81cd/SM_SB17_Lantern",
+      "lod": [
+        32508,
+        15604,
+        5526
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Frieze_87653d815e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Glass_bbaf2fe0c0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275"
+      ],
+      "revision": "fe7d17ef81cd90649d560bd98685c552f65fdee9fd9e378be237959887f9ce91",
+      "vertices": [
+        75622,
+        38557,
+        13616
+      ],
+      "instances": 1,
+      "ucx_blender_m": []
+    },
+    "Crown": {
+      "geometry": "00383d1d0f59a93f01d48bab35afd44fd4782ba9cd41c571d7dcf88d90519bab",
+      "fbx": "fe5a6e8e7565cae99ebda0b0499d3c75a9854e09ad90314e7719ddc7b9161b4f",
+      "mesh": "SM_SB17_Crown",
+      "triangles": 2964,
+      "ucx": 0,
+      "slots": [
+        "Azure",
+        "Amber",
+        "Ivory",
+        "Jade",
+        "Gilt"
+      ],
+      "bounds": [
+        [
+          -287.2329,
+          -288.4292,
+          6660.0
+        ],
+        [
+          287.2329,
+          288.4292,
+          8098.7716
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/1709df52acf4/SM_SB17_Crown",
+      "lod": [
+        2964,
+        1422,
+        504
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Azure_ed01652271",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Amber_3301ca171b",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Ivory_e268a565e9",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Jade_95838194ed",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05"
+      ],
+      "revision": "1709df52acf4dd2947f40755f43ac0becd987580404f680b152d7535c7fd7bce",
+      "vertices": [
+        6526,
+        3387,
+        1407
+      ],
+      "instances": 1,
+      "ucx_blender_m": []
+    },
+    "Bells": {
+      "geometry": "5e24a37c77dc9c014e3985354db4e6cd8562b51a66808f574ec17efead4d15f9",
+      "fbx": "685ba724a13672098b22b21ae78a8f27eb1480a2f6ff6dd317a986bfae5de4cc",
+      "mesh": "SM_SB17_Bells",
+      "triangles": 39536,
+      "ucx": 0,
+      "slots": [
+        "Brick",
+        "Copper",
+        "Smalt",
+        "Gilt",
+        "Marble",
+        "Iron",
+        "Glass"
+      ],
+      "bounds": [
+        [
+          -787.5185,
+          -787.5185,
+          2280.0
+        ],
+        [
+          787.5185,
+          787.5185,
+          6298.9627
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/2898cb5a497a/SM_SB17_Bells",
+      "lod": [
+        39536,
+        18978,
+        6722
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Glass_bbaf2fe0c0"
+      ],
+      "revision": "2898cb5a497a701dccb97d260ebb689b19217c55c27ef41e6f9410e64f31e8ea",
+      "vertices": [
+        86969,
+        44450,
+        15405
+      ],
+      "instances": 1,
+      "ucx_blender_m": []
+    },
+    "Winkler": {
+      "geometry": "8903c2157732012e14c8bc2f4a8ad12252178b5138bc6c00331a7b7be2c2e18b",
+      "fbx": "04ff280952f13efe83c18235ab3d5e2fd3e9bc38ada2a03495211b0c8080efe0",
+      "mesh": "SM_SB17_Winkler",
+      "triangles": 3204,
+      "ucx": 1,
+      "slots": [
+        "Granite",
+        "Marble",
+        "Iron",
+        "Copper",
+        "Gilt"
+      ],
+      "bounds": [
+        [
+          -239.0,
+          -29.0,
+          0.0
+        ],
+        [
+          239.0,
+          29.0,
+          494.0
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/b570ccbdd114/SM_SB17_Winkler",
+      "lod": [
+        3204,
+        1538,
+        544
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05"
+      ],
+      "revision": "b570ccbdd114d4e260131c6b7e8fdfca62f90b6a8d6dafe854bfb4e32aaa38ad",
+      "vertices": [
+        6274,
+        3504,
+        1308
+      ],
+      "instances": 65,
+      "ucx_blender_m": [
+        [
+          0.0,
+          0.0,
+          2.29,
+          4.78,
+          0.41,
+          4.58,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "Pier": {
+      "geometry": "b69f12cd5d58b26e8fc128d27b6f18569c2a294a3b59a315d643889d76c055d1",
+      "fbx": "95170460b156e39ad26ec1516c7b9a1f80211f1dc68d5682ea1b97f4a6c534db",
+      "mesh": "SM_SB17_Pier",
+      "triangles": 1112,
+      "ucx": 1,
+      "slots": [
+        "Brick",
+        "Granite",
+        "Marble",
+        "RedStone"
+      ],
+      "bounds": [
+        [
+          -64.0,
+          -64.0,
+          0
+        ],
+        [
+          64.0,
+          64.0,
+          569.7821
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/355746203d72/SM_SB17_Pier",
+      "lod": [
+        1112,
+        534,
+        190
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_RedStone_069a26c312"
+      ],
+      "revision": "355746203d728fd30cba24cd3df2e4b60df61ac0e192052de30dbc98f689c9a5",
+      "vertices": [
+        1934,
+        1018,
+        470
+      ],
+      "instances": 68,
+      "ucx_blender_m": [
+        [
+          0.0,
+          0.0,
+          2.57,
+          1.1,
+          1.1,
+          5.14,
+          12,
+          0,
+          0
+        ]
+      ]
+    },
+    "LanternGroup": {
+      "geometry": "3fe34edabf31f3de801fd20207e25811c7681b8fb44a5543acfeb0d8a6128c91",
+      "fbx": "618ab57b2454dcc41704df6c01e873c748087b8de4a3f481bf3ec2df352f7d10",
+      "mesh": "SM_SB17_LanternGroup",
+      "triangles": 756,
+      "ucx": 0,
+      "slots": [
+        "Copper",
+        "Marble",
+        "Gilt"
+      ],
+      "bounds": [
+        [
+          -107.0,
+          -40.0,
+          534.0
+        ],
+        [
+          107.0,
+          40.0,
+          761.0378
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/47e7a55d2947/SM_SB17_LanternGroup",
+      "lod": [
+        756,
+        362,
+        128
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05"
+      ],
+      "revision": "47e7a55d29472cb81817ec0bbda785242769a145631495a7af0c070df7da9244",
+      "vertices": [
+        1508,
+        765,
+        322
+      ],
+      "instances": 2,
+      "ucx_blender_m": []
+    },
+    "GateLeaf": {
+      "geometry": "b948c77ee223c3e953759d75c85175450bdafe84dbce60465b910c6ca396021d",
+      "fbx": "398bd01840270f7dd86a7f15a910570ccc74fc4cc86f079670265df83abfdb39",
+      "mesh": "SM_SB17_GateLeaf",
+      "triangles": 516,
+      "ucx": 1,
+      "slots": [
+        "Copper",
+        "Iron",
+        "Gilt",
+        "Marble"
+      ],
+      "bounds": [
+        [
+          -99.75,
+          -8.0,
+          8.5
+        ],
+        [
+          99.75,
+          34.52,
+          507.2
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/ec3411f4f3a6/SM_SB17_GateLeaf",
+      "lod": [
+        516,
+        248,
+        88
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217"
+      ],
+      "revision": "ec3411f4f3a69c99e0dc22634934ec73e2da58482e37be26350034963c5cdb32",
+      "vertices": [
+        1052,
+        598,
+        222
+      ],
+      "instances": 4,
+      "ucx_blender_m": [
+        [
+          0.0,
+          0.0,
+          2.32,
+          1.95,
+          0.16,
+          4.56,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "Iveron": {
+      "geometry": "e13e621cb789b747c75a5babf111708ecb39c6563d24ecb33756d1012d5ae4a5",
+      "fbx": "ee56ae1c177e786582f618ca420cf807e7db884c3377770da4aea8ee493ed093",
+      "mesh": "SM_SB17_Iveron",
+      "triangles": 12515,
+      "ucx": 1,
+      "slots": [
+        "Brick",
+        "Granite",
+        "Marble",
+        "Copper",
+        "Glass",
+        "Iron",
+        "Oak",
+        "Gilt",
+        "Smalt"
+      ],
+      "bounds": [
+        [
+          -892.5,
+          -857.0134,
+          0.0
+        ],
+        [
+          857.0134,
+          857.0134,
+          1702.6373
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/810cdeee90e1/SM_SB17_Iveron",
+      "lod": [
+        12515,
+        6007,
+        2127
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Glass_bbaf2fe0c0",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Oak_1a69f86116",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05",
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275"
+      ],
+      "revision": "810cdeee90e162c286826af77a4d7fcf5bb912ccf4023db63253cd3760a2b8a9",
+      "vertices": [
+        26234,
+        13657,
+        5485
+      ],
+      "instances": 1,
+      "ucx_blender_m": [
+        [
+          0.0,
+          0.0,
+          2.26,
+          16.22,
+          16.24,
+          4.52,
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "Court": {
+      "geometry": "4ffda18f7fd0ca23c278c4eff84b5bff631187c6837072c0e3e181ade7dba570",
+      "fbx": "9a5c00e568e4a0f1b7a2ae0e462cc8c4b16a4ff88f4805501e1385d495f17413",
+      "mesh": "SM_SB17_Court",
+      "triangles": 36,
+      "ucx": 3,
+      "slots": [
+        "Flags"
+      ],
+      "bounds": [
+        [
+          -2910.0,
+          -16000.0,
+          -35.0
+        ],
+        [
+          5790.0,
+          7800.0,
+          0.0
+        ]
+      ],
+      "path": "/Game/Environment/PalaceArt/SaviorOnBlood/Meshes/95790a472436/SM_SB17_Court",
+      "lod": [
+        36,
+        36,
+        36
+      ],
+      "materials": [
+        "/Game/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Flags_5f70442340"
+      ],
+      "revision": "95790a47243611b1aebbb3fa0f442fd965bd0b2b683e502e803d2e64946203c1",
+      "vertices": [
+        72,
+        72,
+        72
+      ],
+      "instances": 1,
+      "ucx_blender_m": [
+        [
+          18.0,
+          69.0,
+          -0.175,
+          79.8,
+          182,
+          0.35,
+          4,
+          0,
+          0
+        ],
+        [
+          18.0,
+          -50.0,
+          -0.175,
+          79.8,
+          56,
+          0.35,
+          4,
+          0,
+          0
+        ],
+        [
+          -25.5,
+          0.0,
+          -0.175,
+          7.2,
+          44,
+          0.35,
+          4,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "placements": [
+    {
+      "id": "Nave",
+      "zone": "C01",
+      "at": [
+        37974.48098,
+        73610.33143,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LowerLight",
+      "zone": "C01",
+      "at": [
+        36637.85017,
+        73037.31567,
+        730.0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "UpperLight",
+      "zone": "C01",
+      "at": [
+        36637.85017,
+        73037.31567,
+        1630.0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LowerLight",
+      "zone": "C01",
+      "at": [
+        36579.06633,
+        73331.50007,
+        730.0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "UpperLight",
+      "zone": "C01",
+      "at": [
+        36579.06633,
+        73331.50007,
+        1630.0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LowerLight",
+      "zone": "C01",
+      "at": [
+        36520.28248,
+        73625.68447,
+        730.0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "UpperLight",
+      "zone": "C01",
+      "at": [
+        36520.28248,
+        73625.68447,
+        1630.0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LowerLight",
+      "zone": "C01",
+      "at": [
+        36785.39762,
+        72298.91284,
+        730.0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "UpperLight",
+      "zone": "C01",
+      "at": [
+        36785.39762,
+        72298.91284,
+        1630.0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LowerLight",
+      "zone": "C01",
+      "at": [
+        36372.73504,
+        74364.08731,
+        730.0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "UpperLight",
+      "zone": "C01",
+      "at": [
+        36372.73504,
+        74364.08731,
+        1630.0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        36843.20173,
+        72009.63151,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        36711.52592,
+        72668.60456,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        36446.60673,
+        73994.39558,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        36314.93092,
+        74653.36863,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LowerLight",
+      "zone": "C01",
+      "at": [
+        39311.1118,
+        74183.3472,
+        730.0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "UpperLight",
+      "zone": "C01",
+      "at": [
+        39311.1118,
+        74183.3472,
+        1630.0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LowerLight",
+      "zone": "C01",
+      "at": [
+        39369.89564,
+        73889.1628,
+        730.0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "UpperLight",
+      "zone": "C01",
+      "at": [
+        39369.89564,
+        73889.1628,
+        1630.0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LowerLight",
+      "zone": "C01",
+      "at": [
+        39428.67949,
+        73594.9784,
+        730.0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "UpperLight",
+      "zone": "C01",
+      "at": [
+        39428.67949,
+        73594.9784,
+        1630.0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LowerLight",
+      "zone": "C01",
+      "at": [
+        39163.56435,
+        74921.75003,
+        730.0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "UpperLight",
+      "zone": "C01",
+      "at": [
+        39163.56435,
+        74921.75003,
+        1630.0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LowerLight",
+      "zone": "C01",
+      "at": [
+        39576.22693,
+        72856.57556,
+        730.0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "UpperLight",
+      "zone": "C01",
+      "at": [
+        39576.22693,
+        72856.57556,
+        1630.0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        39105.76024,
+        75211.03136,
+        0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        39237.43605,
+        74552.05831,
+        0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        39502.35524,
+        73226.26729,
+        0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        39634.03105,
+        72567.29424,
+        0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        39478.48488,
+        72416.90012,
+        0
+      ],
+      "yaw": 191.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        37044.59929,
+        71930.56179,
+        0
+      ],
+      "yaw": 191.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        36470.47709,
+        74803.76274,
+        0
+      ],
+      "yaw": 11.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lopata",
+      "zone": "C01",
+      "at": [
+        38904.36267,
+        75290.10107,
+        0
+      ],
+      "yaw": 11.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Apsidiole",
+      "zone": "C01",
+      "at": [
+        36687.8179,
+        75058.28381,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Apsidiole",
+      "zone": "C01",
+      "at": [
+        38605.90017,
+        75441.55447,
+        0
+      ],
+      "yaw": -33.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Sanctuary",
+      "zone": "C01",
+      "at": [
+        37568.48057,
+        75642.16501,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Clergy",
+      "zone": "C01",
+      "at": [
+        37368.81145,
+        76641.41134,
+        0
+      ],
+      "yaw": 11.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Memorial",
+      "zone": "C01",
+      "at": [
+        38350.69758,
+        71727.55129,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Porch",
+      "zone": "C01",
+      "at": [
+        37147.4834,
+        71487.12537,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Porch",
+      "zone": "C01",
+      "at": [
+        39553.91177,
+        71967.97721,
+        0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Passion1",
+      "zone": "C01",
+      "at": [
+        36789.55905,
+        71415.60503,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Passion2",
+      "zone": "C01",
+      "at": [
+        39625.43211,
+        71610.05286,
+        0
+      ],
+      "yaw": 191.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Passion3",
+      "zone": "C01",
+      "at": [
+        37219.00374,
+        71129.20102,
+        0
+      ],
+      "yaw": 191.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Passion4",
+      "zone": "C01",
+      "at": [
+        39911.83612,
+        72039.49755,
+        0
+      ],
+      "yaw": -78.7,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Return",
+      "zone": "C01",
+      "at": [
+        37076.35495,
+        71843.08849,
+        0
+      ],
+      "yaw": 11.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Return",
+      "zone": "C01",
+      "at": [
+        39482.78332,
+        72323.94033,
+        0
+      ],
+      "yaw": 11.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "SideDrum",
+      "zone": "C01",
+      "at": [
+        37218.26002,
+        72495.54228,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Braid",
+      "zone": "C01",
+      "at": [
+        37218.26002,
+        72495.54228,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "SideDrum",
+      "zone": "C01",
+      "at": [
+        36847.92181,
+        74348.90399,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Checks",
+      "zone": "C01",
+      "at": [
+        36847.92181,
+        74348.90399,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "SideDrum",
+      "zone": "C01",
+      "at": [
+        38730.70195,
+        74725.12059,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Diamonds",
+      "zone": "C01",
+      "at": [
+        38730.70195,
+        74725.12059,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "SideDrum",
+      "zone": "C01",
+      "at": [
+        39101.04016,
+        72871.75888,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Melon",
+      "zone": "C01",
+      "at": [
+        39101.04016,
+        72871.75888,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Lantern",
+      "zone": "C01",
+      "at": [
+        37974.48098,
+        73610.33143,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Crown",
+      "zone": "C01",
+      "at": [
+        37974.48098,
+        73610.33143,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Bells",
+      "zone": "C01",
+      "at": [
+        38350.69758,
+        71727.55129,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        52149.57928,
+        81987.66254,
+        0
+      ],
+      "yaw": 190.4355682,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        51896.52368,
+        81941.05574,
+        0
+      ],
+      "yaw": 190.4355682,
+      "scale": [
+        1.0766182,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        51643.46807,
+        81894.44894,
+        0
+      ],
+      "yaw": 190.4355682,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        51390.41247,
+        81847.84214,
+        0
+      ],
+      "yaw": 190.4355682,
+      "scale": [
+        1.0766182,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        51137.35686,
+        81801.23535,
+        0
+      ],
+      "yaw": 190.4355682,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        50884.30126,
+        81754.62855,
+        0
+      ],
+      "yaw": 190.4355682,
+      "scale": [
+        1.0766182,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        50631.24565,
+        81708.02175,
+        0
+      ],
+      "yaw": 190.4355682,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        50378.19005,
+        81661.41495,
+        0
+      ],
+      "yaw": 190.4355682,
+      "scale": [
+        1.0766182,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        50125.13444,
+        81614.80816,
+        0
+      ],
+      "yaw": 190.4225358,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        49902.85799,
+        81573.92242,
+        0
+      ],
+      "yaw": 190.4225358,
+      "scale": [
+        0.9456295,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        49680.58154,
+        81533.03668,
+        0
+      ],
+      "yaw": 190.4225358,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        49458.30509,
+        81492.15094,
+        0
+      ],
+      "yaw": 190.4225358,
+      "scale": [
+        0.9456295,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        49236.02864,
+        81451.26519,
+        0
+      ],
+      "yaw": 190.4156845,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        48943.00209,
+        81397.40184,
+        0
+      ],
+      "yaw": 190.4156845,
+      "scale": [
+        1.2465939,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        48649.97553,
+        81343.53848,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        48399.10202,
+        81297.34942,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1.0673225,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        48148.22851,
+        81251.16036,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        47897.355,
+        81204.9713,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1.0673225,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        47646.48148,
+        81158.78223,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        47395.60797,
+        81112.59317,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1.0673225,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        47144.73446,
+        81066.40411,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        46893.86095,
+        81020.21505,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1.0673225,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        46642.98744,
+        80974.02599,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        46392.11392,
+        80927.83693,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1.0673225,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        46141.24041,
+        80881.64786,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        45890.3669,
+        80835.4588,
+        0
+      ],
+      "yaw": 190.4320678,
+      "scale": [
+        1.0673225,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        45639.49339,
+        80789.26974,
+        0
+      ],
+      "yaw": 204.0826054,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        45434.19345,
+        80697.50943,
+        0
+      ],
+      "yaw": 204.0826054,
+      "scale": [
+        0.9408926,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        45228.89351,
+        80605.74912,
+        0
+      ],
+      "yaw": 204.0826054,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        45023.59357,
+        80513.9888,
+        0
+      ],
+      "yaw": 204.0826054,
+      "scale": [
+        0.9408926,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        44818.29363,
+        80422.22849,
+        0
+      ],
+      "yaw": 215.0587093,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        44635.54475,
+        80293.98708,
+        0
+      ],
+      "yaw": 215.0587093,
+      "scale": [
+        0.9341234,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        44452.79587,
+        80165.74567,
+        0
+      ],
+      "yaw": 215.0587093,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        44270.04699,
+        80037.50426,
+        0
+      ],
+      "yaw": 215.0587093,
+      "scale": [
+        0.9341234,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        44087.29811,
+        79909.26285,
+        0
+      ],
+      "yaw": 229.2609612,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        43892.82523,
+        79683.47863,
+        0
+      ],
+      "yaw": 229.2609612,
+      "scale": [
+        1.2468213,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        43698.35235,
+        79457.6944,
+        0
+      ],
+      "yaw": 236.2926715,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        43541.75746,
+        79222.95533,
+        0
+      ],
+      "yaw": 236.2926715,
+      "scale": [
+        1.1806609,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        43385.16258,
+        78988.21625,
+        0
+      ],
+      "yaw": 249.0171093,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        43314.36776,
+        78803.62471,
+        0
+      ],
+      "yaw": 249.0171093,
+      "scale": [
+        0.8272035,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        43243.57295,
+        78619.03318,
+        0
+      ],
+      "yaw": 249.0171093,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        43172.77814,
+        78434.44165,
+        0
+      ],
+      "yaw": 249.0171093,
+      "scale": [
+        0.8272035,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        43101.98332,
+        78249.85012,
+        0
+      ],
+      "yaw": 253.888786,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        43036.19094,
+        78022.0744,
+        0
+      ],
+      "yaw": 253.888786,
+      "scale": [
+        0.9919973,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        42970.39856,
+        77794.29868,
+        0
+      ],
+      "yaw": 261.007423,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        42934.13031,
+        77565.11779,
+        0
+      ],
+      "yaw": 261.007423,
+      "scale": [
+        0.970849,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        42897.86206,
+        77335.93689,
+        0
+      ],
+      "yaw": 268.2791327,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        42891.11908,
+        77111.499,
+        0
+      ],
+      "yaw": 268.2791327,
+      "scale": [
+        0.9394944,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        42884.37611,
+        76887.0611,
+        0
+      ],
+      "yaw": 273.4923213,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        42898.24398,
+        76659.82364,
+        0
+      ],
+      "yaw": 273.4923213,
+      "scale": [
+        0.9525533,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        42912.11185,
+        76432.58617,
+        0
+      ],
+      "yaw": 280.9557564,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        42960.51162,
+        76182.5603,
+        0
+      ],
+      "yaw": 280.9557564,
+      "scale": [
+        1.0655539,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        43008.91139,
+        75932.53443,
+        0
+      ],
+      "yaw": 280.9557564,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        43057.31117,
+        75682.50856,
+        0
+      ],
+      "yaw": 280.9557564,
+      "scale": [
+        1.0655539,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        43105.71094,
+        75432.48269,
+        0
+      ],
+      "yaw": 193.3001233,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        42996.55706,
+        75406.67956,
+        0
+      ],
+      "yaw": 193.3001233,
+      "scale": [
+        0.4692981,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        42887.40319,
+        75380.87643,
+        0
+      ],
+      "yaw": 193.3001233,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "GateLeaf",
+      "zone": "Garden",
+      "at": [
+        42834.85155,
+        75368.45363,
+        0
+      ],
+      "yaw": 103.3001233,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "GateLeaf",
+      "zone": "Garden",
+      "at": [
+        42471.85602,
+        75282.64429,
+        0
+      ],
+      "yaw": 283.3001233,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        42419.30439,
+        75270.2215,
+        0
+      ],
+      "yaw": 193.3001233,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        42310.15051,
+        75244.41836,
+        0
+      ],
+      "yaw": 193.3001233,
+      "scale": [
+        0.4692981,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        42200.99663,
+        75218.61523,
+        0
+      ],
+      "yaw": 105.0541237,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        42135.32655,
+        75462.77653,
+        0
+      ],
+      "yaw": 105.0541237,
+      "scale": [
+        1.0579016,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        42069.65646,
+        75706.93782,
+        0
+      ],
+      "yaw": 105.0541237,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        42003.98637,
+        75951.09912,
+        0
+      ],
+      "yaw": 105.0541237,
+      "scale": [
+        1.0579016,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        41938.31628,
+        76195.26041,
+        0
+      ],
+      "yaw": 121.0714407,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        41820.82759,
+        76390.24333,
+        0
+      ],
+      "yaw": 121.0714407,
+      "scale": [
+        0.9524867,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        41703.33889,
+        76585.22625,
+        0
+      ],
+      "yaw": 121.0714407,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        41585.85019,
+        76780.20916,
+        0
+      ],
+      "yaw": 121.0714407,
+      "scale": [
+        0.9524867,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        41468.36149,
+        76975.19208,
+        0
+      ],
+      "yaw": 132.2254323,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        41315.49338,
+        77143.63181,
+        0
+      ],
+      "yaw": 132.2254323,
+      "scale": [
+        0.9517389,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        41162.62527,
+        77312.07153,
+        0
+      ],
+      "yaw": 132.2254323,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        41009.75716,
+        77480.51126,
+        0
+      ],
+      "yaw": 132.2254323,
+      "scale": [
+        0.9517389,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        40856.88905,
+        77648.95098,
+        0
+      ],
+      "yaw": 143.5393385,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        40673.93138,
+        77784.13824,
+        0
+      ],
+      "yaw": 143.5393385,
+      "scale": [
+        0.9518171,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        40490.9737,
+        77919.3255,
+        0
+      ],
+      "yaw": 143.5393385,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        40308.01603,
+        78054.51276,
+        0
+      ],
+      "yaw": 143.5393385,
+      "scale": [
+        0.9518171,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        40125.05835,
+        78189.70002,
+        0
+      ],
+      "yaw": 149.2575376,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        39929.00516,
+        78306.3045,
+        0
+      ],
+      "yaw": 149.2575376,
+      "scale": [
+        0.9544286,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        39732.95196,
+        78422.90897,
+        0
+      ],
+      "yaw": 149.2575376,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        39536.89876,
+        78539.51345,
+        0
+      ],
+      "yaw": 149.2575376,
+      "scale": [
+        0.9544286,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        39340.84557,
+        78656.11793,
+        0
+      ],
+      "yaw": 161.6288813,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        39116.37141,
+        78730.66489,
+        0
+      ],
+      "yaw": 161.6288813,
+      "scale": [
+        0.9896605,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        38891.89725,
+        78805.21185,
+        0
+      ],
+      "yaw": 161.6288813,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        38667.42309,
+        78879.75882,
+        0
+      ],
+      "yaw": 161.6288813,
+      "scale": [
+        0.9896605,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        38442.94893,
+        78954.30578,
+        0
+      ],
+      "yaw": 173.7569547,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        38200.91496,
+        78980.78308,
+        0
+      ],
+      "yaw": 173.7569547,
+      "scale": [
+        1.018736,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        37958.88099,
+        79007.26038,
+        0
+      ],
+      "yaw": 173.7569547,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        37716.84702,
+        79033.73768,
+        0
+      ],
+      "yaw": 173.7569547,
+      "scale": [
+        1.018736,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        37474.81305,
+        79060.21498,
+        0
+      ],
+      "yaw": 181.5659711,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        37320.22116,
+        79055.98872,
+        0
+      ],
+      "yaw": 181.5659711,
+      "scale": [
+        0.6470697,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        37165.62926,
+        79051.76246,
+        0
+      ],
+      "yaw": 181.5659711,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LanternGroup",
+      "zone": "Garden",
+      "at": [
+        37165.62926,
+        79051.76246,
+        0
+      ],
+      "yaw": 181.5659711,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "GateLeaf",
+      "zone": "Garden",
+      "at": [
+        37102.65279,
+        79050.0408,
+        0
+      ],
+      "yaw": 91.5659711,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        36655.34893,
+        78991.13938,
+        0
+      ],
+      "yaw": 191.9843932,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        36460.65502,
+        78949.81134,
+        0
+      ],
+      "yaw": 191.9843932,
+      "scale": [
+        0.8327698,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "LanternGroup",
+      "zone": "Garden",
+      "at": [
+        36655.34893,
+        78991.13938,
+        0
+      ],
+      "yaw": 191.9843932,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "GateLeaf",
+      "zone": "Garden",
+      "at": [
+        36716.9758,
+        79004.22103,
+        0
+      ],
+      "yaw": 281.9843932,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        36265.96111,
+        78908.48329,
+        0
+      ],
+      "yaw": 204.3145995,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        35967.34329,
+        78773.56056,
+        0
+      ],
+      "yaw": 204.3145995,
+      "scale": [
+        1.3710624,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        35668.72546,
+        78638.63783,
+        0
+      ],
+      "yaw": 214.5455795,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        35457.28433,
+        78493.07057,
+        0
+      ],
+      "yaw": 214.5455795,
+      "scale": [
+        1.0740772,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        35245.8432,
+        78347.50332,
+        0
+      ],
+      "yaw": 214.5455795,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        35034.40207,
+        78201.93606,
+        0
+      ],
+      "yaw": 214.5455795,
+      "scale": [
+        1.0740772,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        34822.96094,
+        78056.36881,
+        0
+      ],
+      "yaw": 228.9760037,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        34656.90831,
+        77865.50861,
+        0
+      ],
+      "yaw": 228.9760037,
+      "scale": [
+        1.058512,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        34490.85568,
+        77674.64841,
+        0
+      ],
+      "yaw": 228.9760037,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        34324.80305,
+        77483.78821,
+        0
+      ],
+      "yaw": 228.9760037,
+      "scale": [
+        1.058512,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        34158.75042,
+        77292.92801,
+        0
+      ],
+      "yaw": 238.3444801,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        34047.0136,
+        77111.69614,
+        0
+      ],
+      "yaw": 238.3444801,
+      "scale": [
+        0.8908313,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        33935.27679,
+        76930.46428,
+        0
+      ],
+      "yaw": 238.3444801,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        33823.53997,
+        76749.23241,
+        0
+      ],
+      "yaw": 238.3444801,
+      "scale": [
+        0.8908313,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        33711.80316,
+        76568.00054,
+        0
+      ],
+      "yaw": 247.8342567,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        33629.02825,
+        76364.81965,
+        0
+      ],
+      "yaw": 247.8342567,
+      "scale": [
+        0.9179706,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        33546.25335,
+        76161.63877,
+        0
+      ],
+      "yaw": 247.8342567,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        33463.47844,
+        75958.45788,
+        0
+      ],
+      "yaw": 247.8342567,
+      "scale": [
+        0.9179706,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        33380.70353,
+        75755.277,
+        0
+      ],
+      "yaw": 261.5591527,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        33347.50182,
+        75531.53931,
+        0
+      ],
+      "yaw": 261.5591527,
+      "scale": [
+        0.9463924,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        33314.30011,
+        75307.80161,
+        0
+      ],
+      "yaw": 261.5591527,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        33281.0984,
+        75084.06392,
+        0
+      ],
+      "yaw": 261.5591527,
+      "scale": [
+        0.9463924,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        33247.89669,
+        74860.32623,
+        0
+      ],
+      "yaw": 273.4370647,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        33260.65524,
+        74647.89673,
+        0
+      ],
+      "yaw": 273.4370647,
+      "scale": [
+        0.890428,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        33273.41379,
+        74435.46723,
+        0
+      ],
+      "yaw": 273.4370647,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        33286.17234,
+        74223.03774,
+        0
+      ],
+      "yaw": 273.4370647,
+      "scale": [
+        0.890428,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "Garden",
+      "at": [
+        33298.93089,
+        74010.60824,
+        0
+      ],
+      "yaw": 280.9745581,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "Garden",
+      "at": [
+        33349.55804,
+        73749.53523,
+        0
+      ],
+      "yaw": 280.9745581,
+      "scale": [
+        1.112705,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        33400.1852,
+        73488.46222,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        33172.05846,
+        73439.51173,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        0.9762319,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        32943.93172,
+        73390.56125,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        32715.80499,
+        73341.61076,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        0.9762319,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        32487.67825,
+        73292.66028,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        32259.55151,
+        73243.70979,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        0.9762319,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        32031.42478,
+        73194.7593,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        31803.29804,
+        73145.80882,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        0.9762319,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        31575.17131,
+        73096.85833,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        31347.04457,
+        73047.90784,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        0.9762319,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        31118.91783,
+        72998.95736,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Winkler",
+      "zone": "ReturnFence",
+      "at": [
+        30890.7911,
+        72950.00687,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        0.9762319,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Pier",
+      "zone": "ReturnFence",
+      "at": [
+        30662.66436,
+        72901.05639,
+        0
+      ],
+      "yaw": 192.1106494,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Iveron",
+      "zone": "C06",
+      "at": [
+        47182.52382,
+        75735.64251,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "demo_only": [
+    {
+      "id": "Court",
+      "zone": "Test",
+      "at": [
+        37974.48098,
+        73610.33143,
+        0
+      ],
+      "yaw": 101.3,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "checks": {
+    "blocked": {
+      "Memorial": "SB17_Memorial_C01",
+      "Nave": "SB17_Nave_C01",
+      "Clergy": "SB17_Clergy_C01",
+      "Sanctuary": "SB17_Sanctuary_C01",
+      "PorchS": "SB17_Porch_C01",
+      "PorchN": "SB17_Porch_C01",
+      "Iveron": "SB17_Iveron_C06"
+    },
+    "supports": 905,
+    "clear_corridors": {
+      "Circuit": {
+        "supports": 546,
+        "segments": 4,
+        "metres": 210.1
+      },
+      "Clergy": {
+        "supports": 10,
+        "segments": 2,
+        "metres": 2.754
+      },
+      "QuayS": {
+        "supports": 34,
+        "segments": 8,
+        "metres": 8.575
+      },
+      "WestS": {
+        "supports": 34,
+        "segments": 8,
+        "metres": 8.575
+      },
+      "QuayN": {
+        "supports": 34,
+        "segments": 8,
+        "metres": 8.575
+      },
+      "WestN": {
+        "supports": 34,
+        "segments": 8,
+        "metres": 8.575
+      },
+      "QuaySB": {
+        "supports": 34,
+        "segments": 8,
+        "metres": 8.575
+      },
+      "WestSB": {
+        "supports": 34,
+        "segments": 8,
+        "metres": 8.575
+      },
+      "QuayNB": {
+        "supports": 34,
+        "segments": 8,
+        "metres": 8.575
+      },
+      "WestNB": {
+        "supports": 34,
+        "segments": 8,
+        "metres": 8.575
+      },
+      "GardenAxis": {
+        "supports": 58,
+        "segments": 1,
+        "metres": 22.0
+      },
+      "GardenNorth": {
+        "supports": 19,
+        "segments": 1,
+        "metres": 7.0
+      }
+    },
+    "instance_groups": 30,
+    "instances": 198,
+    "cameras": {
+      "South": {
+        "at": [
+          26343.73702,
+          67513.13578,
+          167.0
+        ],
+        "yaw": 27.664918169880906,
+        "pitch": 15.058136727377667,
+        "fov": 65,
+        "object": "CameraActor_0"
+      },
+      "North": {
+        "at": [
+          47781.15793,
+          78629.20454,
+          167.0
+        ],
+        "yaw": 207.10251395393553,
+        "pitch": 16.35553134727254,
+        "fov": 73,
+        "object": "CameraActor_1"
+      },
+      "Porch": {
+        "at": [
+          35673.53117,
+          70682.71637,
+          167.0
+        ],
+        "yaw": 36.29330526225972,
+        "pitch": 13.71044232157419,
+        "fov": 81,
+        "object": "CameraActor_2"
+      },
+      "Top": {
+        "at": [
+          36659.96234,
+          70492.31272,
+          15500
+        ],
+        "yaw": 67.14030545433056,
+        "pitch": -77.68504486779305,
+        "fov": 66,
+        "object": "CameraActor_3"
+      },
+      "Canal": {
+        "at": [
+          42327.1372,
+          67137.74433,
+          167.0
+        ],
+        "yaw": 126.07514056883191,
+        "pitch": 21.590221701048826,
+        "fov": 87,
+        "object": "CameraActor_4"
+      }
+    }
+  },
+  "profile": {
+    "frames": 360,
+    "FrameTime": {
+      "mean": 21.978,
+      "p95": 46.9325,
+      "max": 171.5359
+    },
+    "GameThreadTime": {
+      "mean": 3.308,
+      "p95": 6.7293,
+      "max": 77.8248
+    },
+    "RenderThreadTime": {
+      "mean": 18.73,
+      "p95": 34.6391,
+      "max": 177.4752
+    },
+    "GPUTime": {
+      "mean": 14.556,
+      "p95": 21.2613,
+      "max": 73.3354
+    },
+    "PhysicalUsedMB": {
+      "mean": 5127.07,
+      "p95": 5152.8799,
+      "max": 5153.6768
+    },
+    "RenderTargetPoolSize": {
+      "mean": 562.364,
+      "p95": 562.3643,
+      "max": 562.3643
+    },
+    "RenderTargetPoolUsed": {
+      "mean": 557.827,
+      "p95": 562.2881,
+      "max": 562.2881
+    },
+    "RHI/DrawCalls": {
+      "mean": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "RHI/PrimitivesDrawn": {
+      "mean": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "fps": 45.5,
+    "frames_gt_33ms": 47,
+    "percent_over_60hz": 53.89
+  },
+  "materials": {
+    "files": {
+      "T_SB17_Brick_C.png": "8ba2de85103a313143c61d79fd52a56c4a70e5ee6118a44289caa427a01bcff0",
+      "T_SB17_Brick_N.png": "398bb3504ea8effe699f8ca4d1932a2476417124af59014845de17b45f6b894d",
+      "T_SB17_Brick_ORM.png": "933d8c80ebc93b6a2f2713d9134dfa4cc68269fccd11364383a99afd5cab824f",
+      "T_SB17_Setts_C.png": "e63b68c460a9cd1018cac37f60583c9298cf4f75b7b94c5329755828211de7fa",
+      "T_SB17_Setts_N.png": "fbdcf0a37a3f3ff91fb56c9f0f1d3332601a297862c405a985392f3132e856b2",
+      "T_SB17_Setts_ORM.png": "2138c7df5405fcd6a6ffa70fa843bbe57bd59deeae8b2f919fb93cb23a994d52",
+      "T_SB17_Grain_C.png": "57dc5111c15111bc2f2e06df76954f215fd0f6e803c8ecccd499bf5d0239bf26",
+      "T_SB17_Grain_N.png": "1e08bd32e0fdc40e8136fd35270a91be1eabf70b973e1daf6af23c1e449515d8",
+      "T_SB17_Grain_ORM.png": "cd44717a0937fa3e811838ba38594f39a331c723cdc423c71efefac83f0850d3",
+      "T_SB17_Scale_C.png": "f4da477edfb31c1063095fae57a6414de31709e6d620b6266963d71dc165170f",
+      "T_SB17_Scale_N.png": "f92c55a3638335f798f8432f10e66c7cadf484d6e9cfd0dcf9af21622734cfff",
+      "T_SB17_Scale_ORM.png": "04bc4880fc858297a639c71156f737003c8cb2b3e9c3b9568e03c35c196fca08",
+      "T_SB17_Trim_C.png": "17597ac48e8d36d30f824c09674bef5d61c90203f39614c7eb7c541a47fac3d8",
+      "T_SB17_Trim_N.png": "4b2e4d3016122831d8ac7ccc0e4cf9d054a275a773ca5689d9a3f77c977525c8",
+      "T_SB17_Trim_ORM.png": "d1ca5ef20d0c46ca7bb4a057d85ada43e55abf2ea197a133c2b1c49200b2b479",
+      "T_SB17_Panel_C.png": "4e51a80d174f30253831871ae130d413b38b08f466b80ac52408871e1d40a3a4",
+      "T_SB17_Panel_N.png": "a8c18e68ca33e2aef78199cf3baf6518a74af9b52e6befdffb7161aafcd6c702",
+      "T_SB17_Panel_ORM.png": "6a860a7b01bdc1c5649dc8908516507c6b65aa4d23cd81747905a2d0fcc37987"
+    },
+    "spec": {
+      "Brick": [
+        "Brick",
+        "ffffff",
+        1.68,
+        0.78,
+        0,
+        0.49,
+        0
+      ],
+      "Marble": [
+        "Grain",
+        "ebe2ce",
+        1.25,
+        0.51,
+        0,
+        0.13,
+        0
+      ],
+      "Granite": [
+        "Grain",
+        "9b928c",
+        1,
+        0.76,
+        0,
+        0.47,
+        0
+      ],
+      "RedStone": [
+        "Grain",
+        "833e32",
+        0.88,
+        0.42,
+        0,
+        0.22,
+        0
+      ],
+      "Copper": [
+        "Grain",
+        "487065",
+        0.89,
+        0.51,
+        0.38,
+        0.16,
+        0
+      ],
+      "Iron": [
+        "Grain",
+        "333231",
+        0.56,
+        0.46,
+        0.54,
+        0.11,
+        0
+      ],
+      "Gilt": [
+        "Grain",
+        "ffc755",
+        1,
+        0.28,
+        0.84,
+        0.055,
+        0
+      ],
+      "Glass": [
+        "Grain",
+        "527290",
+        1,
+        0.22,
+        0.21,
+        0.03,
+        1
+      ],
+      "Roof": [
+        "Scale",
+        "ffffff",
+        2.24,
+        0.4,
+        0.06,
+        0.36,
+        0
+      ],
+      "Frieze": [
+        "Trim",
+        "ffffff",
+        1,
+        0.37,
+        0.11,
+        0.31,
+        9
+      ],
+      "Smalt": [
+        "Panel",
+        "ffffff",
+        1,
+        0.48,
+        0.12,
+        0.19,
+        9
+      ],
+      "Oak": [
+        "Grain",
+        "5a3421",
+        1,
+        0.54,
+        0,
+        0.2,
+        0
+      ],
+      "Flags": [
+        "Setts",
+        "ffffff",
+        3.65,
+        0.84,
+        0,
+        0.39,
+        0
+      ],
+      "Azure": [
+        "Grain",
+        "128bc7",
+        1,
+        0.24,
+        0.14,
+        0.065,
+        0
+      ],
+      "Jade": [
+        "Grain",
+        "559246",
+        1,
+        0.24,
+        0.14,
+        0.065,
+        0
+      ],
+      "Ivory": [
+        "Grain",
+        "f7edd1",
+        1,
+        0.24,
+        0.14,
+        0.065,
+        0
+      ],
+      "Amber": [
+        "Grain",
+        "edb82d",
+        1,
+        0.24,
+        0.14,
+        0.065,
+        0
+      ]
+    },
+    "source": "d62b97db60baa2b351dfe825cc5fcd4823314eb0445be5bc2194a0b7d3235a30"
+  },
+  "bytes": 22648148,
+  "packages": {
+    "Content/Environment/PalaceArt/SaviorOnBlood/BP_SB17_Instances.uasset": "85182fe27be002462a6840821dd356a37287cc0c4b1c5cbb9f018a1341fbaed8",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Demo/SB17_Church.umap": "d0a409acf5d5602172efa47a74c76738c5ebfd0272ebcc3d4da174a67472eccc",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Levels/LI_SB17_Church.umap": "42d430f9b5eeeaa14b75f67399eb41eade8d9ae26eaff8dd2db5b24330c406e8",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Levels/LI_SB17_Fence.umap": "9a9b02223c192936032dee097b34f4195f93f19553372b26a8c586d161ad2724",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Levels/LI_SB17_Sacristy.umap": "40216566533b00cbf3016a31c36ecf6cf517e5db5cb6b7bab42648214d5ad805",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Amber_3301ca171b.uasset": "e303e0b268e4724b3e33e443831244a82e2833b1a02f655d128fa7db28d0e1a6",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Azure_ed01652271.uasset": "5f36b2c0f4d72b5730e427064aeb03d11a989d92ca9e51d9de785856be8bfa26",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Brick_e1363161c3.uasset": "79ec31fc31d223d1eb2d5d0fbc6d022d9964f9d91447a4e826489a07a6947cb9",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Copper_cfcef31134.uasset": "befc12e9585193f279f3e612a20652f1068c7d3fe41d21db1e46ec252deba0be",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Flags_5f70442340.uasset": "5285419545112389d4448936870733ac5be206de7a16dc6d9f0f40752487712d",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Frieze_87653d815e.uasset": "7f6aa3ba28e7d66b5c6e9773156f8fe124e2cb8df5cb6912539eb6e2f83785fb",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Gilt_c68af0bc05.uasset": "36717082915b2dfc19a820fd3f7458d69ce2c863c2398a3ef95aed3bb6d49b5c",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Glass_bbaf2fe0c0.uasset": "9b1736cfb4a39be3db51246ecb087340a67b8d4428269074d319bc20260105ff",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Granite_d8b3ba39a0.uasset": "5c1feb353ed1e32290f26738fd9ecadd59d159b086c08510e8cbd8408577e6f5",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Iron_b6c6cd649e.uasset": "d79d688992554020c877b0ccea1910bdb8f6faef11902a196a1e03455be831c8",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Ivory_e268a565e9.uasset": "97963f4b1d6f468e7af9030d85b4f07d070f4ab80e88447876e9b682085ff4f4",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Jade_95838194ed.uasset": "ea3278afd68eb495d1ff2475ed8abb4a917661809e50fc39e1dc11e916a9a458",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Marble_2b25d43217.uasset": "eb1e265ee65f150800355006bca836f4f8d99468f40df8846836ebe0fe03e193",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Oak_1a69f86116.uasset": "9008e9e8666f426e56f920f59697fe37aa032be28010f3c15df83295a26a9081",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_RedStone_069a26c312.uasset": "e2206c3333858dabff55db05da5f7c85548ba8c0d7970f1f34fdc2e1c6ba3e34",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Roof_36938e4239.uasset": "d59d235167f3b7940ea9bfa9f393c2413d3bedd118e83b83b4022a73ff010f17",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/MI_SB17_Smalt_c08e602275.uasset": "9757a4142b6e75d087cd1b2efab407c02dbd90eca2e2622e6aad2a6707ad7172",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Brick_C.uasset": "95684ec6e2337caf02c42f08c3d9a21412ed54fb598dd9eaf053d8627b6c0709",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Brick_N.uasset": "e2cb8e7909b5916844455eb60c95aaff35d9955d1c5c9cf37ffcf8562a51462a",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Brick_ORM.uasset": "6dc3a37ccc3c927cc6efb804b379e676b2770729164945f82c749f43a06d98c2",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Grain_C.uasset": "8b680f9b967e2ccbe954649e2eccb3416cab7d9f0ce0013648999f712e80ba87",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Grain_N.uasset": "bde95ce5d6df5e6450c94f164da8ef79ced4677969426c605a79100283779d42",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Grain_ORM.uasset": "efd30369999d7bc0e5adab374e40cfe1d6869bdce405f0ddb7279616f1b85ad2",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Panel_C.uasset": "712e91ce5ebfbbe8227d5d36b52dc298ead6306056bf36a39ce4f0e2fe8bb9a1",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Panel_N.uasset": "e4d5a33141f048ea25148b9b363932b7dfeeef028ae5fbf291564ba5a94c1b02",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Panel_ORM.uasset": "1b43a17b687c5448667fbb05c9ba51a5c3094425344d324a1a660f4ed0a9e458",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Scale_C.uasset": "8f5284771d737875c92822537b9fe1110bc23ae4853cc26f2a81c4f2e2bb134f",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Scale_N.uasset": "89b3b1f644b149a45671f3e6c572472c5d970950063c19e70b10a7c92fcf2319",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Scale_ORM.uasset": "f8ea2c57280ab5d2ed08bc2127c4cf8b14bf31f91e2d1d30c126d9970dd95f8c",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Setts_C.uasset": "d91d0c7a53e4d188f07a63b46cd1d6c31be1da3183d27aece4f86ec7d2e82fce",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Setts_N.uasset": "a7352ec3e1827aa07b9993b200d61037b2d8e29b4681835ae1732f220d311b17",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Setts_ORM.uasset": "9e17ce11ff747fdc2cb02689329c57d68435f3597bc01e5b2a09b0e594dd9a65",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Trim_C.uasset": "b73fc1057222b374e804a20942b13f50f341d27f16fc6cac24e041bdc922a547",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Trim_N.uasset": "b78bb3b301dce60475519c199449ab82df2fda4ceafe1f2bf12c3c9a5149f500",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Materials/T_SB17_Trim_ORM.uasset": "82584b6b6ffa2ba37dc665a3367651a36d40f7e098dec63cb48fdbb8b0d807a7",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/0744257afdd7/SM_SB17_Passion3.uasset": "e33477d3f5014da5688a3645da203b41985980b37d49984118d2dc7f6d5bf2cf",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/0c60cc1d1710/SM_SB17_Sanctuary.uasset": "0e55337f3e1b766a309e30a0edf75c547edcc2c3751398c83f1e1f5a221c7292",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/13a900d45f93/SM_SB17_Nave.uasset": "47e2b12374c07644b22e899e896c283309a6d6195ffa7b8667657fbf552f8ae1",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/1709df52acf4/SM_SB17_Crown.uasset": "e525dd782ea0660f8bd17bc573235b7476d2138508445ec7c14c9323c95fd698",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/1d44d41ddf32/SM_SB17_Porch.uasset": "78e7329089ac9541d85ef143f0fd57199fa10f6bfaba2eef535a8f28998969dd",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/2898cb5a497a/SM_SB17_Bells.uasset": "db992685e8e9870881f3610d74b4eff364fccbe1b3c77a4835f11cac78604f84",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/348bdd7a9dd1/SM_SB17_UpperLight.uasset": "ae4ce43cd7deae47192553e07b1b24e850a97f104de02d8e9dca13bdcd07c47a",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/355746203d72/SM_SB17_Pier.uasset": "bc937744c075a8d753d177f5b9a8dad2a3a49d57a6bc84027ed8042026497246",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/36aa11351129/SM_SB17_Return.uasset": "8b9040c7ef3df40f556a44944845b257dde144896bc63361270e87ea7ab84606",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/47e7a55d2947/SM_SB17_LanternGroup.uasset": "fec29bfbf73f6e4fa8a462ef257d4db6f465926a9fe2ffeac5cc9f2ce09fd797",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/6a730dbefa36/SM_SB17_Passion2.uasset": "0e70b06041f2b6b005bfc493ed112e20df8b38649f87fdf4e0f5a0fbd4a2c3b4",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/6bc7c389f4b8/SM_SB17_Lopata.uasset": "3e250ddf5ebaf7ee3cbffe46ef59dbb09efcb0d22da7596c2b9f6bb172b33d60",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/6d28004c27e7/SM_SB17_Passion4.uasset": "d4e97c1bb9a2fd97ad2d7bf3e797da13d5ff5d673a191d02d143e33b2aefec41",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/759c0b769b5a/SM_SB17_LowerLight.uasset": "ecec03aa23eb8d7a9a06c2bed596fd801a3c0d9bd0323ce604e9d0d38da28309",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/810cdeee90e1/SM_SB17_Iveron.uasset": "10b1887589a3fcea966a6b71b9ecec3ee3a687933dbbb6664a8ed0b250b69f28",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/95790a472436/SM_SB17_Court.uasset": "83de292604c690c20af8c5d42a334d54d653e2e643c02966bc0212c2ffcd4463",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/a82cecf5168e/SM_SB17_Clergy.uasset": "14d8f26a5fb3548732b259fa9041cd660c943bab723831be012a90d9fe8a4b78",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/b570ccbdd114/SM_SB17_Winkler.uasset": "4c4de4b26184ad293700f71e9119f449397b64d14d7441e50e1f2490ec25138c",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/b7bf1776a8f3/SM_SB17_Apsidiole.uasset": "9d2295bae50d4c32e5caecff9ae4a812b950f7adbce37d8fd808ec443c974a08",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/c250edd1e380/SM_SB17_SideDrum.uasset": "cd6ef582d184446c9f697525c089f28d25fe39ffaf9895e685ead0ac719d419c",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/c490127b3c73/SM_SB17_Diamonds.uasset": "bf3b7ab26a31240298931fb29a5350a332c6ed7fc584a3ac3fc71afa1d3d08f7",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/c744bb153d38/SM_SB17_Braid.uasset": "afe9cb05c437934e1286f51bc50bd7b9764a22c6b078841acacfd78b6adf780d",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/c76277083036/SM_SB17_Memorial.uasset": "25ec169eba9ef658c50b529dce93d43cdfcba8bd363c73f77f8906ab1f78e412",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/d68ecd248bd3/SM_SB17_Checks.uasset": "2e4c389a9c4b77d30635f77e7969894cd37f1fe6bd1fd6684ab8842e1295f32c",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/d6d157b0cfa3/SM_SB17_Melon.uasset": "11b268bbcdbd325433c84104c6a05e78628cf5bddbc049a9eb90bcf1aa8ca3f1",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/d922a8307f91/SM_SB17_Passion1.uasset": "e9de9b1fa31fa542f5828dc4640f4fd18e56ed4d20d94f8a81a87752debdddf9",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/ec3411f4f3a6/SM_SB17_GateLeaf.uasset": "7104d8a2f428896018ee2e353f909354fe3de343e20d1aafed609410913ef613",
+    "Content/Environment/PalaceArt/SaviorOnBlood/Meshes/fe7d17ef81cd/SM_SB17_Lantern.uasset": "a74194db412f535b019b27e43a9a04fbc9121b29702a5aaf21df4534e3c56b83"
+  },
+  "inputs": {
+    "Content/Environment/PalaceArt/M_PA_Masonry.uasset": "102dde7c530abc9a75336f03a3bb1ec7c68fa901fd21501af5c6d5123f80de87",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_C.uasset": "d4af23982ceca5341a45abb6005aabb19a142cefc82993c7a8c59c4e6b9bea0a",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_N.uasset": "204cb864bb7f998734ae11e66fae47b2f4cdfc5f40f30f5352789e5a15e8d132",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_ORM.uasset": "dacf283ba0c396b9dd3af45afd4010f106a17010beb05cd3b44544bc6b77691c",
+    "Docs/Historical/Mikhail_register.json": "110bb15b15a6a74e439fccc1da56b2b02662b178a5d041f2044435094c77723c",
+    "Scripts/PalaceArt/SaviorOnBlood/build.py": "ef1036a14e8862bcb330eec99cceb5c9477e94e1da768ea533d6e15e60b60d31",
+    "Scripts/PalaceArt/SaviorOnBlood/build.sh": "222ff19e71df3ace52e29d992e5b17809ba0415eb69b65b616ba08291a1feb69",
+    "Scripts/PalaceArt/SaviorOnBlood/capture.py": "58da3f2f3b9ac47238ea42330401b1af468ae5bf880f31b2ad4142594403f8a3",
+    "Scripts/PalaceArt/SaviorOnBlood/church.py": "7338463989fa9475679fc3fac92448ff7a773bcef550ae22c22da9e3953b83b7",
+    "Scripts/PalaceArt/SaviorOnBlood/crowns.py": "aa6ad5fa6460ec91e47a396125a08fe5f125a382e2e7ad04793a28c8f500be52",
+    "Scripts/PalaceArt/SaviorOnBlood/elevation.py": "922b7cd7a24b78e95f6f1ef6838b41c72a42d9d1304215c07ed792646873315b",
+    "Scripts/PalaceArt/SaviorOnBlood/handoff.py": "8cfe5f274bf8249c8fe76fdeaa2c8f654f9e1d393eb8c467f737062ca67d773c",
+    "Scripts/PalaceArt/SaviorOnBlood/install.py": "636c95ea3636349c4f1cbf8e186177baf06cfd035113b72a8c5143659c2861ff",
+    "Scripts/PalaceArt/SaviorOnBlood/integrate.py": "865cd78984ce5713c42c93fabb3509248502d97253d128c7afb8f3b768dd6464",
+    "Scripts/PalaceArt/SaviorOnBlood/layers.py": "4e559ee4fa01310e88a2bb8aa2b3950564db0c130a36b5c07f6680b3bd2e053d",
+    "Scripts/PalaceArt/SaviorOnBlood/layout.py": "035bc236a6d82da6d993695bddfec23aac07162b4d7201f210d8a39abbb22e70",
+    "Scripts/PalaceArt/SaviorOnBlood/measure.py": "475e172ea32b0e0e51185c23b6b3ede3498d82a29c22c414932592099bf369d3",
+    "Scripts/PalaceArt/SaviorOnBlood/precinct.py": "5b5ccdc046ca744d1ad433fc7575a88037f8e228c0ad10f43e20d6e83d9539fc",
+    "Scripts/PalaceArt/SaviorOnBlood/sb17_demo.py": "3813d00c98620921bb5f14449b8d1a9dffba380f95d6bd9007d7e24cf4e9635c",
+    "Scripts/PalaceArt/SaviorOnBlood/sheet.py": "44cae1c382e5b552843b8ce5da196dd76225652ba990b64ec3e9b7ead978d763",
+    "Scripts/PalaceArt/SaviorOnBlood/stone.py": "b50d3bf9c67d491a56684ed2190a3421bd2121e67fac08aa23b6d593d62245ce",
+    "Scripts/PalaceArt/SaviorOnBlood/survey.json": "978b78a68d8709ce99b72b3401e352b0b35e27b9315e77398f5fec365775fb89",
+    "Scripts/PalaceArt/SaviorOnBlood/survey_check.py": "3015afb4035a1641b85d9aa5be2c011791765dd38a6dfec6c89a79b5f6cfab88",
+    "Scripts/PalaceArt/SaviorOnBlood/tiles.py": "d62b97db60baa2b351dfe825cc5fcd4823314eb0445be5bc2194a0b7d3235a30"
+  }
+}

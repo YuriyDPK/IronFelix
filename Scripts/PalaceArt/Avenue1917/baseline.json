@@ -1,0 +1,1717 @@
+{
+ "NEV_I02": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/1c4fe22b6963/SM_Nev_I02.SM_Nev_I02",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "1C6A1C77F24636A608C6A99B32D89CFB",
+  "position": [
+   -64327.26,
+   -40047.12,
+   0.0
+  ]
+ },
+ "NEV_I06": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/a5bb8359f1cb/SM_Nev_I06.SM_Nev_I06",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "20474EC70A4A643953F413963BB9B35B",
+  "position": [
+   -46725.12,
+   -44667.38,
+   0.0
+  ]
+ },
+ "NEV_I07": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/3b4d7d2ae935/SM_Nev_I07.SM_Nev_I07",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "813E6AD0CD42A94FE773D590F9CA1B65",
+  "position": [
+   -15848.84,
+   -41433.69,
+   0.0
+  ]
+ },
+ "NEV_I08": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/8380fbf5e719/SM_Nev_I08.SM_Nev_I08",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "81310E12354AB060CD59159B24BE8459",
+  "position": [
+   -44013.76,
+   -38270.71,
+   0.0
+  ]
+ },
+ "NEV_I09": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/e7e154a7160d/SM_Nev_I09.SM_Nev_I09",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "167F1EF9534EE7B7F7EAE0A60AFAE579",
+  "position": [
+   -29215.04,
+   -37848.93,
+   0.0
+  ]
+ },
+ "NEV_I10": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/eed660275e51/SM_Nev_I10.SM_Nev_I10",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "ED86D2F6B44F6C5239C4D19EC609C978",
+  "position": [
+   -43669.7,
+   -51316.37,
+   0.0
+  ]
+ },
+ "NEV_IFr1026243": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/23b0a236a336/SM_Nev_IFr1026243.SM_Nev_IFr1026243",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "4A2D099BD44D4A64988EC4A8097AAB03",
+  "position": [
+   -23973.28,
+   -35068.24,
+   0.0
+  ]
+ },
+ "NEV_IFr1069800": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/4a55b0b58f16/SM_Nev_IFr1069800.SM_Nev_IFr1069800",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "E7F485ABD24988436F9659B39EBDDE78",
+  "position": [
+   -54195.54,
+   -54457.47,
+   0.0
+  ]
+ },
+ "NEV_IFr1069801": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/790af703e67b/SM_Nev_IFr1069801.SM_Nev_IFr1069801",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "C81B5B03BE4A992FB41B829445E608CC",
+  "position": [
+   -52725.2,
+   -51307.1,
+   0.0
+  ]
+ },
+ "NEV_IFr1101395": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/343ace65ef31/SM_Nev_IFr1101395.SM_Nev_IFr1101395",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "A31C23AB2049F1EB5AA755836164FEE9",
+  "position": [
+   -45809.52,
+   -55468.14,
+   0.0
+  ]
+ },
+ "NEV_IFr1101405": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/e1f5f5beed59/SM_Nev_IFr1101405.SM_Nev_IFr1101405",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "9C18459A4F4E3FBCFE6FA798C6DBE8C0",
+  "position": [
+   -38964.49,
+   -54825.59,
+   0.0
+  ]
+ },
+ "NEV_IFr1251285": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/bb7e8e489ba6/SM_Nev_IFr1251285.SM_Nev_IFr1251285",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "55DFBF93DF4D6CA23AA096808EAFFC5E",
+  "position": [
+   -41711.13,
+   -33131.08,
+   0.0
+  ]
+ },
+ "NEV_IFr1265666": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/d38958fdef09/SM_Nev_IFr1265666.SM_Nev_IFr1265666",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "416BA37D8544C52B590CE89C21F1CC1C",
+  "position": [
+   -39342.64,
+   -29890.85,
+   0.0
+  ]
+ },
+ "NEV_IFr3107674": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/845ca06b36d7/SM_Nev_IFr3107674.SM_Nev_IFr3107674",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "F5948A8A1C4DE46AC8C3229E0C8FC249",
+  "position": [
+   -45292.92,
+   -35007.67,
+   0.0
+  ]
+ },
+ "NEV_IRoad": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/d423fd4873e9/SM_Nev_IRoad.SM_Nev_IRoad",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Street.MI_Nev_Street"
+  ],
+  "guid": "C1DE18E62644AB71ECCAEE8683F9BC69",
+  "position": [
+   -36661.79,
+   -29217.69,
+   0.0
+  ]
+ },
+ "NW17_ArchedGranite_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/31afb1cc200036/SM_NW17_ArchedGranite.SM_NW17_ArchedGranite",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Polish_be2201347a.MI_NW17_Polish_be2201347a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "79CA6091DC45242E3FC57F8722EA09E9",
+  "position": [
+   1603.35,
+   -1191.63,
+   1791.6
+  ]
+ },
+ "NW17_ArchedGranite_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/31afb1cc200036/SM_NW17_ArchedGranite.SM_NW17_ArchedGranite",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Polish_be2201347a.MI_NW17_Polish_be2201347a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "901BC46BE04DDC4D87BBBA87AB8A0CF9",
+  "position": [
+   1321.92,
+   8.44,
+   1791.6
+  ]
+ },
+ "NW17_Bay_0_-2": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/b76c1691a1469b/SM_NW17_Bay.SM_NW17_Bay",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "C1031EA90B43F74A2E43F7AA5A9CA052",
+  "position": [
+   2721.75,
+   -17544.97,
+   452.2
+  ]
+ },
+ "NW17_Case_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/f302bdaf59303c/SM_NW17_Case.SM_NW17_Case",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "422BE518C24E73E8911F1882B291EDFB",
+  "position": [
+   -1273.59,
+   -175.16,
+   38.9
+  ]
+ },
+ "NW17_Case_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/f302bdaf59303c/SM_NW17_Case.SM_NW17_Case",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "2C01C6F3744A432E26BD99A9E189619F",
+  "position": [
+   -2198.79,
+   3792.02,
+   38.9
+  ]
+ },
+ "NW17_Case_-1_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/f302bdaf59303c/SM_NW17_Case.SM_NW17_Case",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "2B1D6E3B91473949ED4D6D8F3248B4EE",
+  "position": [
+   -1809.61,
+   13005.3,
+   38.9
+  ]
+ },
+ "NW17_Case_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/f302bdaf59303c/SM_NW17_Case.SM_NW17_Case",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "64335E67154D86840C8FC890A63CFD4E",
+  "position": [
+   3792.61,
+   -10501.52,
+   38.9
+  ]
+ },
+ "NW17_Case_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/f302bdaf59303c/SM_NW17_Case.SM_NW17_Case",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "2763C742DA4016E1206B73B4C0516BAA",
+  "position": [
+   104.0,
+   9844.28,
+   38.9
+  ]
+ },
+ "NW17_Case_0_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/f302bdaf59303c/SM_NW17_Case.SM_NW17_Case",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "1DE6B32E814493DC3319ECB918EB4E8C",
+  "position": [
+   167.79,
+   20519.6,
+   38.9
+  ]
+ },
+ "NW17_Crown_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/3ea9d3f8fc80cd/SM_NW17_Crown.SM_NW17_Crown",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "85B1CD82A94A7F5FD7726DA57723B0E5",
+  "position": [
+   -3439.72,
+   9097.47,
+   920.4
+  ]
+ },
+ "NW17_Crown_-1_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/3ea9d3f8fc80cd/SM_NW17_Crown.SM_NW17_Crown",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "4550F63590446753C4839F83F479A4BF",
+  "position": [
+   -2068.59,
+   14116.14,
+   830.4
+  ]
+ },
+ "NW17_Crown_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/3ea9d3f8fc80cd/SM_NW17_Crown.SM_NW17_Crown",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "0DDD45EA094D0EA059F520AFCF310601",
+  "position": [
+   4319.53,
+   -12686.62,
+   515.4
+  ]
+ },
+ "NW17_Crown_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/3ea9d3f8fc80cd/SM_NW17_Crown.SM_NW17_Crown",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "BB52B9D9F345BDBEEBE1E3B91D8A3D05",
+  "position": [
+   2145.5,
+   9921.94,
+   910.4
+  ]
+ },
+ "NW17_Crown_0_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/3ea9d3f8fc80cd/SM_NW17_Crown.SM_NW17_Crown",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "7B831F9A5B43FD3724064890D0C99991",
+  "position": [
+   167.79,
+   20519.6,
+   830.4
+  ]
+ },
+ "NW17_CurvedCase_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d4174c22d11379/SM_NW17_CurvedCase.SM_NW17_CurvedCase",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "A4738D49604BDBC76D0B25852AD32ADD",
+  "position": [
+   -3439.72,
+   9097.47,
+   38.9
+  ]
+ },
+ "NW17_CurvedCase_-1_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d4174c22d11379/SM_NW17_CurvedCase.SM_NW17_CurvedCase",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "B13E9ACA7E42BC133F2339A28EF4E22E",
+  "position": [
+   -5607.63,
+   17960.49,
+   38.9
+  ]
+ },
+ "NW17_CurvedCase_-2_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d4174c22d11379/SM_NW17_CurvedCase.SM_NW17_CurvedCase",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "C521B7B0664C0FD1E01EE9A356A1F937",
+  "position": [
+   -14963.73,
+   15657.69,
+   38.9
+  ]
+ },
+ "NW17_CurvedCase_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d4174c22d11379/SM_NW17_CurvedCase.SM_NW17_CurvedCase",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "6478920C6546E4EC95FCA097807EC00D",
+  "position": [
+   1049.54,
+   -10227.82,
+   38.9
+  ]
+ },
+ "NW17_CurvedCase_0_-2": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d4174c22d11379/SM_NW17_CurvedCase.SM_NW17_CurvedCase",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "24CA09BF424DD42FC231C19541EAB59D",
+  "position": [
+   1664.84,
+   -12919.79,
+   38.9
+  ]
+ },
+ "NW17_Door_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/1b4b9f1ad9c5b7/SM_NW17_Door.SM_NW17_Door",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Granite_a198941ac9.MI_NW17_Granite_a198941ac9",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "684A76FEAA4128E60C03B4B4F82230C0",
+  "position": [
+   -1169.17,
+   -4798.73,
+   16.5
+  ]
+ },
+ "NW17_Door_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/1b4b9f1ad9c5b7/SM_NW17_Door.SM_NW17_Door",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Granite_a198941ac9.MI_NW17_Granite_a198941ac9",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "2ED68D51BC414BECD1B0158F898AB9BF",
+  "position": [
+   -2855.31,
+   6599.11,
+   16.5
+  ]
+ },
+ "NW17_Door_-1_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/1b4b9f1ad9c5b7/SM_NW17_Door.SM_NW17_Door",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Granite_a198941ac9.MI_NW17_Granite_a198941ac9",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "86EE6B49C244A084B8E0638F52E1585C",
+  "position": [
+   -4961.39,
+   15398.52,
+   16.5
+  ]
+ },
+ "NW17_Door_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/1b4b9f1ad9c5b7/SM_NW17_Door.SM_NW17_Door",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Granite_a198941ac9.MI_NW17_Granite_a198941ac9",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "5826EF52F34F93502B98F1BE846CFF0F",
+  "position": [
+   3642.05,
+   -9877.2,
+   16.5
+  ]
+ },
+ "NW17_FanWindow_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/e59aca1b537366/SM_NW17_FanWindow.SM_NW17_FanWindow",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "E7D320CE0D477B57672FC4A6A5402AEF",
+  "position": [
+   -1364.16,
+   -4851.17,
+   1999.3
+  ]
+ },
+ "NW17_FanWindow_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/e59aca1b537366/SM_NW17_FanWindow.SM_NW17_FanWindow",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "4A77B723C94A8B3F1A333E993CA16FA3",
+  "position": [
+   -4915.22,
+   11966.01,
+   922.1
+  ]
+ },
+ "NW17_FanWindow_-1_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/e59aca1b537366/SM_NW17_FanWindow.SM_NW17_FanWindow",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "FDC4A0B8E64DB159B0AA94BA591902C1",
+  "position": [
+   -5599.39,
+   17962.57,
+   922.1
+  ]
+ },
+ "NW17_FanWindow_-2_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/e59aca1b537366/SM_NW17_FanWindow.SM_NW17_FanWindow",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "24BA4F73504F4C4DA5B17A9FC6EA629A",
+  "position": [
+   -14966.5,
+   15665.73,
+   922.1
+  ]
+ },
+ "NW17_JunkerShaft_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/cab0a65c29a0d0/SM_NW17_JunkerShaft.SM_NW17_JunkerShaft",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rapakiwi_6e12e8991f.MI_NW17_Rapakiwi_6e12e8991f"
+  ],
+  "guid": "97679EA47A4215BECC931CBF63EDFA6E",
+  "position": [
+   1379.96,
+   -354.71,
+   566.1
+  ]
+ },
+ "NW17_JunkerShaft_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/cab0a65c29a0d0/SM_NW17_JunkerShaft.SM_NW17_JunkerShaft",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rapakiwi_6e12e8991f.MI_NW17_Rapakiwi_6e12e8991f"
+  ],
+  "guid": "FEAB0955ED4AAF1BEE212B8F2FA6D25E",
+  "position": [
+   1266.03,
+   131.13,
+   566.1
+  ]
+ },
+ "NW17_Masque_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/8a7362e9d03198/SM_NW17_Masque.SM_NW17_Masque",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034"
+  ],
+  "guid": "A5E4C4816244EBA5C8762DB89E9EB38A",
+  "position": [
+   -165.08,
+   -4710.98,
+   547.7
+  ]
+ },
+ "NW17_Masque_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/8a7362e9d03198/SM_NW17_Masque.SM_NW17_Masque",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034"
+  ],
+  "guid": "B59E931564443060C9DA2C88B5CBF3B7",
+  "position": [
+   28.24,
+   -5573.32,
+   547.7
+  ]
+ },
+ "NW17_Muse0_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/74da2dbe4fc398/SM_NW17_Muse0.SM_NW17_Muse0",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rapakiwi_6e12e8991f.MI_NW17_Rapakiwi_6e12e8991f",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Relief_26d21b9230.MI_NW17_Relief_26d21b9230"
+  ],
+  "guid": "13FDAE7D324327B5B5AE8BB383DB5577",
+  "position": [
+   1373.83,
+   -356.14,
+   1763.8
+  ]
+ },
+ "NW17_Muse1_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d8e4298237ebdb/SM_NW17_Muse1.SM_NW17_Muse1",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rapakiwi_6e12e8991f.MI_NW17_Rapakiwi_6e12e8991f",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Relief_26d21b9230.MI_NW17_Relief_26d21b9230"
+  ],
+  "guid": "E9A9687D9C40DA8A8AF57E824B113D31",
+  "position": [
+   1259.9,
+   129.69,
+   1763.8
+  ]
+ },
+ "NW17_Muse2_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/508f5e1d02da8b/SM_NW17_Muse2.SM_NW17_Muse2",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rapakiwi_6e12e8991f.MI_NW17_Rapakiwi_6e12e8991f",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Relief_26d21b9230.MI_NW17_Relief_26d21b9230"
+  ],
+  "guid": "235C5F4E0143C172BEED558549DD8AC0",
+  "position": [
+   1145.97,
+   615.52,
+   1763.8
+  ]
+ },
+ "NW17_Muse3_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/fb01bfbe0a9dd9/SM_NW17_Muse3.SM_NW17_Muse3",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rapakiwi_6e12e8991f.MI_NW17_Rapakiwi_6e12e8991f",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Relief_26d21b9230.MI_NW17_Relief_26d21b9230"
+  ],
+  "guid": "5CA013E7244169124B45698CF6541F3D",
+  "position": [
+   1032.03,
+   1101.35,
+   1763.8
+  ]
+ },
+ "NW17_Portal_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/a5d2c3c3e92f32/SM_NW17_Portal.SM_NW17_Portal",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Granite_a198941ac9.MI_NW17_Granite_a198941ac9",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Polish_be2201347a.MI_NW17_Polish_be2201347a"
+  ],
+  "guid": "FEEDD8AE2E4259A0A24AD3A4498FE3CA",
+  "position": [
+   -2484.56,
+   -2600.7,
+   16.5
+  ]
+ },
+ "NW17_Portal_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/a5d2c3c3e92f32/SM_NW17_Portal.SM_NW17_Portal",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Granite_a198941ac9.MI_NW17_Granite_a198941ac9",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Polish_be2201347a.MI_NW17_Polish_be2201347a"
+  ],
+  "guid": "1BC534782F4C5C1838F070A589F9C9B1",
+  "position": [
+   -1558.27,
+   1045.51,
+   16.5
+  ]
+ },
+ "NW17_Portal_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/a5d2c3c3e92f32/SM_NW17_Portal.SM_NW17_Portal",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Granite_a198941ac9.MI_NW17_Granite_a198941ac9",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Polish_be2201347a.MI_NW17_Polish_be2201347a"
+  ],
+  "guid": "917F41428E456A805B61DD97AF1A99CF",
+  "position": [
+   1576.57,
+   -1077.43,
+   16.5
+  ]
+ },
+ "NW17_Portal_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/a5d2c3c3e92f32/SM_NW17_Portal.SM_NW17_Portal",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Granite_a198941ac9.MI_NW17_Granite_a198941ac9",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_OakTrim_cf87d8206e.MI_NW17_OakTrim_cf87d8206e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Polish_be2201347a.MI_NW17_Polish_be2201347a"
+  ],
+  "guid": "CCCA6A544E495D4AECD91BA0869AC502",
+  "position": [
+   892.97,
+   1837.57,
+   16.5
+  ]
+ },
+ "NW17_Pot_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d7e73b5afa9585/SM_NW17_Pot.SM_NW17_Pot",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034"
+  ],
+  "guid": "E599B5558D4DA310103F51895C3E844F",
+  "position": [
+   -662.12,
+   -5187.33,
+   2272.72
+  ]
+ },
+ "NW17_Pot_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d7e73b5afa9585/SM_NW17_Pot.SM_NW17_Pot",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034"
+  ],
+  "guid": "AFEBB43CBB4BD58FA04482AD47E7D2BB",
+  "position": [
+   -2651.64,
+   3236.85,
+   2138.9
+  ]
+ },
+ "NW17_Pot_-1_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d7e73b5afa9585/SM_NW17_Pot.SM_NW17_Pot",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034"
+  ],
+  "guid": "3445D2078B406DE311D72F9636E24D2D",
+  "position": [
+   -6055.67,
+   17418.06,
+   1949.44
+  ]
+ },
+ "NW17_Pot_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d7e73b5afa9585/SM_NW17_Pot.SM_NW17_Pot",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034"
+  ],
+  "guid": "ADB2B1E00D424B8413B051ABFA6ADB74",
+  "position": [
+   4780.95,
+   -12180.96,
+   1730.73
+  ]
+ },
+ "NW17_Pot_0_-2": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d7e73b5afa9585/SM_NW17_Pot.SM_NW17_Pot",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034"
+  ],
+  "guid": "5E4F14A76D45CE9D589E2DBB7AF831B7",
+  "position": [
+   1659.87,
+   -15443.39,
+   1754.98
+  ]
+ },
+ "NW17_Pot_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d7e73b5afa9585/SM_NW17_Pot.SM_NW17_Pot",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034"
+  ],
+  "guid": "C441F788A44D25E64E04FBB60BD41D7D",
+  "position": [
+   1879.85,
+   113.17,
+   2262.82
+  ]
+ },
+ "NW17_Round_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/ebfa6adaed943b/SM_NW17_Round.SM_NW17_Round",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "AA8006D10C4DBADE93131D8195A60448",
+  "position": [
+   -1131.25,
+   -785.49,
+   915.4
+  ]
+ },
+ "NW17_Round_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/ebfa6adaed943b/SM_NW17_Round.SM_NW17_Round",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "F4E4043DE14DB6A62611FA94EB376BBC",
+  "position": [
+   -2198.79,
+   3792.02,
+   915.4
+  ]
+ },
+ "NW17_Round_-1_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/ebfa6adaed943b/SM_NW17_Round.SM_NW17_Round",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "B092785FF54E6D53A785C49401CDDDB5",
+  "position": [
+   -5607.63,
+   17960.49,
+   575.4
+  ]
+ },
+ "NW17_Round_-2_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/ebfa6adaed943b/SM_NW17_Round.SM_NW17_Round",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "A1075EEB504B02BCDAF474A563238813",
+  "position": [
+   -14963.73,
+   15657.69,
+   575.4
+  ]
+ },
+ "NW17_Round_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/ebfa6adaed943b/SM_NW17_Round.SM_NW17_Round",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "F138C7B4B04289A0CDD2EAAA5237329C",
+  "position": [
+   1726.62,
+   -1714.97,
+   490.4
+  ]
+ },
+ "NW17_Round_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/ebfa6adaed943b/SM_NW17_Round.SM_NW17_Round",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "F26A791D1A40F8A7B8FAD6A656A93456",
+  "position": [
+   104.0,
+   9844.28,
+   545.4
+  ]
+ },
+ "NW17_Service_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/bb29cf23ec9c2a/SM_NW17_Service.SM_NW17_Service",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "EC57EE2D3B42D478FAE95E81558447C7",
+  "position": [
+   -421.38,
+   -12511.17,
+   86.4
+  ]
+ },
+ "NW17_Service_-1_-2": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/bb29cf23ec9c2a/SM_NW17_Service.SM_NW17_Service",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "BE57D231054703B9D83811BEF8BB3222",
+  "position": [
+   -51.53,
+   -15732.0,
+   86.4
+  ]
+ },
+ "NW17_Service_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/bb29cf23ec9c2a/SM_NW17_Service.SM_NW17_Service",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "BF180735C94F3C48BD8C51A89C71BB9A",
+  "position": [
+   -5275.77,
+   2060.63,
+   86.4
+  ]
+ },
+ "NW17_Service_-1_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/bb29cf23ec9c2a/SM_NW17_Service.SM_NW17_Service",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "31D1447AA640D12477A3999F516E2CA4",
+  "position": [
+   -6729.61,
+   13072.47,
+   86.4
+  ]
+ },
+ "NW17_Service_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/bb29cf23ec9c2a/SM_NW17_Service.SM_NW17_Service",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "661A0B2FD4484F8075C9E5B158C81AF3",
+  "position": [
+   4982.57,
+   -7340.16,
+   86.4
+  ]
+ },
+ "NW17_Service_0_-2": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/bb29cf23ec9c2a/SM_NW17_Service.SM_NW17_Service",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "D3626EA3BA443EC0CA98EB92C4ABE839",
+  "position": [
+   540.59,
+   -17673.87,
+   86.4
+  ]
+ },
+ "NW17_Service_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/bb29cf23ec9c2a/SM_NW17_Service.SM_NW17_Service",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "3D6C4E1024413953CCD3F187DD0C01E3",
+  "position": [
+   1403.93,
+   7209.69,
+   86.4
+  ]
+ },
+ "NW17_Service_0_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/bb29cf23ec9c2a/SM_NW17_Service.SM_NW17_Service",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "56DC5E42974FA2AD5831EBAB6039127D",
+  "position": [
+   75.74,
+   17520.3,
+   86.4
+  ]
+ },
+ "NW17_Shell03_0_-2": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/5b0b5e75c71959/SM_NW17_Shell03.SM_NW17_Shell03",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Honey_fe29d9ac71.MI_NW17_Honey_fe29d9ac71",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "8330D5A7E947F725BB9E48BC86E4F074",
+  "position": [
+   2084.35,
+   -14755.22,
+   0.0
+  ]
+ },
+ "NW17_Shell04_0_-2": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/ab10782facc188/SM_NW17_Shell04.SM_NW17_Shell04",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Honey_fe29d9ac71.MI_NW17_Honey_fe29d9ac71",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Linen_8839f826d7.MI_NW17_Linen_8839f826d7",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "18E8D0FE0348F3A9031D868F392ECEA1",
+  "position": [
+   4357.17,
+   -12842.7,
+   0.0
+  ]
+ },
+ "NW17_Shell05_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/baa68a395665b9/SM_NW17_Shell05.SM_NW17_Shell05",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rose_82099017ed.MI_NW17_Rose_82099017ed",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "5B7DD12D644ABBAD247BD18EF4407834",
+  "position": [
+   1021.57,
+   -10105.46,
+   0.0
+  ]
+ },
+ "NW17_Shell06_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/fc135504ad78dd/SM_NW17_Shell06.SM_NW17_Shell06",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Sage_e687333111.MI_NW17_Sage_e687333111",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "D5B8EEE07B40C9E3B140F98EB3FE912C",
+  "position": [
+   3303.32,
+   -8472.5,
+   0.0
+  ]
+ },
+ "NW17_Shell0709_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/99b48f92523c6a/SM_NW17_Shell0709.SM_NW17_Shell0709",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "CE01E852944F5C8BB509749BF1C97A85",
+  "position": [
+   -234.97,
+   -4500.23,
+   0.0
+  ]
+ },
+ "NW17_Shell08_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/892e708c6862fc/SM_NW17_Shell08.SM_NW17_Shell08",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Corn_11f4a9d3c8.MI_NW17_Corn_11f4a9d3c8",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "22F5AFD1F04F36C24063848BAE23F26F",
+  "position": [
+   2540.26,
+   -5089.59,
+   0.0
+  ]
+ },
+ "NW17_Shell10_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/b0622287b04b29/SM_NW17_Shell10.SM_NW17_Shell10",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Moss_bc99a10e58.MI_NW17_Moss_bc99a10e58",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "8D628282D84E8B8B4F5CBCAB8740534E",
+  "position": [
+   2067.95,
+   -3161.92,
+   0.0
+  ]
+ },
+ "NW17_Shell11_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/5b087b5c30101e/SM_NW17_Shell11.SM_NW17_Shell11",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Sand_3c2ee61688.MI_NW17_Sand_3c2ee61688",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "90C66E9F4D4942F7A0F19DBC305507EA",
+  "position": [
+   -2234.38,
+   3944.6,
+   0.0
+  ]
+ },
+ "NW17_Shell12_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/ef6b6e775cdb32/SM_NW17_Shell12.SM_NW17_Shell12",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Polish_be2201347a.MI_NW17_Polish_be2201347a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rapakiwi_6e12e8991f.MI_NW17_Rapakiwi_6e12e8991f",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075"
+  ],
+  "guid": "BF5A31B5E1480C5BD675A6961D6F496D",
+  "position": [
+   1633.53,
+   -1320.34,
+   0.0
+  ]
+ },
+ "NW17_Shell13_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/d7b5c25e5044f8/SM_NW17_Shell13.SM_NW17_Shell13",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Pearl_16b44f6fc9.MI_NW17_Pearl_16b44f6fc9",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "B006199C884B442EFA2E808038E75D48",
+  "position": [
+   -3476.25,
+   9253.62,
+   0.0
+  ]
+ },
+ "NW17_Shell15_-1_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/89f75f7d131e55/SM_NW17_Shell15.SM_NW17_Shell15",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Umber_649f1464b2.MI_NW17_Umber_649f1464b2"
+  ],
+  "guid": "C47807C5CF46E4EA4EFCC2A36A18E013",
+  "position": [
+   -5643.53,
+   18102.82,
+   0.0
+  ]
+ },
+ "NW17_Shell16_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/de4f73569f8490/SM_NW17_Shell16.SM_NW17_Shell16",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Salmon_033f5896a1.MI_NW17_Salmon_033f5896a1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "557AF828294A4B2886D7E1A9873113E6",
+  "position": [
+   31.82,
+   5431.02,
+   0.0
+  ]
+ },
+ "NW17_Shell18_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/dee9ed39b09fcc/SM_NW17_Shell18.SM_NW17_Shell18",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Band_9ce402a65e.MI_NW17_Band_9ce402a65e",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Ochre_51a592730b.MI_NW17_Ochre_51a592730b",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Render_aea59bbe41.MI_NW17_Render_aea59bbe41",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649"
+  ],
+  "guid": "2D0D027A1046342CACBB14B584FB0B04",
+  "position": [
+   -1647.74,
+   12311.03,
+   0.0
+  ]
+ },
+ "NW17_Tall_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/e85c43e75fb166/SM_NW17_Tall.SM_NW17_Tall",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Polish_be2201347a.MI_NW17_Polish_be2201347a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "DDA37F91204C97C33BF48889253D0C69",
+  "position": [
+   1462.63,
+   -591.59,
+   41.5
+  ]
+ },
+ "NW17_Tall_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/e85c43e75fb166/SM_NW17_Tall.SM_NW17_Tall",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Plinth_ec3d3877d2.MI_NW17_Plinth_ec3d3877d2",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Polish_be2201347a.MI_NW17_Polish_be2201347a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Shadow_dcd0c500f1.MI_NW17_Shadow_dcd0c500f1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "9861325C87471E86723CF7A6CFB85315",
+  "position": [
+   1234.77,
+   380.07,
+   41.5
+  ]
+ },
+ "NW17_WA_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/9a2598e86a436a/SM_NW17_WA.SM_NW17_WA",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "84E4B674D24AC04BA8D8A6AEE1B5171B",
+  "position": [
+   -186.64,
+   -4715.81,
+   35.4
+  ]
+ },
+ "NW17_WA_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/9a2598e86a436a/SM_NW17_WA.SM_NW17_WA",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "A109BAC773454372F1BD29B1D0D5F6CD",
+  "position": [
+   6.67,
+   -5578.16,
+   35.4
+  ]
+ },
+ "NW17_WB_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/23177f9a6c4c58/SM_NW17_WB.SM_NW17_WB",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "DE27C29FCD4B790DA3C8E59CADC36BA9",
+  "position": [
+   -210.81,
+   -4608.02,
+   612.4
+  ]
+ },
+ "NW17_WB_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/23177f9a6c4c58/SM_NW17_WB.SM_NW17_WB",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "49D1D9133440CCADFA8B01925BC57DF9",
+  "position": [
+   30.84,
+   -5685.95,
+   612.4
+  ]
+ },
+ "NW17_WC_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/65c6821cf77f7b/SM_NW17_WC.SM_NW17_WC",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "1C3695CDDF421C563DE49A89766E2FC2",
+  "position": [
+   -186.64,
+   -4715.81,
+   1102.7
+  ]
+ },
+ "NW17_WC_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/65c6821cf77f7b/SM_NW17_WC.SM_NW17_WC",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Bronze_d85d824055.MI_NW17_Bronze_d85d824055",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Oak_4f7649bf5a.MI_NW17_Oak_4f7649bf5a",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rustic_efc47b7034.MI_NW17_Rustic_efc47b7034",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "1F38F6873F43C3B43A1E6FAC679BDBF6",
+  "position": [
+   6.67,
+   -5578.16,
+   1102.7
+  ]
+ },
+ "NW17_WCapital_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/1ffdfa7453afc0/SM_NW17_WCapital.SM_NW17_WCapital",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1"
+  ],
+  "guid": "2A58DF215A450FB3AC9CCA94E2E4B24A",
+  "position": [
+   -173.76,
+   -4712.93,
+   606.7
+  ]
+ },
+ "NW17_WCapital_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/1ffdfa7453afc0/SM_NW17_WCapital.SM_NW17_WCapital",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Rock_0b2fa8c8d1.MI_NW17_Rock_0b2fa8c8d1"
+  ],
+  "guid": "80571479EE4657A334A5E2B9FE6AE705",
+  "position": [
+   19.55,
+   -5575.27,
+   606.7
+  ]
+ },
+ "NW17_Window_-1_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/332461e48b9db8/SM_NW17_Window.SM_NW17_Window",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "C442F25944435F50AF00C4B25AA1E6F4",
+  "position": [
+   -1060.08,
+   -1090.66,
+   535.4
+  ]
+ },
+ "NW17_Window_-1_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/332461e48b9db8/SM_NW17_Window.SM_NW17_Window",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "33D36F2EBF470C96334B289A9B485034",
+  "position": [
+   -2198.79,
+   3792.02,
+   535.4
+  ]
+ },
+ "NW17_Window_-1_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/332461e48b9db8/SM_NW17_Window.SM_NW17_Window",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "D340FC95FB4437C2ECE9E38FC3683AF7",
+  "position": [
+   -5535.82,
+   17675.83,
+   575.4
+  ]
+ },
+ "NW17_Window_-2_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/332461e48b9db8/SM_NW17_Window.SM_NW17_Window",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "DE61134AFD4D190DA9BE70AA5F43A565",
+  "position": [
+   -14623.62,
+   15774.97,
+   575.4
+  ]
+ },
+ "NW17_Window_0_-1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/332461e48b9db8/SM_NW17_Window.SM_NW17_Window",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "5D89B7D41241F5EA2DF262B6EEE66372",
+  "position": [
+   4319.53,
+   -12686.62,
+   38.9
+  ]
+ },
+ "NW17_Window_0_-2": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/332461e48b9db8/SM_NW17_Window.SM_NW17_Window",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "2A41956E654FD757562708A02424D9BB",
+  "position": [
+   2112.07,
+   -14876.51,
+   38.9
+  ]
+ },
+ "NW17_Window_0_0": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/332461e48b9db8/SM_NW17_Window.SM_NW17_Window",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "387145245240041995CE849AC382BE00",
+  "position": [
+   104.0,
+   9844.28,
+   1325.4
+  ]
+ },
+ "NW17_Window_0_1": {
+  "mesh": "/Game/Environment/PalaceArt/NevskyWest/Meshes/332461e48b9db8/SM_NW17_Window.SM_NW17_Window",
+  "materials": [
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Frame_dcfa01e3d6.MI_NW17_Frame_dcfa01e3d6",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Glazing_1b814e8530.MI_NW17_Glazing_1b814e8530",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Roof_490134a075.MI_NW17_Roof_490134a075",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Stucco_d549ea4649.MI_NW17_Stucco_d549ea4649",
+   "/Game/Environment/PalaceArt/NevskyWest/Materials/MI_NW17_Transom_5885e6120e.MI_NW17_Transom_5885e6120e"
+  ],
+  "guid": "B0E88969624EAE41ED2600A6B6F2F95C",
+  "position": [
+   167.79,
+   20519.6,
+   510.4
+  ]
+ },
+ "NEV_I18": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/68ee1f543e94/SM_Nev_I18.SM_Nev_I18",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "15A05DE23443DE7687162AA19F792F14",
+  "position": [
+   -50807.04,
+   -47212.89,
+   0.0
+  ]
+ },
+ "NEV_IFr1101397": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/77d439c6a02a/SM_Nev_IFr1101397.SM_Nev_IFr1101397",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "17467B8DEF4D6E8923EEA1A8F1C0A76E",
+  "position": [
+   -47362.28,
+   -58537.4,
+   0.0
+  ]
+ },
+ "NEV_IFr3107677": {
+  "mesh": "/Game/Environment/Nevsky/Meshes/b2faf4416a6f/SM_Nev_IFr3107677.SM_Nev_IFr3107677",
+  "materials": [
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Lime.MI_Nev_Lime",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Trim.MI_Nev_Trim",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Reveal.MI_Nev_Reveal",
+   "/Game/Environment/Nevsky/Materials/MI_Nev_Zinc.MI_Nev_Zinc"
+  ],
+  "guid": "B3E98813E6464DAC33E29CAC9F7A63A7",
+  "position": [
+   -45627.49,
+   -21848.99,
+   0.0
+  ]
+ }
+}

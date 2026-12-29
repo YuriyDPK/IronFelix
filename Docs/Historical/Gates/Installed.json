@@ -1,0 +1,841 @@
+{
+  "map": "/Game/Maps/Petrograd/Main/Petrograd_Blockout",
+  "buildings": {
+    "NEV_01": "915751ADD34690F6A5C76AA74CB50632",
+    "NEV_02": "B34F31CED545839F9D4A059D54361B8E",
+    "NEV_PAlexander": "4FBA63E9244E9608491F31BF18DD1514",
+    "NEV_PGuard": "BF266E05C2489984BE5E38A547F527DF",
+    "NEV_PStaffReturn": "D4A0D6EA6E48B190759930BC018A12A6",
+    "NG17_BankArched_0_-2": "1D58EB874D41B8A05B6B849CC954FBE1",
+    "NG17_BankCasement_-1_-2": "A00DDBEEA9467B48B72E5CB74EB81F1B",
+    "NG17_BankCasement_0_-2": "F821F8F17E4ED25BBBBE14BFD06560C4",
+    "NG17_BankLobby_0_-2": "242744DBF84C17A051FB7D972D3F1042",
+    "NG17_BankOrder_0_-2": "3EF9129B0B44E4AAFE41FAA55DA5BD9F",
+    "NG17_BankPediment_-1_-2": "204A688FBD41A756FB83F6992035968E",
+    "NG17_BankPediment_0_-2": "037DE69AA448813B38468A95F5271867",
+    "NG17_BankSash_-1_-2": "7A77D57264455D1B8B61F8A3A2725071",
+    "NG17_BankSash_0_-2": "3E2E76100745816023B6999A74E2C807",
+    "NG17_BankSkin_-1_-2": "9B399C13D54372EBC743DDA482049776",
+    "NG17_BankSkin_0_-2": "51E22F64E5436E9E1A83CCADACED9817",
+    "NG17_Bay_-1_-2": "24C639B4E04F093A8BE60C8DB62CE744",
+    "NG17_Bay_0_-2": "0718FA4C364513E74D41B2AB19E66525",
+    "NG17_Display_-1_-2": "4F919F38CF47DEA48C4C16BC401AB843",
+    "NG17_Display_0_-2": "439899EDAE4D656D2E1F2E8CEE62748A",
+    "NG17_Dormer_-1_-2": "BDAC4CE52A49836AE032638EF6538707",
+    "NG17_Dormer_0_-2": "2D552C43B74A0FB07DDC1CBF852C9A6E",
+    "NG17_GuardAttic_2_0": "B4D6E76AEB4CF7EBCA80588BB9D11CB8",
+    "NG17_GuardAttic_2_1": "8DC63CADCC433C4FB30A52B3BEF80B3E",
+    "NG17_GuardAttic_3_0": "6F9C6738F74B002D0139F396E0A1F7BA",
+    "NG17_GuardAttic_3_1": "BA872D4A5243D537128C709FD570D12A",
+    "NG17_GuardDoor_2_0": "CACD1D4C974F877254392DB43492B41F",
+    "NG17_GuardDoor_3_0": "A9EACA31FE405523DFD01B8730C36A52",
+    "NG17_GuardLight_2_0": "4E2A1E86F740D3D07D78EF9EF9C064F8",
+    "NG17_GuardLight_3_0": "46425B44B740A6D3FC627A81D350C4A8",
+    "NG17_GuardLower_2_0": "EA2869E7AB46C386FF85EB971CB7394B",
+    "NG17_GuardLower_2_1": "ED98D985FA4EC45B32551B9F14BD8D53",
+    "NG17_GuardLower_3_0": "276D74DD5344CC1720E2D7B06B79657E",
+    "NG17_GuardLower_3_1": "B5AA49B17B49E6A6BEC314B28CEA11A5",
+    "NG17_GuardOrder_2_0": "9C4EE3D27D40DB1E769D09A207524D86",
+    "NG17_GuardOrder_3_0": "CEC40E7C914AA6193C42B9B3AEBB4161",
+    "NG17_GuardSecond_2_0": "211F22A08B41535915CE48BE9E14DBCE",
+    "NG17_GuardSecond_2_1": "84D226D2DF487688385EFA97E4C66443",
+    "NG17_GuardSecond_3_0": "B43C90CA964C665902038F9C663CE93A",
+    "NG17_GuardSecond_3_1": "1CF805D1034FE0053A39A892FE6532CB",
+    "NG17_GuardStandard_2_0": "7820E1C9A54603E75E0E5C8CDE041F93",
+    "NG17_GuardStandard_3_0": "FB8257525246515C90C78B8E234DE496",
+    "NG17_GuardUpper_2_0": "AA1C86FA65474F5ACC37229B9622BE3D",
+    "NG17_GuardUpper_2_1": "3B1163EAD04BCFA74638B8B2693B74CD",
+    "NG17_GuardUpper_3_0": "B5D80CC7764F8DDBA64F659FF182A46F",
+    "NG17_GuardUpper_3_1": "0F3DF193F1485AA6F6523EA3A6026BAB",
+    "NG17_KeyStone_-1_-2": "5AD59F9810405D37C5F5A1A7173211AC",
+    "NG17_KeyStone_0_-2": "F435F1680E47049B8043C6B5B81C9E32",
+    "NG17_Mullion_-1_-2": "B2CBE1748549DCF128847C890EC33FCD",
+    "NG17_Mullion_0_-2": "E1FBDD71C04CE9EECADD11A93A75D29C",
+    "NG17_Rail_-1_-2": "60BDC0EF93465475CEE3BCA6FFB28AC2",
+    "NG17_Rail_0_-2": "DBE70F38DD4886EAB6473897AAB9BD9D",
+    "NG17_Service_-1_-2": "4A271EB274466A006A932BB25A7FF985",
+    "NG17_Service_0_-1": "F2FBACD0124616896EAB3B8424C44F98",
+    "NG17_Service_0_-2": "A86DF671834ACEF73D81DDAFD57D58E2",
+    "NG17_Service_3_0": "4BFB8174024D3A94160492AD9F40907B",
+    "NG17_Service_3_1": "94434428874B66797AEB33BF2D301406",
+    "NG17_ShellBank_0_-2": "B4C221D57C400F6F8E4E50A14F1C16BC",
+    "NG17_ShellGuard_3_0": "EF26645EAB42136023574FB24A61D901",
+    "NG17_ShellSociety_0_-2": "4DFA150A3548F9C5007B919484752A1F",
+    "NG17_Stack_-1_-2": "F21B35967F46388B42BE588DFB0C98FF",
+    "NG17_Stack_0_-2": "2E772729B74C2E62AA5763875076D445",
+    "NG17_Stack_2_0": "44824160CB4AF62F508B0598216943AC",
+    "NG17_Stack_2_1": "39974F89A34674A4C7AFA9B8BA28595D",
+    "NG17_Stack_3_0": "31FF291C3D428D70EAE412A8E01EA752",
+    "NG17_Stack_3_1": "1D6F26DC884D09B17C3AA4A4ECE6661A",
+    "NG17_StaffBasement_0_-2": "CC1F6294BB4E4E88C37AEB99C8602561",
+    "NG17_StaffEntry_0_-2": "C18F6EFB88485F0C8FD2C7B397F2169D",
+    "NG17_StaffLamp_0_-2": "72C4FAF9894D909F7558BBA676FDB7B8",
+    "NG17_StaffPiano_0_-2": "A1001D8D784B408E8408FC8FA69AD537",
+    "NG17_StaffRoof_0_-2": "2EA3182E8E4F4D29FFD4FFB0A58DDCA4",
+    "NG17_StaffUpper_0_-2": "DCF357861E41CBA78040F1B2498F4896",
+    "NG17_Trophy_0_-2": "6F2199F0804B3C4E872A9BB39F3FF7F0",
+    "NG17_Trophy_2_0": "93A4B0BC364F39145A3DA5A0F0045E1A",
+    "NG17_Trophy_3_0": "DD7FF8A773467CDF1804C693023E685A",
+    "PA17_Casement_1_0": "0D26E40A7147203F8D7350AB88E27923",
+    "PA17_Casement_2_0": "33388393764311ADABBA4A83BB364697",
+    "PA17_Drain_1_0": "E44473A3A64F3A19B7AA13AD141EFB10",
+    "PA17_Drain_2_0": "A0CEB5A72E42ECF7CD183BB38BC900B0",
+    "PA17_Rosette_1_0": "6454AD1BE6432F8CD63468B7238CF39F",
+    "PA17_Rosette_2_0": "412B630FCF48F842717A55AC4F5A3DAE"
+  },
+  "trim": {
+    "PA17_Casement_1_0": 0,
+    "PA17_Casement_2_0": 123,
+    "PA17_Drain_1_0": 0,
+    "PA17_Drain_2_0": 11,
+    "PA17_Rosette_1_0": 0,
+    "PA17_Rosette_2_0": 41
+  },
+  "hlod": {
+    "before": 1343,
+    "after": 1346,
+    "selected": 6,
+    "rebuilt": 6,
+    "stale": {}
+  },
+  "passages": {
+    "BankNevsky": {
+      "offset_cm": 0,
+      "max_step_cm": 0,
+      "probes": 12
+    },
+    "SocietyCorner": {
+      "offset_cm": 0,
+      "max_step_cm": 16.5,
+      "probes": 12
+    },
+    "SocietyNevsky": {
+      "offset_cm": 0,
+      "max_step_cm": 0.1999999999999993,
+      "probes": 12
+    },
+    "GuardNorth": {
+      "offset_cm": 0,
+      "max_step_cm": 16.5,
+      "probes": 12
+    },
+    "GuardSouth": {
+      "offset_cm": 0,
+      "max_step_cm": 0,
+      "probes": 12
+    },
+    "01_0": {
+      "offset_cm": 0,
+      "max_step_cm": 5.4,
+      "probes": 114
+    },
+    "02_0": {
+      "offset_cm": 0,
+      "max_step_cm": 0,
+      "probes": 61
+    },
+    "02_3": {
+      "offset_cm": 0,
+      "max_step_cm": 0,
+      "probes": 119
+    },
+    "PGuard_3": {
+      "offset_cm": 0,
+      "max_step_cm": 0,
+      "probes": 219
+    },
+    "PGuard_6": {
+      "offset_cm": 0,
+      "max_step_cm": 8.5,
+      "probes": 278
+    },
+    "BankCurve": {
+      "offset_cm": 0,
+      "max_step_cm": 16.5,
+      "probes": 115
+    }
+  },
+  "crowd": {
+    "IFStreet_P00": {
+      "guid": "1285549518447B00E9C73EB3E0930020",
+      "role": "sailorA",
+      "mesh": "/Game/Characters/Petrograd1917/P00/SK_Street_P00.SK_Street_P00",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P00_Shore",
+      "style": "Shore",
+      "armed": false,
+      "start": [
+        3558.04,
+        -20285.54,
+        11.5
+      ],
+      "meters": 21.613000000000003
+    },
+    "IFStreet_P01": {
+      "guid": "CE95CC726244842E84C69EA42EB24921",
+      "role": "sailorB",
+      "mesh": "/Game/Characters/Petrograd1917/P01/SK_Street_P01.SK_Street_P01",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P01_Shore",
+      "style": "Shore",
+      "armed": false,
+      "start": [
+        3664.04,
+        -20261.54,
+        11.5
+      ],
+      "meters": 21.613000000000003
+    },
+    "IFStreet_P02": {
+      "guid": "0525C0682943924BCB9970B2829E8BB3",
+      "role": "priest",
+      "mesh": "/Game/Characters/Petrograd1917/P02/SK_Street_P02.SK_Street_P02",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P02_Leisure",
+      "style": "Leisure",
+      "armed": false,
+      "start": [
+        4822.09,
+        -15835.02,
+        16.5
+      ],
+      "meters": 25.177
+    },
+    "IFStreet_P03": {
+      "guid": "1F968B5F0D4A0137DF1AAC8F109AD543",
+      "role": "labourer",
+      "mesh": "/Game/Characters/Petrograd1917/P03/SK_Street_P03.SK_Street_P03",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P03_Brisk",
+      "style": "Brisk",
+      "armed": false,
+      "start": [
+        3650.0,
+        -10650.0,
+        16.5
+      ],
+      "meters": 20.967
+    },
+    "IFStreet_P04": {
+      "guid": "AE05FA27504B27862110DA92BD5C85DE",
+      "role": "sweeper",
+      "mesh": "/Game/Characters/Petrograd1917/P04/SK_Street_P04.SK_Street_P04",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P04_Elder",
+      "style": "Elder",
+      "armed": false,
+      "start": [
+        3100.0,
+        -17450.0,
+        11.5
+      ],
+      "meters": 14.625
+    },
+    "IFStreet_P05": {
+      "guid": "899090BE0842050D9A7156BB6725FAD7",
+      "role": "officer",
+      "mesh": "/Game/Characters/Petrograd1917/P05/SK_Street_P05.SK_Street_P05",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P05_Officer",
+      "style": "Officer",
+      "armed": false,
+      "start": [
+        39860.0,
+        6735.0,
+        0.0
+      ],
+      "meters": 33.711
+    },
+    "IFStreet_P06": {
+      "guid": "AD513570734C7679FE8996AB9C5930C1",
+      "role": "pilgrim",
+      "mesh": "/Game/Characters/Petrograd1917/P06/SK_Street_P06.SK_Street_P06",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P06_Elder",
+      "style": "Elder",
+      "armed": false,
+      "start": [
+        8250.0,
+        -16750.0,
+        0.0
+      ],
+      "meters": 36.773
+    },
+    "IFStreet_P07": {
+      "guid": "263584398049BFD521498793CBAB484C",
+      "role": "wanderer",
+      "mesh": "/Game/Characters/Petrograd1917/P07/SK_Street_P07.SK_Street_P07",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P07_Leisure",
+      "style": "Leisure",
+      "armed": false,
+      "start": [
+        19300.0,
+        -12900.0,
+        0.0
+      ],
+      "meters": 67.722
+    },
+    "IFStreet_P08": {
+      "guid": "70947308D34BA1E7672CC0A7B7CB061C",
+      "role": "cossack",
+      "mesh": "/Game/Characters/Petrograd1917/P08/SK_Street_P08.SK_Street_P08",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P08_Patrol",
+      "style": "Patrol",
+      "armed": false,
+      "start": [
+        35900.0,
+        12400.0,
+        8.5
+      ],
+      "meters": 50.582
+    },
+    "IFStreet_P09": {
+      "guid": "B8AEE8EDDB477F754A6FCB852E7746F9",
+      "role": "mother",
+      "mesh": "/Game/Characters/Petrograd1917/P09/SK_Street_P09.SK_Street_P09",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P09_Matron",
+      "style": "Matron",
+      "armed": false,
+      "start": [
+        3890.0,
+        -14120.0,
+        6.1
+      ],
+      "meters": 19.331
+    },
+    "IFStreet_P10": {
+      "guid": "33B32BC6404C7E3918B28381EC2DB7EA",
+      "role": "watchman",
+      "mesh": "/Game/Characters/Petrograd1917/P10/SK_Street_P10.SK_Street_P10",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P10_Patrol",
+      "style": "Patrol",
+      "armed": true,
+      "start": [
+        24400.0,
+        -6200.0,
+        0.0
+      ],
+      "meters": 54.095
+    },
+    "IFStreet_P11": {
+      "guid": "8D385BDD5B4502F4F627B7AC249CF871",
+      "role": "statesman",
+      "mesh": "/Game/Characters/Petrograd1917/P11/SK_Street_P11.SK_Street_P11",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P11_Elder",
+      "style": "Elder",
+      "armed": false,
+      "start": [
+        7350.0,
+        -16395.0,
+        0.0
+      ],
+      "meters": 14.293
+    },
+    "IFStreet_P12": {
+      "guid": "71347F92C0477047BC9BB7A9F246EAF3",
+      "role": "foreman",
+      "mesh": "/Game/Characters/Petrograd1917/P12/SK_Street_P12.SK_Street_P12",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P12_Leisure",
+      "style": "Leisure",
+      "armed": false,
+      "start": [
+        8440.0,
+        -16930.0,
+        16.5
+      ],
+      "meters": 33.539
+    },
+    "IFStreet_P13": {
+      "guid": "AE93DEB3FC4759F86E693CAC5A1A7DBD",
+      "role": "newspaper",
+      "mesh": "/Game/Characters/Petrograd1917/P13/SK_Street_P13.SK_Street_P13",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P13_Elder",
+      "style": "Elder",
+      "armed": false,
+      "start": [
+        6891.26,
+        -17563.14,
+        16.5
+      ],
+      "meters": 11.195
+    },
+    "IFStreet_P14": {
+      "guid": "F89ED610C24446CC7DDB52B316F91F93",
+      "role": "organiser",
+      "mesh": "/Game/Characters/Petrograd1917/P14/SK_Street_P14.SK_Street_P14",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P14_Promenade",
+      "style": "Promenade",
+      "armed": false,
+      "start": [
+        3190.0,
+        -16100.0,
+        6.1
+      ],
+      "meters": 22.168000000000003
+    },
+    "IFStreet_P15": {
+      "guid": "590B2B0AD34C410183EF74A951927440",
+      "role": "worker",
+      "mesh": "/Game/Characters/Petrograd1917/P15/SK_Street_P15.SK_Street_P15",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P15_Brisk",
+      "style": "Brisk",
+      "armed": false,
+      "start": [
+        12600.0,
+        -15500.0,
+        0.0
+      ],
+      "meters": 38.552
+    },
+    "IFStreet_P16": {
+      "guid": "BAD5B0A8094206D1DB1AAF87AA175303",
+      "role": "traveller",
+      "mesh": "/Game/Characters/Petrograd1917/P16/SK_Street_P16.SK_Street_P16",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P16_Brisk",
+      "style": "Brisk",
+      "armed": false,
+      "start": [
+        17080.0,
+        -14420.0,
+        0.0
+      ],
+      "meters": 55.413000000000004
+    },
+    "IFStreet_P17": {
+      "guid": "617E736EFD410894A53B45AC1C6B4E9F",
+      "role": "elegance",
+      "mesh": "/Game/Characters/Petrograd1917/P17/SK_Street_P17.SK_Street_P17",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P17_Promenade",
+      "style": "Promenade",
+      "armed": false,
+      "start": [
+        4615.95,
+        -16048.1,
+        6.1
+      ],
+      "meters": 23.333000000000002
+    },
+    "IFStreet_P18": {
+      "guid": "A2979167A0443E68ED2BFE8DA2B3ED59",
+      "role": "matriarchA",
+      "mesh": "/Game/Characters/Petrograd1917/P18/SK_Street_P18.SK_Street_P18",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P18_Matron",
+      "style": "Matron",
+      "armed": false,
+      "start": [
+        5850.0,
+        -16910.0,
+        0.0
+      ],
+      "meters": 11.812999999999999
+    },
+    "IFStreet_P19": {
+      "guid": "630A890EFD42CF3E936CABB39A1AEF68",
+      "role": "matriarchB",
+      "mesh": "/Game/Characters/Petrograd1917/P19/SK_Street_P19.SK_Street_P19",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P19_Matron",
+      "style": "Matron",
+      "armed": false,
+      "start": [
+        5680.0,
+        -17060.0,
+        0.0
+      ],
+      "meters": 16.239
+    },
+    "IFStreet_P20": {
+      "guid": "9CDC8ECE344D2EABA3E2D2BBCDE31B6F",
+      "role": "sentry",
+      "mesh": "/Game/Characters/Petrograd1917/P20/SK_Street_P20.SK_Street_P20",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P20_Post",
+      "style": "Post",
+      "armed": true,
+      "start": [
+        40140.0,
+        6420.0,
+        0.0
+      ],
+      "meters": 0.0
+    },
+    "IFStreet_P21": {
+      "guid": "00E880B658402272AD619090F3B0831D",
+      "role": "soldier",
+      "mesh": "/Game/Characters/Petrograd1917/P21/SK_Street_P21.SK_Street_P21",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P21_Patrol",
+      "style": "Patrol",
+      "armed": true,
+      "start": [
+        33040.0,
+        2760.0,
+        0.0
+      ],
+      "meters": 40.621
+    },
+    "IFStreet_P22": {
+      "guid": "C9070FF4D94002581ACB10B721570900",
+      "role": "merchant",
+      "mesh": "/Game/Characters/Petrograd1917/P22/SK_Street_P22.SK_Street_P22",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P22_Leisure",
+      "style": "Leisure",
+      "armed": false,
+      "start": [
+        3204.09,
+        -17772.07,
+        11.5
+      ],
+      "meters": 28.235
+    },
+    "IFStreet_P23": {
+      "guid": "B5C9CB954544EBDC3E3649AB4081FE09",
+      "role": "guard",
+      "mesh": "/Game/Characters/Petrograd1917/P23/SK_Street_P23.SK_Street_P23",
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P23_Post",
+      "style": "Post",
+      "armed": true,
+      "start": [
+        36750.0,
+        9030.0,
+        0.0
+      ],
+      "meters": 0.0
+    }
+  },
+  "vehicles": {
+    "Victoria": {
+      "pose": [
+        4850.0,
+        -19240.0,
+        6.1,
+        -83
+      ],
+      "actor": "C9FF540EE64C0D8A114D719064C12A8E",
+      "mesh": "/Game/Environment/Street1917/Transport/SM_NT_Victoria",
+      "ucx": 3,
+      "samples": 30,
+      "rise": 0.0
+    },
+    "Bay": {
+      "pose": [
+        4866.696100046505,
+        -19375.97882277486,
+        6.1,
+        -83
+      ],
+      "actor": "52775A280946C7A33470A7A12871708C",
+      "mesh": "/Game/Environment/Street1917/Transport/SM_NT_Bay",
+      "ucx": 5
+    },
+    "Dray": {
+      "pose": [
+        10200.0,
+        -17950.0,
+        6.1,
+        -168
+      ],
+      "actor": "32F7100F5A42580EC354D093D1CEA490",
+      "mesh": "/Game/Environment/Street1917/Transport/SM_NT_Dray",
+      "ucx": 3,
+      "samples": 30,
+      "rise": 0.0
+    },
+    "Draft": {
+      "pose": [
+        10065.993778699469,
+        -17978.483901642034,
+        6.1,
+        -168
+      ],
+      "actor": "9CE2D607944B7FC828D07E9E371A66B5",
+      "mesh": "/Game/Environment/Street1917/Transport/SM_NT_Draft",
+      "ucx": 5
+    },
+    "Delivery": {
+      "pose": [
+        3482.39,
+        -22723.45,
+        6.1,
+        54
+      ],
+      "actor": "A58DE6234D4042F959A6408157DAA50E",
+      "mesh": "/Game/Environment/Street1917/Transport/SM_NT_Delivery",
+      "ucx": 6,
+      "samples": 21,
+      "rise": 0.0
+    },
+    "Tourer": {
+      "pose": [
+        34300.0,
+        2180.0,
+        0.0,
+        7
+      ],
+      "actor": "F7F580B6B044C6299F6362B3F51AE9A7",
+      "mesh": "/Game/Environment/Street1917/Transport/SM_NT_Tourer",
+      "ucx": 6,
+      "samples": 21,
+      "rise": 0.0
+    }
+  },
+  "rigs": {
+    "P00": {
+      "source_hash": "2ec011bc5d53b2ff4ef4606bff5fe89778f5c1b4a552bcf365bd4286cd64f77f",
+      "bones": 56,
+      "tris": [
+        237624,
+        24498
+      ],
+      "height": 190.0,
+      "body": "/Game/Characters/Petrograd1917/P00/SK_Street_P00.SK_Street_P00",
+      "lods": 3
+    },
+    "P01": {
+      "source_hash": "ceefe280d9b6b7e7fcec7c005fdfa4d43b43d2849e23332de68283815921277e",
+      "bones": 56,
+      "tris": [
+        237843,
+        24499
+      ],
+      "height": 189.99996948242188,
+      "body": "/Game/Characters/Petrograd1917/P01/SK_Street_P01.SK_Street_P01",
+      "lods": 3
+    },
+    "P02": {
+      "source_hash": "f3082c5213671d476d5a49ef9bde0748bd1e41cb01e98c16efa75f115acd1b7a",
+      "bones": 56,
+      "tris": [
+        192900,
+        24494
+      ],
+      "height": 189.99993896484375,
+      "body": "/Game/Characters/Petrograd1917/P02/SK_Street_P02.SK_Street_P02",
+      "lods": 3
+    },
+    "P03": {
+      "source_hash": "0c7c5dde6007f48da6316cc029e4b73d1f30084c49ac2d39a9eb3d07a81759ec",
+      "bones": 56,
+      "tris": [
+        167289,
+        24498
+      ],
+      "height": 189.9999542236328,
+      "body": "/Game/Characters/Petrograd1917/P03/SK_Street_P03.SK_Street_P03",
+      "lods": 3
+    },
+    "P04": {
+      "source_hash": "bf0bae7f8bb04b244df4b1d71304716360a03a4de3ccc2143beb2fd3d5101520",
+      "bones": 56,
+      "tris": [
+        197940,
+        24498
+      ],
+      "height": 190.00001525878906,
+      "body": "/Game/Characters/Petrograd1917/P04/SK_Street_P04.SK_Street_P04",
+      "lods": 3
+    },
+    "P05": {
+      "source_hash": "8ae0224d8e14f3b973f2246621c1d4c73b9cf9aeecc11106306bb9477c7237d3",
+      "bones": 56,
+      "tris": [
+        183071,
+        24497
+      ],
+      "height": 189.99996948242188,
+      "body": "/Game/Characters/Petrograd1917/P05/SK_Street_P05.SK_Street_P05",
+      "lods": 3
+    },
+    "P06": {
+      "source_hash": "40ec24fd17c4e137a42f3400047681767b44780ce7eee69992c7a9b80fd32915",
+      "bones": 56,
+      "tris": [
+        191800,
+        24498
+      ],
+      "height": 190.00003051757812,
+      "body": "/Game/Characters/Petrograd1917/P06/SK_Street_P06.SK_Street_P06",
+      "lods": 3
+    },
+    "P07": {
+      "source_hash": "5f65c7d7dd024c60d8140c9e7bc03439c233a515d07a8fb78da5d5715b3ce1ec",
+      "bones": 56,
+      "tris": [
+        191965,
+        24498
+      ],
+      "height": 190.0,
+      "body": "/Game/Characters/Petrograd1917/P07/SK_Street_P07.SK_Street_P07",
+      "lods": 3
+    },
+    "P08": {
+      "source_hash": "d6e795e9817f42bfdde5da814a733cf58ffeb806c62dbf5ea51c0632a7ec510c",
+      "bones": 56,
+      "tris": [
+        182150,
+        24498
+      ],
+      "height": 190.00003051757812,
+      "body": "/Game/Characters/Petrograd1917/P08/SK_Street_P08.SK_Street_P08",
+      "lods": 3
+    },
+    "P09": {
+      "source_hash": "c58c3e2330540ddac8a0fb73466b25b5a8a32550b3580670173a92cabf22849c",
+      "bones": 56,
+      "tris": [
+        203017,
+        24493
+      ],
+      "height": 189.9999542236328,
+      "body": "/Game/Characters/Petrograd1917/P09/SK_Street_P09.SK_Street_P09",
+      "lods": 3
+    },
+    "P10": {
+      "source_hash": "327cb59e4fe5d1af8bbf9f07ddf1cab953e47479690599cfba0991e921adc913",
+      "bones": 56,
+      "tris": [
+        217321,
+        24498
+      ],
+      "height": 190.0000457763672,
+      "body": "/Game/Characters/Petrograd1917/P10/SK_Street_P10.SK_Street_P10",
+      "lods": 3
+    },
+    "P11": {
+      "source_hash": "5d5248f984d891f156251e5a1f5bf0eef7ad79e0a7b23827bffa0b2c01ed65e6",
+      "bones": 56,
+      "tris": [
+        190673,
+        24498
+      ],
+      "height": 190.00001525878906,
+      "body": "/Game/Characters/Petrograd1917/P11/SK_Street_P11.SK_Street_P11",
+      "lods": 3
+    },
+    "P12": {
+      "source_hash": "ce600920c740156c7d674b3ce5b63db73dd3e14d9deb09f7301cfbb0940d2555",
+      "bones": 56,
+      "tris": [
+        163805,
+        24499
+      ],
+      "height": 190.0,
+      "body": "/Game/Characters/Petrograd1917/P12/SK_Street_P12.SK_Street_P12",
+      "lods": 3
+    },
+    "P13": {
+      "source_hash": "b0594310e7a691b0c6ecaaa7f1fe2591d677389a198bf6a2704b1799fda55ae2",
+      "bones": 38,
+      "tris": [
+        191007,
+        24497
+      ],
+      "height": 189.99996948242188,
+      "body": "/Game/Characters/Petrograd1917/P13/SK_Street_P13.SK_Street_P13",
+      "lods": 3
+    },
+    "P14": {
+      "source_hash": "a1147d4b90db033652dc24a0c651661f5a00329d462e389d8c47a91b2be013fa",
+      "bones": 56,
+      "tris": [
+        164486,
+        24497
+      ],
+      "height": 189.9999542236328,
+      "body": "/Game/Characters/Petrograd1917/P14/SK_Street_P14.SK_Street_P14",
+      "lods": 3
+    },
+    "P15": {
+      "source_hash": "bee21c17d9e5c9621846eb9b54b17d918cde191f61993283a9be9414fb1551fc",
+      "bones": 56,
+      "tris": [
+        180248,
+        24496
+      ],
+      "height": 189.9999542236328,
+      "body": "/Game/Characters/Petrograd1917/P15/SK_Street_P15.SK_Street_P15",
+      "lods": 3
+    },
+    "P16": {
+      "source_hash": "63419b8844c1d7c21ca0c8658333d2d77981bf2bc128bae788e0083ed7afe385",
+      "bones": 56,
+      "tris": [
+        162671,
+        24481
+      ],
+      "height": 190.00001525878906,
+      "body": "/Game/Characters/Petrograd1917/P16/SK_Street_P16.SK_Street_P16",
+      "lods": 3
+    },
+    "P17": {
+      "source_hash": "f34ee37419eb8a9ffd3e3e9c963b26788e67a09a7f68362c8ceb431963c1dbec",
+      "bones": 56,
+      "tris": [
+        181404,
+        24493
+      ],
+      "height": 190.0,
+      "body": "/Game/Characters/Petrograd1917/P17/SK_Street_P17.SK_Street_P17",
+      "lods": 3
+    },
+    "P18": {
+      "source_hash": "5ec2786bb5d4b2bed08b3fcfbbb25f08a8255ab933f7f3fc74458ffcea11a271",
+      "bones": 56,
+      "tris": [
+        180726,
+        24494
+      ],
+      "height": 190.00001525878906,
+      "body": "/Game/Characters/Petrograd1917/P18/SK_Street_P18.SK_Street_P18",
+      "lods": 3
+    },
+    "P19": {
+      "source_hash": "cf98787ea2c67f58eeba01c60b50cb19a03b995a799830c8a10065f57269f75d",
+      "bones": 56,
+      "tris": [
+        213713,
+        24493
+      ],
+      "height": 189.99998474121094,
+      "body": "/Game/Characters/Petrograd1917/P19/SK_Street_P19.SK_Street_P19",
+      "lods": 3
+    },
+    "P20": {
+      "source_hash": "c06e4ef3622c95a6c99d6940003192f0400ec8433d66251c91381faca008cbe8",
+      "bones": 56,
+      "tris": [
+        221284,
+        24499
+      ],
+      "height": 189.9999542236328,
+      "body": "/Game/Characters/Petrograd1917/P20/SK_Street_P20.SK_Street_P20",
+      "lods": 3
+    },
+    "P21": {
+      "source_hash": "407056578fbc68e0371ee72f54ae46c0b900fd1027b5eb123b5b31306febb870",
+      "bones": 56,
+      "tris": [
+        164671,
+        24498
+      ],
+      "height": 190.0,
+      "body": "/Game/Characters/Petrograd1917/P21/SK_Street_P21.SK_Street_P21",
+      "lods": 3
+    },
+    "P22": {
+      "source_hash": "d20239e03d08a9a9d7627cc9e5aeb5a24ef8c352dcbf64653b8bde3d1175bf65",
+      "bones": 56,
+      "tris": [
+        216944,
+        24495
+      ],
+      "height": 189.99996948242188,
+      "body": "/Game/Characters/Petrograd1917/P22/SK_Street_P22.SK_Street_P22",
+      "lods": 3
+    },
+    "P23": {
+      "source_hash": "c1553c2b6debceb30bd9e3ffa02cefe8ce79bb99d0ed03a2ee74400ddda9eadd",
+      "bones": 56,
+      "tris": [
+        165978,
+        24497
+      ],
+      "height": 190.0000457763672,
+      "body": "/Game/Characters/Petrograd1917/P23/SK_Street_P23.SK_Street_P23",
+      "lods": 3
+    }
+  },
+  "lanes": 24,
+  "probes": 1776,
+  "walk_m": 661.6
+}

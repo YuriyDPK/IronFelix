@@ -1,0 +1,394 @@
+{
+  "SM_PF17_A_BridgeFoundry": {
+    "bad": 0,
+    "triangles": 3192
+  },
+  "SM_PF17_A_BridgeMachine": {
+    "bad": 0,
+    "triangles": 3192
+  },
+  "SM_PF17_A_BridgeSmith": {
+    "bad": 0,
+    "triangles": 3192
+  },
+  "SM_PF17_A_Chuck": {
+    "bad": 0,
+    "triangles": 320
+  },
+  "SM_PF17_A_Crank": {
+    "bad": 0,
+    "triangles": 944
+  },
+  "SM_PF17_A_Flywheel": {
+    "bad": 0,
+    "triangles": 1584
+  },
+  "SM_PF17_A_Ram": {
+    "bad": 0,
+    "triangles": 24
+  },
+  "SM_PF17_Arcade": {
+    "bad": 0,
+    "triangles": 424
+  },
+  "SM_PF17_Bay": {
+    "bad": 0,
+    "triangles": 1416
+  },
+  "SM_PF17_CargoDoor": {
+    "bad": 0,
+    "triangles": 156
+  },
+  "SM_PF17_Cart": {
+    "bad": 0,
+    "triangles": 2288
+  },
+  "SM_PF17_Cask": {
+    "bad": 0,
+    "triangles": 420
+  },
+  "SM_PF17_Channel": {
+    "bad": 0,
+    "triangles": 11492
+  },
+  "SM_PF17_Chimney": {
+    "bad": 0,
+    "triangles": 3508
+  },
+  "SM_PF17_Clockhouse": {
+    "bad": 0,
+    "triangles": 3812
+  },
+  "SM_PF17_Coal": {
+    "bad": 0,
+    "triangles": 592
+  },
+  "SM_PF17_Crate": {
+    "bad": 0,
+    "triangles": 132
+  },
+  "SM_PF17_D_Archive": {
+    "bad": 0,
+    "triangles": 1704
+  },
+  "SM_PF17_D_Counter": {
+    "bad": 0,
+    "triangles": 72
+  },
+  "SM_PF17_D_Desk": {
+    "bad": 0,
+    "triangles": 344
+  },
+  "SM_PF17_D_Floors": {
+    "bad": 0,
+    "triangles": 4776
+  },
+  "SM_PF17_D_Office": {
+    "bad": 0,
+    "triangles": 120
+  },
+  "SM_PF17_D_Opening": {
+    "bad": 0,
+    "triangles": 96
+  },
+  "SM_PF17_D_Pendant": {
+    "bad": 0,
+    "triangles": 164
+  },
+  "SM_PF17_D_Seat": {
+    "bad": 0,
+    "triangles": 72
+  },
+  "SM_PF17_D_Stair": {
+    "bad": 0,
+    "triangles": 2288
+  },
+  "SM_PF17_DeckFoundry": {
+    "bad": 0,
+    "triangles": 520
+  },
+  "SM_PF17_DeckMachine": {
+    "bad": 0,
+    "triangles": 476
+  },
+  "SM_PF17_DeckSmith": {
+    "bad": 0,
+    "triangles": 388
+  },
+  "SM_PF17_Drift": {
+    "bad": 0,
+    "triangles": 77
+  },
+  "SM_PF17_Drive": {
+    "bad": 0,
+    "triangles": 82080
+  },
+  "SM_PF17_Entrance": {
+    "bad": 0,
+    "triangles": 1679
+  },
+  "SM_PF17_Far_Industry": {
+    "bad": 0,
+    "triangles": 2104
+  },
+  "SM_PF17_I_Anvil": {
+    "bad": 0,
+    "triangles": 232
+  },
+  "SM_PF17_I_Belt": {
+    "bad": 0,
+    "triangles": 24
+  },
+  "SM_PF17_I_Bench": {
+    "bad": 0,
+    "triangles": 180
+  },
+  "SM_PF17_I_Cupola": {
+    "bad": 0,
+    "triangles": 1868
+  },
+  "SM_PF17_I_Drill": {
+    "bad": 0,
+    "triangles": 1252
+  },
+  "SM_PF17_I_Engine": {
+    "bad": 0,
+    "triangles": 2960
+  },
+  "SM_PF17_I_Hearth": {
+    "bad": 0,
+    "triangles": 1444
+  },
+  "SM_PF17_I_Ladle": {
+    "bad": 0,
+    "triangles": 700
+  },
+  "SM_PF17_I_Lathe": {
+    "bad": 0,
+    "triangles": 3964
+  },
+  "SM_PF17_I_Pendant": {
+    "bad": 0,
+    "triangles": 184
+  },
+  "SM_PF17_I_Press": {
+    "bad": 0,
+    "triangles": 832
+  },
+  "SM_PF17_I_Shaft": {
+    "bad": 0,
+    "triangles": 1352
+  },
+  "SM_PF17_I_Sparks": {
+    "bad": 0,
+    "triangles": 4
+  },
+  "SM_PF17_I_Stock": {
+    "bad": 0,
+    "triangles": 128
+  },
+  "SM_PF17_I_Tools": {
+    "bad": 0,
+    "triangles": 752
+  },
+  "SM_PF17_I_Trussbow": {
+    "bad": 0,
+    "triangles": 1236
+  },
+  "SM_PF17_I_Trusslantern": {
+    "bad": 0,
+    "triangles": 1236
+  },
+  "SM_PF17_I_Trussridge": {
+    "bad": 0,
+    "triangles": 1236
+  },
+  "SM_PF17_Keeper": {
+    "bad": 0,
+    "triangles": 1556
+  },
+  "SM_PF17_MetalPost": {
+    "bad": 0,
+    "triangles": 740
+  },
+  "SM_PF17_Office": {
+    "bad": 0,
+    "triangles": 18848
+  },
+  "SM_PF17_Portalbow": {
+    "bad": 0,
+    "triangles": 5052
+  },
+  "SM_PF17_Portallantern": {
+    "bad": 0,
+    "triangles": 4488
+  },
+  "SM_PF17_Portalridge": {
+    "bad": 0,
+    "triangles": 3972
+  },
+  "SM_PF17_RangeBoiler": {
+    "bad": 0,
+    "triangles": 512
+  },
+  "SM_PF17_RangeBoilerWest": {
+    "bad": 0,
+    "triangles": 200
+  },
+  "SM_PF17_RangeCastStore": {
+    "bad": 0,
+    "triangles": 524
+  },
+  "SM_PF17_RangeCoal": {
+    "bad": 0,
+    "triangles": 500
+  },
+  "SM_PF17_RangeDispatch": {
+    "bad": 0,
+    "triangles": 512
+  },
+  "SM_PF17_RangeDry": {
+    "bad": 0,
+    "triangles": 376
+  },
+  "SM_PF17_RangeFitting": {
+    "bad": 0,
+    "triangles": 232
+  },
+  "SM_PF17_RangePattern": {
+    "bad": 0,
+    "triangles": 500
+  },
+  "SM_PF17_RangeRepair": {
+    "bad": 0,
+    "triangles": 496
+  },
+  "SM_PF17_RangeRepairWest": {
+    "bad": 0,
+    "triangles": 388
+  },
+  "SM_PF17_RangeRoll": {
+    "bad": 0,
+    "triangles": 1972
+  },
+  "SM_PF17_RangeShed": {
+    "bad": 0,
+    "triangles": 524
+  },
+  "SM_PF17_RangeSpares": {
+    "bad": 0,
+    "triangles": 320
+  },
+  "SM_PF17_RangeSteel": {
+    "bad": 0,
+    "triangles": 640
+  },
+  "SM_PF17_RangeStorage": {
+    "bad": 0,
+    "triangles": 648
+  },
+  "SM_PF17_RangeStore": {
+    "bad": 0,
+    "triangles": 408
+  },
+  "SM_PF17_RangeTimber": {
+    "bad": 0,
+    "triangles": 536
+  },
+  "SM_PF17_RangeTool": {
+    "bad": 0,
+    "triangles": 240
+  },
+  "SM_PF17_RangeWagon": {
+    "bad": 0,
+    "triangles": 1176
+  },
+  "SM_PF17_RangeWarehouse": {
+    "bad": 0,
+    "triangles": 992
+  },
+  "SM_PF17_Smoke": {
+    "bad": 0,
+    "triangles": 6
+  },
+  "SM_PF17_Snow": {
+    "bad": 0,
+    "triangles": 12
+  },
+  "SM_PF17_Steam": {
+    "bad": 0,
+    "triangles": 6
+  },
+  "SM_PF17_Stockade": {
+    "bad": 0,
+    "triangles": 300
+  },
+  "SM_PF17_StockIron": {
+    "bad": 0,
+    "triangles": 1392
+  },
+  "SM_PF17_Track": {
+    "bad": 0,
+    "triangles": 396
+  },
+  "SM_PF17_Vaultbow": {
+    "bad": 0,
+    "triangles": 648
+  },
+  "SM_PF17_Vaultlantern": {
+    "bad": 0,
+    "triangles": 696
+  },
+  "SM_PF17_Vaultridge": {
+    "bad": 0,
+    "triangles": 648
+  },
+  "SM_PF17_W_Birch": {
+    "bad": 0,
+    "triangles": 3916
+  },
+  "SM_PF17_W_Counter": {
+    "bad": 0,
+    "triangles": 1092
+  },
+  "SM_PF17_W_House0": {
+    "bad": 0,
+    "triangles": 4484
+  },
+  "SM_PF17_W_House1": {
+    "bad": 0,
+    "triangles": 2396
+  },
+  "SM_PF17_W_House2": {
+    "bad": 0,
+    "triangles": 8780
+  },
+  "SM_PF17_W_House3": {
+    "bad": 0,
+    "triangles": 11636
+  },
+  "SM_PF17_W_LeanTo": {
+    "bad": 0,
+    "triangles": 84
+  },
+  "SM_PF17_W_Pale": {
+    "bad": 0,
+    "triangles": 312
+  },
+  "SM_PF17_W_Tavern": {
+    "bad": 0,
+    "triangles": 5156
+  },
+  "SM_PF17_W_Trades": {
+    "bad": 0,
+    "triangles": 1328
+  },
+  "SM_PF17_Wagon": {
+    "bad": 0,
+    "triangles": 2708
+  },
+  "SM_PF17_YardLamp": {
+    "bad": 0,
+    "triangles": 392
+  }
+}

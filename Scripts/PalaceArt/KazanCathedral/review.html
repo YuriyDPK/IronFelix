@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Казанский собор · IronFelix</title>
+<style>
+*{box-sizing:border-box}body{max-width:1390px;margin:auto;padding:3vw 5vw 6vw;background:#f1eee8;color:#232d32;font:16px/1.53 system-ui,sans-serif}
+header,nav,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+small,code{font:600 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.55px}
+header{padding-bottom:1em;border-bottom:1px solid #948672}
+h1,h2{font:normal clamp(31px,5.3vw,74px)/1.08 Georgia,serif;margin:25px 0 15px}
+h2{font-size:clamp(23px,3vw,38px)}nav{justify-content:flex-start;gap:6px;margin:21px 0 12px}
+button,select{font:inherit;border:1px solid #999289;border-radius:4px;padding:8px 13px;background:transparent;color:inherit;cursor:pointer}
+button[aria-pressed=true],button:hover{background:#263f46;color:#fff}
+main{position:relative;background:#d3d3cc;overflow:hidden;border-radius:5px}
+img{display:block;width:100%}#old{position:absolute;inset:0}#rule{position:absolute;top:0;bottom:0;width:2px;background:#fff9de;box-shadow:0 0 3px #152b2f80;pointer-events:none}
+input{width:100%;margin:12px 0;accent-color:#934b30}
+article{display:grid;grid-template-columns:1.45fr 1fr;gap:3vw;padding:10px 0}
+svg{width:100%;background:#fbfaf7;border:1px solid #cec6bb;border-radius:5px}
+aside p{line-height:1.5}strong{color:#8a4224}a{color:#325556}footer{margin-top:32px;padding:18px 0;border-top:1px solid #b8beb8}
+p{max-width:86ch}#labels{margin-top:1em}#desc{min-height:2em}
+[hidden]{display:none!important}
+@media(max-width:740px){article{display:block}button{font-size:14px;padding:6px 9px}small{font-size:10px}select{max-width:100%}}
+</style>
+<header><small>IronFelix &nbsp; / &nbsp; KC17</small><small>Петроград · декабрь 1917</small></header>
+<h1>Казанский собор</h1>
+<p>Архитектурная проверка в масштабе 1:1. Виды UE сняты с сохранённого уровня при временном освещении. Дорожный слой, соседняя застройка и уличное оборудование остаются в городских пакетах.</p>
+<nav id="tabs"></nav>
+<main><img id="new" alt="Реконструкция"><img id="old" alt="Карл Булла, 1900–1902"><span id="rule"></span></main>
+<section id="compare"><input id="split" type="range" min="0" max="100" value="38" aria-label="Граница сравнения">
+<div class="row"><small>Карл Булла · 1900–1902</small><small>UE 5.9 · Metal</small></div>
+<p><a href="https://russiainphoto.ru/photos/8927/">«Казанский собор», Карл Булла, МАММ / МДФ, «История России в фотографиях»</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Исходная репродукция показана без ретуши. Положение и оптика камеры оценены по снимку. Для сравнения раздвиньте границу до краёв.</p></section>
+<p id="desc"></p>
+<h2>Опоры и проходимость</h2>
+<article>
+<svg viewBox="-84 -153 239 223" id="map" aria-label="Съёмка, колонны и контрольные маршруты"></svg>
+<aside>
+<p><strong>136 наружных колонн</strong> обозначены кружками. Крылья с проездами дают 84, северный и южный портики по 20, западный 12. Пунктиром показан современный контур для привязки.</p>
+<label>Контрольный маршрут<br><select id="way"></select></label>
+<p id="stats"></p><p id="probes"></p>
+<p>Оси листа направлены вправо к Казанской улице и вверх к Невскому. На западе показана решётка Воронихина. Постаменты ориентированы на проспект.</p>
+<a href="KC17.json">Манифест интеграции</a> · <a href="movement.json">Опора персонажа</a> · <a href="metal.json">Замеры Metal</a> · <a href="game.json">Прогон -game</a>
+</aside></article>
+<footer><a href="https://kazansky-spb.ru/texts/architecture">Описание собора</a><a href="https://tehne.com/assets/i/upload/2025/russkoe-zodchestvo-v6-1953-ill-009.jpg">План, фасад и разрез</a><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors · ODbL</a></footer>
+<script>
+const data=/*KC_DATA*/,el=id=>document.getElementById(id)
+const titles={Bulla:'Архив и UE',Nevsky:'Невский',North:'Портик',Arcade:'Под колоннадой',Doors:'Двери',Apse:'Апсида',Kutuzov:'Кутузов',Barclay:'Барклай',Above:'Сверху',Icon:'Киот',Dome:'Купол',West:'Запад',Plan:'План',South:'С юга',Portico:'Фронтон',Gates:'Рельефы'}
+el('old').src=data.photo
+function update(){
+ const pct=el('split').value
+ el('old').style.clipPath='inset(0 '+(100-pct)+'% 0 0)'
+ el('rule').style.left=pct+'%'
+}
+for(const file of data.files){
+ const ue=file.startsWith('UE_'),game=file.startsWith('Game_'),key=file.replace(/^(Game|UE)_/,''),b=document.createElement('button')
+ b.textContent=(ue?'':game?'Игра · ':'Blender · ')+titles[key]
+ b.onclick=()=>{
+  for(const a of el('tabs').children)a.setAttribute('aria-pressed',a===b)
+  el('new').src=file+'.png'
+  el('compare').hidden=el('old').hidden=el('rule').hidden=key!=='Bulla'
+  el('desc').textContent=key==='Bulla'?'Сопоставляйте ось креста, длину галерей и силуэт проездов. Перспектива и высота горизонта приближённые.':game?'Запуск -game в изолированном UE 5.9. Камера штатного игрового объекта, временный свет. Механики IronFelix в тесте отключены.':ue?'Контрольный кадр UE 5.9. Состояние поверхностей и позы скульптур реконструированы.':'Авторская сцена Blender 5.2. Серый фон служит для оценки теней.'
+  update()
+ }
+ el('tabs').appendChild(b)
+}
+el('split').oninput=update
+el('tabs').firstChild.click()
+const map=el('map')
+function draw(kind,values){const e=document.createElementNS(map.namespaceURI,kind);for(const [k,v] of Object.entries(values))e.setAttribute(k,v);map.appendChild(e);return e}
+function line(rows,stroke,width,dash='none'){return draw('polyline',{points:rows.map(([x,y])=>x+','+(-y)).join(' '),fill:'none',stroke,'stroke-width':width,'stroke-dasharray':dash})}
+function circle([x,y],r,fill){draw('circle',{cx:x,cy:-y,r,fill})}
+line(data.site.survey,'#746a5d',.54,'1.2 1')
+line(data.site.fence,'#667d82',.92)
+line(data.site.park,'#9b9976',.4)
+circle(data.site.pool,4.8,'#94b9be')
+for(const p of Object.values(data.site.monuments))circle(p,2.4,'#714328')
+for(const p of data.columns)circle(p,.84,'#1c323e')
+line([[88,-41],[108,-41]],'#394144',.64)
+draw('text',{x:89,y:47,'font-size':4,fill:'#374443'}).textContent='20 м'
+const paths=data.routes,select=el('way')
+const names={north:'Северное крыльцо',south:'Южное крыльцо',west:'Западное крыльцо',gallery_east:'Галерея у канала',gallery_west:'Галерея у Казанской',curve_east:'Восточные ступени',curve_west:'Западные ступени',perimeter:'Обход храма'}
+for(const [k,v] of Object.entries(paths)){
+ select.add(new Option(names[k],k));line(v.local_m,'#558888',.48)
+}
+let focus
+select.onchange=()=>{
+ const id=select.value,row=paths[id].local_m,stats=data.movement[id]
+ if(focus)focus.remove()
+ focus=line(row,'#ce5825',1.25)
+ el('stats').textContent='Длина пути '+row.slice(1).reduce((sum,p,j)=>sum+Math.hypot(...p.map((x,k)=>x-row[j][k])),0).toFixed(1)+' м. Максимальный подъём на шаге '+Math.round(stats.max_rise_cm)+' см.'
+ el('probes').textContent='Проверок опоры на геометрии собора — '+stats.inside+'. На временной поверхности города — '+stats.grade+'.'
+}
+select.value='gallery_east';select.onchange()
+</script></html>

@@ -10,6 +10,12 @@
 /Plugins/**/Saved/
 /Plugins/**/DerivedDataCache/
 
+# UE 5.9 Mac packaging outputs and unmodified engine templates
+/Build/Mac/*.PackageVersionCounter
+/Build/Mac/Resources/Info.Template.plist
+/Build/Mac/Resources/Sandbox.NoNet.entitlements
+/Build/Mac/Resources/Sandbox.Server.entitlements
+
 # Generated project and IDE state
 /.vs/
 /.vscode/

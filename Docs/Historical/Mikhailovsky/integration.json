@@ -1,0 +1,1458 @@
+{
+  "schema": "MP17.1",
+  "epoch": "1917-12 OS",
+  "frame": "CI17.1",
+  "ci_sha256": "0fc0efabb44dc79b2ce3152fb21a9692579c4f82e9076ea3e39ad6bf448ba5a8",
+  "reference_cm": [
+    23391.26359,
+    93180.35623,
+    0
+  ],
+  "yaw": 103.3,
+  "level": "/Game/Environment/PalaceArt/Mikhailovsky/L_MP17_Ensemble_1917",
+  "level_transform": {
+    "location_cm": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  "review_only": [
+    "/Game/Environment/PalaceArt/Mikhailovsky/L_MP17_Winter_1917",
+    "PreviewGrade"
+  ],
+  "basis": "UE cm, yaw deg. layout.json places = X,Y,Z,yaw,pitch,scaleX. Local Blender = X,-Y,Z metres.",
+  "seams_cm": {
+    "MainGate": [
+      14438.01797,
+      91063.89865,
+      16.5
+    ],
+    "StairToe": [
+      20043.52827,
+      92388.98514,
+      16.5
+    ],
+    "Vestibule": [
+      21066.33927,
+      92630.76741,
+      138.1
+    ],
+    "GardenSteps": [
+      26582.31712,
+      93934.68932,
+      17.1
+    ],
+    "WestCourt": [
+      21040.02236,
+      80088.31038,
+      0
+    ],
+    "NorthPassage": [
+      24660.16316,
+      84335.02447,
+      17.1
+    ],
+    "EastPassage": [
+      17746.68511,
+      97497.61621,
+      16.5
+    ],
+    "Moika": [
+      47665.80147,
+      102206.80687,
+      17.1
+    ],
+    "PondWest": [
+      28594.83953,
+      105508.08098,
+      19.8
+    ],
+    "PondEast": [
+      27674.64058,
+      109400.79647,
+      19.8
+    ],
+    "Square": [
+      12079.3837,
+      90609.09717,
+      16.5
+    ],
+    "SpasNorth": [
+      42653.3533,
+      75325.54885,
+      16.5
+    ],
+    "SpasSouth": [
+      36907.72195,
+      79044.70996,
+      16.5
+    ]
+  },
+  "portals": [
+    {
+      "id": "Vestibule1",
+      "sill": [
+        21263.49189,
+        91796.75312,
+        138.1
+      ],
+      "outward_yaw": 193.3,
+      "opening_cm": [
+        264,
+        330
+      ],
+      "closed": true
+    },
+    {
+      "id": "Vestibule2",
+      "sill": [
+        21164.91558,
+        92213.76026,
+        138.1
+      ],
+      "outward_yaw": 193.3,
+      "opening_cm": [
+        264,
+        330
+      ],
+      "closed": true
+    },
+    {
+      "id": "Vestibule3",
+      "sill": [
+        21066.33927,
+        92630.76741,
+        138.1
+      ],
+      "outward_yaw": 193.3,
+      "opening_cm": [
+        264,
+        330
+      ],
+      "closed": true
+    },
+    {
+      "id": "Vestibule4",
+      "sill": [
+        20967.76296,
+        93047.77456,
+        138.1
+      ],
+      "outward_yaw": 193.3,
+      "opening_cm": [
+        264,
+        330
+      ],
+      "closed": true
+    },
+    {
+      "id": "Vestibule5",
+      "sill": [
+        20869.18664,
+        93464.7817,
+        138.1
+      ],
+      "outward_yaw": 193.3,
+      "opening_cm": [
+        264,
+        330
+      ],
+      "closed": true
+    }
+  ],
+  "modules": {
+    "MikhailBay": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/1d49e6f97de234/SM_MP17_MikhailBay",
+      "instances": 102,
+      "bounds_cm": [
+        [
+          19139.943,
+          87045.035,
+          -14.0
+        ],
+        [
+          26878.487,
+          99120.135,
+          1951.0
+        ]
+      ],
+      "size_cm": [
+        424.4,
+        162.1,
+        1965.0
+      ],
+      "lods": [
+        6044,
+        3200,
+        1240
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Lime_d8fa2b7fc6",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Sash_a61b38ba57",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "EndLight": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/61dbff9c8708e8/SM_MP17_EndLight",
+      "instances": 4,
+      "bounds_cm": [
+        [
+          19082.276,
+          87108.369,
+          -14.0
+        ],
+        [
+          21770.575,
+          97850.628,
+          1951.0
+        ]
+      ],
+      "size_cm": [
+        600.0,
+        162.1,
+        1965.0
+      ],
+      "lods": [
+        3590,
+        1902,
+        734
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Lime_d8fa2b7fc6",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Sash_a61b38ba57",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "CentreLight": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/c2269562e334c5/SM_MP17_CentreLight",
+      "instances": 2,
+      "bounds_cm": [
+        [
+          19220.306,
+          87692.276,
+          -14.0
+        ],
+        [
+          21632.545,
+          97266.72,
+          1951.0
+        ]
+      ],
+      "size_cm": [
+        600.0,
+        162.1,
+        1965.0
+      ],
+      "lods": [
+        4208,
+        2230,
+        862
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Sash_a61b38ba57",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "Corinthian": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/6adfb6a7138177/SM_MP17_Corinthian",
+      "instances": 32,
+      "bounds_cm": [
+        [
+          20116.368,
+          89298.522,
+          715.0
+        ],
+        [
+          26805.668,
+          96003.502,
+          1755.0
+        ]
+      ],
+      "size_cm": [
+        175.596,
+        175.596,
+        1040.0
+      ],
+      "lods": [
+        5544,
+        2938,
+        1136
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c"
+      ]
+    },
+    "Loggia": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/456886d108dea5/SM_MP17_Loggia",
+      "instances": 17,
+      "bounds_cm": [
+        [
+          24962.286,
+          91275.318,
+          88.6
+        ],
+        [
+          26938.438,
+          96281.653,
+          2125.6
+        ]
+      ],
+      "size_cm": [
+        400.0,
+        170.2,
+        2037.0
+      ],
+      "lods": [
+        5018,
+        2660,
+        1026
+      ],
+      "hulls": 3,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Lime_d8fa2b7fc6",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "Arcade": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/06b51c63f0ce74/SM_MP17_Arcade",
+      "instances": 11,
+      "bounds_cm": [
+        [
+          20051.134,
+          90954.92,
+          88.6
+        ],
+        [
+          21515.879,
+          94186.529,
+          1951.0
+        ]
+      ],
+      "size_cm": [
+        400.0,
+        170.2,
+        1862.4
+      ],
+      "lods": [
+        3134,
+        1662,
+        638
+      ],
+      "hulls": 3,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "Tympanum": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/b0fa51e7bd647a/SM_MP17_Tympanum",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          19984.541,
+          90901.588,
+          1929.147
+        ],
+        [
+          21161.801,
+          94126.787,
+          2434.476
+        ]
+      ],
+      "size_cm": [
+        3207.352,
+        451.52,
+        505.329
+      ],
+      "lods": [
+        5262,
+        2788,
+        1078
+      ],
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Lime_d8fa2b7fc6",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "Vestibule": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/32f64904486481/SM_MP17_Vestibule",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          18464.37,
+          89080.965,
+          -16.0
+        ],
+        [
+          27316.387,
+          97042.939,
+          1759.5
+        ]
+      ],
+      "size_cm": [
+        6388.182,
+        7585.879,
+        1775.5
+      ],
+      "lods": [
+        8960,
+        4748,
+        1836
+      ],
+      "hulls": 53,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Shadow_5ab76cf19e",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+      ]
+    },
+    "MediciLion": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/baa3936e115ae5/SM_MP17_MediciLion",
+      "instances": 2,
+      "bounds_cm": [
+        [
+          19697.376,
+          91233.268,
+          0
+        ],
+        [
+          20617.405,
+          93598.534,
+          413.401
+        ]
+      ],
+      "size_cm": [
+        188.6,
+        392.8,
+        413.401
+      ],
+      "lods": [
+        16022,
+        8492,
+        3284
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "BelEtage": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/a474ea4b5aee97/SM_MP17_BelEtage",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          19155.194,
+          87123.621,
+          1930.8
+        ],
+        [
+          27578.935,
+          99225.651,
+          2293.296
+        ]
+      ],
+      "size_cm": [
+        11004.322,
+        6054.59,
+        362.496
+      ],
+      "lods": [
+        10056,
+        5330,
+        2062
+      ],
+      "hulls": 9,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof"
+      ]
+    },
+    "Lanterns": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/ecee605edb2764/SM_MP17_Lanterns",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          19731.216,
+          87811.112,
+          1952.0
+        ],
+        [
+          25499.519,
+          98182.773,
+          2638.2
+        ]
+      ],
+      "size_cm": [
+        9804.22,
+        3609.66,
+        686.2
+      ],
+      "lods": [
+        4648,
+        2464,
+        952
+      ],
+      "hulls": 3,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof"
+      ]
+    },
+    "Freilina": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/314079c7fc3999/SM_MP17_Freilina",
+      "instances": 68,
+      "bounds_cm": [
+        [
+          15423.844,
+          79060.627,
+          -14.0
+        ],
+        [
+          25503.689,
+          87661.684,
+          1151.0
+        ]
+      ],
+      "size_cm": [
+        441.0,
+        162.1,
+        1165.0
+      ],
+      "lods": [
+        1366,
+        722,
+        280
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Sash_a61b38ba57",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "Ethnography": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/0f7306e0046f23/SM_MP17_Ethnography",
+      "instances": 135,
+      "bounds_cm": [
+        [
+          9514.809,
+          96288.139,
+          -14.0
+        ],
+        [
+          19233.313,
+          112583.095,
+          1440.0
+        ]
+      ],
+      "size_cm": [
+        400.0,
+        162.1,
+        1454.0
+      ],
+      "lods": [
+        1366,
+        724,
+        280
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Sash_a61b38ba57",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "Service": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/ce14d60c2789e0/SM_MP17_Service",
+      "instances": 36,
+      "bounds_cm": [
+        [
+          17666.547,
+          81057.054,
+          -14.0
+        ],
+        [
+          22895.17,
+          85542.548,
+          1151.0
+        ]
+      ],
+      "size_cm": [
+        400.0,
+        162.1,
+        1165.0
+      ],
+      "lods": [
+        1298,
+        688,
+        266
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Sash_a61b38ba57",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "WestPassage": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/29e8d6f5889f13/SM_MP17_WestPassage",
+      "instances": 6,
+      "bounds_cm": [
+        [
+          19188.884,
+          79943.777,
+          0.6
+        ],
+        [
+          24804.697,
+          86753.142,
+          1151.0
+        ]
+      ],
+      "size_cm": [
+        600.0,
+        161.6,
+        1150.4
+      ],
+      "lods": [
+        938,
+        498,
+        188
+      ],
+      "hulls": 3,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "EastPassage": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/30b01aa3d3af07/SM_MP17_EastPassage",
+      "instances": 2,
+      "bounds_cm": [
+        [
+          16952.303,
+          97346.854,
+          0.6
+        ],
+        [
+          18057.963,
+          99692.054,
+          1440.0
+        ]
+      ],
+      "size_cm": [
+        600.0,
+        161.6,
+        1439.4
+      ],
+      "lods": [
+        1190,
+        630,
+        244
+      ],
+      "hulls": 3,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Sash_a61b38ba57",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "Vaults": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/aa6dd4cf026294/SM_MP17_Vaults",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          16231.184,
+          80028.302,
+          0
+        ],
+        [
+          25419.327,
+          100392.476,
+          666.7
+        ]
+      ],
+      "size_cm": [
+        19800.0,
+        4760.85,
+        666.7
+      ],
+      "lods": [
+        912,
+        484,
+        186
+      ],
+      "hulls": 12,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f"
+      ]
+    },
+    "FreilinaRoof": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/6070c0774c296d/SM_MP17_FreilinaRoof",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          15506.281,
+          79142.701,
+          1131.8
+        ],
+        [
+          25421.698,
+          87646.218,
+          1441.187
+        ]
+      ],
+      "size_cm": [
+        6703.993,
+        8603.932,
+        309.387
+      ],
+      "lods": [
+        5768,
+        3058,
+        1182
+      ],
+      "hulls": 4,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof"
+      ]
+    },
+    "EthnographicRoof": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/8ab196341c909a/SM_MP17_EthnographicRoof",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          9724.947,
+          96437.08,
+          1418.7
+        ],
+        [
+          20376.6,
+          113108.053,
+          1803.489
+        ]
+      ],
+      "size_cm": [
+        15403.863,
+        7303.897,
+        384.789
+      ],
+      "lods": [
+        7576,
+        4016,
+        1554
+      ],
+      "hulls": 5,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof"
+      ]
+    },
+    "Doric": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/c4bc9858c8ed46/SM_MP17_Doric",
+      "instances": 16,
+      "bounds_cm": [
+        [
+          9462.86,
+          96484.836,
+          274.0
+        ],
+        [
+          13121.871,
+          111283.352,
+          1244.0
+        ]
+      ],
+      "size_cm": [
+        175.0,
+        175.0,
+        970.0
+      ],
+      "lods": [
+        2984,
+        1582,
+        612
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c"
+      ]
+    },
+    "MuseumPortico": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/3b7f4dc847a316/SM_MP17_MuseumPortico",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          9116.842,
+          96261.546,
+          -8.4
+        ],
+        [
+          13704.225,
+          111562.51,
+          1647.2
+        ]
+      ],
+      "size_cm": [
+        15473.0,
+        1056.15,
+        1655.6
+      ],
+      "lods": [
+        10896,
+        5774,
+        2234
+      ],
+      "hulls": 20,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "EastPediment": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/534284518856fa/SM_MP17_EastPediment",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          10913.457,
+          101539.656,
+          1425.353
+        ],
+        [
+          12276.194,
+          105549.481,
+          1880.386
+        ]
+      ],
+      "size_cm": [
+        4013.602,
+        451.52,
+        455.033
+      ],
+      "lods": [
+        5478,
+        2904,
+        1122
+      ],
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Lime_d8fa2b7fc6",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "SpearGrille": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/7bf3a9db58fa6f/SM_MP17_SpearGrille",
+      "instances": 22,
+      "bounds_cm": [
+        [
+          13127.151,
+          85695.391,
+          -8.6
+        ],
+        [
+          15748.885,
+          96432.406,
+          446.096
+        ]
+      ],
+      "size_cm": [
+        405.4,
+        91.0,
+        454.696
+      ],
+      "lods": [
+        3748,
+        1984,
+        768
+      ],
+      "hulls": 2,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "OpenGate": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/91dda8a47bcea3/SM_MP17_OpenGate",
+      "instances": 4,
+      "bounds_cm": [
+        [
+          14226.448,
+          90236.365,
+          13.7
+        ],
+        [
+          14951.403,
+          91891.432,
+          432.3
+        ]
+      ],
+      "size_cm": [
+        400.0,
+        26.842,
+        418.6
+      ],
+      "lods": [
+        6660,
+        3530,
+        1366
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron"
+      ]
+    },
+    "GatePier": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/bac49df29d8af4/SM_MP17_GatePier",
+      "instances": 4,
+      "bounds_cm": [
+        [
+          14125.708,
+          90118.003,
+          0
+        ],
+        [
+          14750.328,
+          92009.794,
+          682.5
+        ]
+      ],
+      "size_cm": [
+        202.282,
+        193.1,
+        682.5
+      ],
+      "lods": [
+        1118,
+        592,
+        230
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "RossiTeaHouse": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/090c99322e11d8/SM_MP17_RossiTeaHouse",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          45442.772,
+          100480.299,
+          3.8
+        ],
+        [
+          47981.644,
+          103482.475,
+          810.707
+        ]
+      ],
+      "size_cm": [
+        2614.3,
+        1990.85,
+        806.907
+      ],
+      "lods": [
+        25436,
+        13480,
+        5214
+      ],
+      "hulls": 133,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Sash_a61b38ba57",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "GardenBridge": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/580951155abff1/SM_MP17_GardenBridge",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          27463.741,
+          105451.695,
+          -13.546
+        ],
+        [
+          28807.134,
+          109451.281,
+          310.7
+        ]
+      ],
+      "size_cm": [
+        4007.436,
+        433.1,
+        324.246
+      ],
+      "lods": [
+        24000,
+        12720,
+        4920
+      ],
+      "hulls": 60,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Track_d137c1c81c"
+      ]
+    },
+    "GardenSnow": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/404dc0f7f96f86/SM_MP17_GardenSnow",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          -4076.412,
+          66738.942,
+          -14.0
+        ],
+        [
+          55158.297,
+          122301.47,
+          18.9
+        ]
+      ],
+      "size_cm": [
+        45233.079,
+        50174.59,
+        32.9
+      ],
+      "lods": [
+        191,
+        174,
+        148
+      ],
+      "hulls": 116,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ice_c93685d953",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Track_d137c1c81c"
+      ]
+    },
+    "Parterre": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/68c61ff29cd7cd/SM_MP17_Parterre",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          5245.016,
+          85661.308,
+          17.2
+        ],
+        [
+          19932.418,
+          95592.177,
+          30.8
+        ]
+      ],
+      "size_cm": [
+        7029.748,
+        13430.43,
+        13.6
+      ],
+      "lods": [
+        1504,
+        1369,
+        1159
+      ],
+      "hulls": 112,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Granite",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    },
+    "Alleys": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/e70b56c22ee4e0/SM_MP17_Alleys",
+      "instances": 1,
+      "bounds_cm": [
+        [
+          -3433.623,
+          66535.134,
+          18.205
+        ],
+        [
+          52508.157,
+          119301.642,
+          20.898
+        ]
+      ],
+      "size_cm": [
+        43037.16,
+        47310.001,
+        2.693
+      ],
+      "lods": [
+        9982,
+        5290,
+        2046
+      ],
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Track_d137c1c81c"
+      ]
+    },
+    "LindenOak0": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/e56b711d0babfd/SM_MP17_LindenOak0",
+      "instances": 93,
+      "bounds_cm": [
+        [
+          1782.529,
+          78584.547,
+          14.4
+        ],
+        [
+          51155.196,
+          116628.869,
+          1914.855
+        ]
+      ],
+      "size_cm": [
+        1794.555,
+        1465.844,
+        1900.455
+      ],
+      "lods": [
+        13332,
+        4932,
+        1506
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bark",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be"
+      ]
+    },
+    "LindenOak1": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/d35742a844f41c/SM_MP17_LindenOak1",
+      "instances": 107,
+      "bounds_cm": [
+        [
+          -69.003,
+          78453.373,
+          14.4
+        ],
+        [
+          51664.565,
+          113298.519,
+          1598.793
+        ]
+      ],
+      "size_cm": [
+        1343.703,
+        1607.001,
+        1584.393
+      ],
+      "lods": [
+        13684,
+        5064,
+        1546
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bark",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be"
+      ]
+    },
+    "LindenOak2": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/6f5af6c059e9e6/SM_MP17_LindenOak2",
+      "instances": 108,
+      "bounds_cm": [
+        [
+          2310.32,
+          77165.27,
+          14.4
+        ],
+        [
+          51360.206,
+          115399.077,
+          1935.319
+        ]
+      ],
+      "size_cm": [
+        1353.547,
+        1352.999,
+        1920.919
+      ],
+      "lods": [
+        12900,
+        4772,
+        1458
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bark",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be"
+      ]
+    },
+    "LindenOak3": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/91b8161a538ddb/SM_MP17_LindenOak3",
+      "instances": 130,
+      "bounds_cm": [
+        [
+          257.852,
+          77213.884,
+          14.4
+        ],
+        [
+          51843.977,
+          114557.0,
+          1666.287
+        ]
+      ],
+      "size_cm": [
+        1745.7,
+        1609.199,
+        1651.887
+      ],
+      "lods": [
+        13284,
+        4916,
+        1502
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bark",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be"
+      ]
+    },
+    "LindenOak4": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/97429345ad50d5/SM_MP17_LindenOak4",
+      "instances": 131,
+      "bounds_cm": [
+        [
+          26.357,
+          78650.318,
+          14.4
+        ],
+        [
+          51349.676,
+          116949.94,
+          1998.773
+        ]
+      ],
+      "size_cm": [
+        1452.923,
+        1177.778,
+        1984.373
+      ],
+      "lods": [
+        13380,
+        4950,
+        1512
+      ],
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Bark",
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be"
+      ]
+    },
+    "Drift": {
+      "asset": "/Game/Environment/PalaceArt/Mikhailovsky/Meshes/0b3aa20395502e/SM_MP17_Drift",
+      "instances": 723,
+      "bounds_cm": [
+        [
+          537.27,
+          77767.299,
+          -32.608
+        ],
+        [
+          51445.459,
+          116508.295,
+          46.308
+        ]
+      ],
+      "size_cm": [
+        654.627,
+        461.787,
+        78.416
+      ],
+      "lods": [
+        610,
+        324,
+        126
+      ],
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb"
+      ]
+    }
+  },
+  "packages": {
+    "Content/Environment/PalaceArt/Mikhailovsky/L_MP17_Ensemble_1917.umap": "b507c9ab8a16fd8c9637e7bf808209568fcbaa1bf5a9abe3a321a4734dc13542",
+    "Content/Environment/PalaceArt/Mikhailovsky/L_MP17_Winter_1917.umap": "9b898525d2c94d8742fa8b510e948f0a121640c62bbcea518fee911ba842d2ef",
+    "Content/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ashlar_b4b984d66f.uasset": "5f5bc86bdf03b794b400a267aac39dc453f1a8059056cba9f08f405c927c21c3",
+    "Content/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ice_c93685d953.uasset": "824621ea9dac11a76fc7f6f91138a1d4e584f1918ad941dde71ce5c00ec9586c",
+    "Content/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ivory_8c0f5c0a6c.uasset": "80dbd6d19875974cae6ce78048da819dda9eeebda809e2c9aae4e627ff9401db",
+    "Content/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Lime_d8fa2b7fc6.uasset": "99218f97c8b0beddfefce77d2cb0ecbe8c4e870c58d7c31f1131fd06e15dbf9c",
+    "Content/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Ochre_6e18d05e4b.uasset": "d26fc39e2b0901396b104485cdb7473b3be720fc1712fee295bda7affa8fa7f7",
+    "Content/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Rime_af538274be.uasset": "a721425be367a34c7b28f391ef477d73a4edb840985cf5fd872b9ad29867e605",
+    "Content/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Sash_a61b38ba57.uasset": "95a080d19debbe788424bce50b440b89c5a10c93872c7fe6a9bd18ce4a62d25f",
+    "Content/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Shadow_5ab76cf19e.uasset": "a831209c8deb95d0a2bc532204467cc53894103266f2f98217be198de2d694bf",
+    "Content/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Snow_a1eb4b37fb.uasset": "d537b96b0efe0b36a6d0e4a52dc3a8fae843bf65015c1e4126a37d2c82fa3e72",
+    "Content/Environment/PalaceArt/Mikhailovsky/Materials/MI_MP17_Track_d137c1c81c.uasset": "4fd990748637d9286a04ea5e596f6cd0506577066399f9e6d0680ba97161a843",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/06b51c63f0ce74/SM_MP17_Arcade.uasset": "cdd9ac9f57b3d7798422ec777bb2768e709fc839654d1232aa05a150946da4f7",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/090c99322e11d8/SM_MP17_RossiTeaHouse.uasset": "0ad15afeca468556ac5ff90e4dc25d3ab07bf00fd1dd836ebf9ecb07d6fe8fb1",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/0b3aa20395502e/SM_MP17_Drift.uasset": "7559e8a514c794fcdb8b79861a237ab6893a08bc59035d68bb72768d55d8f8f5",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/0f7306e0046f23/SM_MP17_Ethnography.uasset": "1c821604c9158e6466cef680eee3129c7d47eb18c61c692b523620cfe4395128",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/1d49e6f97de234/SM_MP17_MikhailBay.uasset": "3627c5f04911973593a24d5405a16e51b6f7987ef3b666db084a432b8fc11e93",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/25bcefb24bcf98/SM_MP17_PreviewGrade.uasset": "2af1b63c90ca04aef3c6868834abee974b2cbfa5c5e9544a8d40a92e82a60bcb",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/29e8d6f5889f13/SM_MP17_WestPassage.uasset": "1923ffd6b41d61f9c7d256bb7cf116fa5df53645b3b81206c94518e3e902a205",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/30b01aa3d3af07/SM_MP17_EastPassage.uasset": "ca41872302ca204fedde75ca1d00a4493a015fe416b462ff303bd5c59b2330dd",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/314079c7fc3999/SM_MP17_Freilina.uasset": "eb48c368dd0f74e0f0fdb2da9fdcd91df1d546b530a13e126bd1e67b1f1f64c3",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/32f64904486481/SM_MP17_Vestibule.uasset": "d2a856b6b00a5e5f1c23516e820d314e1a3a9ce59d702db2a6bb8d0976b33ab8",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/3b7f4dc847a316/SM_MP17_MuseumPortico.uasset": "9a1f6d6cc4a7cbcb6a676cc4b637590307ffaf012ed0b8d8322366ca2faa4e89",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/404dc0f7f96f86/SM_MP17_GardenSnow.uasset": "7be78b29a21db8e55c9ba1362b0742dadc040d2e7b7caa4b7904c091b59dbab8",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/456886d108dea5/SM_MP17_Loggia.uasset": "0d4200d4bef9071baf92a19f6bb889dc00c508da0ac927e3eb5e2ee00254acea",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/534284518856fa/SM_MP17_EastPediment.uasset": "0c5c7f543bf67fa7002cd4ae7c95cc342f27d758d1366cbd7c9cf5b771c86924",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/580951155abff1/SM_MP17_GardenBridge.uasset": "89cb53bdd2f142c9df7a4113d2f26b5f761118c6db4e5ede1482450b0324b502",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/6070c0774c296d/SM_MP17_FreilinaRoof.uasset": "9a55aaf51bb65bb57f77b318c9af7b8797eeccbf3cd1c905e4e85c37486c6b9f",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/61dbff9c8708e8/SM_MP17_EndLight.uasset": "8bec2bb1b5e5b0262a5a5e7660d029ab623a4e67e48f084e200704d1f2b38031",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/68c61ff29cd7cd/SM_MP17_Parterre.uasset": "f5bd5480542d47010064e0434e78872c259422b324839cf3f663be2578770ea2",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/6adfb6a7138177/SM_MP17_Corinthian.uasset": "72ab0918e7646dbc610d374746760582eefe582401848434821d6424c7a77d6c",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/6f5af6c059e9e6/SM_MP17_LindenOak2.uasset": "665215a06860a9e42ef0056bbd8beaa54b2c21567bdd2d8b8b5ab961b0c5bbf7",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/7bf3a9db58fa6f/SM_MP17_SpearGrille.uasset": "dc1dfa0674e5bb140043ba9fa184976d55e8893b2ea0c0d2953e9fa96e30038f",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/8ab196341c909a/SM_MP17_EthnographicRoof.uasset": "ed9d5e48ec084153dff9a2530a14d30d1217953dcb12e7e73253acf0f42948f5",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/91b8161a538ddb/SM_MP17_LindenOak3.uasset": "2b1d992caddcd0efa1ebe3e8a50c3ae4c171da46b1b44eb36a45492b3aeca5af",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/91dda8a47bcea3/SM_MP17_OpenGate.uasset": "763ca9bdfdc1cff7242cce4b6510be6844219dd8ddda91dc4b5c958c2d2799df",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/97429345ad50d5/SM_MP17_LindenOak4.uasset": "b5ea55d30cd580e96ebc5c2c4cd6f0a99ec7453dfba0d6fd36ba29eb28b87e73",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/a474ea4b5aee97/SM_MP17_BelEtage.uasset": "71bb2294f8eba41689b88c6dc98fdd8647341af6b953a38cec53a68ce0f27d9a",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/aa6dd4cf026294/SM_MP17_Vaults.uasset": "5dbe0622808d54debd86993229c793ce3a7cf08473591b0c76cd6d3733a777d7",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/b0fa51e7bd647a/SM_MP17_Tympanum.uasset": "ad80cfd87cda76f3fa7427e35107903f554c8e4dd0c0c5cc7a84f5e52a953fdb",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/baa3936e115ae5/SM_MP17_MediciLion.uasset": "d815dfc33bd48797940d44e05fa37f18efee83da4adae62e2d03e2ac7f6b86a0",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/bac49df29d8af4/SM_MP17_GatePier.uasset": "c1229314e9d35ff22981e35d2a7db7f63687aa698f67b37681a93ecaceb5e613",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/c2269562e334c5/SM_MP17_CentreLight.uasset": "7a21e81a405fbc15f519e251a3b08f6b41cc68b3ed447928e771647812b87cf8",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/c4bc9858c8ed46/SM_MP17_Doric.uasset": "cc47547c664c3a2d475aa1369e9b3d7312ebf2a1dd9ae6a12434ea859e8ba6a2",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/ce14d60c2789e0/SM_MP17_Service.uasset": "2a7d2d1ed1cf87513a12ac4742cdcdac4022f08bd98496327b4cc3604aca5c07",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/d35742a844f41c/SM_MP17_LindenOak1.uasset": "f1557094a2c4198fdfddb24086c7975a17d08ed8c0bf8a567c35a41993172860",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/e56b711d0babfd/SM_MP17_LindenOak0.uasset": "595f62ab2e35c97c8ba35a8d97d4d97be763dc2e254c7dcbf893359b23242380",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/e70b56c22ee4e0/SM_MP17_Alleys.uasset": "944c3798fd29c98b0006fadd0828c0185790ef2aecd9a12441070dd1ce0596b7",
+    "Content/Environment/PalaceArt/Mikhailovsky/Meshes/ecee605edb2764/SM_MP17_Lanterns.uasset": "c28ec534e7890a5e746762e0b00f729e692a0822b4dd2c47a9d462dd88dd2ec8"
+  },
+  "shared": {
+    "Content/Environment/Nevsky/BP_NevskyInstances.uasset": "15e8b5d6755dc384d6d60e2649c8f38c751df0e33c258f2d31ed4094ad97de9c",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Bark.uasset": "868567cce06c12741357d7b2e70a95f87ad16d3941e4d01dcc70ed03a28e3767",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Bronze.uasset": "f3314b776622c237e040046aa7719f8981b58a5f88f224603fe18b61034f3fec",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Glass.uasset": "b8bebb95b48e17aac00cb0ec106c069f8e1ddec2c92a40f4f64987121c3eb7cf",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Granite.uasset": "9a742ad4254fce6f9d7ee0a1543547d1fafbd1033ad11dab445e53816ea766fa",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Iron.uasset": "44770018de587357a9984744dc3f49efb8eb0c663e4f27b87a1eb47032fc2e8a",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Roof.uasset": "55eaaff2fe99839d8721dba7147fd01870888b0a38f122d996ba53bfb3009021",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Wood.uasset": "a3079e1f483703266b4f71aec93ce0576977e22431ab712c881d8826aa520592",
+    "Content/Environment/PalaceArt/M_PA_Masonry.uasset": "102dde7c530abc9a75336f03a3bb1ec7c68fa901fd21501af5c6d5123f80de87",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_C.uasset": "d4af23982ceca5341a45abb6005aabb19a142cefc82993c7a8c59c4e6b9bea0a",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_N.uasset": "204cb864bb7f998734ae11e66fae47b2f4cdfc5f40f30f5352789e5a15e8d132",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_ORM.uasset": "dacf283ba0c396b9dd3af45afd4010f106a17010beb05cd3b44544bc6b77691c",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Folds_C.uasset": "fcd83f8d876d6bb164f082fa91df6162af8316c9aa632829605da1291f8ff8b4",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Folds_N.uasset": "1be2217aa789eb6f258d65ab46e8bced3a9dda21ebf04d45bb5bd9eccdbf7a70",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Folds_ORM.uasset": "5c4ed3ba6c33c59f850ce5c9e17965363fad8a41a511a06bf2bae1ea098c0232",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Grain_C.uasset": "4e07cacf22d00013e278601cc7899b0871f0e2d31e32fd5d9506aececc0267a3",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Grain_N.uasset": "d97a1052cb5f96faeaaafa8f024c0e360e1d2d8ebbf796c8127dd958d1a54741",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Grain_ORM.uasset": "06e148473a3518a8c1ebeb9c49a6c9d544036ac5e286e947c6f98c9e15ef2169",
+    "Content/Environment/PalaceArt/Tiles/T_PA_bark_brown_02_C.uasset": "21ae2c59ff1a69f19f026b94c4dc9756c72e4eefcd3142804d282d2a1e6fae98",
+    "Content/Environment/PalaceArt/Tiles/T_PA_bark_brown_02_N.uasset": "d59b2708cfb734d832c5f3e7646f7182499cac96d241c073c4d1471a8f66e727",
+    "Content/Environment/PalaceArt/Tiles/T_PA_bark_brown_02_ORM.uasset": "99dbd24ead6e9cc322706a829e57f9961572541884fa5d70b6bcd7e2cac2a3a2",
+    "Content/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C.uasset": "875df8ef56c3cc270520ab1b8dc67a255225c321e2043ffff99cd3b4bb1b76c4",
+    "Content/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N.uasset": "63eef58d3b26ed81a18e68cc6bbb686243f45bfd4117cd69b36bdc09d0553375",
+    "Content/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM.uasset": "7ddd8c2c79836e3f83a494cf047796d0aafed1327b3fe750d705082a3154134c",
+    "Content/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_C.uasset": "ffb41f19f09a45195d746be009cbbe0566607de38fc48f762c8dae8ea0d98d03",
+    "Content/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_N.uasset": "e538f59e3d63b1a22e955303b54ca7d1e76c9f47d99884ee03ebe4680d3fdef3",
+    "Content/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_ORM.uasset": "63322e2955513ed4fc3d46a95b53ea04adb953eeda4c6a19368acdd945f12b72",
+    "Content/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_C.uasset": "7885ecbc2a715318390ba698992491ca04ef8d230014babdd434cdd77a9337b1",
+    "Content/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_N.uasset": "1d9e7f30f377b4e45690bc46126d7468d648e360a60ef693136a2430a21701ee",
+    "Content/Environment/PalaceArt/Tiles/T_PA_grey_plaster_03_ORM.uasset": "3c246d948df46024b77204959ffea575aaa3ea6b6524a936e70315434577d3fb"
+  },
+  "legacy": {
+    "C02": "/Game/Environment/Nevsky/Meshes/1db7d0d11046/SM_Nev_C02",
+    "C03": "/Game/Environment/Nevsky/Meshes/7a0e6747c249/SM_Nev_C03",
+    "C04": "/Game/Environment/Nevsky/Meshes/e411075708df/SM_Nev_C04",
+    "C05": "/Game/Environment/Nevsky/Meshes/c30cd5bbe2aa/SM_Nev_C05",
+    "CCourt": "/Game/Environment/Nevsky/Meshes/e16691d4c2de/SM_Nev_CCourt",
+    "CFr54363": "/Game/Environment/Nevsky/Meshes/e6d7be88ab5b/SM_Nev_CFr54363",
+    "CFw235984453": "/Game/Environment/Nevsky/Meshes/2c26bdae3ab7/SM_Nev_CFw235984453",
+    "CTrees": "/Game/Environment/Nevsky/Meshes/b0684eb65fd4/SM_Nev_CTrees"
+  },
+  "legacy_filter": "survey.json + actor and transform match, require SB17 before C03 replacement",
+  "geometry": "9e46d8bfb868e7179fd906b91867d3fe5bd0c59da071da5a1e7ef58e3209cdf3",
+  "blend": "0be2c736e3bbffd6a8e750c3e6d8bfe22a39f49ad79cd7985a73f9a92f4bf130"
+}

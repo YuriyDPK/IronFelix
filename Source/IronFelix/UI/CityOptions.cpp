@@ -172,7 +172,27 @@ void FCitySettings::Adjust(int I,int Step)
 	default: D.Quality[I-6]=FMath::Clamp(D.Quality[I-6]+Step,0,3);break;
 	}
 }
-void FCitySettings::Defaults(){Draft=FCityOptions();}
+void FCitySettings::Defaults()
+{
+	const FCityOptions Default;
+	switch (Tab)
+	{
+	case 0:
+		Draft.Size=Default.Size; Draft.Mode=Default.Mode; Draft.Limit=Default.Limit;
+		Draft.Scale=Default.Scale; Draft.bVsync=Default.bVsync;
+		FMemory::Memcpy(Draft.Quality,Default.Quality,sizeof(Default.Quality));
+		break;
+	case 1:
+		Draft.FootGain=Default.FootGain; Draft.CarGain=Default.CarGain;
+		Draft.bFlipFoot=Default.bFlipFoot; Draft.bFlipCar=Default.bFlipCar;
+		break;
+	case 3:
+		Draft.HUD=Default.HUD; Draft.Zoom=Default.Zoom; Draft.bHUD=Default.bHUD;
+		Draft.bMap=Default.bMap; Draft.bRotate=Default.bRotate; Draft.bHints=Default.bHints;
+		Draft.bShowFPS=Default.bShowFPS; Draft.bTeleport=Default.bTeleport;
+		break;
+	}
+}
 void FCitySettings::Apply(bool PIE)
 {
 	if(PIE){Draft.Mode=Current.Mode;Draft.Size=Current.Size;}

@@ -2,7 +2,7 @@
 
 from mathutils import Quaternion, Vector
 from pathlib import Path
-import math, json
+import math, json, runpy, sys
 
 folder = Path(__file__).resolve().parents[2] / "Saved/Architecture/Refresh"
 
@@ -60,14 +60,11 @@ for side, s in (("Left", "_l"), ("Right", "_r")):
 def transfer(name, d, p):
     world = {}
     out = {}
-    same = name == "Fast"
     # Use the gloved skeleton's relaxed grip, leaving terminal markers in bind pose.
     grip = target["frames"][0]
     for b, src in mapping.items():
         parent = parents[b]
-        if same:
-            r = rot(p[b])
-        elif not src:
+        if not src:
             r = world[parent] @ rot(grip[parent]).inverted() @ rot(grip[b])
         else:
             r = rot(p[src]) @ rot(d["ref"][src]).inverted() @ rot(ref[b])
@@ -78,7 +75,7 @@ def transfer(name, d, p):
                 r = a.rotation_difference(v) @ r
         world[b] = r.normalized()
         out[b] = world[parent].inverted() @ world[b] if parent else world[b]
-    h = pos(p["Hips"]) if same else pos(p["pelvis"]) - pos(p["root"])
+    h = pos(p["pelvis"]) - pos(p["root"])
     heights = []
     for side in ("Left", "Right"):
         v = Vector()
@@ -89,7 +86,7 @@ def transfer(name, d, p):
     z = 87.0
     if name not in ("Jump", "Fall"):
         # In flight allow both feet to leave the surface, even in a looping stride.
-        lift = min(p[b][2] for b in (("LeftToeBase", "RightToeBase") if same else ("ball_l", "ball_r")))
+        lift = min(p[b][2] for b in ("ball_l", "ball_r"))
         z = -min(heights) + min(15.0, max(0.0, lift - 0.4))
     out["position"] = Vector((h.x, h.y, z))
     return out
@@ -122,13 +119,10 @@ def build(name, start=0, end=None, count=None, loop=True):
             w = [0.5, 0.10, 0.025][i]
             frames[i], frames[count - i] = mix(a, b, w), mix(b, a, w)
         frames[-1] = frames[0].copy()
-    if name == "Jump":
-        for i in range(1, 6):
-            frames[-i] = mix(frames[-i], landing, (6 - i) / 6)
     return frames
 
 
-def align_contact(frame, side, dy, dz):
+def align_contact(frame, side, dy, dz, dx=0):
     # Analytic two-link solve. Keep limb lengths, foot pitch and the original knee pole.
     bones = [side + k for k in ("UpLeg", "Leg", "Foot", "ToeBase")]
     v = frame["position"].copy()
@@ -141,7 +135,7 @@ def align_contact(frame, side, dy, dz):
         pts.append(v)
         rots.append(q)
     hip, knee, ankle, toe = pts
-    target = ankle + Vector((0, dy, dz))
+    target = ankle + Vector((dx, dy, dz))
     u = (target - hip).normalized()
     a, b = (knee - hip).length, (ankle - knee).length
     d = min((target - hip).length, a + b - 0.005)
@@ -157,21 +151,10 @@ def align_contact(frame, side, dy, dz):
     frame[bones[2]] = calf.inverted() @ rots[2]
 
 
-def correct_stride(walk, sprint):
-    # 30 Hz source keys. Clear the opposite boot at mid-swing and match 22.5 cm
-    # per sprint frame during contact. Changes taper to zero away from the contact.
-    for side, phase, shift in (("Left", 23, 0), ("Right", 9, 8)):
+def correct_walk(walk):
+    for side, phase in (("Left", 23), ("Right", 9)):
         for i in range(-4, 5):
             align_contact(walk[phase + i], side, 0, 9.5 * math.cos(i * math.pi / 10) ** 2)
-        offsets = (
-            [9, 11, 5, -3.5, -7, -4, -1, 0, 0, 0, 0, 0, 0, 0, 1.5, 5]
-            if not shift
-            else [2, -2, -10, -18, -14, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
-        )
-        for i, offset in enumerate(offsets):
-            lift = [4, 0, 0, 0, 4.4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3][i]
-            align_contact(sprint[(i + shift) % 16], side, offset, lift)
-    sprint[-1] = sprint[0].copy()
 
 
 def tracks(frames):
@@ -190,24 +173,105 @@ def tracks(frames):
     return data
 
 
-land = build("Land", loop=False)
-landing = land[0]
-sets = dict(
-    Idle=build("Idle"),
-    Walk=build("Walk", 18, 40.5, 29),
-    Run=build("Run", 16.5, 34.2, 21),
-    Sprint=build("Fast", 3, 25, 16),
-    Jump=build("Jump", 2, 26, 30, False),
-    Fall=build("Fall"),
-    Land=land,
-)
-correct_stride(sets["Walk"], sets["Sprint"])
-for k, frames in sets.items():
-    h = [f["position"] for f in frames]
-    print(
-        k,
-        len(h),
-        *[tuple(round(x, 1) for x in (min(v[i] for v in h), max(v[i] for v in h))) for i in range(3)]
+def toe(frame, side):
+    p = frame["position"].copy()
+    q = frame["Hips"]
+    for suffix in ("UpLeg", "Leg", "Foot", "ToeBase"):
+        bone = side + suffix
+        p += q @ (100 * pos(local[bone]))
+        q = q @ frame[bone]
+    return p
+
+
+def fit_stride(source, count, speed, stance, landing_y, *, phase_advance=0.0):
+    """Keep the original upper body and leg recovery, correct contact at 60 Hz."""
+    frames = []
+    for i in range(count):
+        x = i * (len(source) - 1) / count
+        # Match the driving leg to the faster ground velocity by advancing
+        # through loaded poses, and give the trailing leg time to recover.
+        x += phase_advance * (1 + math.sin((i - stance / 2) * math.tau / (count / 2)))
+        x %= len(source) - 1
+        frames.append(mix(source[int(x)], source[int(x) + 1], x % 1))
+    for side, offset in (("Left", 0), ("Right", count // 2)):
+        lateral = toe(frames[offset + stance // 2], side).x
+        for i in range(-4, stance + 5):
+            f = frames[(offset + i) % count]
+            old = toe(f, side)
+            # Ease into and out of stance. Keep the toe moving at the inverse
+            # capsule speed in the plant, never scale the skeleton or root.
+            outside = max(0, -i, i - stance)
+            w = 0.5 + 0.5 * math.cos(outside * math.pi / 5)
+            x = old.x + w * (lateral - old.x)
+            y = old.y + w * (landing_y - i * speed / 60 - old.y)
+            # At full speed the recovering boot needs more clearance on
+            # approach. Keep the push-off and planted poses unchanged.
+            clearance = min(9.0, outside * 4.1) if i < 0 and phase_advance else min(6.0, outside * 2.8)
+            z = max(old.z, clearance) if outside else 0
+            align_contact(f, side, y - old.y, z - old.z, x - old.x)
+            if not outside:
+                error = (toe(f, side) - Vector((x, y, z))).length
+                assert error < 0.02, (speed, side, i, error)
+        # Smooth only recovery keys. A nearly straight leg can produce a
+        # discontinuity in knee angular velocity at the end of the IK solve.
+        for suffix in ("UpLeg", "Leg", "Foot"):
+            bone = side + suffix
+            for _ in range(2):
+                samples = [f[bone] for f in frames]
+                for i in range(stance + 1, count):
+                    j = (i + offset) % count
+                    mid = samples[j-1].slerp(samples[(j+1) % count], 0.5)
+                    frames[j][bone] = samples[j].slerp(mid, 0.55)
+        assert min(toe(f, side).z for f in frames) > -0.02
+    frames.append(frames[0])
+    delta = max(
+        math.degrees(2 * math.acos(min(1.0, abs(a[bone].dot(b[bone])))))
+        for a, b in zip(frames, frames[1:])
+        for bone in mapping
     )
-    assert all(46 < v.z < 106 and abs(v.y) < 28 and abs(v.x) < 25 for v in h)
-(folder / "Motion.json").write_text(json.dumps({k: tracks(f) for k, f in sets.items()}, allow_nan=False))
+    assert delta < 21, (speed, delta)
+    print("PACE_MAX_ANGLE", speed, round(delta, 2))
+    return frames
+
+
+def running_pair():
+    # Always derive from the two immutable takes, never from a previous swap.
+    clip = runpy.run_path(str(Path(__file__).with_name("sprint.py")))["short_stride"]()
+    short = [dict({b: rot(v[i]) for b, v in clip.items()}, position=pos(hips))
+             for i, hips in enumerate(clip["Hips"])]
+    long = build("Run", 16.5, 34.2, 21)
+    return dict(Run=fit_stride(short, 42, 440, 8, 28.5),
+                Sprint=fit_stride(long, 36, 675, 6, 24.0, phase_advance=0.63))
+
+
+def main():
+    pair = running_pair()
+    (folder / "Paces.json").write_text(json.dumps({k: tracks(f) for k, f in pair.items()}, allow_nan=False))
+    if "--paces-only" in sys.argv:
+        print("PACES_OK", {k: len(v) for k, v in pair.items()})
+        return
+    sets = dict(
+        Idle=build("Idle"),
+        Walk=build("Walk", 18, 40.5, 29),
+        **pair,
+        Jump=build("Jump", 2, 26, 30, False),
+        Fall=build("Fall"),
+        Land=build("Land", loop=False),
+    )
+    jump = sets["Jump"]
+    for i in range(1, 6):
+        jump[-i] = mix(jump[-i], sets["Land"][0], (6 - i) / 6)
+    correct_walk(sets["Walk"])
+    for k, frames in sets.items():
+        h = [f["position"] for f in frames]
+        print(
+            k,
+            len(h),
+            *[tuple(round(x, 1) for x in (min(v[i] for v in h), max(v[i] for v in h))) for i in range(3)]
+        )
+        assert all(46 < v.z < 106 and abs(v.y) < 28 and abs(v.x) < 25 for v in h)
+    (folder / "Motion.json").write_text(json.dumps({k: tracks(f) for k, f in sets.items()}, allow_nan=False))
+
+
+if __name__ == "__main__":
+    main()

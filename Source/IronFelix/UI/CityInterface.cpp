@@ -1,6 +1,8 @@
 #include "CityInterface.h"
 #include "CityLoading.h"
+#include "../Combat/WeaponInventory.h"
 #include "Engine/GameInstance.h"
+#include "Engine/GameViewportClient.h"
 #include "CityTravel.h"
 #include "Containers/Ticker.h"
 #include "GameFramework/Character.h"
@@ -72,6 +74,7 @@ void UCityInterface::Start()
 
 void UCityInterface::Deinitialize()
 {
+	SetOpaqueOverlay(false);
 	CancelTravel();
 	if (GetWorld()) GetWorld()->GetTimerManager().ClearTimer(RefreshTimer);
 	if (Player.IsValid())
@@ -110,6 +113,8 @@ void UCityInterface::TuneLook()
 
 void UCityInterface::OnPawn(APawn* Previous,APawn* Next)
 {
+	if(Inventory.IsValid())Inventory->OnChanged.RemoveAll(this);
+	Inventory.Reset();
 	if (Interaction.IsValid()) Interaction->OnInteractionTargetChanged.RemoveDynamic(this,&UCityInterface::OnTarget);
 	Interaction=Next?Next->FindComponentByClass<UInteractionComponent>():nullptr;
 	if (Interaction.IsValid()) Interaction->OnInteractionTargetChanged.AddDynamic(this,&UCityInterface::OnTarget);
@@ -138,6 +143,11 @@ void UCityInterface::Refresh()
 	if (!Player.IsValid() || Page!=ECityPage::HUD) return;
 	APawn* Pawn=Player->GetPawn();
 	if (!Pawn) return;
+	if(!Inventory.IsValid() && !bInVehicle)
+	{
+		Inventory=Pawn->FindComponentByClass<UWeaponInventory>();
+		if(Inventory.IsValid())Inventory->OnChanged.AddUObject(this,&UCityInterface::EquipmentChanged);
+	}
 	const double Now=FPlatformTime::Seconds();
 	if (Now-LastUpdate<.01) return;
 	const float Dt=FMath::Min(.2,Now-LastUpdate);
@@ -187,6 +197,11 @@ void UCityInterface::Refresh()
 		}
 		bFading=bFade;
 	}
+	else if(bDirtyHUD)
+	{
+		bDirtyHUD=false;
+		bRepaint=true;
+	}
 	if (bRepaint) Screen->GetCachedWidget()->Invalidate(EInvalidateWidgetReason::Paint);
 }
 
@@ -201,14 +216,37 @@ void UCityInterface::TogglePause(){Action(ECityAction::Pause);}
 void UCityInterface::ToggleMap(){Action(ECityAction::Map);}
 void UCityInterface::Hide(){Action(ECityAction::Hide);}
 
+void UCityInterface::SetOpaqueOverlay(bool bCovered)
+{
+	// A paused renderer still processes all the shadows and the scene under a full-screen plan.
+	// Change only our game viewport, leaving PIE and any pre-existing owner alone.
+	UWorld* World=GetWorld();
+	if (!World || World->WorldType!=EWorldType::Game) return;
+	UGameViewportClient* Viewport=World->GetGameViewport();
+	if (!Viewport) return;
+	if (bCovered && !Viewport->bDisableWorldRendering)
+	{
+		Viewport->bDisableWorldRendering=true;
+		bSkipHiddenWorld=true;
+	}
+	else if (!bCovered && bSkipHiddenWorld)
+	{
+		Viewport->bDisableWorldRendering=false;
+		bSkipHiddenWorld=false;
+	}
+}
+
 void UCityInterface::Change(ECityPage Next)
 {
 	auto* PC=Player.Get();
 	if (!PC || !Screen) return;
 	SampleAt=0; FPSLabel.Reset(); bDirtyHUD=true;
 	const bool Game=Next==ECityPage::HUD;
+	if(!Game && Inventory.IsValid()) Inventory->Suspend();
 	if (Next!=ECityPage::Map) CancelTravel();
 	Page=Next;
+	Screen->ResetMenuInput();
+	SetOpaqueOverlay(bTitle || Next==ECityPage::Settings || Next==ECityPage::Map);
 	ChangedAt=FPlatformTime::Seconds();
 	if (!Game)
 	{
@@ -291,9 +329,17 @@ void UCityInterface::Action(ECityAction Cmd,int Param,int Direction)
 		if (Screen) Screen->InvalidateLayoutAndVolatility();
 		break;
 	case A::Settings: Parent=Page; Settings.Draft=Settings.Current; Settings.Tab=0; Change(P::Settings); break;
-	case A::Tab: Settings.Tab=Param;break;
+	case A::Tab:
+		if (Page==P::Settings && Param>=0 && Param<4)
+		{
+			Settings.Tab=Param;
+			Screen->ResetMenuInput();
+			Screen->InvalidateLayoutAndVolatility();
+		}
+		break;
 	case A::Adjust:
-		if (Settings.Active(Param,GetWorld()->IsPlayInEditor())) Settings.Adjust(Param,Direction);
+		if (Page==P::Settings && Param>=0 && Param<Settings.Count() && Settings.Active(Param,GetWorld()->IsPlayInEditor()))
+			Settings.Adjust(Param,Direction);
 		break;
 	case A::Apply:
 		Settings.Apply(GetWorld()->IsPlayInEditor());
@@ -306,13 +352,15 @@ void UCityInterface::Action(ECityAction Cmd,int Param,int Direction)
 	case A::Controls: Parent=Page;Change(P::Controls);break;
 	case A::Quit: Parent=Page; Change(P::Quit);break;
 	case A::Exit: UKismetSystemLibrary::QuitGame(GetWorld(),Player.Get(),EQuitPreference::Quit,false);break;
-	case A::NewGame: case A::Main:
+	case A::Main: Parent=Page; Change(P::ReturnToTitle); break;
+	case A::NewGame: case A::ConfirmMain:
 		if (Cmd==A::NewGame)
 		{
 			if (auto* Loading=GetWorld()->GetGameInstance()->GetSubsystem<UCityLoading>()) Loading->BeginCityTravel();
 		}
+		SetOpaqueOverlay(false);
 		UGameplayStatics::SetGamePaused(GetWorld(),false);
-		UGameplayStatics::OpenLevel(GetWorld(),Cmd==A::Main?TEXT("/Game/Maps/IronFelix_Menu"):TEXT("/Game/Maps/Petrograd/Main/Petrograd_Blockout"));
+		UGameplayStatics::OpenLevel(GetWorld(),Cmd==A::ConfirmMain?TEXT("/Game/Maps/IronFelix_Menu"):TEXT("/Game/Maps/Petrograd/Main/Petrograd_Blockout"));
 		break;
 	case A::Back:
 		if (Page==P::Confirm){Settings.Cancel();Change(P::Settings);}
@@ -353,18 +401,34 @@ void UCityInterface::BeginTravel()
 void UCityInterface::CancelTravel()
 {
 	Travel.Reset();
+	ArrivalStarted=0;
+	ArrivalReady=0;
 }
 
-bool UCityInterface::UpdateTravel(float)
+bool UCityInterface::UpdateTravel(float DeltaSeconds)
 {
 	if (!Travel || Page!=ECityPage::Map || !Screen || !Player.IsValid())
 	{
 		CancelTravel();
 		return false;
 	}
+	if (ArrivalStarted>0.)
+	{
+		// First-person visibility / material requests start only after the actual camera cut.
+		// Keep the plan on screen for a few rendered frames. No blocking flush or repeated teleport.
+		const double Elapsed=FPlatformTime::Seconds()-ArrivalStarted;
+		const bool Ready=Travel->UpdateStreaming() && DeltaSeconds<.10f
+			&& !UCityLoading::IsCompilingCityAssets();
+		ArrivalReady=Ready?ArrivalReady+1:0;
+		if (ArrivalReady<4 && Elapsed<1.6) return true;
+		UE_LOG(LogTemp,Display,TEXT("CITY_ARRIVAL render=%.3fs ready=%d"),Elapsed,ArrivalReady);
+		if(APlayerCameraManager* Camera=Player->PlayerCameraManager) Camera->SetGameCameraCutThisFrame();
+		LastPlace=LastUpdate=0;
+		Change(ECityPage::HUD);
+		return false;
+	}
 	const auto Result=Travel->Poll(TravelMessage);
 	if(Result==FCityTravel::EResult::Waiting)return true;
-	CancelTravel();
 	if(Result==FCityTravel::EResult::Moved)
 	{
 		if(APawn* Current=Player->GetPawn())
@@ -375,10 +439,16 @@ bool UCityInterface::UpdateTravel(float)
 				Arm->PreviousDesiredRot=Arm->GetTargetRotation();
 			}
 		}
-		if(APlayerCameraManager* Camera=Player->PlayerCameraManager) Camera->SetGameCameraCutThisFrame();
-		LastPlace=LastUpdate=0;
-		Change(ECityPage::HUD);
+		SetOpaqueOverlay(false);
+		if(APlayerCameraManager* Camera=Player->PlayerCameraManager)
+		{
+			Camera->SetGameCameraCutThisFrame();
+			Camera->UpdateCamera(0.f);
+		}
+		ArrivalStarted=FPlatformTime::Seconds();
+		return true;
 	}
-	else Screen->InvalidateLayoutAndVolatility();
+	CancelTravel();
+	Screen->InvalidateLayoutAndVolatility();
 	return false;
 }

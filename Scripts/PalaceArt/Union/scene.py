@@ -7,7 +7,8 @@ import unreal as u
 root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir())).resolve()
 here = root / "Scripts/PalaceArt/Union"
 sys.path.insert(0, str(here))
-cache = root / "Saved/CityUnion"
+trio = os.environ.get("UNION_SCOPE") == "Trio"
+cache = root / "Saved" / ("Trio" if trio else "CityUnion")
 mode = os.environ["UNION_MODE"]
 out = cache / os.environ["UNION_TAG"]
 docs = root / "Docs/Historical"
@@ -152,12 +153,16 @@ def load_city():
         b = d.bounds
         return any(
             b.min.x < x + w and b.max.x > x - w and b.min.y < y + h and b.max.y > y - h
-            for x, y, w, h in [
-                (-10000, 44000, 12500, 23000),
-                (151000, 7000, 34000, 51000),
-                (133630, 344072, 18500, 24500),
-                (-44000, 135000, 13000, 12500),
-            ]
+            for x, y, w, h in (
+                [(-23551, 51733, 13000, 13000), (27000, 93000, 29000, 25700)]
+                if trio
+                else [
+                    (-10000, 44000, 12500, 23000),
+                    (151000, 7000, 34000, 51000),
+                    (133630, 344072, 18500, 24500),
+                    (-44000, 135000, 13000, 12500),
+                ]
+            )
         )
 
     wp.load_actors([x.guid for x in ds if relevant(x)])
@@ -220,6 +225,9 @@ def before():
 
 def run():
     assert read(root / "Saved/Architecture/Integration.lock")["pid"] == os.getppid()
+    if trio:
+        exec((here.parent / "Trio/site.py").read_text(), globals())
+        return
     setup()
     if mode == "read":
         extract()

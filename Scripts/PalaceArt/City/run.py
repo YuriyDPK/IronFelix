@@ -83,6 +83,11 @@ def perform(rec):
             "-ini:Engine:[/Script/Engine.RendererSettings]:r.GenerateMeshDistanceFields=False",
         ]
     elif mode == "travel":
+        # Match the interactive arrival profile. Editor defaults synchronously
+        # wait on distant meshes when a route crosses the whole city.
+        from runpy import run_path
+
+        profile = run_path(str(src.parent / "Districts/city_views.py"))
         args += [
             main,
             "-game",
@@ -90,10 +95,11 @@ def perform(rec):
             "-ResX=1280",
             "-ResY=720",
             "-DeviceProfile=IronFelix_M4_Development",
+            profile["stream"],
             "-NoStartupMovies",
             "-NoLoadingScreen",
             # PetrogradTravel requires the map widget to perform transfers.
-            "-ExecCmds=Automation RunTests IronFelix.Locomotion.PetrogradTravel; Quit",
+            "-ExecCmds=" + profile["active"] + ",Automation RunTests IronFelix.Locomotion.PetrogradTravel; Quit",
             "-TestExit=Automation Test Queue Empty",
             "-ReportExportPath=" + str(log / "Travel"),
         ]

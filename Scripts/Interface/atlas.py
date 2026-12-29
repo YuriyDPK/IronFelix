@@ -443,16 +443,24 @@ def build(include_castle=True, collect=None):
                 line=line_en([a,b])
                 stroke(line,width/2,bridge)
                 roads.append([title,*project(line[0]),*project(line[1])])
+            import runpy
+            districts=runpy.run_path(str(root/'Scripts/Interface/district_layers.py'))
+            old_district_lots=districts['replaced']()
             for key in extension.LOTS:
+                if key in old_district_lots:continue
                 outer,*holes=[line_en(r) for r in extension.rings(key)]
                 poly(outer,monument if key in extension.TITLES else block)
                 stroke(outer+[outer[0]],.54,edge)
                 for hole in holes:poly(hole,court)
                 for path in extension.gates(key):stroke(line_en(path),1.77,street)
+            if old_district_lots:
+                districts['district_plan'](en_point,poly,stroke,block,monument,edge,water,bridge)
             for pier in extension.piers():
                 poly(line_en(pier),monument)
             for title,pos in extension.PLACES:
                 label(en_point(*pos),title,'Декабрь 1917 года. Реконструкция, размеры ориентировочные.')
+            if old_district_lots:
+                districts['station_marker'](points)
     if latest=='X':
         # The boulevard joins Senate at its bend. Keep all previously issued street IDs.
         city = root / 'Docs/Historical/FullCity'

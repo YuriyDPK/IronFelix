@@ -236,6 +236,9 @@ bool FPetrogradMovementTest::RunTest(const FString& Parameters)
 						FCollisionQueryParams(SCENE_QUERY_STAT(HermitageParapet),false,Person)) ||
 						!Parapet.GetActor() || !Parapet.GetActor()->ActorHasTag(TEXT("NEV_ID_PNew")))
 						return Fail(TEXT("Missing New Hermitage parapet collision"));
+					// Approach the narrow landing at walking speed. A streaming
+					// hitch at a run can skip the entire 54 cm turn window.
+					Key(PC,EKeys::CapsLock,true);
 					Key(PC,EKeys::A,true);
 					Next(EStep::Approach);
 					break;
@@ -310,12 +313,15 @@ bool FPetrogradMovementTest::RunTest(const FString& Parameters)
 			Next(EStep::Stop);
 			break;
 		case EStep::Approach:
+			if (T > .1 && PC->IsInputKeyDown(EKeys::CapsLock)) Key(PC,EKeys::CapsLock,false);
 			if (T > 5) return Fail(TEXT("Unable to reach the side stairs from the street"));
 			if (FVector::Dist2D(Here,NewHermitageTestRoute::Foot) > 27.) break;
 			Key(PC,EKeys::A,false);
+			Key(PC,EKeys::CapsLock,true);
 			Next(EStep::Turn);
 			break;
 		case EStep::Turn:
+			if (T > .1 && PC->IsInputKeyDown(EKeys::CapsLock)) Key(PC,EKeys::CapsLock,false);
 			if (T < .45) break;
 			if (!Supported(Person) || FVector::Dist(Here,NewHermitageTestRoute::Foot) > 45.)
 				return Fail(TEXT("Missed the pavement below the flight"));

@@ -6,6 +6,7 @@
 #include "CityLoading.generated.h"
 
 struct FSlateDynamicImageBrush;
+struct FStreamableHandle;
 class UGameViewportClient;
 
 /** Carries the loading sheet across the menu -> city world change. */
@@ -15,10 +16,18 @@ class UCityLoading final : public UGameInstanceSubsystem
 	GENERATED_BODY()
 public:
 	void Prepare();
+	bool IsCovered() const { return Cover.IsValid(); }
 	void BeginCityTravel();
 	void OnCityBeginPlay(UWorld& World);
+	static bool AreVisibleLevelsReady(const UWorld& World);
+	static bool IsCompilingCityAssets();
 	void Deinitialize() override;
 private:
+#if WITH_EDITOR
+	// Keep the small tile set available across WP unloads in uncooked -game.
+	TSharedPtr<FStreamableHandle> StationTiles;
+	void PrimeStationTiles();
+#endif
 	void OnSheetStarted();
 	void Dismiss();
 	bool CheckStreaming(float DeltaSeconds);

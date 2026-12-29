@@ -1,5 +1,7 @@
 #if WITH_EDITOR && WITH_DEV_AUTOMATION_TESTS
 #include "CityInterface.h"
+#include "CityLoading.h"
+#include "Engine/GameInstance.h"
 #include "IronScreen.h"
 #include "Containers/Ticker.h"
 #include "EngineUtils.h"
@@ -54,8 +56,11 @@ void StartCityReview(UCityInterface* UI)
 	extern void StartTravelReview(UCityInterface* UI);
 	StartTravelReview(UI);
 	using A=ECityAction; using P=ECityPage;
-	if(!FParse::Param(FCommandLine::Get(),TEXT("CityReview")) || !IsRunningGame())return;
-	FTSTicker::GetCoreTicker().AddTicker(FTickerDelegate::CreateWeakLambda(UI,[UI,Step=0,Retries=0](float)mutable
+	FString Folder;
+	const bool Preview=FParse::Value(FCommandLine::Get(),TEXT("MenuPreview="),Folder);
+	if (!IsRunningGame() || (!Preview && !FParse::Param(FCommandLine::Get(),TEXT("CityReview")))) return;
+	if (Preview && (Folder.IsEmpty() || Folder.Contains(TEXT("..")) || FPaths::MakeValidFileName(Folder)!=Folder || !FParse::Param(FCommandLine::Get(),TEXT("RenderOffScreen")))) return;
+	FTSTicker::GetCoreTicker().AddTicker(FTickerDelegate::CreateWeakLambda(UI,[UI,Preview,Folder,Step=0,Retries=0](float)mutable
 	{
 		auto* World=UI->GetWorld();
 		auto* PC=World?World->GetFirstPlayerController():nullptr;
@@ -76,15 +81,47 @@ void StartCityReview(UCityInterface* UI)
 				const TSet<FKey> Buttons={EKeys::LeftMouseButton};
 				const FPointerEvent Event(0,Pos,Pos,Buttons,EKeys::LeftMouseButton,0.f,FModifierKeysState());
 				UI->Screen->NativeOnMouseButtonDown(Geometry,Event);
+				UI->Screen->NativeOnMouseButtonUp(Geometry,Event);
 				return;
 			}
 			UE_LOG(LogTemp,Error,TEXT("CITY_TEST missing hit region %d"),int(Command));
 		};
 		auto Capture=[&](const TCHAR* Name)
 		{
-			FScreenshotRequest::RequestScreenshot(FPaths::ConvertRelativePathToFull(FPaths::ProjectSavedDir()/TEXT("Interface")/(FString(Name)+TEXT(".png"))),true,false);
+			const FString Dir=Preview ? FPaths::ProjectSavedDir()/TEXT("MenuAndTravel")/Folder : FPaths::ProjectSavedDir()/TEXT("Interface");
+			FScreenshotRequest::RequestScreenshot(FPaths::ConvertRelativePathToFull(Dir/(FString(Name)+TEXT(".png"))),true,false);
 			UE_LOG(LogTemp,Display,TEXT("CITY_CAPTURE %s page=%d paused=%d car=%d speed=%.1f place=%s gain=%.2f"),Name,int(UI->Page),UGameplayStatics::IsGamePaused(World),UI->bInVehicle,UI->Speed,*UI->Place,UI->Settings.Current.FootGain);
 		};
+		if (Preview)
+		{
+			if (UI->bTitle)
+			{
+				switch(Step++)
+				{
+				case 1:Capture(TEXT("Title"));break;
+				case 2:Click(A::Quit);break;
+				case 3:Capture(TEXT("Quit"));break;
+				case 4:Click(A::Back);break;
+				case 5:Click(A::Settings);break;
+				case 6:Capture(TEXT("Video"));break;
+				case 7:UI->Action(A::Tab,1);break;
+				case 8:Capture(TEXT("Input"));break;
+				case 9:Click(A::Back);break;
+				case 10:Click(A::NewGame);break;
+				case 13:UI->Action(A::Exit);return false;
+				}
+				return true;
+			}
+			auto* Loading=World->GetGameInstance()->GetSubsystem<UCityLoading>();
+			if (Loading && Loading->IsCovered() && Retries++<90) return true;
+			switch(Step++)
+			{
+			case 1:UI->Action(A::Pause);break;
+			case 2:Capture(TEXT("Pause"));break;
+			case 4:UI->Action(A::Exit);return false;
+			}
+			return true;
+		}
 		auto Count=[&]()
 		{
 			int32 Loaded=0;

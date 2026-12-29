@@ -1,0 +1,350 @@
+{
+  "RunDray": {
+    "mesh": "SM_NT_RunDray",
+    "material": "Livery",
+    "ucx": 3,
+    "sha": "0313ce7a357fcae7d725c013d4e358cce077c5efcfa6aca4505ce08bea14a0f0",
+    "bounds": [
+      [
+        -260.37,
+        -77.0,
+        32.35
+      ],
+      [
+        240.75,
+        77.0,
+        200.07
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunDray",
+    "triangles": [
+      5484,
+      2962,
+      1042
+    ]
+  },
+  "RunDray36": {
+    "mesh": "SM_NT_RunDray36",
+    "material": "Livery",
+    "ucx": 0,
+    "sha": "404f52e2d64d3e9ef379e74f33c54f5b8e09b9fc467d43de09ae6e82fd47a8c3",
+    "bounds": [
+      [
+        -36.0,
+        -87.0,
+        -36.0
+      ],
+      [
+        36.0,
+        87.0,
+        36.0
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunDray36",
+    "triangles": [
+      1808,
+      976,
+      344
+    ]
+  },
+  "RunDray48": {
+    "mesh": "SM_NT_RunDray48",
+    "material": "Livery",
+    "ucx": 0,
+    "sha": "bfb0c1af19bf3cf9aad5da0d26e95867d12c2e26a58e6fd38d0aef25b02d3eb6",
+    "bounds": [
+      [
+        -48.0,
+        -87.0,
+        -48.0
+      ],
+      [
+        48.0,
+        87.0,
+        48.0
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunDray48",
+    "triangles": [
+      1808,
+      976,
+      344
+    ]
+  },
+  "RunVictoria": {
+    "mesh": "SM_NT_RunVictoria",
+    "material": "Livery",
+    "ucx": 3,
+    "sha": "ed8a3b0c108968c1555a9280c5926f22e848ca57f84368f88567cae2aa7c1a01",
+    "bounds": [
+      [
+        -260.37,
+        -92.0,
+        32.35
+      ],
+      [
+        240.75,
+        92.0,
+        204.27
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunVictoria",
+    "triangles": [
+      6312,
+      3408,
+      1200
+    ]
+  },
+  "RunVictoria36": {
+    "mesh": "SM_NT_RunVictoria36",
+    "material": "Livery",
+    "ucx": 0,
+    "sha": "1021fc399737891f2746f7033e0ff2143450a4f52debb475185faee0e18a85eb",
+    "bounds": [
+      [
+        -36.0,
+        -87.0,
+        -36.0
+      ],
+      [
+        36.0,
+        87.0,
+        36.0
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunVictoria36",
+    "triangles": [
+      1808,
+      976,
+      344
+    ]
+  },
+  "RunVictoria48": {
+    "mesh": "SM_NT_RunVictoria48",
+    "material": "Livery",
+    "ucx": 0,
+    "sha": "022819bad8db1535bb5b1c3e56cd8af3534bf52f1e57dd44f1357230f30ccac5",
+    "bounds": [
+      [
+        -48.0,
+        -87.0,
+        -48.0
+      ],
+      [
+        48.0,
+        87.0,
+        48.0
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunVictoria48",
+    "triangles": [
+      1808,
+      976,
+      344
+    ]
+  },
+  "RunDelivery": {
+    "mesh": "SM_NT_RunDelivery",
+    "material": "Livery",
+    "ucx": 6,
+    "sha": "5b6e4a39e31b35ba811c4121623ebfac4ac2217e47baab8f71c1ab6bc6a41443",
+    "bounds": [
+      [
+        -192.5,
+        -88.6,
+        35.35
+      ],
+      [
+        187.49,
+        88.6,
+        200.0
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunDelivery",
+    "triangles": [
+      12376,
+      6684,
+      2352
+    ]
+  },
+  "RunDelivery39": {
+    "mesh": "SM_NT_RunDelivery39",
+    "material": "Livery",
+    "ucx": 0,
+    "sha": "53e74b31058f5cba019e112efbc8b698d1be6e62d56897890181462b1b991411",
+    "bounds": [
+      [
+        -39.0,
+        -85.0,
+        -39.0
+      ],
+      [
+        39.0,
+        85.0,
+        39.0
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunDelivery39",
+    "triangles": [
+      1808,
+      976,
+      344
+    ]
+  },
+  "RunTourer": {
+    "mesh": "SM_NT_RunTourer",
+    "material": "C24",
+    "ucx": 0,
+    "sha": "2bcda76769e6c46a386748dd1dbf2ff030dadaa27815523dd7011fe48c09ef87",
+    "bounds": [
+      [
+        -193.95,
+        -74.46,
+        21.55
+      ],
+      [
+        193.57,
+        74.03,
+        199.98
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunTourer",
+    "triangles": [
+      27621,
+      14916,
+      5247
+    ]
+  },
+  "RunRevolver": {
+    "mesh": "SM_NT_RunRevolver",
+    "material": "Livery",
+    "ucx": 0,
+    "sha": "8d830dfec59381ae4cf18b92b879d73e01f0520278f875748cb3441d8db5ac29",
+    "bounds": [
+      [
+        -4.19,
+        -2.79,
+        -6.66
+      ],
+      [
+        19.0,
+        2.67,
+        8.45
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunRevolver",
+    "triangles": [
+      716,
+      386,
+      136
+    ]
+  },
+  "RunDriverP03": {
+    "mesh": "SM_NT_RunDriverP03",
+    "material": "P03",
+    "ucx": 0,
+    "sha": "29663688734b9856d45ce04fbbfe24eb4dbc1fa355aece279b3f517e75192d7b",
+    "bounds": [
+      [
+        -18.47,
+        -34.26,
+        -59.22
+      ],
+      [
+        74.48,
+        30.48,
+        93.35
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunDriverP03",
+    "triangles": [
+      24498,
+      13228,
+      4655
+    ]
+  },
+  "RunDriverP07": {
+    "mesh": "SM_NT_RunDriverP07",
+    "material": "P07",
+    "ucx": 0,
+    "sha": "9cbd79667589523d280e255d6f81e6c01a7d1698df159732700d8136db2a22d3",
+    "bounds": [
+      [
+        -16.18,
+        -31.74,
+        -60.26
+      ],
+      [
+        74.2,
+        29.92,
+        93.35
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunDriverP07",
+    "triangles": [
+      24498,
+      13228,
+      4654
+    ]
+  },
+  "RunDriverP15": {
+    "mesh": "SM_NT_RunDriverP15",
+    "material": "P15",
+    "ucx": 0,
+    "sha": "2e4bd7e03a833b7fcefe3b6efa4f274d46e97eb73452020f0a61a6dff57006d6",
+    "bounds": [
+      [
+        -18.68,
+        -37.34,
+        -63.47
+      ],
+      [
+        76.76,
+        34.11,
+        90.53
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunDriverP15",
+    "triangles": [
+      24496,
+      13227,
+      4654
+    ]
+  },
+  "RunDriverP16": {
+    "mesh": "SM_NT_RunDriverP16",
+    "material": "P16",
+    "ucx": 0,
+    "sha": "22dbedfc53e6d86afe92e2654c0404b66b5fa9fc7dee670cdad182a51c8da60f",
+    "bounds": [
+      [
+        -17.09,
+        -35.8,
+        -69.08
+      ],
+      [
+        78.59,
+        32.28,
+        80.96
+      ]
+    ],
+    "path": "/Game/Environment/Street1917/Transport/Motion/SM_NT_RunDriverP16",
+    "triangles": [
+      24477,
+      13218,
+      4650
+    ]
+  },
+  "Bay": {
+    "path": "/Game/Environment/Street1917/Transport/Motion/Bay/SK_RunBay",
+    "seq": "/Game/Environment/Street1917/Transport/Motion/Bay/SK_RunBay_Anim.SK_RunBay_Anim",
+    "mesh": "SK_RunBay",
+    "sha": "beaedaa9c96c160413ed6424f870f79d2fa1298df2803ae8c20885c4ceb42e93"
+  },
+  "Draft": {
+    "path": "/Game/Environment/Street1917/Transport/Motion/Draft/SK_RunDraft",
+    "seq": "/Game/Environment/Street1917/Transport/Motion/Draft/SK_RunDraft_Anim.SK_RunDraft_Anim",
+    "mesh": "SK_RunDraft",
+    "sha": "e1c9d4d7df926a9d2894fd3d96118f2fba242352f633199bf1958410120dda6d"
+  }
+}

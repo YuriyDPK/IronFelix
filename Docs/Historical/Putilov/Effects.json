@@ -1,0 +1,274 @@
+{
+  "schema": "PF17.1",
+  "id": "PF17_Effects",
+  "epoch": "1917-12",
+  "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Effects_1917",
+  "requires": [
+    "Works",
+    "Shops",
+    "Sheds"
+  ],
+  "preview_only": false,
+  "frame": "CI17.1",
+  "transform": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "reference_cm": [
+    -608968.74019,
+    -293765.44814,
+    0
+  ],
+  "yaw_deg": -65.28408750622125,
+  "bounds_cm": [
+    [
+      -594152.101,
+      -343673.826,
+      133.1
+    ],
+    [
+      -556377.816,
+      -288021.229,
+      7200
+    ]
+  ],
+  "plot_corners_cm": [
+    [
+      -621808.1501,
+      -275676.79,
+      0
+    ],
+    [
+      -582086.80962,
+      -361974.03857,
+      0
+    ],
+    [
+      -537121.40115,
+      -341277.12958,
+      0
+    ],
+    [
+      -576842.74163,
+      -254979.88102,
+      0
+    ]
+  ],
+  "seams_cm": {
+    "MainGate": [
+      -600934.55792,
+      -291608.6182,
+      12.0
+    ],
+    "NorthGate": [
+      -589761.33522,
+      -286465.74991,
+      12.0
+    ],
+    "HwyN": [
+      -568390.19382,
+      -273343.60214,
+      12.0
+    ],
+    "HwyS": [
+      -612537.53981,
+      -295817.80615,
+      12.0
+    ],
+    "Junction": [
+      -608968.74019,
+      -293765.44814,
+      12.0
+    ],
+    "WestRoad": [
+      -588397.26701,
+      -338458.33898,
+      12.0
+    ],
+    "Machine": [
+      -597004.23581,
+      -300147.50385,
+      18.0
+    ],
+    "Smith": [
+      -589555.42067,
+      -296718.92499,
+      18.0
+    ],
+    "Foundry": [
+      -581492.37707,
+      -293668.13363,
+      18.0
+    ],
+    "CanalSouth": [
+      -573527.018,
+      -331063.36133,
+      12.0
+    ],
+    "CanalNorth": [
+      -564988.13235,
+      -327133.03922,
+      12.0
+    ]
+  },
+  "existing": "Existing.json#/blocks",
+  "replace_automatically": [],
+  "generator": {
+    "pf_common": "e0ae04c2443950741101675984d3c1512663e1452e7c764b080f2e1a4bbccb05",
+    "model": "566ecf35f06d53749e5fd2ba4bf132cf5682bdf38ecc2b4054328d78a95700c3",
+    "office": "7205db5f43cbdf89ba1e5fee6aadee2347ed293392cb54c14231053bb85c2be1",
+    "load_test": "9b7c15a4479fc09dae2103b1f9264bb8796508e18e84cfe6d388dd9278472b10",
+    "assembly": "9dc6e40fc8de10d2eb9363d439c917a5c76d3032ccd87bb12c809a52b34ab107",
+    "crew": "4ad92509a491e0aee817d846108df05b8d44917df67460f75522297e0c271124",
+    "axis": "5b37c51e45db683de99cc822f402363f6e9e5dcd3e795fb4292cf4936a7c9a8b",
+    "paths": "2174d862873c130a31b6b95742eb03acea15dedc1542247a65d48079a2a99593",
+    "effects": "e07d930e6fc7bab20048b9648f79d0b2587384e5ede95ba8042ea69c6bcf333b",
+    "finishes": "a2bce184bc9d1f1ba6db996f69ca81c0822e91af58ba1115e5416b204a48316b",
+    "motion": "75b39c26d37950b9b23cb7b385d5e9cbf9ff23b51422eb5b2e92d3df4840e387",
+    "survey": "5462c68f9858734594482e70e726e2ccd52a903edf247df037ea8d231fd1b158",
+    "historical": "9990c29c6f235ecf93fc9d62b3ab09e51baa7dd3ade1b1ae6e4e67ed86bb5051",
+    "place": "ec678bb2556e44322d251acedbd8bd5a7f037043d69a55dc217e49cc17ecbe81",
+    "editor": "81abbee6d7eb65c830879a5bf717f14951e7c0decda99c0584f0773b9a511127",
+    "study": "a3ed18350f6343a3c42e369a4d6894b1412f047795f45ac9a9c5d77f0a45e02e",
+    "runner": "7d6e21f0cf441380ae82967e364e0bf3f9ecf0f89935e00e05b8274ed2cf106d",
+    "play": "87915d8c4c126b81c5e82cdff96b09237acb62952884091e1a43ef00f384b365",
+    "check_source": "2bcac60b6a0f8325a6ba52e9efa0d346b0faab423fa63beea6c2f7eb7c015213"
+  },
+  "evidence": {
+    "Sources.md": "c41a3d9cc172020c7cc5bc4e3084f971c8485aa01957b63a121f7c1ad724db54",
+    "Existing.json": "fbc1971791a0e63d727da95d5110e4fc0563abb37ace656f3caf01aaa2505018",
+    "PF17.blend": "b302d1dcc7e9a0b409147cd45adc48d26862a646f01bb7cfea6b32bff6f3db65",
+    "layout.json": "bb7995230663e962fc6b853c936ee51cda6391f72fb94046ce763991266459e2",
+    "Stations.json": "54ef1d470b87907e123cc14927e7f5a4224437a4d63d7dd815685f1897c54093",
+    "mesh_stats.json": "85e5c3ef1af0961536374fe2a85e33ad167b3a3e0ae40fd2d63fe7b7a894c149",
+    "dependencies.json": "2b4b8cd13c1e7ef3a799942aacdb8de0da181259adc97b30e3c5fb49b568ece3",
+    "Plan.svg": "d0a7ffb671f698317806a548e02f13c274527f6083ca15a65054501b4a477465",
+    "Suvorin.json": "50e2c34a8833673f117d9ff961251fb56808c6c4e455f69a97d17f1c333d24b7",
+    "Suvorin.svg": "504143f330ab179e5da6ae70272f0f777b405df3e2735cf314b52681ce6503ba"
+  },
+  "actors": {
+    "PF17_I_Sparks_01": "4D9822E99848D3E3B16E48BCDE44AC07",
+    "PF17_Smoke_01": "D620BF6AA14590AAD48588B2890A581F",
+    "PF17_Steam_01": "B6C68F21B948C59646F749BF218AE54F"
+  },
+  "models": {
+    "Smoke": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/c2fe9a1bad6149/SM_PF17_Smoke",
+      "mesh_size_cm": [
+        2672.0,
+        1247.076,
+        2800
+      ],
+      "static_envelope_cm": [
+        [
+          -594152.101,
+          -343673.826,
+          4400
+        ],
+        [
+          -556377.816,
+          -288021.229,
+          7200
+        ]
+      ],
+      "digest": "c2fe9a1bad6149",
+      "fbx_sha256": "b9efaba9de9b1a297f0e0ae04ea4b451b02ef597a2f0597b47ad86b1f81e13bc",
+      "count": 11,
+      "transforms": "layout.json#/models/Smoke/places",
+      "animated": false,
+      "lods": [
+        6
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Fume_b75a69ade3"
+      ]
+    },
+    "Steam": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/4700d36ee54f48/SM_PF17_Steam",
+      "mesh_size_cm": [
+        330.375,
+        221.702,
+        425.0
+      ],
+      "static_envelope_cm": [
+        [
+          -588746.482,
+          -336317.084,
+          1151.0
+        ],
+        [
+          -570728.644,
+          -297213.822,
+          1616.0
+        ]
+      ],
+      "digest": "4700d36ee54f48",
+      "fbx_sha256": "68f3cd4174bd6afe4bcdde2190933c8402fdd51e206caf53327882ed99a9eb9a",
+      "count": 9,
+      "transforms": "layout.json#/models/Steam/places",
+      "animated": false,
+      "lods": [
+        6
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Mist_9532c3d241"
+      ]
+    },
+    "I_Sparks": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/a7882be914889a/SM_PF17_I_Sparks",
+      "mesh_size_cm": [
+        200,
+        200,
+        192.0
+      ],
+      "static_envelope_cm": [
+        [
+          -588764.251,
+          -304067.624,
+          133.1
+        ],
+        [
+          -585488.489,
+          -297261.899,
+          325.1
+        ]
+      ],
+      "digest": "a7882be914889a",
+      "fbx_sha256": "773ad9dd1b95e75d7ce4d56bf004505d5845b0209a862a7b69316aae6319342d",
+      "count": 7,
+      "transforms": "layout.json#/models/I_Sparks/places",
+      "animated": false,
+      "lods": [
+        4
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Spark_49b03bccdc"
+      ]
+    }
+  },
+  "packages": {
+    "Content/Environment/PalaceArt/Putilov/L_PF17_Effects_1917.umap": "c21e70f18c6032c3f2f952d248323b3e4b06e09f837af8c3ad6a2cc3a2491d8c",
+    "Content/Environment/PalaceArt/Putilov/Materials/M_PF17_Fume_b75a69ade3.uasset": "40d486a3f823ab18d6b3957ad64e2796efc709cab6b3e4899366914068052b50",
+    "Content/Environment/PalaceArt/Putilov/Materials/M_PF17_Mist_9532c3d241.uasset": "f94b167b9cdf82a31e3cef0762d314f69e0cf908fa577defc5de4013c2f7cb2d",
+    "Content/Environment/PalaceArt/Putilov/Materials/M_PF17_Spark_49b03bccdc.uasset": "e05797bd6cedcd4f2a4edc021278018cad424638dd8dfb404190bee83b560eb2",
+    "Content/Environment/PalaceArt/Putilov/Shops/Meshes/a7882be914889a/SM_PF17_I_Sparks.uasset": "7aca8a50ec60d53dea0275b05fec324e926153ee661ffb696ae708cb48d2e189",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/4700d36ee54f48/SM_PF17_Steam.uasset": "0adba11135bd8a02764d221d0190475ad471c7889ffba70839bc97ed23eed968",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/c2fe9a1bad6149/SM_PF17_Smoke.uasset": "02411bd25782949bd1b56bf9b2843786e017fb2903ac658d14e923d514728dfd"
+  },
+  "shared": {
+    "Content/Environment/Nevsky/BP_NevskyInstances.uasset": "15e8b5d6755dc384d6d60e2649c8f38c751df0e33c258f2d31ed4094ad97de9c"
+  }
+}

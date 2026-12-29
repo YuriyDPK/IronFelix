@@ -7,8 +7,9 @@
 
 class UIronScreen;
 class UInteractionComponent;
-enum class ECityPage : uint8 { HUD, Title, Pause, Map, Settings, Controls, About, Quit, Confirm };
-enum class ECityAction : uint8 { None, NewGame, Resume, Pause, Map, Center, Clear, Target, Settings, Tab, Adjust, Apply, Defaults, Accept, Back, About, Controls, Main, Quit, Exit, Hide, Zoom, Layer, Teleport };
+class UWeaponInventory;
+enum class ECityPage : uint8 { HUD, Title, Pause, Map, Settings, Controls, About, Quit, Confirm, ReturnToTitle };
+enum class ECityAction : uint8 { None, NewGame, Resume, Pause, Map, Center, Clear, Target, Settings, Tab, Adjust, Apply, Defaults, Accept, Back, About, Controls, Main, Quit, Exit, Hide, Zoom, Layer, Teleport, ConfirmMain };
 
 UCLASS()
 class IRONFELIX_API UCityInterface : public UWorldSubsystem
@@ -35,6 +36,7 @@ public:
 	double ChangedAt=0, PlaceAt=0;
 	bool bHidden=false,bInVehicle=false,bTitle=false;
 	FString FPSLabel;
+	TWeakObjectPtr<UWeaponInventory> Inventory;
 	FString Place, Prompt, ObjectName, Objective, Context;
 	TMap<FName,FCityPoint> Markers;
 	UPROPERTY(Transient)
@@ -52,6 +54,10 @@ private:
 	double LastPlace=0,LastUpdate=0,SampleAt=0;
 	uint64 SampleFrame=0;
 	bool bDirtyHUD=true, bFading=false;
+	bool bSkipHiddenWorld=false;
+	double ArrivalStarted=0;
+	int32 ArrivalReady=0;
+	void SetOpaqueOverlay(bool bCovered);
 	FVector2D PaintedPosition=FVector2D::ZeroVector;
 	float PaintedHeading=0, PaintedRange=0;
 	int32 PaintedSpeed=0;
@@ -60,6 +66,7 @@ private:
 	void ToggleMap();
 	void Hide();
 	void TuneLook();
+	void EquipmentChanged(){ bDirtyHUD=true; }
 	UFUNCTION()
 	void OnPawn(APawn* Previous,APawn* Next);
 	UFUNCTION()

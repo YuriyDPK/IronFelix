@@ -1,0 +1,155 @@
+"""Blender headless build, independent content hashes for geometry and placement."""
+
+from pathlib import Path
+import bpy, sys, hashlib, time, json
+from math import cos, sin, tau
+
+src = Path(__file__).resolve().parent
+sys.path.insert(0, str(src))
+import church, crowns, precinct, stone, layout
+
+out = layout.OUT
+out.mkdir(parents=True, exist_ok=True)
+
+
+def digest(b):
+    return hashlib.sha256(b).hexdigest()
+
+
+def hashfile(p):
+    return digest(p.read_bytes()) if p.is_file() else None
+
+
+start = time.monotonic()
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc = bpy.context.scene
+
+
+def mesh(name, vs, fs):
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(vs, [], fs)
+    assert not me.validate(), name
+    me.update()
+    ob = bpy.data.objects.new(name, me)
+    sc.collection.objects.link(ob)
+    ob.select_set(True)
+    return ob
+
+
+def ucx(name, desc):
+    x, y, z, w, d, h, n, angle, rise = desc
+    c, s = cos(angle), sin(angle)
+    unit = (
+        [(-1, -1), (1, -1), (1, 1), (-1, 1)]
+        if n == 4
+        else [(cos(tau * i / n), sin(tau * i / n)) for i in range(n)]
+    )
+    p = [
+        (
+            x + (a * w * c - b * d * s) / 2,
+            y + (a * w * s + b * d * c) / 2,
+            z + k * h / 2 + b * rise / 2,
+        )
+        for k in (-1, 1)
+        for a, b in unit
+    ]
+    f = [list(range(n))[::-1], list(range(n, n * 2))] + [
+        [i, (i + 1) % n, n + (i + 1) % n, n + i] for i in range(n)
+    ]
+    return mesh(name, p, f)
+
+
+church.generate()
+crowns.generate()
+precinct.garden()
+precinct.sacristy()
+precinct.supports()
+cache = out / "source.json"
+previous = json.loads(cache.read_text()) if cache.exists() else {}
+exported = {}
+hits = 0
+rev = hashfile(Path(__file__)) + bpy.app.version_string
+for key, item in stone.models.items():
+    name = "SM_SB17_" + key
+    old = previous.get(key, {})
+    target = out / (name + ".fbx")
+    source = digest((rev + json.dumps(item, separators=(",", ":"))).encode())
+    if (
+        old.get("geometry") == source
+        and target.exists()
+        and hashfile(target) == old["fbx"]
+    ):
+        exported[key] = old
+        hits += 1
+        continue
+    ob = mesh(name, item["v"], item["f"])
+    bpy.context.view_layer.objects.active = ob
+    me = ob.data
+    for t in item["slots"]:
+        me.materials.append(bpy.data.materials.get(t) or bpy.data.materials.new(t))
+    layer = me.uv_layers.new(name="Surface")
+    for f, uv, smooth, i in zip(
+        me.polygons, item["uv"], item["smooth"], item["finish"], strict=True
+    ):
+        f.material_index = i
+        f.use_smooth = smooth
+        for j, st in zip(f.loop_indices, uv, strict=True):
+            layer.data[j].uv = st
+    tri = ob.modifiers.new("Triangulate", "TRIANGULATE")
+    tri.quad_method = "FIXED"
+    bpy.ops.object.modifier_apply(modifier=tri.name)
+    me = ob.data
+    me.calc_tangents()
+    assert min(p.area for p in me.polygons) > 1.0e-10, key
+    assert min(l.tangent.length for l in me.loops) > 0.99, key
+    assert all(
+        0 <= u <= 40 and 0 <= v <= 1
+        for u, v in [d.uv for d in me.uv_layers.active.data]
+    ), key
+    hulls = [
+        ucx("UCX_" + name + f"_{i:03d}", desc) for i, desc in enumerate(item["ucx"])
+    ]
+    result = bpy.ops.export_scene.fbx(
+        filepath=str(target),
+        use_selection=True,
+        axis_forward="-Y",
+        axis_up="Z",
+        mesh_smooth_type="FACE",
+        bake_anim=False,
+        use_triangles=True,
+        use_tspace=True,
+        path_mode="STRIP",
+        use_custom_props=False,
+    )
+    assert result == {"FINISHED"}
+    xyz = list(zip(*[(100 * x, -100 * y, 100 * z) for x, y, z in item["v"]]))
+    exported[key] = dict(
+        geometry=source,
+        fbx=hashfile(target),
+        mesh=name,
+        triangles=len(me.polygons),
+        ucx=item["ucx"],
+        slots=item["slots"],
+        bounds=[[round(func(v), 4) for v in xyz] for func in (min, max)],
+    )
+    for o in hulls + [ob]:
+        data = o.data
+        bpy.data.objects.remove(o, do_unlink=True)
+        bpy.data.meshes.remove(data)
+placements = list(layout.rows(stone.placements))
+assert set(exported) == {row["id"] for row in placements}
+if previous != exported:
+    cache.write_text(json.dumps(exported, indent=2))
+layout_file = out / "placement.json"
+if not layout_file.is_file() or json.loads(layout_file.read_text()) != placements:
+    layout_file.write_text(json.dumps(placements, indent=2))
+print(
+    "SB17 export",
+    len(exported),
+    "hit",
+    hits,
+    "placements",
+    len(placements),
+    "seconds",
+    round(time.monotonic() - start, 2),
+)

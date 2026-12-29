@@ -48,4 +48,7 @@ private:
 
 	UPROPERTY(EditDefaultsOnly, Category="Animation|Clips")
 	TObjectPtr<UAnimSequence> Falling;
+
+	UPROPERTY(EditDefaultsOnly, Category="Animation|Clips")
+	TObjectPtr<UAnimSequence> Vault;
 };

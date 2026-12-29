@@ -6,7 +6,8 @@ import unreal as u
 
 root = Path(u.Paths.convert_relative_path_to_full(u.Paths.project_dir())).resolve()
 tag = os.environ["UNION_TAG"]
-out = root / "Saved/CityUnion" / tag
+scope = os.environ.get("UNION_SCOPE", "CityUnion")
+out = root / "Saved" / scope / tag
 os.environ.update(CITY_MODE="query", CITY_TAG=tag)
 (root / "Saved/FullCity" / tag).mkdir()
 assert (
@@ -16,6 +17,9 @@ assert (
 ns = runpy.run_path(str(root / "Scripts/PalaceArt/City/navigation.py"))
 world = ns["world"]
 plan = json.loads((root / "Docs/Historical/Union/Deployment.json").read_text())["plan"]
+if scope == "Trio":
+    site = json.loads((root / "Docs/Historical/Trio/Site.json").read_text())
+    plan["routes"].update(site["plan"]["routes"])
 result = {}
 
 

@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "Saved/Auto/Parts/parts.json": "20a88d4ce8f58def3ca71aeb4a33a03b572e728df461e06141582fca8939bea7",
+    "Scripts/PalaceArt/Gates/coachworks.py": "68dd6d8cff85ae016acd6699ac7aa4e06307f7fb10ebefc5ff4f626503862b91",
+    "Saved/Gates/Transit/brown-horse.glb": "4e583bef94d0a9c7b3135c60adb87abd22f8c68356f0592c4252c26111c092c5",
+    "Saved/Gates/Transit/draft-horse.glb": "f66e490e18c3c9e36fda8b3848c1a87cbef632ebb9d6a9f4f23dfc13e4a9a4fe",
+    "Saved/Auto/Parts/SM_C24_Steering.fbx": "76024cb7b679974c52dc5065836d3f7e81e96d69df8425b189d9520d8434e92a",
+    "Saved/Half/SM_C24_WheelFL.fbx": "6264ba928a6c7dbcb65933dd10bfef626d0bc4db1130397c9baa1c9e8aeeec92",
+    "Saved/Half/SM_C24_WheelRL.fbx": "25042759e341c975edc589848dd5774ee2534a12f7ece81f45120f8490fae250",
+    "Saved/Auto/Parts/SM_C24_DoorFL.fbx": "e310ab1ca724f238c0feac043e0c91a0be67b1fde072de0ebd0d0cde9d155a08",
+    "Saved/Auto/Parts/SM_C24_DoorRL.fbx": "cade81354c2235925353c63ec621f492197208ba467b70f7f4ecb2ab51336963",
+    "Saved/Half/SM_C24_WheelFR.fbx": "d9343c87fbe8c7b466ab9933afe19697f047aab163ea2dc5f1471cae8e421d77",
+    "Saved/Half/SM_C24_WheelRR.fbx": "ba91ac4fdf9d3674a711e5d21ed2b9663bb51ba9ac39817e2ce4e5ac8b229d2f",
+    "Saved/Auto/Parts/SM_C24_DoorFR.fbx": "e5b905ec52e9f6939e00f073d6d47a2d4efe11efbd39e111fa4288f57123b1c0",
+    "Saved/Auto/Parts/SM_C24_DoorRR.fbx": "471dea813d25c2f40a30c085a9de7808fc858831736c74994769486853bcb9f3",
+    "Saved/Half/SM_C24_Body.fbx": "ee556f5b2d7f55e6c551d0db3757ea6fc227e681fc077e5e9cd8371a0f449a51"
+  },
+  "outputs": {
+    "SM_NT_Bay.fbx": "85b4f00b8de97d93f74bce5cf01b9af8105a46698a8cbed05f7e957f74efee85",
+    "SM_NT_Delivery.fbx": "dc4cab4b3add61a04669c9bb2f4e8165d40c76fc569545908e44db5043d50eb2",
+    "SM_NT_Draft.fbx": "d4ef5887e3a0317c1b49ba76057b29788ac68dec3b7c94264d78ba90de428d14",
+    "SM_NT_Dray.fbx": "a9a6895badd4c730c61ec27917ec84b0b64dd47e062979a295c1c76c0159226e",
+    "SM_NT_Sling.fbx": "08ca325105fd662273e1159f160154afe2f92882da26b36f8f1cab1f581133da",
+    "SM_NT_Tourer.fbx": "9f4c7e6e53d41c9fa32baf5da3434cced3f80c58c6545f036553d930c7886744",
+    "SM_NT_Victoria.fbx": "cd924c083aee8ed690099c59b39938fd483bb54b806b35ab04c420f39945fdaf",
+    "T_NT_Bay_diffuse.jpg": "b29b3f2f30537d7ddfd78e75ab7726b80825244a1eff7bb7cbe5bfa259f2c8e0",
+    "T_NT_Bay_normal.jpg": "4c258cd9c2e889e011d6b62cc2831ec86827f85e241003b2e31654c8091a62c8",
+    "T_NT_Bay_orm.jpg": "23b4d012ff863379c2ca9203516778954b0238a516c621215dde0a6ec634d33c",
+    "T_NT_Draft_diffuse.jpg": "fa8b166bdd051b5483c649a3baec7c61cec5701f2e97fd2cd7f43fbde4cd376f",
+    "T_NT_Draft_normal.jpg": "0c3b1643b33fc2f13ac5747936948111dcb03a97eae5ec12cc3d425532815265",
+    "T_NT_Draft_orm.jpg": "2e4d35938a11c76d68ae80b6d848f3f0cb583c2465b68060e184d24e6b25a3d1",
+    "T_NT_Finish.tga": "164fdd06809c2d0dd317c131e29eeb92fb2c44a04f47d1b54f9b1d5c3a3eb330",
+    "T_NT_Paint.tga": "5cdba5e95d4cb507ee1113e65428ea9a9bf21a1c9c07f0926947009630d236e0",
+    "stock.json": "588de2f8e4946c95c2a1c8dc3cad6e29391567f94e449b4163be271f0afb4a3c"
+  }
+}

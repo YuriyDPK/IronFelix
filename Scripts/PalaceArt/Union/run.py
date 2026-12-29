@@ -12,9 +12,12 @@ mode, tag = sys.argv[1:3]
 assert mode in ("read", "rehearse", "apply", "verify", "query") and re.fullmatch(
     "[A-Za-z0-9]+", tag
 )
-folder = root / "Saved/CityUnion" / tag
+scope = "Trio" if sys.argv[3:] == ["--trio"] else "CityUnion"
+if scope == "Trio":
+    sp.run([sys.executable, "-B", str(here.parent / "Trio/transfer.py")], check=True)
+folder = root / "Saved" / scope / tag
 folder.mkdir(exist_ok=False)
-with lease("Union/" + mode) as rec:
+with lease(scope + "/" + mode) as rec:
     assert shutil.disk_usage(root).free > 14 * 1024**3
     editor = (
         Path(os.getenv("UE_ROOT", "/Users/Shared/Epic Games/UE_5.9"))
@@ -45,7 +48,7 @@ with lease("Union/" + mode) as rec:
         r = sp.run(
             args,
             cwd=root,
-            env=dict(os.environ, UNION_MODE=mode, UNION_TAG=tag),
+            env=dict(os.environ, UNION_MODE=mode, UNION_TAG=tag, UNION_SCOPE=scope),
             stdout=out,
             stderr=sp.STDOUT,
         )

@@ -1,6 +1,8 @@
 #pragma once
 
 #include "Animation/AnimInstanceProxy.h"
+#include "FelixTraversal.h"
+#include "../Combat/FelixWounds.h"
 
 class ACharacter;
 class UCharacterLocomotionAnimInstance;
@@ -37,6 +39,16 @@ private:
 	void PlaceFeet(FCompactPose& Pose);
 	void ApplyUpperBody(FPoseContext& Output);
 	void ApplyClips(FPoseContext& Output);
+	void PlaceHands(FCompactPose& Pose);
+	void SeatLegs(FCompactPose& Pose);
+	TWeakObjectPtr<UWeaponInventory> CachedBag;
+	FTraversalPose Travel;
+	FWoundPose Wound;
+	float StridePhase=0, Limp=0, Recoil=0;
+	UAnimSequence* Vault=nullptr;
+	FCompactPoseBoneIndex GripBones[2][3];
+	FVector Grip[2]{};
+	float GripBlend=0;
 
 	FAnimNode_AssetPlayerBase* GroundPlayer = nullptr;
 	FAnimNode_AssetPlayerBase* AirPlayer = nullptr;

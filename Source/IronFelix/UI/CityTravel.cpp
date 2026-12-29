@@ -1,5 +1,6 @@
 #include "CityTravel.h"
 #include "CityMap.h"
+#include "CityLoading.h"
 #include "../Vehicles/DriveableCar.h"
 #include "../Vehicles/VehicleSetup.h"
 #include "../Vehicles/VehicleSuspension.h"
@@ -11,6 +12,7 @@
 #include "NavigationSystem.h"
 #include "PhysicsEngine/BodyInstance.h"
 #include "WorldPartition/WorldPartitionSubsystem.h"
+#include "LevelInstance/LevelInstanceSubsystem.h"
 
 FCityTravel::FCityTravel(APawn& Traveller, const FCityMap& Map, FVector2D Goal)
 	: Pawn(&Traveller), Plan(Map), Focus(Goal), Started(FPlatformTime::Seconds())
@@ -26,7 +28,9 @@ FCityTravel::FCityTravel(APawn& Traveller, const FCityMap& Map, FVector2D Goal)
 	if (!Driving)
 	{
 		Add(Goal,Traveller.GetActorRotation());
-		for(double R:{1.,2.,4.,7.,11.,16.,22.,30.,40.,55.,75.,100.})
+		// A recessed entrance (e.g. Smolny) can leave a narrow landing between
+		// the portico and the street. Sample it before expanding past 15 m.
+		for(double R:{1.,2.,4.,7.,11.,13.,14.,14.9,16.,22.,30.,40.,55.,75.,100.})
 			for(int I=0;I<32;++I) Add(Goal+FVector2D(R,0).GetRotated(I*11.25),Traveller.GetActorRotation());
 	}
 	for (const auto& Road:Plan.Streets)
@@ -72,13 +76,28 @@ bool FCityTravel::Ground(const FVector& XY, FHitResult& Hit) const
 	const FVector Base(XY.X,XY.Y,0);
 	if(!Pawn->GetWorld()->LineTraceSingleByChannel(Hit,Base+FVector(0,0,18000),Base-FVector(0,0,150),
 		Channel,Query) || !Hit.IsValidBlockingHit() || !Hit.GetActor() || Hit.ImpactNormal.Z<.94) return false;
+	// A thin pedestrian finish may sit on top of a permanent deck. At Smolny the
+	// portico path is 20 cm above the pad. Validate the substrate independently,
+	// without replacing the actual walking surface in Hit. Never land on a tree.
+	const AActor* Foundation=Hit.GetActor();
+	if (Channel==ECC_Pawn && Foundation->ActorHasTag(TEXT("SMI17")) &&
+		Foundation->ActorHasTag(TEXT("WinterPaths_Shell")))
+	{
+		FCollisionQueryParams Below=Query;
+		Below.AddIgnoredActor(Foundation);
+		FHitResult Pad;
+		if (!Pawn->GetWorld()->LineTraceSingleByChannel(Pad,Hit.ImpactPoint+FVector(0,0,1),
+			Hit.ImpactPoint-FVector(0,0,24),Channel,Below) || !Pad.IsValidBlockingHit() ||
+			!Pad.GetActor() || Pad.ImpactNormal.Z<.94 || Pad.ImpactPoint.Z>Hit.ImpactPoint.Z) return false;
+		Foundation=Pad.GetActor();
+	}
 	// Only the permanently loaded land and decks in Scripts/Streaming/infill_policy.py.
 	// A roof, distant proxy, prop or water surface cannot serve as a floor.
 	static const TSet<FString> Decks={TEXT("Shore"),TEXT("IRoad"),TEXT("EEast"),TEXT("EWest"),TEXT("CEast"),
 		TEXT("CWest"),TEXT("PQuay"),TEXT("FVolynGround"),TEXT("Bridge"),TEXT("I04"),TEXT("I12"),
 		TEXT("C12"),TEXT("C13"),TEXT("C14"),TEXT("D15"),TEXT("D16"),TEXT("D17"),TEXT("D18"),
 		TEXT("D19"),TEXT("D20"),TEXT("FExtBBridge"),TEXT("FExtCBridge")};
-	for (FName Tag:Hit.GetActor()->Tags)
+	for (FName Tag:Foundation->Tags)
 	{
 		FString Key=Tag.ToString();
 		if(!Key.RemoveFromStart(TEXT("NEV_ID_"))) continue;
@@ -152,6 +171,22 @@ bool FCityTravel::TrySite(const FSite& Site)
 	return true;
 }
 
+bool FCityTravel::UpdateStreaming() const
+{
+	if (!Pawn.IsValid() || !Partition.IsValid()) return false;
+	UWorld* World=Pawn->GetWorld();
+	if (!World) return false;
+	// Paused World Partition can finish the container before the Level Instance
+	// subsystem has even submitted its nested levels. Pump both queues in order.
+	if (World->IsPaused())
+	{
+		Partition->OnUpdateStreamingState();
+		if (auto* Instances=World->GetSubsystem<ULevelInstanceSubsystem>())
+			Instances->OnUpdateStreamingState();
+	}
+	return Partition->IsStreamingCompleted(this) && UCityLoading::AreVisibleLevelsReady(*World);
+}
+
 FCityTravel::EResult FCityTravel::Poll(FString& Message)
 {
 	if (!Pawn.IsValid() || !Partition.IsValid() || !Pawn->IsPlayerControlled())
@@ -164,14 +199,18 @@ FCityTravel::EResult FCityTravel::Poll(FString& Message)
 		Message=TEXT("Район не загрузился. Повторите попытку.");
 		return EResult::Failed;
 	}
-	// LevelTick skips World Partition source updates during a menu pause.
-	// Request them explicitly, leaving async loading and frame budgets with the engine.
-	if(Pawn->GetWorld()->IsPaused())Partition->OnUpdateStreamingState();
-	if(!Partition->IsStreamingCompleted(this))
+	if(!UpdateStreaming())
 	{
 		ReadyFrames=0;
+		VisibleAt=0.;
 		return EResult::Waiting;
 	}
+	// Shader compilation can also include unrelated distant assets. Give it a
+	// bounded grace period, while keeping the collision checks mandatory.
+	const double Now = FPlatformTime::Seconds();
+	if (VisibleAt == 0.) VisibleAt = Now;
+	if (Now - VisibleAt < 2.5 && Now - Started < 27. && UCityLoading::IsCompilingCityAssets())
+		return EResult::Waiting;
 	if(++ReadyFrames<3)return EResult::Waiting;
 	// Spread collision queries over frames, including when the game clock is paused.
 	const double End=FPlatformTime::Seconds()+.0015;
@@ -183,6 +222,7 @@ FCityTravel::EResult FCityTravel::Poll(FString& Message)
 		if ((Site.Point-Focus).Size()>150.)
 		{
 			Focus=Site.Point;
+			VisibleAt=0.;
 			ReadyFrames=0;
 			return EResult::Waiting;
 		}

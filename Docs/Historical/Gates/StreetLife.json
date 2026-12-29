@@ -1,0 +1,396 @@
+{
+  "cycles": {
+    "P00": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P00_Shore",
+      "role": "sailorA",
+      "style": "Shore",
+      "stride": 138.67,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 73.87,
+      "key": "93a5106c77e3416fe96101ffd384eb7e11a0915eb86e1337ea01b7c323f476e1"
+    },
+    "P01": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P01_Shore",
+      "role": "sailorB",
+      "style": "Shore",
+      "stride": 138.18,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 75.87,
+      "key": "c9aeaf9c3dedb1335e35cb8ae49d14aa029f42fc54af0638c5f9c85a99a204fb"
+    },
+    "P02": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P02_Leisure",
+      "role": "priest",
+      "style": "Leisure",
+      "stride": 142.03,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 82.21,
+      "key": "adb50661427f759f9c1c0773aac7247f0d010ef4e2ba6cd43b4248418b497afb"
+    },
+    "P03": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P03_Brisk",
+      "role": "labourer",
+      "style": "Brisk",
+      "stride": 144.28,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 75.56,
+      "key": "ed702843663dc572f2e165f49518d90cfe49f005aceb6b55641351ed4760efc2"
+    },
+    "P04": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P04_Elder",
+      "role": "sweeper",
+      "style": "Elder",
+      "stride": 100.17,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 54.66,
+      "key": "af52c9925615b61c642de40a8165577dd05434ab7d0884b1ec402f15a924526a"
+    },
+    "P05": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P05_Officer",
+      "role": "officer",
+      "style": "Officer",
+      "stride": 132.75,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 76.0,
+      "key": "ff3f9b5953e6a08ee718ba5447044d8e0e238424542001487bf0c0f1217f5799"
+    },
+    "P06": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P06_Elder",
+      "role": "pilgrim",
+      "style": "Elder",
+      "stride": 101.14,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 52.6,
+      "key": "a1db36dad1e61c7b6907da16fe1b966d28ba9009da2c66970cf7848c1ef21d10"
+    },
+    "P07": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P07_Leisure",
+      "role": "wanderer",
+      "style": "Leisure",
+      "stride": 128.89,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 69.72,
+      "key": "5d80a9a2dd5dab3702c9d1f0c9d5ebbe40b699cfb2c6a1fdaa1e51a208e88c02"
+    },
+    "P08": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P08_Patrol",
+      "role": "cossack",
+      "style": "Patrol",
+      "stride": 155.66,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 82.39,
+      "key": "4eddc050dc2b5c697ba4e5c5a142b5cbd76050e3c6c33a24e7fdfc9d858dc3ca"
+    },
+    "P09": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P09_Matron",
+      "role": "mother",
+      "style": "Matron",
+      "stride": 94.79,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 55.23,
+      "key": "f443971c0cf8ff16d9c5b6a2693043b6b1579d4746368c8bf73f90c218f1d8d6"
+    },
+    "P10": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P10_Patrol",
+      "role": "watchman",
+      "style": "Patrol",
+      "stride": 143.91,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 79.52,
+      "key": "7fd452ecf3dcab382f577fb2f06d348498f23b2c950fc371c39c8a9675723074"
+    },
+    "P11": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P11_Elder",
+      "role": "statesman",
+      "style": "Elder",
+      "stride": 108.46,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 58.56,
+      "key": "05db2b92b73af7a0198b146af46d13ce7f7b029516e0fd7379275468c272eb17"
+    },
+    "P12": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P12_Leisure",
+      "role": "foreman",
+      "style": "Leisure",
+      "stride": 130.68,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 70.87,
+      "key": "837129f21de04941fc79c5c55405b9e6d919fe7d6e5c17b315994870f20204fe"
+    },
+    "P13": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P13_Elder",
+      "role": "newspaper",
+      "style": "Elder",
+      "stride": 102.32,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 47.23,
+      "key": "88d1ab749d5eccdcc0ce33b529ebf80f4bd707935e3ebe01eefa5bcbf6809d77"
+    },
+    "P14": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P14_Promenade",
+      "role": "organiser",
+      "style": "Promenade",
+      "stride": 115.98,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 70.32,
+      "key": "9b19bf51ff849ebed61c308a3c8c0126446799c6fcee3c59ce2ed8d5577e5501"
+    },
+    "P15": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P15_Brisk",
+      "role": "worker",
+      "style": "Brisk",
+      "stride": 144.61,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 79.11,
+      "key": "e66384ab43688a6b44cda0d8206d6193014f2b7f1623e2749aaa469af06e2e24"
+    },
+    "P16": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P16_Brisk",
+      "role": "traveller",
+      "style": "Brisk",
+      "stride": 154.96,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 88.93,
+      "key": "5e0a69f4eb7a72d31d39debd7f9a56434b5589ebaed08983372c2c23c4d471d3"
+    },
+    "P17": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P17_Promenade",
+      "role": "elegance",
+      "style": "Promenade",
+      "stride": 119.26,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 62.14,
+      "key": "1b8fadc11891838b65a724c7aa10c84fcfaf06782fc98447d93028c41d548c1a"
+    },
+    "P18": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P18_Matron",
+      "role": "matriarchA",
+      "style": "Matron",
+      "stride": 94.05,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 59.02,
+      "key": "208b821a18d21c6113c178f6a7b744768feed3b7212f24d3a60d211234ef2d8c"
+    },
+    "P19": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P19_Matron",
+      "role": "matriarchB",
+      "style": "Matron",
+      "stride": 90.54,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 50.3,
+      "key": "14b1279f4bcbf9dcb85b5c3634e9bf3c1363e5ac3eefb4f336a0277a1f572fed"
+    },
+    "P20": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P20_Post",
+      "role": "sentry",
+      "style": "Post",
+      "stride": 146.39,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 84.18,
+      "key": "f2cfc8c2db9c8dfd5b9a303634655e165a441bb5c2a86ba2b258418b39966dc6"
+    },
+    "P21": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P21_Patrol",
+      "role": "soldier",
+      "style": "Patrol",
+      "stride": 145.57,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 79.97,
+      "key": "2b5fd5be908bc80aa2044c35e83e56df94ae63577990b12adad56fb98a0d31df"
+    },
+    "P22": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P22_Leisure",
+      "role": "merchant",
+      "style": "Leisure",
+      "stride": 133.54,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 65.35,
+      "key": "be044da8104310e581b80ced4ec73d6f7a68cc0ccfa5d04ccf289c903c828165"
+    },
+    "P23": {
+      "clip": "/Game/Characters/Petrograd1917/Cycles/A_P23_Post",
+      "role": "guard",
+      "style": "Post",
+      "stride": 151.13,
+      "closure_cm": 0.0,
+      "ankle_range_cm": 79.54,
+      "key": "0669799737835548e388ff7d08268dd62a44c9e29709aa68f0dffd5bd104763f"
+    }
+  },
+  "assets": {
+    "Sling": {
+      "mesh": "SM_NT_Sling",
+      "material": "Livery",
+      "ucx": 0,
+      "sha": "08ca325105fd662273e1159f160154afe2f92882da26b36f8f1cab1f581133da",
+      "bounds": [
+        [
+          -8.35,
+          -3.94,
+          0.0
+        ],
+        [
+          10.17,
+          3.94,
+          130.0
+        ]
+      ],
+      "path": "/Game/Environment/Street1917/Transport/SM_NT_Sling",
+      "triangles": [
+        392,
+        212,
+        74
+      ]
+    },
+    "Bay": {
+      "mesh": "SM_NT_Bay",
+      "material": "Bay",
+      "ucx": 5,
+      "sha": "85b4f00b8de97d93f74bce5cf01b9af8105a46698a8cbed05f7e957f74efee85",
+      "bounds": [
+        [
+          -113.39,
+          -32.6,
+          0.0
+        ],
+        [
+          114.68,
+          32.57,
+          210.38
+        ]
+      ],
+      "path": "/Game/Environment/Street1917/Transport/SM_NT_Bay",
+      "triangles": [
+        19016,
+        10268,
+        3614
+      ]
+    },
+    "Draft": {
+      "mesh": "SM_NT_Draft",
+      "material": "Draft",
+      "ucx": 5,
+      "sha": "d4ef5887e3a0317c1b49ba76057b29788ac68dec3b7c94264d78ba90de428d14",
+      "bounds": [
+        [
+          -113.98,
+          -35.2,
+          0.0
+        ],
+        [
+          115.09,
+          35.11,
+          203.78
+        ]
+      ],
+      "path": "/Game/Environment/Street1917/Transport/SM_NT_Draft",
+      "triangles": [
+        19940,
+        10768,
+        3788
+      ]
+    },
+    "Victoria": {
+      "mesh": "SM_NT_Victoria",
+      "material": "Livery",
+      "ucx": 3,
+      "sha": "cd924c083aee8ed690099c59b39938fd483bb54b806b35ab04c420f39945fdaf",
+      "bounds": [
+        [
+          -270.0,
+          -92.0,
+          0.0
+        ],
+        [
+          240.75,
+          92.0,
+          204.27
+        ]
+      ],
+      "path": "/Game/Environment/Street1917/Transport/SM_NT_Victoria",
+      "triangles": [
+        9928,
+        5362,
+        1884
+      ]
+    },
+    "Dray": {
+      "mesh": "SM_NT_Dray",
+      "material": "Livery",
+      "ucx": 3,
+      "sha": "a9a6895badd4c730c61ec27917ec84b0b64dd47e062979a295c1c76c0159226e",
+      "bounds": [
+        [
+          -270.0,
+          -87.0,
+          0.0
+        ],
+        [
+          240.75,
+          87.0,
+          200.07
+        ]
+      ],
+      "path": "/Game/Environment/Street1917/Transport/SM_NT_Dray",
+      "triangles": [
+        9100,
+        4914,
+        1728
+      ]
+    },
+    "Delivery": {
+      "mesh": "SM_NT_Delivery",
+      "material": "Livery",
+      "ucx": 6,
+      "sha": "dc4cab4b3add61a04669c9bb2f4e8165d40c76fc569545908e44db5043d50eb2",
+      "bounds": [
+        [
+          -192.5,
+          -88.6,
+          0.0
+        ],
+        [
+          187.49,
+          88.6,
+          200.0
+        ]
+      ],
+      "path": "/Game/Environment/Street1917/Transport/SM_NT_Delivery",
+      "triangles": [
+        15992,
+        8636,
+        3038
+      ]
+    },
+    "Tourer": {
+      "mesh": "SM_NT_Tourer",
+      "material": "C24",
+      "ucx": 6,
+      "sha": "9f4c7e6e53d41c9fa32baf5da3434cced3f80c58c6545f036553d930c7886744",
+      "bounds": [
+        [
+          -193.95,
+          -74.46,
+          0.02
+        ],
+        [
+          193.57,
+          74.03,
+          199.98
+        ]
+      ],
+      "path": "/Game/Environment/Street1917/Transport/SM_NT_Tourer",
+      "triangles": [
+        36324,
+        19615,
+        6901
+      ]
+    }
+  },
+  "armed": [
+    "P10",
+    "P20",
+    "P21",
+    "P23"
+  ]
+}

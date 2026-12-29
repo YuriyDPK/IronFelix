@@ -1,6 +1,15 @@
 #include "CityLoading.h"
+#if WITH_EDITOR
+#include "AssetCompilingManager.h"
+#include "Engine/AssetManager.h"
+#include "Engine/StreamableManager.h"
+#include "Engine/Texture.h"
+#include "ShaderCompiler.h"
+#include "TextureCompiler.h"
+#endif
 #include "Brushes/SlateDynamicImageBrush.h"
 #include "Engine/GameViewportClient.h"
+#include "Engine/LevelStreaming.h"
 #include "Engine/World.h"
 #include "Framework/Application/SlateApplication.h"
 #include "MoviePlayer.h"
@@ -97,8 +106,58 @@ void UCityLoading::OnSheetStarted()
 	GetMoviePlayer()->OnMoviePlaybackStarted().RemoveAll(this);
 }
 
+#if WITH_EDITOR
+void UCityLoading::PrimeStationTiles()
+{
+	if (StationTiles) return;
+	// FS17 uses its own texture overrides on M_PA_Masonry. Let UE retrieve
+	// these from DDC ahead of component registration, without pinning a level.
+	TArray<FSoftObjectPath> Paths;
+	for (const TCHAR* Tile : {TEXT("Grain"), TEXT("Letters"), TEXT("Minton"), TEXT("Relief"),
+		TEXT("Setts"), TEXT("Sheet"), TEXT("Wood")})
+	{
+		for (const TCHAR* Channel : {TEXT("C"), TEXT("N"), TEXT("ORM")})
+		{
+			const FString Name = FString::Printf(TEXT("T_FS17_%s_%s"), Tile, Channel);
+			Paths.Emplace(FString::Printf(TEXT("/Game/Environment/PalaceArt/FinlandStation/Materials/%s.%s"), *Name, *Name));
+		}
+	}
+	StationTiles = UAssetManager::GetStreamableManager().RequestAsyncLoad(Paths,
+		FStreamableDelegate::CreateWeakLambda(this, [this]()
+		{
+			if (!StationTiles) return;
+			TArray<UObject*> Tiles;
+			StationTiles->GetLoadedAssets(Tiles);
+			int32 Loaded = 0;
+			for (UObject* Object : Tiles)
+			{
+				if (UTexture* Tile = Cast<UTexture>(Object))
+				{
+					++Loaded;
+					if (Tile->IsCompiling())
+					{
+						FTextureCompilingManager::Get().RequestPriorityChange(Tile, EQueuedWorkPriority::High);
+					}
+				}
+			}
+			UE_LOG(LogTemp, Display, TEXT("CITY_TILES FS17 loaded=%d"), Loaded);
+		}));
+}
+#endif
+
 void UCityLoading::OnCityBeginPlay(UWorld& World)
 {
+#if WITH_EDITOR
+	if (World.WorldType == EWorldType::Game && FApp::CanEverRender()) PrimeStationTiles();
+#endif
+	// A direct district launch bypasses menu travel. Keep rendering underneath
+	// the sheet so the renderer can actually issue the first material requests.
+	if (!bPending && World.WorldType == EWorldType::Game &&
+		FParse::Param(FCommandLine::Get(), TEXT("CityArrival")))
+	{
+		Prepare();
+		bPending = Sheet.IsValid();
+	}
 	if (!bPending || !Sheet) return;
 	bPending=false;
 	Viewport=World.GetGameViewport();
@@ -111,15 +170,39 @@ void UCityLoading::OnCityBeginPlay(UWorld& World)
 	CheckHandle=FTSTicker::GetCoreTicker().AddTicker(FTickerDelegate::CreateUObject(this,&UCityLoading::CheckStreaming));
 }
 
+bool UCityLoading::AreVisibleLevelsReady(const UWorld& World)
+{
+	// A WP cell can be ready before its standalone Level Instances have appeared.
+	for (const ULevelStreaming* Level : World.GetStreamingLevels())
+	{
+		if (Level && Level->ShouldBeVisible() && !Level->IsLevelVisible())
+		{
+			return false;
+		}
+	}
+	return true;
+}
+
+bool UCityLoading::IsCompilingCityAssets()
+{
+#if WITH_EDITOR
+	return (GShaderCompilingManager && GShaderCompilingManager->IsCompiling())
+		|| FAssetCompilingManager::Get().GetNumRemainingAssets() != 0;
+#else
+	return false;
+#endif
+}
+
 bool UCityLoading::CheckStreaming(float DeltaSeconds)
 {
 	const double Elapsed=FPlatformTime::Seconds()-EnteredAt;
-	if (City.IsValid() && Viewport.IsValid() && Elapsed<15.0)
+	if (City.IsValid() && Viewport.IsValid() && Elapsed<60.0)
 	{
 		auto* Partition=City->GetSubsystem<UWorldPartitionSubsystem>();
-		const bool bReady=(!Partition || Partition->IsStreamingCompleted()) && DeltaSeconds<.12f;
+		const bool bReady = DeltaSeconds < .12f && (!Partition || Partition->IsStreamingCompleted())
+			&& AreVisibleLevelsReady(*City.Get()) && !IsCompilingCityAssets();
 		ReadyFrames=bReady ? ReadyFrames+1 : 0;
-		if (ReadyFrames<5 || Elapsed<.35) return true;
+		if (ReadyFrames<8 || Elapsed<.5) return true;
 	}
 	UE_LOG(LogTemp,Display,TEXT("CITY_SHEET dismissed seconds=%.2f ready=%d"),Elapsed,ReadyFrames);
 	CheckHandle.Reset();
@@ -138,6 +221,9 @@ void UCityLoading::Dismiss()
 
 void UCityLoading::Deinitialize()
 {
+#if WITH_EDITOR
+	StationTiles.Reset();
+#endif
 	FTSTicker::RemoveTicker(CheckHandle);
 	Dismiss();
 	Super::Deinitialize();

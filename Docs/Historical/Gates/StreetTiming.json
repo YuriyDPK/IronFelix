@@ -1,0 +1,1078 @@
+{
+  "After03": {
+    "facades": {
+      "n": 900,
+      "fps": 46.38,
+      "ms": 21.56,
+      "p95": 27.49,
+      "p99": 44.27,
+      "over_16_67": 838,
+      "over_50": 4,
+      "over_100": 0,
+      "max": 73.21,
+      "gpu": 18.61,
+      "game": 2.66,
+      "render": 20.69,
+      "physical_mib": 11893.31,
+      "visibility": 9.92,
+      "shadow": 1.87,
+      "cloud": 2.82,
+      "lumen": 0.74
+    },
+    "pavement": {
+      "n": 600,
+      "fps": 42.92,
+      "ms": 23.3,
+      "p95": 35.59,
+      "p99": 43.42,
+      "over_16_67": 558,
+      "over_50": 1,
+      "over_100": 0,
+      "max": 55.86,
+      "gpu": 18.37,
+      "game": 3.58,
+      "render": 21.21,
+      "physical_mib": 12694.32,
+      "visibility": 8.06,
+      "shadow": 2.15,
+      "cloud": 1.85,
+      "lumen": 0.71
+    },
+    "all_views": {
+      "n": 1500,
+      "fps": 44.93,
+      "ms": 22.26,
+      "p95": 32.25,
+      "p99": 44.19,
+      "over_16_67": 1396,
+      "over_50": 5,
+      "over_100": 0,
+      "max": 73.21,
+      "gpu": 18.51,
+      "game": 3.03,
+      "render": 20.9,
+      "physical_mib": 12213.72,
+      "visibility": 9.18,
+      "shadow": 1.98,
+      "cloud": 2.43,
+      "lumen": 0.73
+    },
+    "travel": {
+      "n": 5280,
+      "fps": 39.45,
+      "ms": 25.35,
+      "p95": 32.97,
+      "p99": 58.49,
+      "over_16_67": 4871,
+      "over_50": 68,
+      "over_100": 25,
+      "max": 11361.15,
+      "gpu": 18.9,
+      "game": 4.16,
+      "render": 21.2,
+      "physical_mib": 12220.08,
+      "visibility": 8.91,
+      "shadow": 2.14,
+      "cloud": 2.43,
+      "lumen": 0.88
+    },
+    "slowest_non_capture": [
+      [
+        11361.15,
+        5018
+      ],
+      [
+        474.37,
+        4159
+      ],
+      [
+        450.67,
+        2726
+      ],
+      [
+        393.33,
+        4145
+      ],
+      [
+        256.22,
+        4173
+      ],
+      [
+        229.16,
+        3037
+      ]
+    ],
+    "loader": false,
+    "waits_to_route_end": 1430,
+    "street_mesh_waits": [
+      "SK_Street_P03",
+      "SK_Street_P10",
+      "SK_Street_P07",
+      "SK_Street_P16",
+      "SK_Street_P21",
+      "SK_Street_P23",
+      "SK_Street_P08",
+      "SK_Street_P05",
+      "SK_Street_P20"
+    ],
+    "held_meshes": 0,
+    "overlaps_50ms_flush": 0,
+    "over_100_by_thread": {
+      "GameThreadTime": 3,
+      "RenderThreadTime": 6,
+      "GPUTime": 2
+    },
+    "fields": 2,
+    "vsm": 0,
+    "errors": 0,
+    "pawn_probes": [
+      0,
+      0
+    ],
+    "args": [
+      "-ini:Engine:[ConsoleVariables]:mi.MemoryResetDelay=500,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorMode=2,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorDistance=100",
+      "-ExecCmds=r.VolumetricCloud.ViewRaySampleMaxCount 48,r.VolumetricCloud.Shadow.ViewRaySampleMaxCount 6"
+    ]
+  },
+  "AfterWarmBase": {
+    "facades": {
+      "n": 900,
+      "fps": 62.58,
+      "ms": 15.98,
+      "p95": 17.94,
+      "p99": 25.85,
+      "over_16_67": 193,
+      "over_50": 4,
+      "over_100": 3,
+      "max": 188.44,
+      "gpu": 14.42,
+      "game": 1.58,
+      "render": 15.92,
+      "physical_mib": 12167.4,
+      "visibility": 10.55,
+      "shadow": 1.55,
+      "cloud": 2.42,
+      "lumen": 0.63
+    },
+    "pavement": {
+      "n": 600,
+      "fps": 48.92,
+      "ms": 20.44,
+      "p95": 28.54,
+      "p99": 74.92,
+      "over_16_67": 363,
+      "over_50": 15,
+      "over_100": 5,
+      "max": 376.14,
+      "gpu": 14.56,
+      "game": 2.58,
+      "render": 19.06,
+      "physical_mib": 12666.37,
+      "visibility": 5.37,
+      "shadow": 1.68,
+      "cloud": 1.32,
+      "lumen": 0.94
+    },
+    "all_views": {
+      "n": 1500,
+      "fps": 56.29,
+      "ms": 17.76,
+      "p95": 23.57,
+      "p99": 62.25,
+      "over_16_67": 556,
+      "over_50": 19,
+      "over_100": 8,
+      "max": 376.14,
+      "gpu": 14.48,
+      "game": 1.98,
+      "render": 17.17,
+      "physical_mib": 12366.99,
+      "visibility": 8.48,
+      "shadow": 1.6,
+      "cloud": 1.98,
+      "lumen": 0.76
+    },
+    "travel": {
+      "n": 5280,
+      "fps": 56.08,
+      "ms": 17.83,
+      "p95": 24.37,
+      "p99": 62.37,
+      "over_16_67": 2113,
+      "over_50": 72,
+      "over_100": 23,
+      "max": 376.14,
+      "gpu": 14.61,
+      "game": 2.61,
+      "render": 16.77,
+      "physical_mib": 12366.84,
+      "visibility": 8.57,
+      "shadow": 1.7,
+      "cloud": 2.0,
+      "lumen": 0.82
+    },
+    "slowest_non_capture": [
+      [
+        376.14,
+        4696
+      ],
+      [
+        343.36,
+        3468
+      ],
+      [
+        323.93,
+        4185
+      ],
+      [
+        248.67,
+        4199
+      ],
+      [
+        188.44,
+        1809
+      ],
+      [
+        183.71,
+        3545
+      ]
+    ],
+    "loader": false,
+    "waits_to_route_end": 1426,
+    "street_mesh_waits": [
+      "SK_Street_P03",
+      "SK_Street_P10",
+      "SK_Street_P14",
+      "SK_Street_P09",
+      "SK_Street_P18",
+      "SK_Street_P04",
+      "SK_Street_P17",
+      "SK_Street_P05",
+      "SK_Street_P20",
+      "SK_Street_P23"
+    ],
+    "held_meshes": 0,
+    "overlaps_50ms_flush": 0,
+    "over_100_by_thread": {
+      "GameThreadTime": 1,
+      "RenderThreadTime": 8,
+      "GPUTime": 2
+    },
+    "fields": 2,
+    "vsm": 0,
+    "errors": 0,
+    "pawn_probes": [
+      0,
+      0
+    ],
+    "args": [
+      "-ini:Engine:[ConsoleVariables]:mi.MemoryResetDelay=500,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorMode=2,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorDistance=100",
+      "-ExecCmds=r.VolumetricCloud.ViewRaySampleMaxCount 48,r.VolumetricCloud.Shadow.ViewRaySampleMaxCount 6"
+    ]
+  },
+  "AfterLifeA": {
+    "facades": {
+      "n": 900,
+      "fps": 59.84,
+      "ms": 16.71,
+      "p95": 21.78,
+      "p99": 25.82,
+      "over_16_67": 367,
+      "over_50": 1,
+      "over_100": 1,
+      "max": 493.08,
+      "gpu": 14.73,
+      "game": 2.56,
+      "render": 15.9,
+      "physical_mib": 12007.05,
+      "visibility": 8.02,
+      "shadow": 1.54,
+      "cloud": 2.4,
+      "lumen": 0.63
+    },
+    "pavement": {
+      "n": 600,
+      "fps": 50.65,
+      "ms": 19.74,
+      "p95": 26.32,
+      "p99": 30.46,
+      "over_16_67": 425,
+      "over_50": 1,
+      "over_100": 0,
+      "max": 58.47,
+      "gpu": 15.71,
+      "game": 2.61,
+      "render": 17.51,
+      "physical_mib": 12686.42,
+      "visibility": 5.79,
+      "shadow": 1.67,
+      "cloud": 1.3,
+      "lumen": 0.63
+    },
+    "all_views": {
+      "n": 1500,
+      "fps": 55.79,
+      "ms": 17.92,
+      "p95": 25.04,
+      "p99": 28.54,
+      "over_16_67": 792,
+      "over_50": 2,
+      "over_100": 1,
+      "max": 493.08,
+      "gpu": 15.12,
+      "game": 2.58,
+      "render": 16.55,
+      "physical_mib": 12278.79,
+      "visibility": 7.13,
+      "shadow": 1.59,
+      "cloud": 1.96,
+      "lumen": 0.63
+    },
+    "travel": {
+      "n": 5280,
+      "fps": 47.26,
+      "ms": 21.16,
+      "p95": 27.85,
+      "p99": 61.51,
+      "over_16_67": 2863,
+      "over_50": 76,
+      "over_100": 24,
+      "max": 8966.84,
+      "gpu": 15.55,
+      "game": 2.97,
+      "render": 19.26,
+      "physical_mib": 12282.83,
+      "visibility": 7.12,
+      "shadow": 1.69,
+      "cloud": 1.99,
+      "lumen": 0.74
+    },
+    "slowest_non_capture": [
+      [
+        8966.84,
+        4195
+      ],
+      [
+        735.44,
+        1217
+      ],
+      [
+        516.2,
+        4197
+      ],
+      [
+        508.91,
+        5190
+      ],
+      [
+        493.08,
+        3244
+      ],
+      [
+        320.33,
+        120
+      ]
+    ],
+    "loader": false,
+    "waits_to_route_end": 1422,
+    "street_mesh_waits": [
+      "SK_Street_P03",
+      "SK_Street_P10",
+      "SK_Street_P16",
+      "SK_Street_P21",
+      "SK_Street_P05",
+      "SK_Street_P20",
+      "SK_Street_P08",
+      "SK_Street_P20"
+    ],
+    "held_meshes": 0,
+    "overlaps_50ms_flush": 0,
+    "over_100_by_thread": {
+      "GameThreadTime": 1,
+      "RenderThreadTime": 10,
+      "GPUTime": 0
+    },
+    "fields": 5,
+    "vsm": 0,
+    "errors": 0,
+    "pawn_probes": [
+      45,
+      41
+    ],
+    "args": [
+      "-ini:Engine:[ConsoleVariables]:mi.MemoryResetDelay=500,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorMode=2,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorDistance=60,[ConsoleVariables]:r.NumBufferedOcclusionQueries=3,[ConsoleVariables]:r.ExpandAllOcclusionTestedBBoxesAmount=120",
+      "-StreetAudit",
+      "-ExecCmds=r.VolumetricCloud.ViewRaySampleMaxCount 48,r.VolumetricCloud.Shadow.ViewRaySampleMaxCount 6"
+    ]
+  },
+  "AfterLifeB": {
+    "facades": {
+      "n": 900,
+      "fps": 45.57,
+      "ms": 21.95,
+      "p95": 34.61,
+      "p99": 73.88,
+      "over_16_67": 801,
+      "over_50": 17,
+      "over_100": 5,
+      "max": 230.18,
+      "gpu": 18.1,
+      "game": 3.05,
+      "render": 15.08,
+      "physical_mib": 11990.37,
+      "visibility": 4.03,
+      "shadow": 1.66,
+      "cloud": 2.59,
+      "lumen": 0.7
+    },
+    "pavement": {
+      "n": 600,
+      "fps": 47.66,
+      "ms": 20.98,
+      "p95": 26.01,
+      "p99": 34.93,
+      "over_16_67": 542,
+      "over_50": 4,
+      "over_100": 2,
+      "max": 106.87,
+      "gpu": 16.46,
+      "game": 3.24,
+      "render": 14.51,
+      "physical_mib": 12782.63,
+      "visibility": 1.74,
+      "shadow": 1.74,
+      "cloud": 1.56,
+      "lumen": 0.75
+    },
+    "all_views": {
+      "n": 1500,
+      "fps": 46.38,
+      "ms": 21.56,
+      "p95": 29.92,
+      "p99": 67.0,
+      "over_16_67": 1343,
+      "over_50": 21,
+      "over_100": 7,
+      "max": 230.18,
+      "gpu": 17.45,
+      "game": 3.12,
+      "render": 14.85,
+      "physical_mib": 12307.27,
+      "visibility": 3.12,
+      "shadow": 1.69,
+      "cloud": 2.18,
+      "lumen": 0.72
+    },
+    "travel": {
+      "n": 5280,
+      "fps": 43.24,
+      "ms": 23.12,
+      "p95": 36.13,
+      "p99": 104.61,
+      "over_16_67": 4482,
+      "over_50": 137,
+      "over_100": 55,
+      "max": 582.03,
+      "gpu": 17.81,
+      "game": 4.5,
+      "render": 15.38,
+      "physical_mib": 12288.31,
+      "visibility": 3.0,
+      "shadow": 1.84,
+      "cloud": 2.21,
+      "lumen": 0.82
+    },
+    "slowest_non_capture": [
+      [
+        582.03,
+        4856
+      ],
+      [
+        446.82,
+        2626
+      ],
+      [
+        373.33,
+        1879
+      ],
+      [
+        355.23,
+        3051
+      ],
+      [
+        328.45,
+        1207
+      ],
+      [
+        326.19,
+        3187
+      ]
+    ],
+    "loader": false,
+    "waits_to_route_end": 1429,
+    "street_mesh_waits": [
+      "SK_Street_P03",
+      "SK_Street_P10",
+      "SK_Street_P16",
+      "SK_Street_P21",
+      "SK_Street_P23",
+      "SK_Street_P08",
+      "SK_Street_P05",
+      "SK_Street_P20",
+      "SK_Street_P03",
+      "SK_Street_P12",
+      "SK_Street_P01",
+      "SK_Street_P06",
+      "SK_Street_P14",
+      "SK_Street_P13",
+      "SK_Street_P11",
+      "SK_Street_P09",
+      "SK_Street_P18",
+      "SK_Street_P04",
+      "SK_Street_P02",
+      "SK_Street_P17"
+    ],
+    "held_meshes": 0,
+    "overlaps_50ms_flush": 0,
+    "over_100_by_thread": {
+      "GameThreadTime": 3,
+      "RenderThreadTime": 16,
+      "GPUTime": 3
+    },
+    "fields": 0,
+    "vsm": 0,
+    "errors": 0,
+    "pawn_probes": [
+      86,
+      0
+    ],
+    "args": [
+      "-ini:Engine:[ConsoleVariables]:mi.MemoryResetDelay=500,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorMode=2,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorDistance=60",
+      "-StreetAudit",
+      "-ExecCmds=r.VolumetricCloud.ViewRaySampleMaxCount 48,r.VolumetricCloud.Shadow.ViewRaySampleMaxCount 6,r.NumBufferedOcclusionQueries 3,r.ExpandAllOcclusionTestedBBoxesAmount 120"
+    ],
+    "pawn_tests": {
+      "people": 24,
+      "entries": 86,
+      "blocked": 332,
+      "clear_starts": 332,
+      "failed": []
+    },
+    "walk": {
+      "n": 482,
+      "fps": 50.0,
+      "ms": 20.0,
+      "p95": 29.07,
+      "p99": 58.66,
+      "over_16_67": 335,
+      "over_50": 6,
+      "over_100": 3,
+      "max": 118.82,
+      "gpu": 17.34,
+      "game": 5.03,
+      "render": 14.96,
+      "physical_mib": 13111.24,
+      "visibility": 3.98,
+      "shadow": 2.15,
+      "cloud": 1.64,
+      "lumen": 0.81,
+      "displacement_m": 42.38,
+      "walking_samples": 2
+    }
+  },
+  "AfterLifeC": {
+    "facades": {
+      "n": 900,
+      "fps": 35.78,
+      "ms": 27.95,
+      "p95": 32.73,
+      "p99": 51.12,
+      "over_16_67": 900,
+      "over_50": 10,
+      "over_100": 4,
+      "max": 260.13,
+      "gpu": 18.68,
+      "game": 1.95,
+      "render": 7.46,
+      "physical_mib": 11806.34,
+      "visibility": 0.1,
+      "shadow": 1.61,
+      "cloud": 2.42,
+      "lumen": 0.7
+    },
+    "pavement": {
+      "n": 600,
+      "fps": 38.86,
+      "ms": 25.73,
+      "p95": 30.94,
+      "p99": 36.5,
+      "over_16_67": 600,
+      "over_50": 0,
+      "over_100": 0,
+      "max": 41.98,
+      "gpu": 17.97,
+      "game": 1.71,
+      "render": 6.59,
+      "physical_mib": 12309.64,
+      "visibility": 0.01,
+      "shadow": 1.9,
+      "cloud": 1.6,
+      "lumen": 0.62
+    },
+    "all_views": {
+      "n": 1500,
+      "fps": 36.95,
+      "ms": 27.06,
+      "p95": 32.34,
+      "p99": 38.01,
+      "over_16_67": 1500,
+      "over_50": 10,
+      "over_100": 4,
+      "max": 260.13,
+      "gpu": 18.4,
+      "game": 1.85,
+      "render": 7.11,
+      "physical_mib": 12007.66,
+      "visibility": 0.06,
+      "shadow": 1.73,
+      "cloud": 2.09,
+      "lumen": 0.67
+    },
+    "travel": {
+      "n": 5280,
+      "fps": 34.66,
+      "ms": 28.85,
+      "p95": 39.0,
+      "p99": 88.98,
+      "over_16_67": 5256,
+      "over_50": 157,
+      "over_100": 41,
+      "max": 260.13,
+      "gpu": 19.34,
+      "game": 2.74,
+      "render": 7.96,
+      "physical_mib": 12000.77,
+      "visibility": 0.09,
+      "shadow": 1.87,
+      "cloud": 2.16,
+      "lumen": 0.81
+    },
+    "slowest_non_capture": [
+      [
+        260.13,
+        2602
+      ],
+      [
+        238.93,
+        1148
+      ],
+      [
+        232.39,
+        156
+      ],
+      [
+        226.88,
+        2606
+      ],
+      [
+        225.23,
+        3063
+      ],
+      [
+        212.05,
+        1145
+      ]
+    ],
+    "loader": false,
+    "waits_to_route_end": 1506,
+    "street_mesh_waits": [
+      "SK_Street_P03",
+      "SK_Street_P10",
+      "SK_Street_P07",
+      "SK_Street_P16",
+      "SK_Street_P21",
+      "SK_Street_P23",
+      "SK_Street_P08",
+      "SK_Street_P21",
+      "SK_Street_P08",
+      "SK_Street_P05",
+      "SK_Street_P20"
+    ],
+    "held_meshes": 0,
+    "overlaps_50ms_flush": 0,
+    "over_100_by_thread": {
+      "GameThreadTime": 2,
+      "RenderThreadTime": 3,
+      "GPUTime": 2
+    },
+    "fields": 0,
+    "vsm": 0,
+    "errors": 0,
+    "pawn_probes": [
+      86,
+      0
+    ],
+    "args": [
+      "-ini:Engine:[ConsoleVariables]:mi.MemoryResetDelay=500,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorMode=2,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorDistance=60",
+      "-StreetAudit",
+      "-ExecCmds=r.VolumetricCloud.ViewRaySampleMaxCount 48,r.VolumetricCloud.Shadow.ViewRaySampleMaxCount 6,r.HZBOcclusion 1"
+    ],
+    "pawn_tests": {
+      "people": 24,
+      "entries": 86,
+      "blocked": 331,
+      "clear_starts": 331,
+      "failed": []
+    },
+    "walk": {
+      "n": 482,
+      "fps": 38.85,
+      "ms": 25.74,
+      "p95": 30.14,
+      "p99": 81.05,
+      "over_16_67": 479,
+      "over_50": 12,
+      "over_100": 2,
+      "max": 198.33,
+      "gpu": 17.91,
+      "game": 2.59,
+      "render": 6.19,
+      "physical_mib": 12486.69,
+      "visibility": 0.08,
+      "shadow": 2.06,
+      "cloud": 1.71,
+      "lumen": 0.64,
+      "displacement_m": 54.58,
+      "walking_samples": 2
+    }
+  },
+  "AfterLifeD": {
+    "facades": {
+      "n": 900,
+      "fps": 46.83,
+      "ms": 21.35,
+      "p95": 26.75,
+      "p99": 54.76,
+      "over_16_67": 795,
+      "over_50": 11,
+      "over_100": 6,
+      "max": 304.6,
+      "gpu": 17.62,
+      "game": 3.55,
+      "render": 19.48,
+      "physical_mib": 12054.35,
+      "visibility": 8.17,
+      "shadow": 1.74,
+      "cloud": 2.68,
+      "lumen": 0.72
+    },
+    "pavement": {
+      "n": 600,
+      "fps": 47.1,
+      "ms": 21.23,
+      "p95": 30.97,
+      "p99": 82.01,
+      "over_16_67": 495,
+      "over_50": 14,
+      "over_100": 2,
+      "max": 182.61,
+      "gpu": 15.99,
+      "game": 3.95,
+      "render": 17.83,
+      "physical_mib": 12876.44,
+      "visibility": 5.4,
+      "shadow": 1.9,
+      "cloud": 1.52,
+      "lumen": 0.83
+    },
+    "all_views": {
+      "n": 1500,
+      "fps": 46.94,
+      "ms": 21.31,
+      "p95": 28.79,
+      "p99": 68.9,
+      "over_16_67": 1290,
+      "over_50": 25,
+      "over_100": 8,
+      "max": 304.6,
+      "gpu": 16.97,
+      "game": 3.71,
+      "render": 18.82,
+      "physical_mib": 12383.19,
+      "visibility": 7.06,
+      "shadow": 1.8,
+      "cloud": 2.22,
+      "lumen": 0.77
+    },
+    "travel": {
+      "n": 5280,
+      "fps": 43.49,
+      "ms": 23.0,
+      "p95": 34.5,
+      "p99": 93.19,
+      "over_16_67": 4482,
+      "over_50": 122,
+      "over_100": 50,
+      "max": 1054.5,
+      "gpu": 17.47,
+      "game": 3.89,
+      "render": 20.08,
+      "physical_mib": 12385.62,
+      "visibility": 7.08,
+      "shadow": 1.85,
+      "cloud": 2.22,
+      "lumen": 0.89
+    },
+    "slowest_non_capture": [
+      [
+        1054.5,
+        4110
+      ],
+      [
+        647.21,
+        121
+      ],
+      [
+        386.74,
+        2819
+      ],
+      [
+        365.15,
+        2673
+      ],
+      [
+        331.0,
+        4111
+      ],
+      [
+        304.6,
+        2539
+      ]
+    ],
+    "loader": true,
+    "waits_to_route_end": 1440,
+    "street_mesh_waits": [
+      "SK_Street_P03",
+      "SK_Street_P10",
+      "SK_Street_P08",
+      "SK_Street_P05",
+      "SK_Street_P20",
+      "SK_Street_P12",
+      "SK_Street_P01",
+      "SK_Street_P06",
+      "SK_Street_P14",
+      "SK_Street_P13",
+      "SK_Street_P11",
+      "SK_Street_P09",
+      "SK_Street_P18",
+      "SK_Street_P04",
+      "SK_Street_P02",
+      "SK_Street_P17"
+    ],
+    "held_meshes": 0,
+    "overlaps_50ms_flush": 0,
+    "over_100_by_thread": {
+      "GameThreadTime": 4,
+      "RenderThreadTime": 26,
+      "GPUTime": 3
+    },
+    "fields": 0,
+    "vsm": 0,
+    "errors": 0,
+    "pawn_probes": [
+      86,
+      0
+    ],
+    "args": [
+      "-ini:Engine:[ConsoleVariables]:mi.MemoryResetDelay=500,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorMode=2,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorDistance=60",
+      "-AsyncLoadingThread",
+      "-StreetAudit",
+      "-ExecCmds=r.VolumetricCloud.ViewRaySampleMaxCount 48,r.VolumetricCloud.Shadow.ViewRaySampleMaxCount 6"
+    ],
+    "pawn_tests": {
+      "people": 24,
+      "entries": 86,
+      "blocked": 331,
+      "clear_starts": 331,
+      "failed": []
+    },
+    "walk": {
+      "n": 482,
+      "fps": 50.14,
+      "ms": 19.95,
+      "p95": 27.7,
+      "p99": 47.59,
+      "over_16_67": 340,
+      "over_50": 4,
+      "over_100": 3,
+      "max": 141.85,
+      "gpu": 17.28,
+      "game": 4.33,
+      "render": 18.61,
+      "physical_mib": 13086.6,
+      "visibility": 7.5,
+      "shadow": 2.09,
+      "cloud": 1.61,
+      "lumen": 0.82,
+      "displacement_m": 42.27,
+      "walking_samples": 2
+    }
+  },
+  "AfterLifeE": {
+    "facades": {
+      "n": 900,
+      "fps": 47.32,
+      "ms": 21.13,
+      "p95": 27.51,
+      "p99": 36.8,
+      "over_16_67": 771,
+      "over_50": 5,
+      "over_100": 2,
+      "max": 704.38,
+      "gpu": 17.64,
+      "game": 4.03,
+      "render": 19.15,
+      "physical_mib": 12100.94,
+      "visibility": 8.34,
+      "shadow": 1.72,
+      "cloud": 2.7,
+      "lumen": 0.72
+    },
+    "pavement": {
+      "n": 600,
+      "fps": 47.43,
+      "ms": 21.09,
+      "p95": 31.11,
+      "p99": 47.43,
+      "over_16_67": 499,
+      "over_50": 6,
+      "over_100": 1,
+      "max": 392.33,
+      "gpu": 16.16,
+      "game": 3.92,
+      "render": 18.14,
+      "physical_mib": 12715.8,
+      "visibility": 5.89,
+      "shadow": 1.79,
+      "cloud": 1.59,
+      "lumen": 0.77
+    },
+    "all_views": {
+      "n": 1500,
+      "fps": 47.36,
+      "ms": 21.11,
+      "p95": 28.12,
+      "p99": 45.82,
+      "over_16_67": 1270,
+      "over_50": 11,
+      "over_100": 3,
+      "max": 704.38,
+      "gpu": 17.05,
+      "game": 3.98,
+      "render": 18.74,
+      "physical_mib": 12346.89,
+      "visibility": 7.36,
+      "shadow": 1.75,
+      "cloud": 2.26,
+      "lumen": 0.74
+    },
+    "travel": {
+      "n": 5280,
+      "fps": 43.94,
+      "ms": 22.76,
+      "p95": 34.31,
+      "p99": 94.1,
+      "over_16_67": 4266,
+      "over_50": 140,
+      "over_100": 43,
+      "max": 704.38,
+      "gpu": 17.82,
+      "game": 4.63,
+      "render": 19.93,
+      "physical_mib": 12362.51,
+      "visibility": 7.7,
+      "shadow": 1.91,
+      "cloud": 2.29,
+      "lumen": 0.86
+    },
+    "slowest_non_capture": [
+      [
+        704.38,
+        2567
+      ],
+      [
+        600.78,
+        4497
+      ],
+      [
+        417.31,
+        3848
+      ],
+      [
+        392.33,
+        4027
+      ],
+      [
+        345.72,
+        1604
+      ],
+      [
+        309.3,
+        3215
+      ]
+    ],
+    "loader": false,
+    "waits_to_route_end": 1425,
+    "street_mesh_waits": [
+      "SK_Street_P03",
+      "SK_Street_P10"
+    ],
+    "held_meshes": 23,
+    "overlaps_50ms_flush": 0,
+    "over_100_by_thread": {
+      "GameThreadTime": 4,
+      "RenderThreadTime": 17,
+      "GPUTime": 3
+    },
+    "fields": 0,
+    "vsm": 0,
+    "errors": 0,
+    "pawn_probes": [
+      86,
+      0
+    ],
+    "args": [
+      "-ini:Engine:[ConsoleVariables]:mi.MemoryResetDelay=500,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorMode=2,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorDistance=60",
+      "-StreetAudit",
+      "-ExecCmds=r.VolumetricCloud.ViewRaySampleMaxCount 48,r.VolumetricCloud.Shadow.ViewRaySampleMaxCount 6"
+    ],
+    "pawn_tests": {
+      "people": 24,
+      "entries": 86,
+      "blocked": 332,
+      "clear_starts": 332,
+      "failed": []
+    },
+    "walk": {
+      "n": 482,
+      "fps": 43.6,
+      "ms": 22.94,
+      "p95": 40.21,
+      "p99": 118.2,
+      "over_16_67": 421,
+      "over_50": 14,
+      "over_100": 6,
+      "max": 243.62,
+      "gpu": 16.96,
+      "game": 4.78,
+      "render": 19.25,
+      "physical_mib": 12830.85,
+      "visibility": 5.72,
+      "shadow": 1.99,
+      "cloud": 1.47,
+      "lumen": 0.89,
+      "displacement_m": 48.58,
+      "walking_samples": 2
+    }
+  }
+}

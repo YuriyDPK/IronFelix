@@ -87,6 +87,8 @@ def garden_asset():
 
 
 def setwp(a, label, row):
+    if trio:
+        return trio_wp(a, label, row)
     # Always present bridge, floor plates and stair support. Keep scene detail spatial.
     fixed = label.startswith(
         (
@@ -170,18 +172,7 @@ def change():
         ), name
         assert "NEV_ID_" + name[4:] in map(str, a.tags)
         assert same(pack(a.get_actor_transform()), r["actor"])
-    for name in set(old) - set(aliases.values()):
-        a = actors[name]
-        c = component(a)
-        a.modify()
-        c.modify()
-        a.set_actor_hidden_in_game(True)
-        a.set_actor_enable_collision(False)
-        c.set_visibility(False, True)
-        c.set_collision_profile_name("NoCollision")
-        a.set_editor_property("enable_auto_lod_generation", False)
-        a.set_editor_property("is_editor_only_actor", True)
-        a.tags = list(a.tags) + [marker, "Nevsky_Manual", "Replaced"]
+    retire_previous()
     a = actors[garden]
     a.modify()
     c = component(a)
@@ -199,6 +190,21 @@ def change():
         a.tags = list(a.tags) + [marker, "Nevsky_Manual"]
     for key, row in src_rows.items():
         write_one(key, row)
+
+
+def retire_previous():
+    for name in set(old) - set(aliases.values()):
+        a = actors[name]
+        c = component(a)
+        a.modify()
+        c.modify()
+        a.set_actor_hidden_in_game(True)
+        a.set_actor_enable_collision(False)
+        c.set_visibility(False, True)
+        c.set_collision_profile_name("NoCollision")
+        a.set_editor_property("enable_auto_lod_generation", False)
+        a.set_editor_property("is_editor_only_actor", True)
+        a.tags = list(a.tags) + [marker, "Nevsky_Manual", "Replaced"]
 
 
 def validate():
@@ -222,6 +228,10 @@ def validate():
     for label in layout["retained"]:
         assert descs[label].guid.export_text() == prior[label]["guid"]
         assert snap(actors[label])["mesh"] == prior[label]["mesh"]
+    validate_rows()
+
+
+def validate_rows():
     counts = {}
     for key, row in src_rows.items():
         label = aliases.get(key, key)
@@ -278,8 +288,8 @@ def run_probes():
             return
         try:
             exec((here / "probes.py").read_text(), globals())
-            if not probe() and mode != "rehearse":
-                if time.monotonic() - start < 48:
+            if not probe() and (trio or mode != "rehearse"):
+                if not trio and time.monotonic() - start < 48:
                     frames = -140
                     return
                 raise ValueError("Inspect physical checks before saving")
@@ -293,21 +303,34 @@ def run_probes():
     handle = u.register_slate_post_tick_callback(tick)
 
 
-marker = "FullUnion17"
-aliases = layout["aliases"]
-garden = "NEV_FExtBGardens"
-plan = layout["plan"]
-prior = layout["legacy"]
-src_rows = read(source_file)
-assert not lv.is_in_play_in_editor()
-garden_obj = garden_asset()
-clean()
-installed = [k for k in src_rows if k in actors]
-if not installed and mode != "verify":
-    change()
-validate()
-sys.path.insert(0, str(here.parent / "Tauride"))
-from lights import interior_lighting
+if trio:
+    exec((here.parent / "Trio/install.py").read_text(), globals())
+else:
+    marker = "FullUnion17"
+    aliases = layout["aliases"]
+    garden = "NEV_FExtBGardens"
+    plan = layout["plan"]
+    prior = layout["legacy"]
+    src_rows = read(source_file)
+    assert not lv.is_in_play_in_editor()
+    garden_obj = garden_asset()
+    clean()
+    installed = [k for k in src_rows if k in actors]
+    from runpy import run_path
 
-interior_lighting(ed, actors, marker, mode)
-run_probes()
+    cluster = run_path(str(here.parent / "Trio/clusters.py"))
+    variants = cluster["prepare"](src_rows, mode == "apply")
+    dump(out / "variants.json", variants)
+    clean()
+    cluster["bind"](src_rows, variants, actors, installed, mode, component, marker)
+    if not installed and mode != "verify":
+        change()
+    validate()
+    sys.path.insert(0, str(here.parent / "Tauride"))
+    from lights import interior_lighting
+
+    interior_lighting(ed, actors, marker, mode)
+    u.SystemLibrary.execute_console_command(
+        world, "Editor.AsyncAssetCompilationFinishAll"
+    )
+    run_probes()

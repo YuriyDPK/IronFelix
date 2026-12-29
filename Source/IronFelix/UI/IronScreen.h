@@ -9,7 +9,10 @@ struct FCityHit
 	FBox2D Rect;
 	ECityAction Action;
 	int Index;
+	double SplitX = -1.;
+	int Direction(double X) const { return X < (SplitX < 0 ? Rect.GetCenter().X : SplitX) ? -1 : 1; }
 };
+struct FSlateDynamicImageBrush;
 class FCityDraw;
 
 UCLASS(Blueprintable)
@@ -26,6 +29,8 @@ public:
 	UPROPERTY(Transient)
 	TObjectPtr<UCityInterface> UI;
 	void Prepare();
+	void ResetMenuInput();
+	bool Focused(ECityAction Action, int32 Index=0) const;
 	virtual int32 NativePaint(const FPaintArgs& Args,const FGeometry& Geometry,const FSlateRect& Cull,
 		FSlateWindowElementList& Out,int32 Layer,const FWidgetStyle& Style,bool Enabled) const override;
 	virtual FReply NativeOnKeyDown(const FGeometry&,const FKeyEvent&) override;
@@ -33,6 +38,8 @@ public:
 	virtual FReply NativeOnMouseButtonUp(const FGeometry&,const FPointerEvent&) override;
 	virtual FReply NativeOnMouseMove(const FGeometry&,const FPointerEvent&) override;
 	virtual FReply NativeOnMouseWheel(const FGeometry&,const FPointerEvent&) override;
+	virtual void NativeOnMouseLeave(const FPointerEvent&) override;
+	virtual void NativeOnMouseCaptureLost(const FCaptureLostEvent&) override;
 	mutable TArray<FCityHit> Hits;
 	FVector2D Cursor=FVector2D(-1,-1);
 protected:
@@ -40,6 +47,13 @@ protected:
 	TObjectPtr<UTexture2D> Image;
 	FSlateBrush Print;
 private:
+	TSharedPtr<FSlateDynamicImageBrush> Canal;
+	ECityAction FocusAction=ECityAction::None;
+	int32 FocusIndex=0;
+	ECityAction PressAction=ECityAction::None;
+	int32 PressIndex=0, PressDirection=1;
+	void Navigate(int32 Step, bool Horizontal);
+	void Choose(ECityAction Action, int32 Index, int32 Direction);
 	mutable FVector2D MapMid;
 	mutable double Pixels=1,Units=1;
 	FVector2D Press,Previous;

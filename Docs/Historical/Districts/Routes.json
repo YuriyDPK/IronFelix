@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "Institute": true,
+    "Cathedral": true,
+    "Station": true,
+    "Works": true,
+    "Nevsky": true,
+    "PalaceBridge": true,
+    "MainGate": true,
+    "Grounds": true
+  },
+  "run": "DistrictRoutes03",
+  "module_sha256": "c36fc760adce416d649dcb3d17349a6985b0871284216485db761c291b3140b9",
+  "game": {
+    "GhostRecovery": {
+      "test": "IronFelix.Locomotion.PetrogradTravel.GhostRecovery",
+      "state": "Success",
+      "test_seconds": 13.18,
+      "travel_seconds": 8.24,
+      "offset_m": 0.0,
+      "candidates_checked": 1,
+      "floor": [
+        "GhostRecovery at=X=23500.000 Y=-5600.000 Z=92.150 gap=2.15 base=NEV_PQuay profile=BlockAll",
+        "gait=195 measured=195.00 along=161.3",
+        "gait=440 measured=440.00 along=364.9",
+        "gait=675 measured=675.00 along=770.2",
+        "jump=127.5 elapsed=1.03 travel=472.8"
+      ]
+    },
+    "Incline": {
+      "test": "IronFelix.Locomotion.PetrogradTravel.Incline",
+      "state": "Success",
+      "test_seconds": 3.89,
+      "travel_seconds": 0.11,
+      "offset_m": 0.0,
+      "candidates_checked": 1,
+      "floor": [
+        "Incline at=X=23500.000 Y=-5600.000 Z=92.150 gap=2.15 base=NEV_PQuay profile=BlockAll",
+        "Incline out=1 along=590.5 rise=94.1 speed=440.0",
+        "Incline out=0 along=35.6 rise=0.0 speed=440.0"
+      ]
+    },
+    "Island": {
+      "test": "IronFelix.Locomotion.PetrogradTravel.Island",
+      "state": "Success",
+      "test_seconds": 3.95,
+      "travel_seconds": 2.19,
+      "offset_m": 0.0,
+      "candidates_checked": 1,
+      "floor": [
+        "Island at=X=83300.000 Y=-54900.000 Z=88.650 gap=2.15 base=NEV_FPadExtVN2_2 profile=BlockAll",
+        "Island out=1 along=192.1 rise=0.0 speed=440.0"
+      ]
+    },
+    "Nevsky": {
+      "test": "IronFelix.Locomotion.PetrogradTravel.Nevsky",
+      "state": "Success",
+      "test_seconds": 12.1,
+      "travel_seconds": 7.32,
+      "offset_m": 0.0,
+      "candidates_checked": 1,
+      "floor": [
+        "Nevsky at=X=460.100 Y=-1946.400 Z=98.250 gap=2.15 base=CI17_Pave_0_S1 profile=BlockAll",
+        "Nevsky out=1 along=1649.7 rise=0.0 speed=440.0"
+      ]
+    },
+    "Passage": {
+      "test": "IronFelix.Locomotion.PetrogradTravel.Passage",
+      "state": "Success",
+      "test_seconds": 11.74,
+      "travel_seconds": 2.73,
+      "offset_m": 0.0,
+      "candidates_checked": 1,
+      "floor": [
+        "Passage at=X=33830.130 Y=-4405.060 Z=92.150 gap=2.15 base=NEV_PQuay profile=BlockAll",
+        "wall=NEV_PWinter hit=X=35496.157 Y=-4134.282 Z=92.150",
+        "Passage out=1 along=5200.6 rise=0.0 speed=675.0"
+      ]
+    },
+    "Smolny": {
+      "test": "IronFelix.Locomotion.PetrogradTravel.Smolny",
+      "state": "Success",
+      "test_seconds": 13.97,
+      "travel_seconds": 11.16,
+      "offset_m": 13.0,
+      "candidates_checked": 8,
+      "floor": [
+        "Smolny at=X=107500.000 Y=450000.000 Z=88.650 gap=2.15 base=NEV_FPadExtT18_3 profile=BlockAll",
+        "Smolny out=1 along=293.4 rise=0.0 speed=440.0"
+      ]
+    },
+    "Stairs": {
+      "test": "IronFelix.Locomotion.PetrogradTravel.Stairs",
+      "state": "Success",
+      "test_seconds": 28.87,
+      "travel_seconds": 19.4,
+      "offset_m": 0.0,
+      "candidates_checked": 1,
+      "floor": [
+        "Stairs at=X=49025.258 Y=10824.786 Z=98.250 gap=2.15 base=CI17_Pave_1_2 profile=BlockAll",
+        "Stairs out=1 along=878.6 rise=195.9 speed=440.0",
+        "Stairs out=0 along=31.5 rise=-0.0 speed=440.0"
+      ]
+    }
+  }
+}

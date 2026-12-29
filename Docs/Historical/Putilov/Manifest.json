@@ -1,0 +1,102 @@
+{
+  "schema": "PF17.1",
+  "base_commit": "3456c5d6b8f697fae82094fc16d4463e6dfdcd2c",
+  "city": "CI17.1",
+  "identity_transform": true,
+  "preview_only": "Winter",
+  "transform_format": "X_cm,Y_cm,Z_cm,Yaw_deg,Pitch_deg,ScaleX",
+  "layers": {
+    "Works": {
+      "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Works_1917_R2",
+      "manifest": "Works.json",
+      "models": 28,
+      "instances": 2478,
+      "actors": 28,
+      "packages": 45,
+      "shared": 31
+    },
+    "Sheds": {
+      "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Sheds_1917",
+      "manifest": "Sheds.json",
+      "models": 23,
+      "instances": 790,
+      "actors": 23,
+      "packages": 31,
+      "shared": 22
+    },
+    "HLOD": {
+      "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_HLOD_1917",
+      "manifest": "HLOD.json",
+      "models": 1,
+      "instances": 1,
+      "actors": 1,
+      "packages": 4,
+      "shared": 8
+    },
+    "Shops": {
+      "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Shops_1917_R3",
+      "manifest": "Shops.json",
+      "models": 16,
+      "instances": 267,
+      "actors": 59,
+      "packages": 25,
+      "shared": 15
+    },
+    "Settlement": {
+      "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Settlement_1917",
+      "manifest": "Settlement.json",
+      "models": 10,
+      "instances": 159,
+      "actors": 10,
+      "packages": 18,
+      "shared": 23
+    },
+    "Admin": {
+      "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Admin_1917_R3",
+      "manifest": "Admin.json",
+      "models": 9,
+      "instances": 189,
+      "actors": 63,
+      "packages": 18,
+      "shared": 18
+    },
+    "Motion": {
+      "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Motion_1917",
+      "manifest": "Motion.json",
+      "models": 8,
+      "instances": 43,
+      "actors": 28,
+      "packages": 14,
+      "shared": 6
+    },
+    "Effects": {
+      "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Effects_1917",
+      "manifest": "Effects.json",
+      "models": 3,
+      "instances": 27,
+      "actors": 3,
+      "packages": 7,
+      "shared": 1
+    },
+    "People": {
+      "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_People_1917",
+      "manifest": "People.json",
+      "models": 0,
+      "instances": 0,
+      "actors": 19,
+      "packages": 1,
+      "shared": 46
+    },
+    "Winter": {
+      "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Winter_1917_R3",
+      "manifest": "Winter.json",
+      "models": 0,
+      "instances": 0,
+      "actors": 234,
+      "packages": 132,
+      "shared": 78
+    }
+  },
+  "files": 132,
+  "bytes": 11624495
+}

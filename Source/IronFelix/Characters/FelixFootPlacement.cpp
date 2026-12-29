@@ -21,6 +21,9 @@ void FFelixAnimProxy::CacheBones()
 	bRigValid = Index(TEXT("Hips")) == Hips && Spine.IsValid() && Bones.GetParentBoneIndex(Spine) == Hips;
 	for (int32 I = 0; I < 2; ++I)
 	{
+		GripBones[I][0]=Index(I?TEXT("RightArm"):TEXT("LeftArm"));
+		GripBones[I][1]=Index(I?TEXT("RightForeArm"):TEXT("LeftForeArm"));
+		GripBones[I][2]=Index(I?TEXT("RightHand"):TEXT("LeftHand"));
 		auto& Leg = Legs[I];
 		Leg.Thigh = Index(I ? TEXT("RightUpLeg") : TEXT("LeftUpLeg"));
 		Leg.Knee = Index(I ? TEXT("RightLeg") : TEXT("LeftLeg"));
@@ -62,12 +65,12 @@ void FFelixAnimProxy::TraceFeet(ACharacter& Character, float Dt, bool bReset)
 				}
 				else if (Speed > 25.f)
 				{
-					const FVector Travel = MeshWorld.TransformVectorNoScale(Local - Leg.LastToeLocal);
+					const FVector ToeTravel = MeshWorld.TransformVectorNoScale(Local - Leg.LastToeLocal);
 					// When braking on a riser, blending to Idle rapidly brings the
 					// trailing foot forward. Look ahead an extra frame for this swing.
 					const bool bCatchUp = Leg.SupportZ < Bottom - 5. && Local.Y > Leg.LastToeLocal.Y
 						&& Movement->GetCurrentAcceleration().IsNearlyZero();
-					Probe += Travel.GetClampedToMaxSize2D(18.) * (bCatchUp ? 2. : 1.);
+					Probe += ToeTravel.GetClampedToMaxSize2D(18.) * (bCatchUp ? 2. : 1.);
 				}
 			}
 			Leg.LastToeLocal = Local;
@@ -192,5 +195,57 @@ void FFelixAnimProxy::PlaceFeet(FCompactPose& Pose)
 		Pose[Leg.Thigh] = Thigh.GetRelativeTransform(Pose[Root]);
 		Pose[Leg.Knee] = Knee.GetRelativeTransform(Thigh);
 		Pose[Leg.Foot] = Foot.GetRelativeTransform(Knee);
+	}
+}
+
+void FFelixAnimProxy::PlaceHands(FCompactPose& Pose)
+{
+	FCSPose<FCompactPose> Space;
+	Space.InitPose(Pose);
+	for (int32 I=0;I<2;++I)
+	{
+		const auto* Chain=GripBones[I];
+		if (!Chain[0].IsValid() || !Chain[1].IsValid() || !Chain[2].IsValid())continue;
+		const FTransform Shoulder=Space.GetComponentSpaceTransform(Pose.GetParentBoneIndex(Chain[0]));
+		FTransform Upper=Space.GetComponentSpaceTransform(Chain[0]);
+		FTransform Elbow=Space.GetComponentSpaceTransform(Chain[1]);
+		FTransform Wrist=Space.GetComponentSpaceTransform(Chain[2]);
+		const FQuat Before=Elbow.GetRotation();
+		const FVector Pole=Upper.GetLocation()+FVector(I?-35:35,-15,-85);
+		AnimationCore::SolveTwoBoneIK(Upper,Elbow,Wrist,Pole,Grip[I],false,1.,1.);
+		Wrist.SetRotation(Elbow.GetRotation()*Before.Inverse()*Wrist.GetRotation());
+		const FTransform Goals[]={Upper.GetRelativeTransform(Shoulder),Elbow.GetRelativeTransform(Upper),Wrist.GetRelativeTransform(Elbow)};
+		for(int32 J=0;J<3;++J)
+		{
+			Pose[Chain[J]].SetRotation(FQuat::Slerp(Pose[Chain[J]].GetRotation(),Goals[J].GetRotation(),GripBlend).GetNormalized());
+		}
+	}
+}
+
+void FFelixAnimProxy::SeatLegs(FCompactPose& Pose)
+{
+	const FCompactPoseBoneIndex Root(0);
+	const float Seat=Travel.Seat;
+	const FVector Hips=FMath::Lerp(Pose[Root].GetLocation(),FVector(0,0,90),Seat);
+	Pose[Root].SetLocation(Hips);
+	for(int I=0;I<2;++I)
+	{
+		const auto& L=Legs[I];
+		FTransform Thigh=Pose[L.Thigh]*Pose[Root];
+		FTransform Knee=Pose[L.Knee]*Thigh;
+		FTransform Foot=Pose[L.Foot]*Knee;
+		const float Side=I?-1:1;
+		const float Swing=Travel.Side*Side<0 && !Travel.bCab?Travel.Swing:0.f;
+		const FVector Rest=Foot.GetLocation();
+		const FQuat Original=Foot.GetRotation();
+		const FVector Target=Travel.bCab ? FVector(Side*14,54,-42) :
+			FVector(Side*(39+Swing*10),5-38*Swing,-55+Swing*62);
+		const FVector Pole=Hips+FVector(Side*(Travel.bCab?14:52),82,0);
+		const FVector Goal=FMath::Lerp(Rest,Hips+Target,FMath::Max(Seat,Swing));
+		AnimationCore::SolveTwoBoneIK(Thigh,Knee,Foot,Pole,Goal,false,1.,1.);
+		Foot.SetRotation(Original);
+		Pose[L.Thigh]=Thigh.GetRelativeTransform(Pose[Root]);
+		Pose[L.Knee]=Knee.GetRelativeTransform(Thigh);
+		Pose[L.Foot]=Foot.GetRelativeTransform(Knee);
 	}
 }

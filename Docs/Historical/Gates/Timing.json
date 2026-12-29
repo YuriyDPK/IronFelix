@@ -1,0 +1,88 @@
+{
+  "Before02": {
+    "fps": 55.56,
+    "ms": 18.0,
+    "gpu": 16.79,
+    "gt": 1.7,
+    "rt": 17.99,
+    "p95": 22.78,
+    "p99": 24.54,
+    "ram": 11406.88,
+    "reload_max_ms": 34.171,
+    "facade": [
+      160.0,
+      157.0,
+      162.0
+    ],
+    "back_rgb": [
+      163.0,
+      159.0,
+      163.0
+    ],
+    "long_frames": 13,
+    "stress_ms": null
+  },
+  "After02": {
+    "fps": 43.27,
+    "ms": 23.11,
+    "gpu": 20.49,
+    "gt": 3.01,
+    "rt": 22.11,
+    "p95": 30.43,
+    "p99": 37.88,
+    "ram": 11899.29,
+    "reload_max_ms": 111.6579,
+    "facade": [
+      131.0,
+      92.0,
+      92.0
+    ],
+    "back_rgb": [
+      133.0,
+      94.0,
+      95.0
+    ],
+    "long_frames": 40,
+    "stress_ms": 8497.7178
+  },
+  "After03": {
+    "fps": 46.38,
+    "ms": 21.56,
+    "gpu": 18.61,
+    "gt": 2.66,
+    "rt": 20.69,
+    "p95": 27.5,
+    "p99": 44.27,
+    "ram": 11893.31,
+    "reload_max_ms": 450.6702,
+    "facade": [
+      130.0,
+      92.0,
+      92.0
+    ],
+    "back_rgb": [
+      132.0,
+      94.0,
+      95.0
+    ],
+    "long_frames": 41,
+    "stress_ms": 189.2936,
+    "positions": {
+      "Nevsky": 52.73,
+      "Avenue": 49.7,
+      "GuardFar": 50.11,
+      "GuardMatch": 47.96,
+      "GuardIn": 47.73,
+      "GuardSide": 48.21,
+      "GuardClose": 44.15,
+      "GuardReturn": 39.69,
+      "GuardOuter": 40.65,
+      "Shopfront": 45.39,
+      "Society": 40.84,
+      "Patrol": 42.87,
+      "Crossing": 38.43,
+      "Sailors": 43.31,
+      "Vitrine": 47.98
+    }
+  }
+}

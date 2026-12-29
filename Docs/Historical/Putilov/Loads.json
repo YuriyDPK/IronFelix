@@ -1,0 +1,1198 @@
+{
+  "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Winter_1917_R3",
+  "csv": "06ea68b6d74b3eea6f2fef53b697a64765b266e2785c84d77e38276b40162648",
+  "log": "109ff2ecb5221c9cfa63ea10e3ac44d66fbc98e7ef7f25d5605eddf61a7960bf",
+  "concurrentUE": 1,
+  "peakRSS_MiB": 2400.140625,
+  "comparison": "Mean of loaded medians minus alternate median. Drift = return minus initial median.",
+  "fields": "mean,median,p95 over 120 frames",
+  "capture_sha256": "2836cfa87a84d559cefc6a4abdf6ef3dc33a3a13ac8cf4bc34b6b4e5014a561f",
+  "zones": {
+    "Chimneys": {
+      "layer": "Effects",
+      "Before": {
+        "FrameTime": [
+          17.94,
+          17.815,
+          23.321
+        ],
+        "GameThreadTime": [
+          2.883,
+          2.758,
+          3.944
+        ],
+        "RenderThreadTime": [
+          17.884,
+          17.511,
+          23.192
+        ],
+        "GPUTime": [
+          16.8,
+          17.336,
+          19.297
+        ],
+        "PhysicalUsedMB": [
+          6566.109,
+          6582.067,
+          6602.427
+        ],
+        "GPU/Translucency": [
+          0.001,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.187,
+          0.166,
+          0.498
+        ],
+        "GPU/ShadowDepths": [
+          2.088,
+          2.105,
+          2.633
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.838,
+          0.835,
+          1.125
+        ],
+        "GPU/Lights": [
+          0.361,
+          0.353,
+          0.578
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -609715.4375,
+          -286403.21875,
+          9700.0
+        ],
+        "stream_frame_peak_ms": 117.4828
+      },
+      "Out": {
+        "FrameTime": [
+          17.91,
+          17.683,
+          21.863
+        ],
+        "GameThreadTime": [
+          2.883,
+          2.75,
+          3.983
+        ],
+        "RenderThreadTime": [
+          17.943,
+          17.754,
+          21.819
+        ],
+        "GPUTime": [
+          16.871,
+          16.899,
+          17.721
+        ],
+        "PhysicalUsedMB": [
+          6591.243,
+          6591.919,
+          6596.224
+        ],
+        "GPU/Translucency": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.204,
+          0.176,
+          0.509
+        ],
+        "GPU/ShadowDepths": [
+          2.234,
+          2.211,
+          2.689
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.901,
+          0.876,
+          1.232
+        ],
+        "GPU/Lights": [
+          0.353,
+          0.359,
+          0.384
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 0,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -609715.4375,
+          -286403.21875,
+          9700.0
+        ],
+        "stream_frame_peak_ms": 128.6572
+      },
+      "Back": {
+        "FrameTime": [
+          18.046,
+          17.937,
+          23.326
+        ],
+        "GameThreadTime": [
+          2.85,
+          2.763,
+          3.735
+        ],
+        "RenderThreadTime": [
+          18.13,
+          17.998,
+          22.124
+        ],
+        "GPUTime": [
+          17.462,
+          17.565,
+          18.34
+        ],
+        "PhysicalUsedMB": [
+          6618.631,
+          6620.192,
+          6628.255
+        ],
+        "GPU/Translucency": [
+          0.001,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.193,
+          0.18,
+          0.451
+        ],
+        "GPU/ShadowDepths": [
+          2.131,
+          2.117,
+          2.484
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.886,
+          0.89,
+          0.977
+        ],
+        "GPU/Lights": [
+          0.37,
+          0.363,
+          0.394
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -609715.4375,
+          -286403.21875,
+          9700.0
+        ],
+        "stream_frame_peak_ms": 84.4588
+      },
+      "FrameTime_delta": 0.193,
+      "FrameTime_drift": 0.122,
+      "GPUTime_delta": 0.551,
+      "GPUTime_drift": 0.229,
+      "GameThreadTime_delta": 0.01,
+      "GameThreadTime_drift": 0.005,
+      "PhysicalUsedMB_delta": 9.211,
+      "PhysicalUsedMB_drift": 38.125
+    },
+    "Sparks": {
+      "layer": "Effects",
+      "Before": {
+        "FrameTime": [
+          20.277,
+          19.582,
+          26.273
+        ],
+        "GameThreadTime": [
+          2.673,
+          2.597,
+          3.962
+        ],
+        "RenderThreadTime": [
+          20.273,
+          19.637,
+          26.268
+        ],
+        "GPUTime": [
+          19.61,
+          18.936,
+          25.746
+        ],
+        "PhysicalUsedMB": [
+          6659.705,
+          6662.396,
+          6664.302
+        ],
+        "GPU/Translucency": [
+          0.001,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.18,
+          0.199,
+          0.222
+        ],
+        "GPU/ShadowDepths": [
+          2.329,
+          2.313,
+          2.611
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.745,
+          0.748,
+          0.881
+        ],
+        "GPU/Lights": [
+          1.29,
+          1.269,
+          1.452
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -589079.9375,
+          -297292.6875,
+          142.0
+        ],
+        "stream_frame_peak_ms": 65.7385
+      },
+      "Out": {
+        "FrameTime": [
+          23.832,
+          21.081,
+          36.11
+        ],
+        "GameThreadTime": [
+          3.936,
+          2.976,
+          5.786
+        ],
+        "RenderThreadTime": [
+          23.817,
+          21.652,
+          34.033
+        ],
+        "GPUTime": [
+          22.108,
+          20.891,
+          30.677
+        ],
+        "PhysicalUsedMB": [
+          6639.651,
+          6640.052,
+          6641.755
+        ],
+        "GPU/Translucency": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.209,
+          0.208,
+          0.518
+        ],
+        "GPU/ShadowDepths": [
+          2.647,
+          2.618,
+          3.115
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.777,
+          0.803,
+          1.101
+        ],
+        "GPU/Lights": [
+          1.408,
+          1.403,
+          1.696
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 0,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -589079.9375,
+          -297292.6875,
+          142.0
+        ],
+        "stream_frame_peak_ms": 47.0236
+      },
+      "Back": {
+        "FrameTime": [
+          21.115,
+          20.291,
+          28.832
+        ],
+        "GameThreadTime": [
+          3.191,
+          2.942,
+          4.606
+        ],
+        "RenderThreadTime": [
+          21.1,
+          20.333,
+          28.817
+        ],
+        "GPUTime": [
+          20.367,
+          19.684,
+          27.47
+        ],
+        "PhysicalUsedMB": [
+          6651.684,
+          6648.677,
+          6662.724
+        ],
+        "GPU/Translucency": [
+          0.004,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.2,
+          0.205,
+          0.46
+        ],
+        "GPU/ShadowDepths": [
+          2.379,
+          2.347,
+          2.654
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.757,
+          0.766,
+          1.101
+        ],
+        "GPU/Lights": [
+          1.374,
+          1.343,
+          1.637
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -589079.9375,
+          -297292.6875,
+          142.0
+        ],
+        "stream_frame_peak_ms": 92.2215
+      },
+      "FrameTime_delta": -1.144,
+      "FrameTime_drift": 0.709,
+      "GPUTime_delta": -1.581,
+      "GPUTime_drift": 0.748,
+      "GameThreadTime_delta": -0.207,
+      "GameThreadTime_drift": 0.345,
+      "PhysicalUsedMB_delta": 15.485,
+      "PhysicalUsedMB_drift": -13.719
+    },
+    "Transmission": {
+      "layer": "Motion",
+      "Before": {
+        "FrameTime": [
+          20.471,
+          20.153,
+          23.679
+        ],
+        "GameThreadTime": [
+          2.864,
+          2.812,
+          3.658
+        ],
+        "RenderThreadTime": [
+          20.462,
+          20.266,
+          23.709
+        ],
+        "GPUTime": [
+          19.776,
+          19.476,
+          22.496
+        ],
+        "PhysicalUsedMB": [
+          6656.635,
+          6654.825,
+          6674.349
+        ],
+        "GPU/Translucency": [
+          0.004,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.232,
+          0.228,
+          0.264
+        ],
+        "GPU/ShadowDepths": [
+          2.277,
+          2.253,
+          2.616
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.821,
+          0.808,
+          1.073
+        ],
+        "GPU/Lights": [
+          1.109,
+          1.06,
+          1.382
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -596891.5,
+          -300535.9375,
+          143.0
+        ],
+        "stream_frame_peak_ms": 37.4448
+      },
+      "Out": {
+        "FrameTime": [
+          20.494,
+          20.254,
+          24.965
+        ],
+        "GameThreadTime": [
+          2.813,
+          2.768,
+          3.754
+        ],
+        "RenderThreadTime": [
+          20.485,
+          20.3,
+          24.935
+        ],
+        "GPUTime": [
+          19.799,
+          19.596,
+          22.038
+        ],
+        "PhysicalUsedMB": [
+          6654.21,
+          6656.356,
+          6656.927
+        ],
+        "GPU/Translucency": [
+          0.004,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.231,
+          0.213,
+          0.443
+        ],
+        "GPU/ShadowDepths": [
+          2.222,
+          2.214,
+          2.519
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.825,
+          0.819,
+          1.104
+        ],
+        "GPU/Lights": [
+          1.115,
+          1.078,
+          1.388
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 0,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -596891.5,
+          -300535.9375,
+          143.0
+        ],
+        "stream_frame_peak_ms": 119.2382
+      },
+      "Back": {
+        "FrameTime": [
+          21.114,
+          20.323,
+          27.988
+        ],
+        "GameThreadTime": [
+          3.378,
+          3.047,
+          5.745
+        ],
+        "RenderThreadTime": [
+          21.186,
+          20.679,
+          27.75
+        ],
+        "GPUTime": [
+          19.819,
+          19.544,
+          21.747
+        ],
+        "PhysicalUsedMB": [
+          6652.571,
+          6652.81,
+          6653.255
+        ],
+        "GPU/Translucency": [
+          0.002,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.238,
+          0.227,
+          0.426
+        ],
+        "GPU/ShadowDepths": [
+          2.249,
+          2.234,
+          2.588
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.826,
+          0.807,
+          1.116
+        ],
+        "GPU/Lights": [
+          1.085,
+          1.054,
+          1.324
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -596891.5,
+          -300535.9375,
+          143.0
+        ],
+        "stream_frame_peak_ms": 61.676
+      },
+      "FrameTime_delta": -0.016,
+      "FrameTime_drift": 0.17,
+      "GPUTime_delta": -0.086,
+      "GPUTime_drift": 0.068,
+      "GameThreadTime_delta": 0.162,
+      "GameThreadTime_drift": 0.235,
+      "PhysicalUsedMB_delta": -2.538,
+      "PhysicalUsedMB_drift": -2.015
+    },
+    "Workers": {
+      "layer": "People",
+      "Before": {
+        "FrameTime": [
+          21.145,
+          19.962,
+          31.233
+        ],
+        "GameThreadTime": [
+          3.4,
+          3.061,
+          4.914
+        ],
+        "RenderThreadTime": [
+          20.948,
+          20.109,
+          28.821
+        ],
+        "GPUTime": [
+          19.754,
+          19.616,
+          22.057
+        ],
+        "PhysicalUsedMB": [
+          6653.808,
+          6654.255,
+          6655.317
+        ],
+        "GPU/Translucency": [
+          0.003,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.245,
+          0.232,
+          0.517
+        ],
+        "GPU/ShadowDepths": [
+          2.298,
+          2.213,
+          2.579
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.796,
+          0.799,
+          1.023
+        ],
+        "GPU/Lights": [
+          1.134,
+          1.078,
+          1.417
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -596876.9375,
+          -300639.34375,
+          143.0
+        ],
+        "stream_frame_peak_ms": 32.42
+      },
+      "Out": {
+        "FrameTime": [
+          20.431,
+          20.132,
+          25.578
+        ],
+        "GameThreadTime": [
+          2.825,
+          2.609,
+          3.86
+        ],
+        "RenderThreadTime": [
+          20.423,
+          20.198,
+          25.606
+        ],
+        "GPUTime": [
+          19.764,
+          19.616,
+          21.884
+        ],
+        "PhysicalUsedMB": [
+          6659.273,
+          6657.981,
+          6665.177
+        ],
+        "GPU/Translucency": [
+          0.005,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.227,
+          0.215,
+          0.488
+        ],
+        "GPU/ShadowDepths": [
+          2.281,
+          2.245,
+          2.603
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.834,
+          0.825,
+          0.966
+        ],
+        "GPU/Lights": [
+          1.098,
+          1.069,
+          1.323
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 0,
+          "Winter": 20
+        },
+        "position_cm": [
+          -596876.9375,
+          -300639.34375,
+          143.0
+        ],
+        "stream_frame_peak_ms": 63.8379
+      },
+      "Back": {
+        "FrameTime": [
+          20.638,
+          19.722,
+          26.322
+        ],
+        "GameThreadTime": [
+          3.213,
+          3.052,
+          4.341
+        ],
+        "RenderThreadTime": [
+          20.629,
+          20.06,
+          25.918
+        ],
+        "GPUTime": [
+          19.788,
+          19.589,
+          21.84
+        ],
+        "PhysicalUsedMB": [
+          6661.391,
+          6660.856,
+          6662.442
+        ],
+        "GPU/Translucency": [
+          0.002,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.233,
+          0.228,
+          0.508
+        ],
+        "GPU/ShadowDepths": [
+          2.257,
+          2.255,
+          2.535
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.808,
+          0.808,
+          1.002
+        ],
+        "GPU/Lights": [
+          1.124,
+          1.073,
+          1.362
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -596876.9375,
+          -300639.34375,
+          143.0
+        ],
+        "stream_frame_peak_ms": 24.8352
+      },
+      "FrameTime_delta": -0.29,
+      "FrameTime_drift": -0.24,
+      "GPUTime_delta": -0.014,
+      "GPUTime_drift": -0.027,
+      "GameThreadTime_delta": 0.447,
+      "GameThreadTime_drift": -0.009,
+      "PhysicalUsedMB_delta": -0.425,
+      "PhysicalUsedMB_drift": 6.601
+    },
+    "Skyline": {
+      "layer": "Sheds",
+      "Before": {
+        "FrameTime": [
+          15.841,
+          15.16,
+          21.244
+        ],
+        "GameThreadTime": [
+          2.934,
+          2.746,
+          4.077
+        ],
+        "RenderThreadTime": [
+          15.652,
+          15.219,
+          19.889
+        ],
+        "GPUTime": [
+          14.912,
+          14.929,
+          15.616
+        ],
+        "PhysicalUsedMB": [
+          6648.045,
+          6649.028,
+          6650.067
+        ],
+        "GPU/Translucency": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.195,
+          0.178,
+          0.442
+        ],
+        "GPU/ShadowDepths": [
+          1.928,
+          1.916,
+          2.266
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.728,
+          0.718,
+          0.858
+        ],
+        "GPU/Lights": [
+          0.277,
+          0.269,
+          0.293
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -644706.6875,
+          -279501.46875,
+          30600.0
+        ],
+        "stream_frame_peak_ms": 31.4711
+      },
+      "Out": {
+        "FrameTime": [
+          15.239,
+          14.611,
+          22.122
+        ],
+        "GameThreadTime": [
+          2.714,
+          2.615,
+          3.394
+        ],
+        "RenderThreadTime": [
+          15.209,
+          14.652,
+          22.561
+        ],
+        "GPUTime": [
+          14.516,
+          14.385,
+          15.19
+        ],
+        "PhysicalUsedMB": [
+          6650.75,
+          6651.599,
+          6651.927
+        ],
+        "GPU/Translucency": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.168,
+          0.182,
+          0.201
+        ],
+        "GPU/ShadowDepths": [
+          1.918,
+          1.907,
+          2.128
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.726,
+          0.718,
+          0.898
+        ],
+        "GPU/Lights": [
+          0.272,
+          0.27,
+          0.297
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 0,
+          "HLOD": 1,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -644706.6875,
+          -279501.46875,
+          30600.0
+        ],
+        "stream_frame_peak_ms": 37.3111
+      },
+      "Back": {
+        "FrameTime": [
+          16.747,
+          15.117,
+          28.186
+        ],
+        "GameThreadTime": [
+          2.74,
+          2.597,
+          3.789
+        ],
+        "RenderThreadTime": [
+          16.453,
+          15.185,
+          24.247
+        ],
+        "GPUTime": [
+          13.42,
+          12.497,
+          18.199
+        ],
+        "PhysicalUsedMB": [
+          6612.654,
+          6604.122,
+          6631.224
+        ],
+        "GPU/Translucency": [
+          0.001,
+          0.0,
+          0.0
+        ],
+        "GPU/GPUSkinCache": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "GPU/RenderVelocities": [
+          0.154,
+          0.15,
+          0.191
+        ],
+        "GPU/ShadowDepths": [
+          1.618,
+          1.597,
+          1.865
+        ],
+        "GPU/NaniteVisBuffer": [
+          0.634,
+          0.63,
+          0.721
+        ],
+        "GPU/Lights": [
+          0.23,
+          0.223,
+          0.272
+        ],
+        "actors": {
+          "Works": 28,
+          "Sheds": 23,
+          "HLOD": 0,
+          "Shops": 59,
+          "Settlement": 10,
+          "Admin": 63,
+          "Motion": 28,
+          "Effects": 3,
+          "People": 19,
+          "Winter": 20
+        },
+        "position_cm": [
+          -644706.6875,
+          -279501.46875,
+          30600.0
+        ],
+        "stream_frame_peak_ms": 139.5392
+      },
+      "FrameTime_delta": 0.527,
+      "FrameTime_drift": -0.043,
+      "GPUTime_delta": -0.672,
+      "GPUTime_drift": -2.432,
+      "GameThreadTime_delta": 0.056,
+      "GameThreadTime_drift": -0.149,
+      "PhysicalUsedMB_delta": -25.024,
+      "PhysicalUsedMB_drift": -44.906
+    }
+  },
+  "images": {
+    "Load_SparksBefore.png": "1d18a41556435674986f4fdcfa972626656d9dd30432a6e66dbf2c2eab180579",
+    "Load_WorkersBefore.png": "8c50bef67700683ba24f237c169d10465828bda1b8059f8577766080e924c97f",
+    "Load_SkylineBefore.png": "cb2eb30f15382c39f91b8d0f29b304ad24ea2752ec9c9ecf6fd08c6e7a3768c7",
+    "Load_SkylineOut.png": "6ccaa05d23ccfdf3deaf93bcfdee8f1ec1f557175d943ed6f693599fdfdeb847"
+  }
+}

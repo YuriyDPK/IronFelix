@@ -1,0 +1,514 @@
+{
+  "protocol": {
+    "commands": [
+      "115:BugItGo -14322 54638 175 11 -162 0",
+      "325:shot",
+      "700:BugItGo 29075 71700 188 19 12 0",
+      "910:shot",
+      "1285:BugItGo 15324 92095 178 9 5 0",
+      "1495:shot",
+      "1870:BugItGo 33650 94730 178 7 -174 0",
+      "2080:shot"
+    ],
+    "shots": [
+      "Kazan",
+      "Blood",
+      "Court",
+      "Garden"
+    ],
+    "frames": 2450,
+    "extra": [
+      "-NoCityUI",
+      "-ExecCmds=r.VolumetricCloud.ViewRaySampleMaxCount 48,r.VolumetricCloud.Shadow.ViewRaySampleMaxCount 6"
+    ],
+    "profile": "IronFelix_M4_Development",
+    "hashes": {
+      "libUnrealEditor-IronFelix.dylib": "0013e00d679253e5cd179099bc6e0a04da57a246895d58df25420b3ef2a41960",
+      "DefaultDeviceProfiles.ini": "629a15ee21308037c0fe62e1ecfca12aaee5f8cb83c510ab1725e1bb8e405442"
+    }
+  },
+  "settings": {
+    "bUseVSync": "False",
+    "bUseDynamicResolution": "False",
+    "ResolutionSizeX": "1280",
+    "ResolutionSizeY": "720",
+    "FrameRateLimit": "0.000000",
+    "sg.ResolutionQuality": "75",
+    "sg.ViewDistanceQuality": "2",
+    "sg.AntiAliasingQuality": "2",
+    "sg.ShadowQuality": "1",
+    "sg.GlobalIlluminationQuality": "1",
+    "sg.ReflectionQuality": "1",
+    "sg.PostProcessQuality": "2",
+    "sg.TextureQuality": "2",
+    "sg.EffectsQuality": "2",
+    "sg.FoliageQuality": "2",
+    "sg.ShadingQuality": "2",
+    "sg.LandscapeQuality": "3"
+  },
+  "modes": {
+    "--nearby": "-ini:Engine:[ConsoleVariables]:mi.MemoryResetDelay=500,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorMode=2,[ConsoleVariables]:Editor.AsyncStaticMeshPlayInEditorDistance=100",
+    "--compact": "-ini:Engine:[ConsoleVariables]:mi.MemoryResetDelay=500"
+  },
+  "steady_frame_intervals": "370:562 per 585-frame segment, 4 views",
+  "movement_frame_intervals": "114:324 per 585-frame segment before screenshot, includes teleport",
+  "runs": {
+    "Nano05": {
+      "mode": "--compact",
+      "views": {
+        "Kazan": {
+          "fps": 53.99,
+          "p95_ms": 30.585,
+          "p99_ms": 48.75,
+          "background_cpu_pct_one_core": 342.1,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 2220.18
+        },
+        "Blood": {
+          "fps": 54.28,
+          "p95_ms": 24.939,
+          "p99_ms": 43.92,
+          "background_cpu_pct_one_core": 177.9,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 3051.33
+        },
+        "Court": {
+          "fps": 53.06,
+          "p95_ms": 24.747,
+          "p99_ms": 84.65,
+          "background_cpu_pct_one_core": 164.8,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 2249.06
+        },
+        "Garden": {
+          "fps": 49.3,
+          "p95_ms": 30.004,
+          "p99_ms": 55.2,
+          "background_cpu_pct_one_core": 127.4,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 592.7
+        }
+      },
+      "metrics": {
+        "fps": 52.58,
+        "FrameTime": 19.019,
+        "p95_ms": 28.679,
+        "p99_ms": 48.08,
+        "RenderThreadTime": 17.69,
+        "GameThreadTime": 2.534,
+        "GPUTime": 15.381,
+        "PhysicalUsedMB": 12684.429,
+        "peak_MiB": 12883.82,
+        "over_budget_pct": 59.24
+      },
+      "mean_view_background_cpu_one_core": 203.1,
+      "mesh_wait_messages": 1941,
+      "mesh_wait_after_frame_zero": 439,
+      "vsm": 0,
+      "distance_fields": [
+        "SM_Nev_CFr1410731",
+        "SM_Nev_CFw133054740",
+        "SM_Nev_CFw102270881"
+      ],
+      "over_50ms": 6,
+      "worst_steady_ms": 164.601,
+      "moving_over_50ms": 31,
+      "moving_peak_ms": 1086.8335
+    },
+    "Nearby01": {
+      "mode": "--nearby",
+      "views": {
+        "Kazan": {
+          "fps": 65.27,
+          "p95_ms": 17.245,
+          "p99_ms": 31.53,
+          "background_cpu_pct_one_core": 232.7,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 2582.94
+        },
+        "Blood": {
+          "fps": 65.7,
+          "p95_ms": 16.686,
+          "p99_ms": 18.13,
+          "background_cpu_pct_one_core": 184.2,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 1654.93
+        },
+        "Court": {
+          "fps": 70.4,
+          "p95_ms": 16.207,
+          "p99_ms": 36.68,
+          "background_cpu_pct_one_core": 193.1,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 1182.57
+        },
+        "Garden": {
+          "fps": 60.9,
+          "p95_ms": 23.911,
+          "p99_ms": 41.23,
+          "background_cpu_pct_one_core": 289.6,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 339.5
+        }
+      },
+      "metrics": {
+        "fps": 65.4,
+        "FrameTime": 15.292,
+        "p95_ms": 18.377,
+        "p99_ms": 33.66,
+        "RenderThreadTime": 15.277,
+        "GameThreadTime": 1.829,
+        "GPUTime": 14.273,
+        "PhysicalUsedMB": 11763.527,
+        "peak_MiB": 12009.01,
+        "over_budget_pct": 11.59
+      },
+      "mean_view_background_cpu_one_core": 224.9,
+      "mesh_wait_messages": 1309,
+      "mesh_wait_after_frame_zero": 209,
+      "vsm": 0,
+      "distance_fields": [
+        "SM_Nev_CFw102270881",
+        "SM_Nev_CFw102273582"
+      ],
+      "over_50ms": 3,
+      "worst_steady_ms": 81.6796,
+      "moving_over_50ms": 21,
+      "moving_peak_ms": 463.08
+    },
+    "NearbyControl": {
+      "mode": "--compact",
+      "views": {
+        "Kazan": {
+          "fps": 70.37,
+          "p95_ms": 15.932,
+          "p99_ms": 18.14,
+          "background_cpu_pct_one_core": 126.3,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 1894.87
+        },
+        "Blood": {
+          "fps": 70.56,
+          "p95_ms": 16.14,
+          "p99_ms": 17.16,
+          "background_cpu_pct_one_core": 112.1,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 1861.25
+        },
+        "Court": {
+          "fps": 76.51,
+          "p95_ms": 16.04,
+          "p99_ms": 19.41,
+          "background_cpu_pct_one_core": 140.3,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 1028.99
+        },
+        "Garden": {
+          "fps": 68.69,
+          "p95_ms": 19.552,
+          "p99_ms": 22.66,
+          "background_cpu_pct_one_core": 126.1,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 479.25
+        }
+      },
+      "metrics": {
+        "fps": 71.41,
+        "FrameTime": 14.003,
+        "p95_ms": 17.464,
+        "p99_ms": 20.23,
+        "RenderThreadTime": 13.964,
+        "GameThreadTime": 1.688,
+        "GPUTime": 13.338,
+        "PhysicalUsedMB": 12559.603,
+        "peak_MiB": 12828.23,
+        "over_budget_pct": 7.68
+      },
+      "mean_view_background_cpu_one_core": 126.2,
+      "mesh_wait_messages": 1925,
+      "mesh_wait_after_frame_zero": 423,
+      "vsm": 0,
+      "distance_fields": [
+        "SM_Nev_CFw133054740",
+        "SM_Nev_C10",
+        "SM_Nev_CFr3298899"
+      ],
+      "over_50ms": 0,
+      "worst_steady_ms": 24.4149,
+      "moving_over_50ms": 23,
+      "moving_peak_ms": 374.1418
+    },
+    "Nearby02": {
+      "mode": "--nearby",
+      "views": {
+        "Kazan": {
+          "fps": 50.47,
+          "p95_ms": 30.376,
+          "p99_ms": 41.05,
+          "background_cpu_pct_one_core": 292.3,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 4260.11
+        },
+        "Blood": {
+          "fps": 53.93,
+          "p95_ms": 26.796,
+          "p99_ms": 40.97,
+          "background_cpu_pct_one_core": 372.3,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 2531.72
+        },
+        "Court": {
+          "fps": 46.15,
+          "p95_ms": 33.1,
+          "p99_ms": 82.51,
+          "background_cpu_pct_one_core": 257.9,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 2316.34
+        },
+        "Garden": {
+          "fps": 17.36,
+          "p95_ms": 145.601,
+          "p99_ms": 682.01,
+          "background_cpu_pct_one_core": 694.8,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 521.49
+        }
+      },
+      "metrics": {
+        "fps": 34.0,
+        "FrameTime": 29.411,
+        "p95_ms": 62.308,
+        "p99_ms": 191.35,
+        "RenderThreadTime": 26.54,
+        "GameThreadTime": 3.562,
+        "GPUTime": 19.8,
+        "PhysicalUsedMB": 11732.93,
+        "peak_MiB": 12622.68,
+        "over_budget_pct": 77.6
+      },
+      "mean_view_background_cpu_one_core": 404.3,
+      "mesh_wait_messages": 1322,
+      "mesh_wait_after_frame_zero": 222,
+      "vsm": 0,
+      "distance_fields": [
+        "SM_Nev_CFw66875037",
+        "SM_Nev_CFw62295243"
+      ],
+      "over_50ms": 48,
+      "worst_steady_ms": 774.3022,
+      "moving_over_50ms": 47,
+      "moving_peak_ms": 466.6537
+    },
+    "WarmControl": {
+      "mode": "--compact",
+      "views": {
+        "Kazan": {
+          "fps": 22.42,
+          "p95_ms": 90.186,
+          "p99_ms": 198.16,
+          "background_cpu_pct_one_core": 436.8,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 11137.37
+        },
+        "Blood": {
+          "fps": 16.76,
+          "p95_ms": 173.942,
+          "p99_ms": 390.92,
+          "background_cpu_pct_one_core": 531.9,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 5642.68
+        },
+        "Court": {
+          "fps": 15.53,
+          "p95_ms": 168.161,
+          "p99_ms": 506.06,
+          "background_cpu_pct_one_core": 530.3,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 6234.24
+        },
+        "Garden": {
+          "fps": 21.62,
+          "p95_ms": 105.748,
+          "p99_ms": 244.22,
+          "background_cpu_pct_one_core": 534.9,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 3968.71
+        }
+      },
+      "metrics": {
+        "fps": 18.61,
+        "FrameTime": 53.725,
+        "p95_ms": 137.46,
+        "p99_ms": 340.38,
+        "RenderThreadTime": 46.995,
+        "GameThreadTime": 6.889,
+        "GPUTime": 31.493,
+        "PhysicalUsedMB": 12459.353,
+        "peak_MiB": 13064.99,
+        "over_budget_pct": 98.57
+      },
+      "mean_view_background_cpu_one_core": 508.5,
+      "mesh_wait_messages": 1941,
+      "mesh_wait_after_frame_zero": 439,
+      "vsm": 0,
+      "distance_fields": [
+        "SM_Nev_CFw66875027",
+        "SM_Nev_CFr1051889"
+      ],
+      "over_50ms": 232,
+      "worst_steady_ms": 675.2788,
+      "moving_over_50ms": 229,
+      "moving_peak_ms": 1004.6729
+    },
+    "WarmNear": {
+      "mode": "--nearby",
+      "views": {
+        "Kazan": {
+          "fps": 30.61,
+          "p95_ms": 63.616,
+          "p99_ms": 233.94,
+          "background_cpu_pct_one_core": 368.9,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 6287.79
+        },
+        "Blood": {
+          "fps": 22.58,
+          "p95_ms": 94.037,
+          "p99_ms": 370.34,
+          "background_cpu_pct_one_core": 483.7,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 5754.71
+        },
+        "Court": {
+          "fps": 20.73,
+          "p95_ms": 89.665,
+          "p99_ms": 352.07,
+          "background_cpu_pct_one_core": 488.8,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 5151.26
+        },
+        "Garden": {
+          "fps": 22.14,
+          "p95_ms": 114.22,
+          "p99_ms": 214.78,
+          "background_cpu_pct_one_core": 445.4,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 20319.84
+        }
+      },
+      "metrics": {
+        "fps": 23.48,
+        "FrameTime": 42.593,
+        "p95_ms": 89.665,
+        "p99_ms": 233.94,
+        "RenderThreadTime": 36.304,
+        "GameThreadTime": 3.947,
+        "GPUTime": 26.532,
+        "PhysicalUsedMB": 11746.801,
+        "peak_MiB": 12205.9,
+        "over_budget_pct": 96.61
+      },
+      "mean_view_background_cpu_one_core": 446.7,
+      "mesh_wait_messages": 1302,
+      "mesh_wait_after_frame_zero": 202,
+      "vsm": 0,
+      "distance_fields": [
+        "SM_Nev_CFw66875037",
+        "SM_Nev_CFw62295243"
+      ],
+      "over_50ms": 137,
+      "worst_steady_ms": 1132.1899,
+      "moving_over_50ms": 181,
+      "moving_peak_ms": 14574.2754
+    },
+    "WarmFinal": {
+      "mode": "--nearby",
+      "views": {
+        "Kazan": {
+          "fps": 37.55,
+          "p95_ms": 52.468,
+          "p99_ms": 84.56,
+          "background_cpu_pct_one_core": 277.9,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 6979.68
+        },
+        "Blood": {
+          "fps": 37.84,
+          "p95_ms": 43.134,
+          "p99_ms": 214.79,
+          "background_cpu_pct_one_core": 315.7,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 3135.27
+        },
+        "Court": {
+          "fps": 23.8,
+          "p95_ms": 107.805,
+          "p99_ms": 504.74,
+          "background_cpu_pct_one_core": 478.5,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 4118.36
+        },
+        "Garden": {
+          "fps": 24.35,
+          "p95_ms": 121.705,
+          "p99_ms": 269.4,
+          "background_cpu_pct_one_core": 454.1,
+          "busy_samples": 0,
+          "streaming_unsettled": false,
+          "load_ms": 1082.88
+        }
+      },
+      "metrics": {
+        "fps": 29.38,
+        "FrameTime": 34.036,
+        "p95_ms": 78.278,
+        "p99_ms": 253.99,
+        "RenderThreadTime": 31.996,
+        "GameThreadTime": 4.025,
+        "GPUTime": 22.351,
+        "PhysicalUsedMB": 11934.897,
+        "peak_MiB": 12801.59,
+        "over_budget_pct": 89.84
+      },
+      "mean_view_background_cpu_one_core": 381.6,
+      "mesh_wait_messages": 1300,
+      "mesh_wait_after_frame_zero": 200,
+      "vsm": 0,
+      "distance_fields": [
+        "SM_Nev_CFr1502674",
+        "SM_Nev_CFw1260440832"
+      ],
+      "over_50ms": 82,
+      "worst_steady_ms": 585.7775,
+      "moving_over_50ms": 95,
+      "moving_peak_ms": 483.0739
+    }
+  }
+}

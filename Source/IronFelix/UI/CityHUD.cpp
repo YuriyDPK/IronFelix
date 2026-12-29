@@ -1,8 +1,14 @@
 #include "CityDraw.h"
+#include "WeaponHUD.inl"
 
 void UIronScreen::PaintHUD(FCityDraw& D) const
 {
 	const auto& Options=UI->Settings.Current;
+	if(UI->Inventory.IsValid() && UI->Inventory->IsOpen())
+	{
+		DrawLoadout(D,*UI->Inventory,Options.bHints);
+		return;
+	}
 	const double R=D.W-38,B=D.H-35;
 	const auto Shade=D.Ink.CopyWithNewOpacity(.89);
 	D.Rect(R-243,32,243,38,Shade);
@@ -23,6 +29,7 @@ void UIronScreen::PaintHUD(FCityDraw& D) const
 		D.Text(UI->Context,57,86,19,D.Paper,false,0,368);
 	}
 	if(Options.bMap)PaintMap(D,true);
+	if(UI->Inventory.IsValid()) DrawLoadout(D,*UI->Inventory,Options.bHints);
 	if(UI->bInVehicle)
 	{
 		D.Rect(R-178,B-121,178,70,Shade);
@@ -31,9 +38,11 @@ void UIronScreen::PaintHUD(FCityDraw& D) const
 		D.Text(TEXT("км/ч"),R-16,B-78,21,D.Paper,true,1);
 	}
 	if(!Options.bHints)return;
-	const double Width=UI->bInVehicle?375:226;
+	if(UI->Inventory.IsValid() && UI->Inventory->Traversal() && UI->Inventory->Traversal()->Active())
+		return;
+	const double Width=UI->bInVehicle?375:449;
 	D.Rect(R-Width,B-43,Width,43,Shade);
-	D.Text(UI->bInVehicle?TEXT("ПРОБЕЛ   Тормоз     /     E   Выйти     /     M   Карта"):TEXT("M   Карта     /     P   Пауза"),R-13,B-22,18,D.Paper,true,1,Width-26);
+	D.Text(UI->bInVehicle?TEXT("ПРОБЕЛ   Тормоз     /     E   Выйти     /     M   Карта"):TEXT("Tab   Снаряжение     /     ПКМ   Прицел     /     M   Карта"),R-13,B-22,18,D.Paper,true,1,Width-26);
 	if(!UI->Prompt.IsEmpty() && !UI->bInVehicle)
 	{
 		const double X=D.W*.5-172,Y=D.H*.68;

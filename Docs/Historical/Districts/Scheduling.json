@@ -1,0 +1,332 @@
+{
+  "Timing01": {
+    "switches": {
+      "Base": {
+        "r.NumBufferedOcclusionQueries": 2,
+        "r.ExpandAllOcclusionTestedBBoxesAmount": 60,
+        "r.Visibility.TaskSchedule": 1
+      },
+      "Buffered": {
+        "r.NumBufferedOcclusionQueries": 3,
+        "r.ExpandAllOcclusionTestedBBoxesAmount": 120,
+        "r.Visibility.TaskSchedule": 1
+      },
+      "Direct": {
+        "r.NumBufferedOcclusionQueries": 2,
+        "r.ExpandAllOcclusionTestedBBoxesAmount": 60,
+        "r.Visibility.TaskSchedule": 0
+      }
+    },
+    "samples": {
+      "Portico": {
+        "Base": {
+          "n": 180,
+          "fps": 68.07,
+          "ms": 14.691,
+          "p95": 18.9745,
+          "p99": 21.2819,
+          "gpu": 13.545,
+          "visibility": 11.076,
+          "late": 36
+        },
+        "Buffered": {
+          "n": 180,
+          "fps": 67.39,
+          "ms": 14.838,
+          "p95": 20.8965,
+          "p99": 28.7459,
+          "gpu": 13.634,
+          "visibility": 10.831,
+          "late": 25
+        },
+        "Direct": {
+          "n": 180,
+          "fps": 67.91,
+          "ms": 14.726,
+          "p95": 19.0172,
+          "p99": 19.7621,
+          "gpu": 13.545,
+          "visibility": 0.0,
+          "late": 32
+        }
+      },
+      "Station": {
+        "Base": {
+          "n": 180,
+          "fps": 61.5,
+          "ms": 16.26,
+          "p95": 21.5296,
+          "p99": 38.5827,
+          "gpu": 14.918,
+          "visibility": 7.223,
+          "late": 61
+        },
+        "Buffered": {
+          "n": 180,
+          "fps": 57.96,
+          "ms": 17.254,
+          "p95": 21.8116,
+          "p99": 52.4739,
+          "gpu": 14.974,
+          "visibility": 6.863,
+          "late": 65
+        },
+        "Direct": {
+          "n": 180,
+          "fps": 42.84,
+          "ms": 23.341,
+          "p95": 62.1685,
+          "p99": 178.1102,
+          "gpu": 16.52,
+          "visibility": 0.0,
+          "late": 87
+        }
+      },
+      "Nevsky": {
+        "Base": {
+          "n": 180,
+          "fps": 40.81,
+          "ms": 24.502,
+          "p95": 31.046,
+          "p99": 173.7804,
+          "gpu": 16.749,
+          "visibility": 4.757,
+          "late": 153
+        },
+        "Buffered": {
+          "n": 180,
+          "fps": 40.99,
+          "ms": 24.396,
+          "p95": 32.8417,
+          "p99": 79.1957,
+          "gpu": 18.113,
+          "visibility": 0.764,
+          "late": 175
+        },
+        "Direct": {
+          "n": 180,
+          "fps": 39.88,
+          "ms": 25.076,
+          "p95": 39.3492,
+          "p99": 185.1373,
+          "gpu": 17.237,
+          "visibility": 0.0,
+          "late": 146
+        }
+      },
+      "Bank": {
+        "Base": {
+          "n": 180,
+          "fps": 39.21,
+          "ms": 25.507,
+          "p95": 36.1297,
+          "p99": 49.3084,
+          "gpu": 18.352,
+          "visibility": 6.447,
+          "late": 180
+        },
+        "Buffered": {
+          "n": 180,
+          "fps": 37.61,
+          "ms": 26.588,
+          "p95": 39.8854,
+          "p99": 72.9051,
+          "gpu": 20.175,
+          "visibility": 0.642,
+          "late": 180
+        },
+        "Direct": {
+          "n": 180,
+          "fps": 37.79,
+          "ms": 26.463,
+          "p95": 36.3215,
+          "p99": 75.5788,
+          "gpu": 19.015,
+          "visibility": 0.0,
+          "late": 179
+        }
+      },
+      "Overall": {
+        "Base": {
+          "n": 720,
+          "fps": 49.41,
+          "ms": 20.24,
+          "p95": 30.5147,
+          "p99": 49.3084,
+          "gpu": 15.891,
+          "visibility": 7.376,
+          "late": 430
+        },
+        "Buffered": {
+          "n": 720,
+          "fps": 48.15,
+          "ms": 20.769,
+          "p95": 32.3547,
+          "p99": 61.5989,
+          "gpu": 16.724,
+          "visibility": 4.775,
+          "late": 445
+        },
+        "Direct": {
+          "n": 720,
+          "fps": 44.64,
+          "ms": 22.402,
+          "p95": 35.7467,
+          "p99": 129.8398,
+          "gpu": 16.579,
+          "visibility": 0.0,
+          "late": 444
+        }
+      }
+    }
+  },
+  "Batches01": {
+    "switches": {
+      "Base": {
+        "r.RHICmdWidth": 8,
+        "r.RHICmd.ParallelTranslate.MaxCommandsPerTranslate": 256,
+        "r.RDG.ParallelExecute.PassMin": 1
+      },
+      "Batch": {
+        "r.RHICmdWidth": 4,
+        "r.RHICmd.ParallelTranslate.MaxCommandsPerTranslate": 768,
+        "r.RDG.ParallelExecute.PassMin": 4
+      },
+      "Translate": {
+        "r.RHICmdWidth": 8,
+        "r.RHICmd.ParallelTranslate.MaxCommandsPerTranslate": 1024,
+        "r.RDG.ParallelExecute.PassMin": 1
+      }
+    },
+    "samples": {
+      "Nevsky": {
+        "Base": {
+          "n": 180,
+          "fps": 57.92,
+          "ms": 17.264,
+          "p95": 19.6775,
+          "p99": 21.9879,
+          "gpu": 15.873,
+          "visibility": 12.483,
+          "late": 117
+        },
+        "Batch": {
+          "n": 180,
+          "fps": 58.92,
+          "ms": 16.972,
+          "p95": 19.0512,
+          "p99": 20.1145,
+          "gpu": 16.15,
+          "visibility": 12.469,
+          "late": 102
+        },
+        "Translate": {
+          "n": 180,
+          "fps": 56.87,
+          "ms": 17.584,
+          "p95": 24.0028,
+          "p99": 44.3431,
+          "gpu": 15.792,
+          "visibility": 11.97,
+          "late": 84
+        }
+      },
+      "Bank": {
+        "Base": {
+          "n": 180,
+          "fps": 56.71,
+          "ms": 17.635,
+          "p95": 27.3567,
+          "p99": 37.093,
+          "gpu": 15.923,
+          "visibility": 8.725,
+          "late": 68
+        },
+        "Batch": {
+          "n": 180,
+          "fps": 53.58,
+          "ms": 18.664,
+          "p95": 26.8173,
+          "p99": 35.2184,
+          "gpu": 16.223,
+          "visibility": 8.078,
+          "late": 125
+        },
+        "Translate": {
+          "n": 180,
+          "fps": 49.09,
+          "ms": 20.369,
+          "p95": 35.5812,
+          "p99": 62.8138,
+          "gpu": 16.615,
+          "visibility": 8.111,
+          "late": 121
+        }
+      },
+      "Portico": {
+        "Base": {
+          "n": 180,
+          "fps": 51.0,
+          "ms": 19.607,
+          "p95": 36.8059,
+          "p99": 52.5136,
+          "gpu": 15.53,
+          "visibility": 3.389,
+          "late": 102
+        },
+        "Batch": {
+          "n": 180,
+          "fps": 44.33,
+          "ms": 22.558,
+          "p95": 40.5298,
+          "p99": 76.9946,
+          "gpu": 15.74,
+          "visibility": 2.844,
+          "late": 124
+        },
+        "Translate": {
+          "n": 180,
+          "fps": 52.2,
+          "ms": 19.157,
+          "p95": 33.1082,
+          "p99": 44.7692,
+          "gpu": 14.976,
+          "visibility": 3.68,
+          "late": 113
+        }
+      },
+      "Overall": {
+        "Base": {
+          "n": 540,
+          "fps": 55.04,
+          "ms": 18.168,
+          "p95": 29.1982,
+          "p99": 39.9402,
+          "gpu": 15.775,
+          "visibility": 8.199,
+          "late": 287
+        },
+        "Batch": {
+          "n": 540,
+          "fps": 51.55,
+          "ms": 19.398,
+          "p95": 29.8461,
+          "p99": 44.405,
+          "gpu": 16.038,
+          "visibility": 7.797,
+          "late": 351
+        },
+        "Translate": {
+          "n": 540,
+          "fps": 52.53,
+          "ms": 19.037,
+          "p95": 31.7794,
+          "p99": 48.9184,
+          "gpu": 15.794,
+          "visibility": 7.921,
+          "late": 318
+        }
+      }
+    }
+  }
+}

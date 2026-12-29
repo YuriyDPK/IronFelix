@@ -1,0 +1,457 @@
+{
+  "map": "/Game/Maps/Petrograd/Main/Petrograd_Blockout",
+  "levels": {
+    "Smolny_Institute": {
+      "asset": "/SmolnyDistrict/Levels/L_SMI17_Institute",
+      "guid": "D8FCA0680846BD337007EE9CAB8E6205",
+      "bounds_cm": [
+        [
+          89325.25979474121,
+          446698.5518447412,
+          -128.0
+        ],
+        [
+          118766.3057084375,
+          456670.5518752588,
+          2090.803955078125
+        ]
+      ]
+    },
+    "Smolny_Monastery": {
+      "asset": "/SmolnyDistrict/Levels/L_SMI17_Monastery",
+      "guid": "2B9543655A488E5884D723AB0A5579AB",
+      "bounds_cm": [
+        [
+          122385.62602093749,
+          429867.686625625,
+          -128.0
+        ],
+        [
+          152421.0869584375,
+          458409.3098556055,
+          3630.0
+        ]
+      ]
+    },
+    "Smolny_Cathedral": {
+      "asset": "/SmolnyDistrict/Levels/L_SMI17_Cathedral",
+      "guid": "239513C1C540F872472CA7B8D3C924BE",
+      "bounds_cm": [
+        [
+          133129.2939896875,
+          441785.8709517969,
+          -128.0
+        ],
+        [
+          139993.22538617186,
+          449601.10288539063,
+          9370.0
+        ]
+      ]
+    },
+    "Smolny_Grounds": {
+      "asset": "/SmolnyDistrict/Levels/L_SMI17_Grounds",
+      "guid": "47378589F6402AA1B9EDDBBE88517AA2",
+      "bounds_cm": [
+        [
+          86492.63090375002,
+          419772.186625625,
+          -128.0
+        ],
+        [
+          146067.01176312502,
+          459756.417094375,
+          1402.8475569582813
+        ]
+      ]
+    },
+    "Smolny_Story": {
+      "asset": "/SmolnyDistrict/Levels/L_SMI17_Story",
+      "guid": "40F4645DA04C2BD29E6EC6B73E84567F",
+      "bounds_cm": [
+        [
+          96272.8174271875,
+          446994.827250625,
+          -128.0
+        ],
+        [
+          118664.931685,
+          454127.3738814844,
+          1623.3600000000001
+        ]
+      ]
+    },
+    "Station_Terminal": {
+      "asset": "/Game/Environment/PalaceArt/FinlandStation/Levels/LI_FS17_Terminal",
+      "guid": "90A32971764863E46961ACBFAB9623A3",
+      "bounds_cm": [
+        [
+          213188.2491934811,
+          223649.0318723371,
+          -128.0
+        ],
+        [
+          223341.9106987486,
+          226929.5220061766,
+          1631.5
+        ]
+      ]
+    },
+    "Station_Halls": {
+      "asset": "/Game/Environment/PalaceArt/FinlandStation/Levels/LI_FS17_Halls",
+      "guid": "384FD5DC0F4217866318D1B7D0544777",
+      "bounds_cm": [
+        [
+          213243.48365037638,
+          223986.61379328487,
+          -128.0
+        ],
+        [
+          223269.41629389324,
+          226755.53195777605,
+          669.3
+        ]
+      ]
+    },
+    "Station_Yard": {
+      "asset": "/Game/Environment/PalaceArt/FinlandStation/Levels/LI_FS17_Yard",
+      "guid": "A5A0223EB24A86CA6A0CDE87DA149664",
+      "bounds_cm": [
+        [
+          192162.45467150043,
+          223991.03061403468,
+          -128.0
+        ],
+        [
+          240148.72416949354,
+          232400.08322492073,
+          1105.75
+        ]
+      ]
+    },
+    "Station_District": {
+      "asset": "/Game/Environment/PalaceArt/FinlandStation/Levels/LI_FS17_District",
+      "guid": "9084136CAF4F2664E9D0119D20A6294F",
+      "bounds_cm": [
+        [
+          194796.0436724351,
+          217323.90308557186,
+          -128.0
+        ],
+        [
+          237612.3350040497,
+          234843.1082391294,
+          2048.199951171875
+        ]
+      ]
+    },
+    "Station_Stock": {
+      "asset": "/Game/Environment/PalaceArt/FinlandStation/Levels/LI_FS17_Stock",
+      "guid": "B02A6183084BA4BDF32CF68CC0DC6ECE",
+      "bounds_cm": [
+        [
+          211720.96506063908,
+          226284.12516,
+          -121.5
+        ],
+        [
+          221464.91992629028,
+          228727.02781008382,
+          560.0
+        ]
+      ]
+    },
+    "Works_Works": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/L_PF17_Works_1917_R2",
+      "guid": "A49D5823C8421F2EDE3B9999F49A149C",
+      "bounds_cm": [
+        [
+          -621898.2448896414,
+          -361974.03920433146,
+          -131.8000030517578
+        ],
+        [
+          -537121.4005128557,
+          -254835.39036108064,
+          1612.9999084472656
+        ]
+      ]
+    },
+    "Works_Settlement": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/L_PF17_Settlement_1917",
+      "guid": "CCA077666647800DEB4443853E1EDC2D",
+      "bounds_cm": [
+        [
+          -616045.7639810015,
+          -291507.6872475884,
+          -128.0
+        ],
+        [
+          -576890.976184705,
+          -260977.16363318881,
+          1845.9998779296875
+        ]
+      ]
+    },
+    "Works_Sheds": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/L_PF17_Sheds_1917",
+      "guid": "D314BD42F7446A90C554D5B1DA4B422E",
+      "bounds_cm": [
+        [
+          -601494.692306832,
+          -353748.67087683175,
+          -128.0
+        ],
+        [
+          -548699.3091831682,
+          -284489.00488316827,
+          4446.5
+        ]
+      ]
+    },
+    "Works_Admin": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/L_PF17_Admin_1917_R3",
+      "guid": "D1445C856C4082A54E34B3874C21D84F",
+      "bounds_cm": [
+        [
+          -606311.1439389365,
+          -300427.8065982036,
+          -110.0
+        ],
+        [
+          -601533.3780504011,
+          -293245.74323560926,
+          1069.0
+        ]
+      ]
+    },
+    "Works_Shops": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/L_PF17_Shops_1917_R3",
+      "guid": "D1468940EA477E3464E3488A72F1CD0C",
+      "bounds_cm": [
+        [
+          -598381.1859563782,
+          -311681.806299791,
+          -128.0
+        ],
+        [
+          -574334.5789945496,
+          -292912.991556381,
+          1525.5999755859375
+        ]
+      ]
+    },
+    "Works_Motion": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/L_PF17_Motion_1917",
+      "guid": "B59D0750D6412DEB087B89B772ED9539",
+      "bounds_cm": [
+        [
+          -597241.51335,
+          -309727.428023712,
+          -128.0
+        ],
+        [
+          -579534.8049951043,
+          -294905.46248215646,
+          792.0000045776367
+        ]
+      ]
+    },
+    "Works_Effects": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/L_PF17_Effects_1917",
+      "guid": "A2463E2C01481DFFA94FE59883E7E08A",
+      "bounds_cm": [
+        [
+          -594152.1017015674,
+          -343673.82620870264,
+          5.100000000000364
+        ],
+        [
+          -556377.8159507979,
+          -288021.228509979,
+          7200.0
+        ]
+      ]
+    },
+    "Works_People": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/L_PF17_People_1917",
+      "guid": "67F9CEE5734035AC0031F693B764A832",
+      "bounds_cm": [
+        [
+          -603759.4632955706,
+          -304144.41088960215,
+          11.953816368687939
+        ],
+        [
+          -563449.2152933145,
+          -284596.42978,
+          198.58187699167348
+        ]
+      ]
+    }
+  },
+  "joined_meshes": {
+    "FExtXBlock10_9": {
+      "asset": "/Game/Environment/Nevsky/Meshes/fe8205a7b291/SM_Nev_FExtXBlock10_9_DS17",
+      "pivot": [
+        212335.9598129825,
+        208038.3518611473,
+        0
+      ],
+      "ucx": 206
+    },
+    "FExtXBlockN16_N25": {
+      "asset": "/Game/Environment/Nevsky/Meshes/432c3227087e/SM_Nev_FExtXBlockN16_N25_DS17",
+      "pivot": [
+        -543780.8401870176,
+        -357448.04813885276,
+        0
+      ],
+      "ucx": 23
+    },
+    "FExtXBlockN16_N27": {
+      "asset": "/Game/Environment/Nevsky/Meshes/226209f3701d/SM_Nev_FExtXBlockN16_N27_DS17",
+      "pivot": [
+        -587470.5401870174,
+        -368056.5481388527,
+        0
+      ],
+      "ucx": 8
+    },
+    "FPadExtX4_4": {
+      "asset": "/Game/Environment/Nevsky/Meshes/6d0b7c84ea07/SM_Nev_FPadExtX4_4_DS17",
+      "pivot": [
+        237531.25981298252,
+        211534.55186114734,
+        0
+      ],
+      "ucx": 32
+    },
+    "FPadExtXN7_N12": {
+      "asset": "/Game/Environment/Nevsky/Meshes/f531659e360e/SM_Nev_FPadExtXN7_N12_DS17",
+      "pivot": [
+        -581668.7401870176,
+        -351665.4481388528,
+        0
+      ],
+      "ucx": 56
+    },
+    "FPadExtXN6_N12": {
+      "asset": "/Game/Environment/Nevsky/Meshes/5bd17461edb1/SM_Nev_FPadExtXN6_N12_DS17",
+      "pivot": [
+        -581668.7401870175,
+        -300465.44813885266,
+        0
+      ],
+      "ucx": 75
+    }
+  },
+  "supports": {
+    "Portico": [
+      5.5,
+      "StaticMeshActor_1"
+    ],
+    "Cathedral": [
+      5.5,
+      "StaticMeshActor_1"
+    ],
+    "Lobby": [
+      149.0,
+      "StaticMeshActor_1"
+    ],
+    "Assembly": [
+      628.0,
+      "StaticMeshActor_1"
+    ],
+    "Office": [
+      1165.0,
+      "StaticMeshActor_2"
+    ],
+    "Station": [
+      -4.3,
+      "StaticMeshActor_UAID_685EDD2FCD26862003_1602703223"
+    ],
+    "Bank": [
+      6.1,
+      "StaticMeshActor_UAID_685EDD2FCD26252203_1377268640"
+    ],
+    "Nevsky": [
+      6.1,
+      "StaticMeshActor_UAID_685EDD2FCD26252203_1377268640"
+    ],
+    "MainGate": [
+      12.0,
+      "BP_NevskyInstances_C_9"
+    ],
+    "NorthGate": [
+      12.0,
+      "BP_NevskyInstances_C_9"
+    ],
+    "HwyN": [
+      -4.3,
+      "StaticMeshActor_UAID_685EDD2FCD26862003_1603408271"
+    ],
+    "HwyS": [
+      12.0,
+      "BP_NevskyInstances_C_9"
+    ],
+    "Junction": [
+      12.0,
+      "BP_NevskyInstances_C_9"
+    ],
+    "WestRoad": [
+      12.0,
+      "BP_NevskyInstances_C_9"
+    ],
+    "Machine": [
+      12.0,
+      "BP_NevskyInstances_C_9"
+    ],
+    "Smith": [
+      12.0,
+      "BP_NevskyInstances_C_9"
+    ],
+    "Foundry": [
+      12.0,
+      "BP_NevskyInstances_C_9"
+    ],
+    "CanalSouth": [
+      12.0,
+      "StaticMeshActor_7"
+    ],
+    "CanalNorth": [
+      12.0,
+      "StaticMeshActor_7"
+    ],
+    "FSgate0": [
+      50.0,
+      "BP_FS17_Instances_C_4"
+    ],
+    "FSgate1": [
+      50.0,
+      "BP_FS17_Instances_C_3"
+    ],
+    "FSgate2": [
+      50.0,
+      "BP_FS17_Instances_C_4"
+    ]
+  },
+  "lights": 105,
+  "hlod": {
+    "before": 1346,
+    "after": 1340,
+    "selected": 22,
+    "rebuilt": 22,
+    "stale": {}
+  },
+  "recast_complete_paths": {
+    "Institute": true,
+    "Cathedral": true,
+    "Station": true,
+    "Works": true,
+    "Nevsky": true,
+    "PalaceBridge": true,
+    "MainGate": true,
+    "Grounds": true
+  }
+}

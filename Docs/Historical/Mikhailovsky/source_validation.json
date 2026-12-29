@@ -1,0 +1,150 @@
+{
+  "SM_MP17_Alleys": {
+    "bad": 0,
+    "triangles": 9982
+  },
+  "SM_MP17_Arcade": {
+    "bad": 0,
+    "triangles": 3134
+  },
+  "SM_MP17_BelEtage": {
+    "bad": 0,
+    "triangles": 10056
+  },
+  "SM_MP17_CentreLight": {
+    "bad": 0,
+    "triangles": 4208
+  },
+  "SM_MP17_Corinthian": {
+    "bad": 0,
+    "triangles": 5544
+  },
+  "SM_MP17_Doric": {
+    "bad": 0,
+    "triangles": 2984
+  },
+  "SM_MP17_Drift": {
+    "bad": 0,
+    "triangles": 610
+  },
+  "SM_MP17_EastPassage": {
+    "bad": 0,
+    "triangles": 1190
+  },
+  "SM_MP17_EastPediment": {
+    "bad": 0,
+    "triangles": 5478
+  },
+  "SM_MP17_EndLight": {
+    "bad": 0,
+    "triangles": 3590
+  },
+  "SM_MP17_EthnographicRoof": {
+    "bad": 0,
+    "triangles": 7576
+  },
+  "SM_MP17_Ethnography": {
+    "bad": 0,
+    "triangles": 1366
+  },
+  "SM_MP17_Freilina": {
+    "bad": 0,
+    "triangles": 1366
+  },
+  "SM_MP17_FreilinaRoof": {
+    "bad": 0,
+    "triangles": 5768
+  },
+  "SM_MP17_GardenBridge": {
+    "bad": 0,
+    "triangles": 24000
+  },
+  "SM_MP17_GardenSnow": {
+    "bad": 0,
+    "triangles": 191
+  },
+  "SM_MP17_GatePier": {
+    "bad": 0,
+    "triangles": 1118
+  },
+  "SM_MP17_Lanterns": {
+    "bad": 0,
+    "triangles": 4648
+  },
+  "SM_MP17_LindenOak0": {
+    "bad": 0,
+    "triangles": 13332
+  },
+  "SM_MP17_LindenOak1": {
+    "bad": 0,
+    "triangles": 13684
+  },
+  "SM_MP17_LindenOak2": {
+    "bad": 0,
+    "triangles": 12900
+  },
+  "SM_MP17_LindenOak3": {
+    "bad": 0,
+    "triangles": 13284
+  },
+  "SM_MP17_LindenOak4": {
+    "bad": 0,
+    "triangles": 13380
+  },
+  "SM_MP17_Loggia": {
+    "bad": 0,
+    "triangles": 5018
+  },
+  "SM_MP17_MediciLion": {
+    "bad": 0,
+    "triangles": 16022
+  },
+  "SM_MP17_MikhailBay": {
+    "bad": 0,
+    "triangles": 6044
+  },
+  "SM_MP17_MuseumPortico": {
+    "bad": 0,
+    "triangles": 10896
+  },
+  "SM_MP17_OpenGate": {
+    "bad": 0,
+    "triangles": 6660
+  },
+  "SM_MP17_Parterre": {
+    "bad": 0,
+    "triangles": 1504
+  },
+  "SM_MP17_PreviewGrade": {
+    "bad": 0,
+    "triangles": 12
+  },
+  "SM_MP17_RossiTeaHouse": {
+    "bad": 0,
+    "triangles": 25436
+  },
+  "SM_MP17_Service": {
+    "bad": 0,
+    "triangles": 1298
+  },
+  "SM_MP17_SpearGrille": {
+    "bad": 0,
+    "triangles": 3748
+  },
+  "SM_MP17_Tympanum": {
+    "bad": 0,
+    "triangles": 5262
+  },
+  "SM_MP17_Vaults": {
+    "bad": 0,
+    "triangles": 912
+  },
+  "SM_MP17_Vestibule": {
+    "bad": 0,
+    "triangles": 8960
+  },
+  "SM_MP17_WestPassage": {
+    "bad": 0,
+    "triangles": 938
+  }
+}

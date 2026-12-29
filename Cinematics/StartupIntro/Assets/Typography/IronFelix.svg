@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240">
+  <title>IRONFELIX</title>
+  <desc>Nine cut metal sorts. The rising flag forms the cap of F. The opposing diagonal returns in X.</desc>
+  <g fill="#e5d5b5" fill-rule="evenodd">
+    <path id="I" d="M0 54H51V236H0Z"/>
+    <path id="R" d="M63 54H154L181 81V144L160 165L191 236H137L113 170V236H63ZM113 94V135H134V94Z"/>
+    <path id="O" d="M223 54H298L320 76V214L298 236H223L201 214V76ZM250 94V196H271V94Z"/>
+    <path id="N" d="M332 54H379L415 139V54H459V236H414L376 147V236H332Z"/>
+    <path id="F" fill="#c52226" d="M473 42L621 0L590 92H525V128H578L565 166H525V236H473Z"/>
+    <path id="E" d="M597 109L615 54H699V94H646V124H690V162H646V196H699V236H597Z"/>
+    <path id="L" d="M711 54H761V196H803V236H711Z"/>
+    <path id="I2" d="M813 54H863V236H813Z"/>
+    <path id="X" d="M873 54H925L938 100L951 54H1000L966 144L1000 236H949L936 189L923 236H873L908 144Z"/>
+  </g>
+</svg>

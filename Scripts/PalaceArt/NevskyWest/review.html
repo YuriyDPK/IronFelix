@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IronFelix · На Невском до Мойки</title>
+<style>
+*{box-sizing:border-box}body{background:#1b2225;color:#f5eede;max-width:1390px;padding:2vw 4vw;margin:auto;font:16px/1.5 system-ui,sans-serif}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.8em}header{font-weight:550;letter-spacing:.13em;text-transform:uppercase;font-size:.81em}h1{font:normal clamp(31px,4vw,62px)/1.1 Georgia,serif;margin:.45em 0}
+a,header,small{color:#dfba87}button,select{background:transparent;color:inherit;font:inherit;border:1px solid #536062;border-radius:.32em;cursor:pointer;padding:.39em .8em}option{color:#191b1d}
+button:hover,button[aria-pressed=true]{color:#1b2225;background:#dfba87}button:disabled{opacity:.35;cursor:default}
+figure{margin:1em 0}#canvas{position:relative;overflow:hidden;background:#121518;aspect-ratio:16/9}
+img{width:100%;height:100%;object-fit:contain;display:block}#second{position:absolute;inset:0;clip-path:inset(0 0 0 50%)}
+[hidden]{display:none!important}input{width:100%;accent-color:#dfba87}p,footer{color:#c6c9c5}footer{border-top:1px solid #536062;padding-top:1em;margin-top:1.6em}#modes{display:flex;flex-wrap:wrap;gap:.35em}
+</style>
+<header><span>IronFelix &ensp;·&ensp; Петроград</span><span>Конец декабря 1917</span></header>
+<h1>По Невскому до Мойки</h1>
+<nav><select id="station" aria-label="Ракурс"></select><div id="modes"></div></nav>
+<figure><div id="canvas"><img id="frame" alt=""><img id="second" hidden alt="Последний LOD"></div>
+<div id="slider" hidden><input aria-label="Граница сравнения" id="split" type="range"><div class="row"><small>Автоматический LOD</small><small>Последний LOD каждого меша</small></div></div></figure>
+<div class="row"><b id="info"></b><a id="archive" target="_blank" rel="noopener"></a><a id="open" target="_blank" rel="noopener">Открыть кадр</a></div>
+<p id="note"></p>
+<p>Изолированный уровень. Основание и свет служат для проверки фасадов. Городские покрытия, транспорт и люди остаются в основной игре. Оттенки и вывески реконструированы ориентировочно.</p>
+<footer><span id="counts"></span><a href="NW17.json">Манифест</a><a href="../../Docs/Historical/NevskyWest.md">Источники и оговорки</a></footer>
+<script>
+const data=/*DATA*/, $=s=>document.getElementById(s);
+const views={Prospect:['От начала проспекта','Новую линию составляют 13 домов. На чётной стороне оставлен разрыв на месте снесённого дома № 14.'],
+Gogol:['Торговый банк Вавельберга','На углу улицы Гоголя, нынешней Малой Морской, сопоставьте крупные арки первого яруса с более частым ритмом второго.'],
+Junker:['Банк Юнкера','Четыре колонны и четыре фигуры на фасаде № 12. Пластика скульптур приблизительна.'],
+Chaplin:['Угол Большой Морской','Срезанный угол дома Чаплиных, балконы и галерея витрин.'],
+Moika:['От Полицейского моста','Слева дом Чичерина, справа дом Котомина с заложенными лоджиями.'],
+Gates:['Въезд во двор № 3','Оба проезда в домах № 3 и 5 открыты для прохода.'],
+Above:['Дворы и кровли','Двор дома № 15 условный. Соседние участки не входят в пакет.']};
+const sources={Prospect:['Вид 1900–1907 годов','https://russiainphoto.ru/photos/21475/'],Gogol:['Банк в 1914 году','https://culture.wikireading.ru/16308'],Junker:['История фасада','https://culture.wikireading.ru/16317'],Chaplin:['Морская в 1908 году','https://pastvu.com/p/460844'],Moika:['Полицейский мост в 1903 году','https://russiainphoto.ru/photos/237969/'],Gates:['Дом № 3','https://culture.wikireading.ru/16306'],Above:['План Петрограда 1917 года','https://commons.wikimedia.org/wiki/File:Plan_Petrograd_Suvorin_1917.jpg']};
+const modes={'UE_':'UE 5.9','Game_':'В игре','':'Blender','diff':'Сравнить LOD'};
+let mode='UE_';
+for (const [k,v] of Object.entries(views)) $('station').add(new Option(v[0],k));
+for (const [k,v] of Object.entries(modes)){
+ const b=document.createElement('button');b.textContent=v;b.dataset.mode=k;b.onclick=()=>{mode=k;show()};$('modes').appendChild(b)
+}
+function show(){
+ const k=$('station').value;const valid=m=>m==='diff'?k==='Gogol':data.frames.includes(m+k);
+ if(!valid(mode))mode='UE_';
+ for(const b of $('modes').children){b.disabled=!valid(b.dataset.mode);b.setAttribute('aria-pressed',mode===b.dataset.mode)}
+ $('canvas').style.aspectRatio=mode===''?'16/9':'5/3';
+ $('archive').textContent=sources[k][0];$('archive').href=sources[k][1];
+ const diff=mode==='diff';$('slider').hidden=$('second').hidden=!diff;
+ if(diff)$('second').src='UE_GogolLOD3.png';
+ const file=(diff?'UE_':mode)+k+'.png';$('frame').src=file;$('open').href=file;$('frame').alt=views[k][0];
+ $('info').textContent=views[k][0]+'  ·  '+modes[mode];
+ $('note').textContent=views[k][1]+(mode==='Game_'?' Медиана времени кадра за 100 кадров в отдельном сеансе составила '+data.game[k].median_ms.toFixed(2)+' мс.':'');
+}
+$('station').onchange=show;$('split').oninput=e=>$('second').style.clipPath='inset(0 0 0 '+e.target.value+'%)';
+$('counts').textContent=data.models+' мешей  ·  '+data.actors+' акторов  ·  '+data.sw+' перемещений капсулы';
+show()
+</script></html>

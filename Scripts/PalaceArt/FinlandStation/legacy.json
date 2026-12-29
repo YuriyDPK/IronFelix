@@ -1,0 +1,35 @@
+{
+  "FExtXFinland": {
+    "pivot": [
+      211605.85981298256,
+      222865.55186114734,
+      0
+    ],
+    "path": "/Game/Environment/Nevsky/Meshes/43495146cb9b/SM_Nev_FExtXFinland",
+    "mesh": "SM_Nev_FExtXFinland",
+    "tag": "NEV_ID_FExtXFinland",
+    "hash": "43495146cb9becec5b66195329169a5d6132eec3e648407d0ae8f51260571d0c"
+  },
+  "FExtXBlock10_9": {
+    "pivot": [
+      212335.9598129825,
+      208038.3518611473,
+      0
+    ],
+    "path": "/Game/Environment/Nevsky/Meshes/013ec9412924/SM_Nev_FExtXBlock10_9",
+    "mesh": "SM_Nev_FExtXBlock10_9",
+    "tag": "NEV_ID_FExtXBlock10_9",
+    "hash": "013ec94129244ac387fa95d88fd2bdc4cb1962bf50c1d3612a82e3dd090220af"
+  },
+  "FPadExtX4_4": {
+    "pivot": [
+      237531.25981298252,
+      211534.55186114734,
+      0
+    ],
+    "path": "/Game/Environment/Nevsky/Meshes/ade69c83bfed/SM_Nev_FPadExtX4_4",
+    "mesh": "SM_Nev_FPadExtX4_4",
+    "tag": "NEV_ID_FPadExtX4_4",
+    "hash": "ade69c83bfed3be1b02df95686aada736e7c040d5126bbb780e01f6a69ca9905"
+  }
+}

@@ -32,15 +32,22 @@ if os.getenv("NEV_QUAY") == "1":
 if stage:
     assert sector == "infill" and stage in ("A","BC","Z","L","T","P","V","W","S","X")
     root = root.parents[1] / "Continuous" / stage / "Build"
+districts = os.getenv("NEV_DISTRICT_LINKS") == "1"
+if districts:
+    assert stage == "X"
+    root = root.parents[2] / "Districts/Build"
 manifest = json.loads((root / "manifest.json").read_text())
 if os.getenv("NEV_QUAY") == "1":
     assert set(manifest["assets"]) == {"FPadMil"}
 if stage:
     import sys
-    sys.path.insert(0,str(root.parents[3]/"Scripts/Petrograd/Nevsky"))
+    sys.path.insert(0,str(root.parents[2 if districts else 3]/"Scripts/Petrograd/Nevsky"))
     from continuous_install import expected_keys
     from cluster_meshes import defer_field, finish_import, full_detail
-    assert manifest["assets"].keys()==expected_keys(stage)
+    if districts:
+        assert manifest["assets"].keys() <= expected_keys(stage)
+    else:
+        assert manifest["assets"].keys()==expected_keys(stage)
 defer_initial_field = stage in ("T", "P", "V", "W", "S", "X") and bool(u.get_editor_subsystem(u.StaticMeshEditorSubsystem))
 if stage in ("P", "V", "W", "S", "X"):
     assert defer_initial_field, "Run this batch in the editor with StaticMeshEditorSubsystem"

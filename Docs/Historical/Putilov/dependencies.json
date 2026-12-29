@@ -1,0 +1,1091 @@
+{
+  "/Game/Characters/Petrograd1917/Cycles/A_P03_Brisk": [
+    "/Game/Characters/Petrograd1917/P03/SK_Street_P03_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/Cycles/A_P09_Matron": [
+    "/Game/Characters/Petrograd1917/P09/SK_Street_P09_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/Cycles/A_P10_Patrol": [
+    "/Game/Characters/Petrograd1917/P10/SK_Street_P10_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/Cycles/A_P12_Leisure": [
+    "/Game/Characters/Petrograd1917/P12/SK_Street_P12_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/Cycles/A_P15_Brisk": [
+    "/Game/Characters/Petrograd1917/P15/SK_Street_P15_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/Cycles/A_P22_Leisure": [
+    "/Game/Characters/Petrograd1917/P22/SK_Street_P22_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/M_StreetCloth": [
+    "/Game/Characters/Petrograd1917/P00/T_P00_D",
+    "/Game/Characters/Petrograd1917/P00/T_P00_M",
+    "/Game/Characters/Petrograd1917/P00/T_P00_N"
+  ],
+  "/Game/Characters/Petrograd1917/P00/T_P00_D": [],
+  "/Game/Characters/Petrograd1917/P00/T_P00_M": [],
+  "/Game/Characters/Petrograd1917/P00/T_P00_N": [],
+  "/Game/Characters/Petrograd1917/P03/MI_P03": [
+    "/Game/Characters/Petrograd1917/M_StreetCloth",
+    "/Game/Characters/Petrograd1917/P03/T_P03_D",
+    "/Game/Characters/Petrograd1917/P03/T_P03_M",
+    "/Game/Characters/Petrograd1917/P03/T_P03_N"
+  ],
+  "/Game/Characters/Petrograd1917/P03/SK_Street_P03": [
+    "/Game/Characters/Petrograd1917/P03/MI_P03",
+    "/Game/Characters/Petrograd1917/P03/SK_Street_P03_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/P03/SK_Street_P03_Skeleton": [],
+  "/Game/Characters/Petrograd1917/P03/T_P03_D": [],
+  "/Game/Characters/Petrograd1917/P03/T_P03_M": [],
+  "/Game/Characters/Petrograd1917/P03/T_P03_N": [],
+  "/Game/Characters/Petrograd1917/P09/MI_P09": [
+    "/Game/Characters/Petrograd1917/M_StreetCloth",
+    "/Game/Characters/Petrograd1917/P09/T_P09_D",
+    "/Game/Characters/Petrograd1917/P09/T_P09_M",
+    "/Game/Characters/Petrograd1917/P09/T_P09_N"
+  ],
+  "/Game/Characters/Petrograd1917/P09/SK_Street_P09": [
+    "/Game/Characters/Petrograd1917/P09/MI_P09",
+    "/Game/Characters/Petrograd1917/P09/SK_Street_P09_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/P09/SK_Street_P09_Skeleton": [],
+  "/Game/Characters/Petrograd1917/P09/T_P09_D": [],
+  "/Game/Characters/Petrograd1917/P09/T_P09_M": [],
+  "/Game/Characters/Petrograd1917/P09/T_P09_N": [],
+  "/Game/Characters/Petrograd1917/P10/MI_P10": [
+    "/Game/Characters/Petrograd1917/M_StreetCloth",
+    "/Game/Characters/Petrograd1917/P10/T_P10_D",
+    "/Game/Characters/Petrograd1917/P10/T_P10_M",
+    "/Game/Characters/Petrograd1917/P10/T_P10_N"
+  ],
+  "/Game/Characters/Petrograd1917/P10/SK_Street_P10": [
+    "/Game/Characters/Petrograd1917/P10/MI_P10",
+    "/Game/Characters/Petrograd1917/P10/SK_Street_P10_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/P10/SK_Street_P10_Skeleton": [],
+  "/Game/Characters/Petrograd1917/P10/T_P10_D": [],
+  "/Game/Characters/Petrograd1917/P10/T_P10_M": [],
+  "/Game/Characters/Petrograd1917/P10/T_P10_N": [],
+  "/Game/Characters/Petrograd1917/P12/MI_P12": [
+    "/Game/Characters/Petrograd1917/M_StreetCloth",
+    "/Game/Characters/Petrograd1917/P12/T_P12_D",
+    "/Game/Characters/Petrograd1917/P12/T_P12_M",
+    "/Game/Characters/Petrograd1917/P12/T_P12_N"
+  ],
+  "/Game/Characters/Petrograd1917/P12/SK_Street_P12": [
+    "/Game/Characters/Petrograd1917/P12/MI_P12",
+    "/Game/Characters/Petrograd1917/P12/SK_Street_P12_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/P12/SK_Street_P12_Skeleton": [],
+  "/Game/Characters/Petrograd1917/P12/T_P12_D": [],
+  "/Game/Characters/Petrograd1917/P12/T_P12_M": [],
+  "/Game/Characters/Petrograd1917/P12/T_P12_N": [],
+  "/Game/Characters/Petrograd1917/P15/MI_P15": [
+    "/Game/Characters/Petrograd1917/M_StreetCloth",
+    "/Game/Characters/Petrograd1917/P15/T_P15_D",
+    "/Game/Characters/Petrograd1917/P15/T_P15_M",
+    "/Game/Characters/Petrograd1917/P15/T_P15_N"
+  ],
+  "/Game/Characters/Petrograd1917/P15/SK_Street_P15": [
+    "/Game/Characters/Petrograd1917/P15/MI_P15",
+    "/Game/Characters/Petrograd1917/P15/SK_Street_P15_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/P15/SK_Street_P15_Skeleton": [],
+  "/Game/Characters/Petrograd1917/P15/T_P15_D": [],
+  "/Game/Characters/Petrograd1917/P15/T_P15_M": [],
+  "/Game/Characters/Petrograd1917/P15/T_P15_N": [],
+  "/Game/Characters/Petrograd1917/P22/MI_P22": [
+    "/Game/Characters/Petrograd1917/M_StreetCloth",
+    "/Game/Characters/Petrograd1917/P22/T_P22_D",
+    "/Game/Characters/Petrograd1917/P22/T_P22_M",
+    "/Game/Characters/Petrograd1917/P22/T_P22_N"
+  ],
+  "/Game/Characters/Petrograd1917/P22/SK_Street_P22": [
+    "/Game/Characters/Petrograd1917/P22/MI_P22",
+    "/Game/Characters/Petrograd1917/P22/SK_Street_P22_Skeleton"
+  ],
+  "/Game/Characters/Petrograd1917/P22/SK_Street_P22_Skeleton": [],
+  "/Game/Characters/Petrograd1917/P22/T_P22_D": [],
+  "/Game/Characters/Petrograd1917/P22/T_P22_M": [],
+  "/Game/Characters/Petrograd1917/P22/T_P22_N": [],
+  "/Game/Environment/Nevsky/BP_NevskyInstances": [],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Cobbles": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Painted": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Rails": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM"
+  ],
+  "/Game/Environment/PalaceArt/M_PA_Masonry": [
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/30c81a82a0a8db/SM_PF17_D_Seat": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/49c1f261293811/SM_PF17_D_Archive": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Painted",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Leather_60c7c839ac",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/598ec096a8a9ac/SM_PF17_D_Floors": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/aa580e4bddf688/SM_PF17_D_Office": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/ae29e3ce701e49/SM_PF17_D_Desk": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Painted",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Leather_60c7c839ac",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Oil_174ceee113"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/b5f73746bbd620/SM_PF17_D_Opening": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/d0d854c75c45ac/SM_PF17_D_Counter": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/dda409461aa612/SM_PF17_D_Pendant": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Painted",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Glow_bb32a867d4"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/f0b62b9448b7dc/SM_PF17_D_Stair": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/HLOD/Meshes/3072d5601c77c6/SM_PF17_Far_Industry": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/L_PF17_Admin_1917_R3": [
+    "/Game/Environment/Nevsky/BP_NevskyInstances",
+    "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/30c81a82a0a8db/SM_PF17_D_Seat",
+    "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/49c1f261293811/SM_PF17_D_Archive",
+    "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/598ec096a8a9ac/SM_PF17_D_Floors",
+    "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/aa580e4bddf688/SM_PF17_D_Office",
+    "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/ae29e3ce701e49/SM_PF17_D_Desk",
+    "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/b5f73746bbd620/SM_PF17_D_Opening",
+    "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/d0d854c75c45ac/SM_PF17_D_Counter",
+    "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/dda409461aa612/SM_PF17_D_Pendant",
+    "/Game/Environment/PalaceArt/Putilov/Admin/Meshes/f0b62b9448b7dc/SM_PF17_D_Stair"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/L_PF17_Effects_1917": [
+    "/Game/Environment/Nevsky/BP_NevskyInstances",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/a7882be914889a/SM_PF17_I_Sparks",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/4700d36ee54f48/SM_PF17_Steam",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/c2fe9a1bad6149/SM_PF17_Smoke"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/L_PF17_HLOD_1917": [
+    "/Game/Environment/PalaceArt/Putilov/HLOD/Meshes/3072d5601c77c6/SM_PF17_Far_Industry"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/L_PF17_Motion_1917": [
+    "/Game/Environment/Nevsky/BP_NevskyInstances",
+    "/Game/Environment/PalaceArt/Putilov/Motion/LS_PF17_Motion_1917",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/064d58bff563da/SM_PF17_A_Ram",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/0fb7fe302379d5/SM_PF17_I_Belt",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/3d4c876d1531d1/SM_PF17_A_Chuck",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/6ce42ff1a771b4/SM_PF17_A_BridgeSmith",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/b0170cf3cd93d8/SM_PF17_A_Flywheel",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/d23c14ffbb1c18/SM_PF17_A_BridgeFoundry",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/e23273020bdf3e/SM_PF17_A_BridgeMachine",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/ecc47b5a7b8c84/SM_PF17_A_Crank"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/L_PF17_People_1917": [
+    "/Game/Characters/Petrograd1917/Cycles/A_P03_Brisk",
+    "/Game/Characters/Petrograd1917/Cycles/A_P09_Matron",
+    "/Game/Characters/Petrograd1917/Cycles/A_P10_Patrol",
+    "/Game/Characters/Petrograd1917/Cycles/A_P12_Leisure",
+    "/Game/Characters/Petrograd1917/Cycles/A_P15_Brisk",
+    "/Game/Characters/Petrograd1917/Cycles/A_P22_Leisure",
+    "/Game/Characters/Petrograd1917/P03/SK_Street_P03",
+    "/Game/Characters/Petrograd1917/P09/SK_Street_P09",
+    "/Game/Characters/Petrograd1917/P10/SK_Street_P10",
+    "/Game/Characters/Petrograd1917/P12/SK_Street_P12",
+    "/Game/Characters/Petrograd1917/P15/SK_Street_P15",
+    "/Game/Characters/Petrograd1917/P22/SK_Street_P22"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/L_PF17_Settlement_1917": [
+    "/Game/Environment/Nevsky/BP_NevskyInstances",
+    "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/04c69ca1afb87c/SM_PF17_W_Pale",
+    "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/14576ca16a8f98/SM_PF17_W_LeanTo",
+    "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/174abf777b9f38/SM_PF17_W_Counter",
+    "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/311f5e3287ca51/SM_PF17_W_House2",
+    "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/71c7baecfe3487/SM_PF17_W_House3",
+    "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/ae0b4dc6deba4a/SM_PF17_W_Tavern",
+    "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/b313a5d70fad68/SM_PF17_W_Trades",
+    "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/c530dceceba485/SM_PF17_W_Birch",
+    "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/d33955060593cd/SM_PF17_W_House1",
+    "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/fccb900d1c0bbc/SM_PF17_W_House0"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/L_PF17_Sheds_1917": [
+    "/Game/Environment/Nevsky/BP_NevskyInstances",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/0e7f3df29e3dbe/SM_PF17_RangeTool",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/0f78b745abb66f/SM_PF17_RangeTimber",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/172bf83594ce71/SM_PF17_RangePattern",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/2e6b60e0a4eacf/SM_PF17_RangeSpares",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/3747751df55635/SM_PF17_Chimney",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/54263ee6da07e5/SM_PF17_RangeFitting",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/561727da9a503e/SM_PF17_RangeRoll",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/5c140ac7f1ce89/SM_PF17_RangeRepair",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/6abbf4f031b321/SM_PF17_RangeBoilerWest",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/81bf36d4938cfe/SM_PF17_RangeBoiler",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/99b71ede2d2cb7/SM_PF17_RangeRepairWest",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/9f8fbbdb0ab638/SM_PF17_RangeDry",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/a3ad1230d4e1aa/SM_PF17_RangeWagon",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/a4eff9f7587ae3/SM_PF17_RangeStore",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/b03c827b59abb5/SM_PF17_RangeStorage",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/b8537a7f9ebbf7/SM_PF17_RangeCastStore",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/b8537a7f9ebbf7/SM_PF17_RangeShed",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/c61971ddce52b1/SM_PF17_RangeCoal",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/d9ac95ec6cb67a/SM_PF17_RangeDispatch",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/eae9f75f7e5b98/SM_PF17_RangeSteel",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/f241ae191cc64d/SM_PF17_Arcade",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/f781b6d26b3d6b/SM_PF17_RangeWarehouse",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/ff87688d593156/SM_PF17_CargoDoor"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/L_PF17_Shops_1917_R3": [
+    "/Game/Environment/Nevsky/BP_NevskyInstances",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/02e25fceb6efce/SM_PF17_I_Tools",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/2e86e73bd0004d/SM_PF17_I_Press",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/4b91a595216222/SM_PF17_I_Anvil",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/4cd8a0363fda00/SM_PF17_I_Bench",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/694f4655023f02/SM_PF17_I_Trussridge",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/76f4b2703fc589/SM_PF17_I_Cupola",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/78bcc35cbcebc8/SM_PF17_I_Ladle",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/78d7bb4469b11b/SM_PF17_I_Pendant",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/79e601147966d4/SM_PF17_I_Trussbow",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/a6858524a1d3b0/SM_PF17_I_Trusslantern",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/b7b4ad20415b4e/SM_PF17_I_Drill",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/ba283d0461c77f/SM_PF17_I_Hearth",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/dee53ec0a0a6c6/SM_PF17_I_Lathe",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/e34dbed4c60a56/SM_PF17_I_Shaft",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/e986beaeb94f13/SM_PF17_I_Stock",
+    "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/f4518606a12b0a/SM_PF17_I_Engine"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/L_PF17_Winter_1917_R3": [
+    "/Game/Environment/PalaceArt/Putilov/L_PF17_Admin_1917_R3",
+    "/Game/Environment/PalaceArt/Putilov/L_PF17_Effects_1917",
+    "/Game/Environment/PalaceArt/Putilov/L_PF17_HLOD_1917",
+    "/Game/Environment/PalaceArt/Putilov/L_PF17_Motion_1917",
+    "/Game/Environment/PalaceArt/Putilov/L_PF17_People_1917",
+    "/Game/Environment/PalaceArt/Putilov/L_PF17_Settlement_1917",
+    "/Game/Environment/PalaceArt/Putilov/L_PF17_Sheds_1917",
+    "/Game/Environment/PalaceArt/Putilov/L_PF17_Shops_1917_R3",
+    "/Game/Environment/PalaceArt/Putilov/L_PF17_Works_1917_R2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/L_PF17_Works_1917_R2": [
+    "/Game/Environment/Nevsky/BP_NevskyInstances",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/040e73f4b7be39/SM_PF17_Portalbow",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/06b68507be6142/SM_PF17_StockIron",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/0b4c3e935026ab/SM_PF17_DeckFoundry",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/10ea2d5767d79e/SM_PF17_Snow",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/30cfb62c8f0a37/SM_PF17_Vaultridge",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/37a82d10cd987d/SM_PF17_Entrance",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/42b6cd0527d7df/SM_PF17_Clockhouse",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/4339c331ead23b/SM_PF17_DeckMachine",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/60c643b7d34d4a/SM_PF17_Drive",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/6217cfcdaa9a25/SM_PF17_Crate",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/78284f965d41de/SM_PF17_Vaultbow",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/842ae1ea9b8ef6/SM_PF17_Vaultlantern",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/941856efffee4d/SM_PF17_Cask",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/99e9bca47d1daf/SM_PF17_MetalPost",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/9b3935e37a325b/SM_PF17_YardLamp",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/a37544e8ab8377/SM_PF17_Portalridge",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/a92f9568dd6763/SM_PF17_Channel",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/aa3ab9ed38098e/SM_PF17_Portallantern",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/ae65ea35aaea95/SM_PF17_Keeper",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/afc254b09b79b5/SM_PF17_Coal",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/bf625967c08e26/SM_PF17_Office",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/cf49cc1395deaa/SM_PF17_Track",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/d0dcc29dfa2307/SM_PF17_Stockade",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/de0cd6c32c5c73/SM_PF17_Cart",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/e5fc6034c6c084/SM_PF17_Drift",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/e98bad74d04d8c/SM_PF17_Bay",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/ecaa596c4ef8f9/SM_PF17_Wagon",
+    "/Game/Environment/PalaceArt/Putilov/Works/Meshes/fee5f08cbb24cf/SM_PF17_DeckSmith"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Dirt_e44e26b16e": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Grime_94cbb29434": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Ice_ccad3583c7": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Leather_60c7c839ac": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Oil_174ceee113": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2": [
+    "/Game/Environment/PalaceArt/M_PA_Masonry",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_C",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_N",
+    "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_ORM"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Fume_b75a69ade3": [],
+  "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Glow_bb32a867d4": [],
+  "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Hot_6ce9d5e7e3": [],
+  "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Mist_9532c3d241": [],
+  "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Spark_49b03bccdc": [],
+  "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Strap_dd2d978a9b": [],
+  "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Window_f80950ccd0": [],
+  "/Game/Environment/PalaceArt/Putilov/Motion/LS_PF17_Motion_1917": [
+    "/Game/Environment/PalaceArt/Putilov/L_PF17_Motion_1917"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/04c69ca1afb87c/SM_PF17_W_Pale": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/14576ca16a8f98/SM_PF17_W_LeanTo": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/174abf777b9f38/SM_PF17_W_Counter": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/311f5e3287ca51/SM_PF17_W_House2": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/71c7baecfe3487/SM_PF17_W_House3": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/ae0b4dc6deba4a/SM_PF17_W_Tavern": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/b313a5d70fad68/SM_PF17_W_Trades": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Painted",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/c530dceceba485/SM_PF17_W_Birch": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/d33955060593cd/SM_PF17_W_House1": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Board_ae9c35d22d",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Settlement/Meshes/fccb900d1c0bbc/SM_PF17_W_House0": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/02e25fceb6efce/SM_PF17_I_Tools": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/064d58bff563da/SM_PF17_A_Ram": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/0fb7fe302379d5/SM_PF17_I_Belt": [
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Strap_dd2d978a9b"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/2e86e73bd0004d/SM_PF17_I_Press": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/3d4c876d1531d1/SM_PF17_A_Chuck": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/4b91a595216222/SM_PF17_I_Anvil": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/4cd8a0363fda00/SM_PF17_I_Bench": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/694f4655023f02/SM_PF17_I_Trussridge": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/6ce42ff1a771b4/SM_PF17_A_BridgeSmith": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/76f4b2703fc589/SM_PF17_I_Cupola": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Hot_6ce9d5e7e3"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/78bcc35cbcebc8/SM_PF17_I_Ladle": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Hot_6ce9d5e7e3"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/78d7bb4469b11b/SM_PF17_I_Pendant": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Painted",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Glow_bb32a867d4"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/79e601147966d4/SM_PF17_I_Trussbow": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/a6858524a1d3b0/SM_PF17_I_Trusslantern": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/a7882be914889a/SM_PF17_I_Sparks": [
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Spark_49b03bccdc"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/b0170cf3cd93d8/SM_PF17_A_Flywheel": [
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/b7b4ad20415b4e/SM_PF17_I_Drill": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/ba283d0461c77f/SM_PF17_I_Hearth": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Hot_6ce9d5e7e3"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/d23c14ffbb1c18/SM_PF17_A_BridgeFoundry": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/dee53ec0a0a6c6/SM_PF17_I_Lathe": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Painted",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/e23273020bdf3e/SM_PF17_A_BridgeMachine": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/e34dbed4c60a56/SM_PF17_I_Shaft": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/e986beaeb94f13/SM_PF17_I_Stock": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/ecc47b5a7b8c84/SM_PF17_A_Crank": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/f4518606a12b0a/SM_PF17_I_Engine": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Bronze",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/040e73f4b7be39/SM_PF17_Portalbow": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Window_f80950ccd0"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/06b68507be6142/SM_PF17_StockIron": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/0b4c3e935026ab/SM_PF17_DeckFoundry": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Oil_174ceee113"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/0e7f3df29e3dbe/SM_PF17_RangeTool": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/0f78b745abb66f/SM_PF17_RangeTimber": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/10ea2d5767d79e/SM_PF17_Snow": [
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/172bf83594ce71/SM_PF17_RangePattern": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/2e6b60e0a4eacf/SM_PF17_RangeSpares": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/30cfb62c8f0a37/SM_PF17_Vaultridge": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/3747751df55635/SM_PF17_Chimney": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Oil_174ceee113",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/37a82d10cd987d/SM_PF17_Entrance": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Painted",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/42b6cd0527d7df/SM_PF17_Clockhouse": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/4339c331ead23b/SM_PF17_DeckMachine": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Oil_174ceee113"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/4700d36ee54f48/SM_PF17_Steam": [
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Mist_9532c3d241"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/54263ee6da07e5/SM_PF17_RangeFitting": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/561727da9a503e/SM_PF17_RangeRoll": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/5c140ac7f1ce89/SM_PF17_RangeRepair": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/60c643b7d34d4a/SM_PF17_Drive": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Cobbles",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Dirt_e44e26b16e",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Grime_94cbb29434",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/6217cfcdaa9a25/SM_PF17_Crate": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/6abbf4f031b321/SM_PF17_RangeBoilerWest": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/78284f965d41de/SM_PF17_Vaultbow": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/81bf36d4938cfe/SM_PF17_RangeBoiler": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/842ae1ea9b8ef6/SM_PF17_Vaultlantern": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Window_f80950ccd0"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/941856efffee4d/SM_PF17_Cask": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/99b71ede2d2cb7/SM_PF17_RangeRepairWest": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/99e9bca47d1daf/SM_PF17_MetalPost": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/9b3935e37a325b/SM_PF17_YardLamp": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Glow_bb32a867d4"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/9f8fbbdb0ab638/SM_PF17_RangeDry": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/a37544e8ab8377/SM_PF17_Portalridge": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Window_f80950ccd0"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/a3ad1230d4e1aa/SM_PF17_RangeWagon": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/a4eff9f7587ae3/SM_PF17_RangeStore": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/a92f9568dd6763/SM_PF17_Channel": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Grime_94cbb29434",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Ice_ccad3583c7",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/aa3ab9ed38098e/SM_PF17_Portallantern": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Window_f80950ccd0"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/ae65ea35aaea95/SM_PF17_Keeper": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/afc254b09b79b5/SM_PF17_Coal": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Oil_174ceee113"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/b03c827b59abb5/SM_PF17_RangeStorage": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/b8537a7f9ebbf7/SM_PF17_RangeCastStore": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/b8537a7f9ebbf7/SM_PF17_RangeShed": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/bf625967c08e26/SM_PF17_Office": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/c2fe9a1bad6149/SM_PF17_Smoke": [
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Fume_b75a69ade3"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/c61971ddce52b1/SM_PF17_RangeCoal": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/cf49cc1395deaa/SM_PF17_Track": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Rails",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/d0dcc29dfa2307/SM_PF17_Stockade": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/d9ac95ec6cb67a/SM_PF17_RangeDispatch": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/de0cd6c32c5c73/SM_PF17_Cart": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/e5fc6034c6c084/SM_PF17_Drift": [
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/e98bad74d04d8c/SM_PF17_Bay": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2",
+    "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Window_f80950ccd0"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/eae9f75f7e5b98/SM_PF17_RangeSteel": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/ecaa596c4ef8f9/SM_PF17_Wagon": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Pine_5f93bbc5fc"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/f241ae191cc64d/SM_PF17_Arcade": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/f781b6d26b3d6b/SM_PF17_RangeWarehouse": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/fee5f08cbb24cf/SM_PF17_DeckSmith": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Mortar_57f228d9f8",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Oil_174ceee113"
+  ],
+  "/Game/Environment/PalaceArt/Putilov/Works/Meshes/ff87688d593156/SM_PF17_CargoDoor": [
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+    "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood",
+    "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+  ],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Cast_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_Folds_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_cobblestone_02_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_ORM": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_C": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_N": [],
+  "/Game/Environment/PalaceArt/Tiles/T_PA_park_dirt_ORM": []
+}

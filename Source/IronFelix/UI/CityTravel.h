@@ -17,6 +17,7 @@ public:
 	virtual const UObject* GetStreamingSourceOwner() const override;
 	enum class EResult { Waiting, Moved, Failed };
 	EResult Poll(FString& Message);
+	bool UpdateStreaming() const;
 
 private:
 	struct FSite { FVector2D Point; FRotator Rotation; double Distance; };
@@ -27,6 +28,7 @@ private:
 	TArray<FSite> Sites;
 	int32 Next=0, ReadyFrames=0;
 	double Started=0;
+	double VisibleAt=0;
 	bool Ground(const FVector& XY, FHitResult& Hit) const;
 	bool TrySite(const FSite& Candidate);
 	bool PlaceCar(ADriveableCar& Car, FVector Floor, FRotator Facing) const;

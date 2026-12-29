@@ -37,6 +37,7 @@ OUT = HERE.parents[2] / (
     )
 )
 extension = next((v.split("=")[1] for v in sys.argv if v.startswith("extend=")), None)
+districts = "district-links" in sys.argv
 quay_only = "quay-fix" in sys.argv
 if quay_only:
     assert infill and not extension
@@ -47,6 +48,9 @@ elif extension:
     OUT = HERE.parents[2] / "Saved/Continuous" / extension / "Build"
 elif castle and "preview" in sys.argv:
     OUT = OUT.parent / "Preview"
+if districts:
+    assert extension == "X" and infill
+    OUT = HERE.parents[2] / "Saved/Districts/Build"
 OUT.mkdir(exist_ok=True, parents=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 if castle:
@@ -280,7 +284,11 @@ def export(key, batch, origin):
     return info
 
 
-if quay_only:
+if districts:
+    sys.path.insert(0,str(HERE.parents[1] / "PalaceArt/Districts"))
+    from joins import generate
+    manifest = generate(export, roof, slab)
+elif quay_only:
     from infill import edge_pad, edge_support, point
     ring = edge_support()["FPadMil"]
     manifest = {"FPadMil": export("FPadMil", edge_pad("FPadMil", ring, slab), point(*ring[0]))}

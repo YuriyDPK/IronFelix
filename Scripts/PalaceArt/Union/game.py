@@ -7,12 +7,25 @@ src = Path(__file__).resolve().parent
 root = src.parents[2]
 sys.path[:0] = [str(src.parent / "City"), str(src.parent / "Ensemble")]
 from lease import lease
+from scheduling import options
 import benchmark as b
 
 folder = root / "Saved/CityUnion" / sys.argv[1]
 routes = json.loads((root / "Docs/Historical/Union/Deployment.json").read_text())[
     "plan"
 ]["routes"]
+trio = "--trio" in sys.argv
+shadows = "--shadows" in sys.argv
+assert not shadows or trio
+assert "--focus" not in sys.argv or shadows
+if trio:
+    folder = root / "Saved/Trio" / sys.argv[1]
+    routes = (
+        routes
+        | json.loads((root / "Docs/Historical/Trio/Site.json").read_text())["plan"][
+            "routes"
+        ]
+    )
 
 
 def motion(key, step=0, back=0, pitch=4):
@@ -22,6 +35,27 @@ def motion(key, step=0, back=0, pitch=4):
 
 
 def stations():
+    if trio:
+        routes["FromSquare"] = list(reversed(routes["KC17_north"]))
+        points = {
+            "Colonnade": motion("FromSquare", back=115, pitch=8),
+            "Temple": motion("SB17_Circuit", pitch=7),
+            "AxisGate": motion("SB17_GardenAxis", back=-1480),
+            "NorthGate": motion("SB17_GardenNorth"),
+            "Service": motion("MP17_Service", back=-750),
+            "Footbridge": motion("MP17_Bridge", step=6),
+            "Portico": motion("MP17_Portico", pitch=8),
+        }
+        if shadows:
+            if "--focus" in sys.argv:
+                # Approach the same stairs, pass through the new proxy's source
+                # street, then force the previous hall-to-assembly transition.
+                points = {
+                    "Colonnade": points["Colonnade"],
+                    "Stroganov": motion("STG17_axis", back=135, pitch=11),
+                }
+            points.update(Hall=motion("TP17_Enfilade"), Duma=motion("TP17_Rake"))
+        return points
     if "--hall" in sys.argv:
         return {
             "Hall": motion("TP17_Enfilade"),
@@ -59,6 +93,8 @@ def capture():
             "Assembly": view(0, -69, 5.452, -5, -90),
             "Tribune": view(-5, -87, 3.247, 6, 64.8),
         }
+    if trio:
+        looks = {}
     cmds = []
     shots = []
     frame = 105
@@ -76,6 +112,7 @@ def capture():
         if (
             name in ("Peter", "Duma", "Tauride", "Singer", "Anichkov", "Stroganov")
             or "--hall" in sys.argv
+            or name in ("AxisGate", "Service", "Colonnade")
         ):
             steps[225] = "shot"
             shots.append(name)
@@ -103,7 +140,13 @@ def capture():
                 "-UseFixedTimeStep",
                 "-FPS=20",
                 "-NoCityUI",
-                "-ExecCmds=r.VolumetricCloud.ViewRaySampleMaxCount 48,r.VolumetricCloud.Shadow.ViewRaySampleMaxCount 6",
+                *options(sys.argv),
+                "-ExecCmds=r.VolumetricCloud.ViewRaySampleMaxCount 48,r.VolumetricCloud.Shadow.ViewRaySampleMaxCount 6"
+                + (
+                    ",r.Shadow.Virtual.NonNanite.NumPageAreaDiagSlots -1,r.Shadow.Virtual.NonNanite.LargeInstancePageAreaThreshold 32"
+                    if shadows and "--no-area-diag" not in sys.argv
+                    else ""
+                ),
             ],
             cold_cache=True,
         )
@@ -126,8 +169,13 @@ def check():
             )
         ]
         moved = round(math.dist(pts[0][:2], pts[-1][:2]), 1) if len(pts) == 2 else 0
+        rise = pts[-1][2] - pts[0][2] if moved else 0
         data[key] = dict(
-            ok=modes == ["MOVE_Walking"] and moved > 35 and min(p[2] for p in pts) > 50,
+            ok=modes == ["MOVE_Walking"]
+            and moved > (390 if trio else 35)
+            and min(p[2] for p in pts) > 50
+            and (key not in ("Portico", "Colonnade") or rise > 85),
+            rise=round(rise, 1),
             modes=modes,
             cm=moved,
             points=pts,
@@ -135,6 +183,8 @@ def check():
         print(key, modes, moved)
     (folder / "walk.json").write_text(json.dumps(data, indent=1))
     assert len(data) == len(stations()) and all(v["ok"] for v in data.values())
+    if shadows:
+        assert "[VSM]" not in text, "VSM warning during camera cuts"
 
 
 if __name__ == "__main__":

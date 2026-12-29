@@ -1,0 +1,46 @@
+{
+ "Victoria": {
+  "id": "F3D4400D084EA51312951FB3B0FD3052",
+  "key": "Ride_ba9a48ead1b23a",
+  "meters": 281.64,
+  "start": [
+   4976.1,
+   -19683.1,
+   6.1
+  ],
+  "driver": "P03"
+ },
+ "Dray": {
+  "id": "E31BB289384CD4369A2526A6D192F2B0",
+  "key": "Ride_51c10698420ef8",
+  "meters": 159.83,
+  "start": [
+   10053.1,
+   -18055.4,
+   6.1
+  ],
+  "driver": "P07"
+ },
+ "Delivery": {
+  "id": "69DFE18E544F42CB1F47E285D97E181F",
+  "key": "Ride_40e0f9e00b6ff5",
+  "meters": 281.64,
+  "start": [
+   3151.6,
+   -15056.7,
+   6.1
+  ],
+  "driver": "P15"
+ },
+ "Tourer": {
+  "id": "0B21184CE14A63D1245E00B6298B617F",
+  "key": "Ride_bb2fad96e5c9f3",
+  "meters": 206.71,
+  "start": [
+   35060.8,
+   1063.2,
+   0
+  ],
+  "driver": "P16"
+ }
+}

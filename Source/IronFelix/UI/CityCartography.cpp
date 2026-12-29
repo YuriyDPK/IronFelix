@@ -10,16 +10,25 @@ void UIronScreen::PaintMap(FCityDraw& D,bool Mini) const
 	const FVector2D Mid=Mini?FVector2D(159,D.H-157):FVector2D(Side*.5,D.H*.5);
 	const FVector2D Origin=Mini?UI->Position:M.Center;
 	const double Scale=Mini?Radius/UI->MiniRange:D.H*M.Zoom/M.Span;
-	auto Project=[&](FVector2D P){return Mid+(P-Origin).GetRotated(-Angle)*Scale;};
+	// One camera basis for the entire map, including the circular atlas crop.
+	double Sin,Cos;
+	FMath::SinCos(&Sin,&Cos,FMath::DegreesToRadians(Angle));
+	auto Project=[&](FVector2D P)
+	{
+		const auto V=P-Origin;
+		return Mid+FVector2D(V.X*Cos+V.Y*Sin,V.Y*Cos-V.X*Sin)*Scale;
+	};
 	auto Sample=[&](FVector2D P)->FPrintUV
 	{
-		return {P,FVector2D(.5,.5)+(Origin+(P-Mid).GetRotated(Angle)/Scale-M.Origin)/M.Span};
+		const auto V=P-Mid;
+		return {P,FVector2D(.5,.5)+(Origin+FVector2D(V.X*Cos-V.Y*Sin,V.Y*Cos+V.X*Sin)/Scale-M.Origin)/M.Span};
 	};
 	auto Inside=[&](FVector2D P)
 	{
 		return Mini?(P-Mid).Size()<Radius-9:P.X>=0 && P.X<Side && P.Y>=0 && P.Y<D.H;
 	};
 	TArray<FPrintUV> V;
+	V.Reserve(Mini?72:4);
 	if (Mini)
 	{
 		D.Dot(Mid,134,D.Ink.CopyWithNewOpacity(.91),72);
@@ -57,8 +66,10 @@ void UIronScreen::PaintMap(FCityDraw& D,bool Mini) const
 	for(int I=0;I<M.Points.Num() && Icons;++I)
 	{
 		const auto& Site=M.Points[I];
+		if(!Site.bLandmark) continue;
+		if(Mini && (Site.Pos-Origin).SizeSquared()>FMath::Square(UI->MiniRange)) continue;
 		const auto P=Project(Site.Pos);
-		if(!Site.bLandmark || !Inside(P))continue;
+		if(!Inside(P))continue;
 		const double R=Mini?5:M.Zoom<2?6:9;
 		D.Dot(P,R,M.Selection==I?D.Red:D.Ink);
 		D.Dot(P,R*.4,D.Paper);

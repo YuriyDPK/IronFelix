@@ -51,8 +51,6 @@ def per_run(folder):
         )[1]
     )
     states = [json.loads(l) for l in (folder / "load.jsonl").read_text().splitlines()]
-    last = states[-1]["elapsed"]
-
     def stamp(s):
         return datetime.datetime.strptime(s, "%Y.%m.%d-%H.%M.%S:%f")
 
@@ -62,14 +60,22 @@ def per_run(folder):
             r"^\[([^]]+)\].*CsvExecCommand : .*?\[Frame (\d+)\]", log, re.M
         )
     ]
-    epoch = stamp(re.search(r"^\[([^]]+)\].*CSV finalize time", log, re.M)[1])
+    # -ExitAfterCsvProfiling can spend tens of seconds in teardown. The
+    # final ps sample does not represent the end of the last recorded frame.
+    if "start_unix" in states[0]:
+        epoch = datetime.datetime.fromtimestamp(
+            states[0]["start_unix"], datetime.timezone.utc
+        ).replace(tzinfo=None)
+    else:
+        # Older captures only have a relative process clock.
+        epoch = stamp(re.search(r"^\[(\d{4}\.\d{2}\.\d{2}-[^]]+)\]", log, re.M)[1])
 
     def secs(i):
         t0, j = min(events, key=lambda e: abs(e[1] - i))
         duration = (
             sum(float(r["FrameTime"]) for r in rows[min(j, i) : max(j, i)]) / 1000
         )
-        return last + (t0 - epoch).total_seconds() + (-duration if j > i else duration)
+        return (t0 - epoch).total_seconds() + (-duration if j > i else duration)
 
     clean = []
     allrows = []
@@ -81,6 +87,8 @@ def per_run(folder):
         window = rows[off + 370 : off + 562]
         view = summarize(window)
         times = [secs(off + t) for t in (370, 562)]
+        cpu = [s["other_cpu"] for s in states if times[0] - 1 <= s["elapsed"] <= times[1] + 1]
+        view["background_cpu_pct_one_core"] = round(statistics.mean(cpu), 1) if cpu else None
         overlap = [
             s
             for s in states

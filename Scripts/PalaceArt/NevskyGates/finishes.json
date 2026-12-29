@@ -1,0 +1,22 @@
+{
+ "Plaster":["Rossi","a16852",0.79,0,0.27],
+ "Stucco":["WinterFrame","b67b61",0.78,0,0.21],
+ "Order":["Rossi","ae735a",0.77,0,0.24],
+ "Relief":["WinterFrame","b77f63",0.76,0,0.19],
+ "Granite":["Granite","795747",0.58,0,0.35],
+ "Plinth":["Granite","69594e",0.58,0,0.41],
+ "Sandstone":["OldLime","c0ab8b",0.81,0,0.25],
+ "Band":["Limestone","d4c19e",0.78,0,0.26],
+ "Gneiss":["Granite","887663",0.67,0,0.31],
+ "Porphyry":["Granite","85624f",0.6,0,0.38],
+ "Ironwork":["Iron","332f2c",0.53,0.57,0.22],
+ "Bronze":["Bronze","846747",0.46,0.65,0.24],
+ "Roof":["Roof","4c504f",0.62,0.38,0.33],
+ "Glazing":["Glass","33434e",0.23,0.10,0.045],
+ "Transom":["Glass","465461",0.25,0.14,0.08],
+ "Frame":["Painted","826e59",0.65,0,0.13],
+ "Oak":["Wood","493529",0.6,0,0.26],
+ "OakTrim":["Wood","654d39",0.52,0,0.29],
+ "Seal":["Iron","282725",0.8,0.1,0.05],
+ "Weathered":["OldLime","96624d",0.86,0,0.33]
+}

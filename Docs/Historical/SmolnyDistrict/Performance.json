@@ -1,0 +1,319 @@
+{
+  "build": {
+    "system": "macOS 26.6.2 (25G83), CPU: Apple M4, GPU: Apple M4",
+    "version": "5.9.0-61469031+++UE5+Release-5.9",
+    "import_sec": 492.86,
+    "rss_mib": 3109.3125,
+    "sha": "ed8523e60c46af428b10acb0168bef7ee096cddf0ce0a1e4fecba2f9023302bb",
+    "stage_sha": "14107d17fe33c44a716eaf6d01d2249881a741dd22befc2c6f857566044af785"
+  },
+  "runs": {
+    "Ground20261229171059W": {
+      "views": {
+        "Portico": {
+          "FrameTime": 12.667,
+          "GPUTime": 11.972,
+          "GameThreadTime": 1.902,
+          "RenderThreadTime": 12.66,
+          "PhysicalUsedMB": 6428.425,
+          "frames": 100,
+          "fps": 78.95,
+          "p95_ms": 16.986,
+          "over_budget_percent": 9.0,
+          "camera": "107677 446376 131 8 91.523 0",
+          "screen_sha256": "e506e05082c762b4f682919b02a3af567987bcc59d279c142ea972a5e97d8034"
+        },
+        "Cathedral": {
+          "FrameTime": 14.081,
+          "GPUTime": 13.55,
+          "GameThreadTime": 1.095,
+          "RenderThreadTime": 14.078,
+          "PhysicalUsedMB": 6533.4,
+          "frames": 100,
+          "fps": 71.02,
+          "p95_ms": 18.69,
+          "over_budget_percent": 37.0,
+          "camera": "136852 433198 131 17 91.260 0",
+          "screen_sha256": "670391eb569625dafee84315a60d8c5f085ec9d8600cbdf55996150e033928a7"
+        },
+        "Court": {
+          "FrameTime": 14.009,
+          "GPUTime": 13.453,
+          "GameThreadTime": 1.494,
+          "RenderThreadTime": 14.004,
+          "PhysicalUsedMB": 6517.413,
+          "frames": 100,
+          "fps": 71.38,
+          "p95_ms": 18.46,
+          "over_budget_percent": 33.0,
+          "camera": "140355 442177 130 19 140.205 0",
+          "screen_sha256": "72079c985904d539fb5ad0415fbbf7da01689737c18a5b6bb0367e9c3fa6cc8a"
+        }
+      },
+      "rss_peak_mib": 1811.03,
+      "overlap": [],
+      "elapsed": 81.46686005592346,
+      "warmup_frames": 600,
+      "pooled": {
+        "FrameTime": 13.585,
+        "GPUTime": 12.992,
+        "GameThreadTime": 1.497,
+        "RenderThreadTime": 13.581,
+        "PhysicalUsedMB": 6493.079,
+        "frames": 300,
+        "fps": 73.61,
+        "p95_ms": 18.432,
+        "over_budget_percent": 26.33
+      },
+      "csv_sha256": "5a961eeddd7d750ebc625c2784ffa07e0cadc82fd8d9212447e52061aace7ee5",
+      "log_sha256": "55b69a2593409d53a510a020f6374ec5b496567d7e609401d9858ed66b2b63dd",
+      "settings_sha256": "d098d086017e7428b940544a648e6a9be18dab6b713857b99b63f790458189f5",
+      "warnings_vsm": 0,
+      "error_lines": 0,
+      "distance_fields": 13
+    },
+    "Inside20261229171059W": {
+      "views": {
+        "Lobby": {
+          "FrameTime": 20.689,
+          "GPUTime": 14.846,
+          "GameThreadTime": 3.308,
+          "RenderThreadTime": 20.224,
+          "PhysicalUsedMB": 6390.272,
+          "frames": 100,
+          "fps": 48.33,
+          "p95_ms": 41.459,
+          "over_budget_percent": 46.0,
+          "camera": "107535 451726 268 3 87.280 0",
+          "screen_sha256": "3a6c3793d9d91000e095c9ee4b59a509ce2deaa6fe79ce3baec8cdea34052cbe"
+        },
+        "Assembly": {
+          "FrameTime": 16.884,
+          "GPUTime": 15.958,
+          "GameThreadTime": 2.693,
+          "RenderThreadTime": 16.874,
+          "PhysicalUsedMB": 6496.439,
+          "frames": 100,
+          "fps": 59.23,
+          "p95_ms": 21.459,
+          "over_budget_percent": 46.0,
+          "camera": "97670 451440 753 3 -88.459 0",
+          "screen_sha256": "e338eb65991fcfb6e1693c6fda73f2db9b9ca612352dd270a5a6ddb7a0bd28fd"
+        },
+        "Office": {
+          "FrameTime": 21.831,
+          "GPUTime": 15.128,
+          "GameThreadTime": 2.501,
+          "RenderThreadTime": 21.59,
+          "PhysicalUsedMB": 6482.894,
+          "frames": 100,
+          "fps": 45.81,
+          "p95_ms": 42.187,
+          "over_budget_percent": 51.0,
+          "camera": "117097 448073 1285 -5 -169.925 0",
+          "screen_sha256": "09fbca1bd4fd2ce0d1c752547815b116d688d7c57b9d8dff4bef53604b6b11e6"
+        }
+      },
+      "rss_peak_mib": 2091.09,
+      "overlap": [],
+      "elapsed": 66.65927505493164,
+      "warmup_frames": 600,
+      "pooled": {
+        "FrameTime": 19.801,
+        "GPUTime": 15.311,
+        "GameThreadTime": 2.834,
+        "RenderThreadTime": 19.563,
+        "PhysicalUsedMB": 6456.535,
+        "frames": 300,
+        "fps": 50.5,
+        "p95_ms": 37.083,
+        "over_budget_percent": 47.67
+      },
+      "csv_sha256": "264f336deda7bab4b681808c3403969c6e75883dae585fc599b8aa23b4416d88",
+      "log_sha256": "ad5afeeaa964b5a4ac547f0eeabc7a574624fc292ab6350ccda53181e9a93070",
+      "settings_sha256": "d098d086017e7428b940544a648e6a9be18dab6b713857b99b63f790458189f5",
+      "warnings_vsm": 0,
+      "error_lines": 0,
+      "distance_fields": 5
+    },
+    "Views20261229171059W": {
+      "views": {
+        "Avenue": {
+          "FrameTime": 15.273,
+          "GPUTime": 13.673,
+          "GameThreadTime": 2.685,
+          "RenderThreadTime": 15.238,
+          "PhysicalUsedMB": 6327.054,
+          "frames": 100,
+          "fps": 65.48,
+          "p95_ms": 21.392,
+          "over_budget_percent": 28.0,
+          "camera": "108660 439500 210 5 95.885 0",
+          "screen_sha256": "a281c76ebf12c7b7f811046b1dbb4487d625c636a02965de9fc91a5dd9466cc8"
+        },
+        "Bird": {
+          "FrameTime": 21.136,
+          "GPUTime": 14.258,
+          "GameThreadTime": 3.255,
+          "RenderThreadTime": 19.828,
+          "PhysicalUsedMB": 6345.582,
+          "frames": 100,
+          "fps": 47.31,
+          "p95_ms": 44.497,
+          "over_budget_percent": 47.0,
+          "camera": "122044 406444 46800 -48 91.523 0",
+          "screen_sha256": "ee045c0ba79eee5a77a5fc22013f85e94c50854f8e4d57779cbc0fd77cc29d78"
+        },
+        "Towers": {
+          "FrameTime": 25.785,
+          "GPUTime": 17.56,
+          "GameThreadTime": 2.88,
+          "RenderThreadTime": 23.099,
+          "PhysicalUsedMB": 6370.101,
+          "frames": 100,
+          "fps": 38.78,
+          "p95_ms": 43.12,
+          "over_budget_percent": 72.0,
+          "camera": "143421 434643 4700 -4 120.274 0",
+          "screen_sha256": "b3b0c745c0ee1129603ce24f8f073886dd64bde54d5de5263db4c555730cfbce"
+        }
+      },
+      "rss_peak_mib": 2105.47,
+      "overlap": [],
+      "elapsed": 48.18395686149597,
+      "warmup_frames": 600,
+      "pooled": {
+        "FrameTime": 20.731,
+        "GPUTime": 15.163,
+        "GameThreadTime": 2.94,
+        "RenderThreadTime": 19.388,
+        "PhysicalUsedMB": 6347.579,
+        "frames": 300,
+        "fps": 48.24,
+        "p95_ms": 41.972,
+        "over_budget_percent": 49.0
+      },
+      "csv_sha256": "9001ea78328e7564f850b0beb6131d3302ac7e23c5d82ea2863c5f0def307ca6",
+      "log_sha256": "e7365a512378921299e0ccb545f5fd4220a4365bd79f2e8214792320383be1da",
+      "settings_sha256": "d098d086017e7428b940544a648e6a9be18dab6b713857b99b63f790458189f5",
+      "warnings_vsm": 0,
+      "error_lines": 0,
+      "distance_fields": 0
+    },
+    "Rooms20261229171059W": {
+      "views": {
+        "Cabinet": {
+          "FrameTime": 33.836,
+          "GPUTime": 25.215,
+          "GameThreadTime": 4.694,
+          "RenderThreadTime": 34.427,
+          "PhysicalUsedMB": 6369.505,
+          "frames": 100,
+          "fps": 29.55,
+          "p95_ms": 107.493,
+          "over_budget_percent": 64.0,
+          "camera": "117009 448120 1296 -7 -153.842 0",
+          "screen_sha256": "77870ea96e68850da5108dbb2590b02eea23cebd3db9c4f1de352f1543fbb6ff"
+        },
+        "Meeting": {
+          "FrameTime": 26.755,
+          "GPUTime": 17.118,
+          "GameThreadTime": 3.327,
+          "RenderThreadTime": 24.878,
+          "PhysicalUsedMB": 6333.575,
+          "frames": 100,
+          "fps": 37.38,
+          "p95_ms": 67.007,
+          "over_budget_percent": 73.0,
+          "camera": "117801 450496 1307 -10 -57.198 0",
+          "screen_sha256": "28ad8a4f09077ff2e4395556351e609a72daa6b688167b55e399b08bc5d60481"
+        },
+        "White": {
+          "FrameTime": 24.981,
+          "GPUTime": 16.791,
+          "GameThreadTime": 3.283,
+          "RenderThreadTime": 23.937,
+          "PhysicalUsedMB": 6375.215,
+          "frames": 100,
+          "fps": 40.03,
+          "p95_ms": 50.96,
+          "over_budget_percent": 67.0,
+          "camera": "97777 451467 753 6 -91.173 0",
+          "screen_sha256": "5bfecce887f97bda6871a64171bda1fbbc7e3bc461542a98966d3f256d37067e"
+        },
+        "Stairs": {
+          "FrameTime": 31.088,
+          "GPUTime": 15.783,
+          "GameThreadTime": 3.629,
+          "RenderThreadTime": 23.871,
+          "PhysicalUsedMB": 6372.734,
+          "frames": 100,
+          "fps": 32.17,
+          "p95_ms": 73.306,
+          "over_budget_percent": 52.0,
+          "camera": "107687 452417 288 10 96.166 0",
+          "screen_sha256": "e08c57e57e24927bf4c42fadc9b56e3ba21c3ff6e39f2fd169dec6cd69f383ec"
+        }
+      },
+      "rss_peak_mib": 1738.67,
+      "overlap": [],
+      "elapsed": 66.06866407394409,
+      "warmup_frames": 600,
+      "pooled": {
+        "FrameTime": 29.165,
+        "GPUTime": 18.727,
+        "GameThreadTime": 3.733,
+        "RenderThreadTime": 26.778,
+        "PhysicalUsedMB": 6362.758,
+        "frames": 400,
+        "fps": 34.29,
+        "p95_ms": 66.013,
+        "over_budget_percent": 64.0
+      },
+      "csv_sha256": "c1b1333dd83389361c37114b292f14a05b126b4507690004d332aa505c03978d",
+      "log_sha256": "382341cd32dfaff074db9384e96c80be56d42619566821f99fcd8e73697d11a0",
+      "settings_sha256": "d098d086017e7428b940544a648e6a9be18dab6b713857b99b63f790458189f5",
+      "warnings_vsm": 0,
+      "error_lines": 0,
+      "distance_fields": 0
+    },
+    "Plan20261229171059W": {
+      "views": {
+        "Overview": {
+          "FrameTime": 42.557,
+          "GPUTime": 25.598,
+          "GameThreadTime": 4.218,
+          "RenderThreadTime": 34.533,
+          "PhysicalUsedMB": 6273.131,
+          "frames": 100,
+          "fps": 23.5,
+          "p95_ms": 131.428,
+          "over_budget_percent": 78.0,
+          "camera": "122467 435665 30700 -66 91.523 0",
+          "screen_sha256": "ca8aa3870274bee9a3c4acee178b1ff9e58f870fd55a6caedb16842c6c8de208"
+        }
+      },
+      "rss_peak_mib": 1629.39,
+      "overlap": [],
+      "elapsed": 101.73360419273376,
+      "warmup_frames": 600,
+      "pooled": {
+        "FrameTime": 42.557,
+        "GPUTime": 25.598,
+        "GameThreadTime": 4.218,
+        "RenderThreadTime": 34.533,
+        "PhysicalUsedMB": 6273.131,
+        "frames": 100,
+        "fps": 23.5,
+        "p95_ms": 131.428,
+        "over_budget_percent": 78.0
+      },
+      "csv_sha256": "b191ad9096c692b9a760e0cd36459729f240c24eee93b30ca28f58dae6ab86c8",
+      "log_sha256": "63d5de7ee639b490124ee19d818a29ae88ce005c552c05558ebf9b5b68174bb3",
+      "settings_sha256": "d098d086017e7428b940544a648e6a9be18dab6b713857b99b63f790458189f5",
+      "warnings_vsm": 0,
+      "error_lines": 0,
+      "distance_fields": 0
+    }
+  }
+}

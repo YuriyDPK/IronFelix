@@ -12,6 +12,8 @@ UCharacterLocomotionAnimInstance::UCharacterLocomotionAnimInstance()
 	ConstructorHelpers::FObjectFinder<UAnimSequence> Fall(TEXT("/Game/Characters/Dzerzhinsky/Animation/Street/A_Street_Fall"));
 	Landing = Land.Object;
 	Falling = Fall.Object;
+	static ConstructorHelpers::FObjectFinder<UAnimSequence> Obstacle(TEXT("/Game/Characters/Dzerzhinsky/Animations/Meshy_AI_The_Iron_Commissar_20261218_animated_mixamo_All_animationJump_Over_Obstacle_2"));
+	Vault = Obstacle.Object;
 }
 
 FAnimInstanceProxy* UCharacterLocomotionAnimInstance::CreateAnimInstanceProxy()

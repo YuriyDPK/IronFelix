@@ -1,4 +1,7 @@
 #include "CharacterLocomotionComponent.h"
+#include "../Combat/WeaponInventory.h"
+#include "../Combat/FelixWounds.h"
+#include "FelixTraversal.h"
 
 #include "Components/CapsuleComponent.h"
 #include "GameFramework/SpringArmComponent.h"
@@ -56,6 +59,9 @@ void UCharacterLocomotionComponent::EndPlay(const EEndPlayReason::Type EndPlayRe
 
 void UCharacterLocomotionComponent::OnControllerChanged(APawn* Pawn, AController* OldController, AController* NewController)
 {
+	if(auto* Travel=Pawn->FindComponentByClass<UFelixTraversal>()) Travel->Cancel();
+	if(auto* Wounds=Pawn->FindComponentByClass<UFelixWounds>()) Wounds->Interrupt();
+	if(auto* Equipment=Pawn->FindComponentByClass<UWeaponInventory>()) Equipment->Suspend();
 	GetWorld()->GetTimerManager().ClearTimer(BindInputTimer);
 	if (bFlight) { RestoreMovement(); }
 	CleanupInput();
@@ -75,6 +81,22 @@ void UCharacterLocomotionComponent::TryBindInput()
 	ULocalPlayer* LocalPlayer = Controller && Controller->IsLocalController() ? Controller->GetLocalPlayer() : nullptr;
 	UEnhancedInputLocalPlayerSubsystem* Subsystem = LocalPlayer ? LocalPlayer->GetSubsystem<UEnhancedInputLocalPlayerSubsystem>() : nullptr;
 	if (!Input || !Subsystem || !WalkToggleKey.IsValid() || !SprintKey.IsValid()) { return; }
+	auto* Equipment=Character->FindComponentByClass<UWeaponInventory>();
+	if (!Equipment)
+	{
+		Equipment=NewObject<UWeaponInventory>(Character);
+		Equipment->RegisterComponent();
+	}
+	if(!Character->FindComponentByClass<UFelixWounds>())
+		NewObject<UFelixWounds>(Character)->RegisterComponent();
+	auto* Travel=Character->FindComponentByClass<UFelixTraversal>();
+	if(!Travel)
+	{
+		Travel=NewObject<UFelixTraversal>(Character);
+		Travel->RegisterComponent();
+	}
+	Travel->Connect(Input);
+	Equipment->Connect(Input);
 
 	ToggleAction = NewObject<UInputAction>(this);
 	ToggleAction->ValueType = EInputActionValueType::Boolean;
@@ -82,6 +104,11 @@ void UCharacterLocomotionComponent::TryBindInput()
 	SprintAction->ValueType = EInputActionValueType::Boolean;
 	MappingContext = NewObject<UInputMappingContext>(this);
 	MappingContext->MapKey(ToggleAction, WalkToggleKey);
+	// The Blueprint keeps its normal jump action. Disable movement only for a verified vault.
+	VaultAction=NewObject<UInputAction>(this);
+	VaultAction->bConsumeInput=false;
+	MappingContext->MapKey(VaultAction,EKeys::SpaceBar);
+	VaultBinding=Input->BindAction(VaultAction,ETriggerEvent::Started,Travel,&UFelixTraversal::TryVault).GetHandle();
 	if (FlightKey.IsValid())
 	{
 		FlightAction = NewObject<UInputAction>(this);
@@ -105,6 +132,7 @@ void UCharacterLocomotionComponent::CleanupInput()
 {
 	if (UEnhancedInputComponent* Input = BoundInput.Get())
 	{
+		if (VaultAction) { Input->RemoveBindingByHandle(VaultBinding); }
 		if (FlightAction) { Input->RemoveBindingByHandle(FlightBinding); }
 		Input->RemoveBindingByHandle(ToggleBinding);
 		Input->RemoveBindingByHandle(SprintStartBinding);
@@ -116,7 +144,7 @@ void UCharacterLocomotionComponent::CleanupInput()
 		if (MappingContext) { Subsystem->RemoveMappingContext(MappingContext); }
 	}
 	BoundInput.Reset(); BoundSubsystem.Reset();
-	FlightAction = nullptr; ToggleAction = nullptr; SprintAction = nullptr; MappingContext = nullptr;
+	VaultAction = nullptr; FlightAction = nullptr; ToggleAction = nullptr; SprintAction = nullptr; MappingContext = nullptr;
 }
 
 void UCharacterLocomotionComponent::ToggleWalk() { bWalkingMode = !bWalkingMode; ApplyMovementMode(); }
@@ -129,7 +157,8 @@ void UCharacterLocomotionComponent::ApplyMovementMode()
 	{
 		if (UCharacterMovementComponent* Movement = Character->GetCharacterMovement())
 		{
-			Movement->MaxWalkSpeed = FMath::Max(1.0f, bSprinting ? SprintSpeed : (bWalkingMode ? WalkSpeed : RunSpeed));
+			const auto* Wounds=Character->FindComponentByClass<UFelixWounds>();
+			Movement->MaxWalkSpeed = (Wounds ? Wounds->Mobility() : 1.f)*FMath::Max(1.0f, bSprinting ? SprintSpeed : (bWalkingMode ? WalkSpeed : RunSpeed));
 		}
 	}
 }
@@ -145,6 +174,7 @@ void UCharacterLocomotionComponent::ToggleFlight()
 	if (!bFlight)
 	{
 		if ((!Move->IsMovingOnGround() && !Move->IsFalling()) || !Person->GetActorEnableCollision()) return;
+		if(auto* Equipment=Person->FindComponentByClass<UWeaponInventory>()) Equipment->Suspend();
 		SavedAcceleration = Move->MaxAcceleration;
 		SavedFlySpeed = Move->MaxFlySpeed;
 		if (auto* Arm = Person->FindComponentByClass<USpringArmComponent>())

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Невский и Дворцовая · Петроград, 1917</title>
+<style>
+*{box-sizing:border-box} body{background:#161c20;color:#ede9df;font:16px/1.5 system-ui;margin:auto;max-width:1260px;padding:20px 4vw 50px}
+h1,h2{font:normal clamp(27px,4vw,47px)/1.16 Georgia,serif;margin:12px 0 15px}
+h2{font-size:30px;margin-top:32px}
+header{display:flex;justify-content:space-between;align-items:center;color:#e4b489;font-size:12px;letter-spacing:1.6px;border-bottom:1px solid #67594a;padding-bottom:10px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0}
+button,a{color:inherit}button{padding:9px 13px;border:1px solid #536167;background:transparent;border-radius:4px;font:inherit;cursor:pointer}
+button:hover{border-color:#e4b489}button[aria-pressed=true]{background:#e4b489;border-color:#e4b489;color:#161c20}
+figure{margin:0}img{width:100%;display:block}figcaption,p{max-width:85ch;color:#c6c5bd;margin:9px 0}
+#frame{background:#12171b;aspect-ratio:5/3;object-fit:contain}
+#stage{position:relative}#two{position:absolute;inset:0;clip-path:inset(0 0 0 50%)}
+#bar{position:absolute;left:50%;height:100%;width:2px;top:0;background:#ffeacd}
+input{width:100%;margin:12px 0;accent-color:#e4b489}label{display:flex;justify-content:space-between;color:#e4b489}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{text-align:right;border-bottom:1px solid #39444a;padding:9px 12px;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}
+footer{padding-top:22px;display:flex;gap:20px;flex-wrap:wrap;color:#e4b489}
+</style>
+<header><span>IRONFELIX　/　NG17</span><span>ДЕКАБРЬ 1917</span></header>
+<h1>От Невского до Дворцовой</h1>
+<p>Три фасада в отдельном уровне UE 5.9. Перед зданиями оставлена тестовая плоскость. Дороги, соседние дома и памятники загружаются в городской карте.</p>
+<nav id="angles" aria-label="Ракурс"></nav>
+<figure><a id="open" href="UE_Approach.png"><img alt="" id="frame" src="UE_Approach.png"></a><figcaption id="caption"></figcaption></figure>
+<nav id="modes" aria-label="Тип кадра"></nav>
+<h2>Сохраняется ли цвет на расстоянии?</h2>
+<p>Сдвигайте границу двух кадров Unreal. Для сопоставления размеров фасада у дальней камеры сужено поле зрения. Кадр с более широким углом и игровой вид доступны выше.</p>
+<nav id="pairs" aria-label="Режим сравнения"></nav>
+<label for="cut"><span>83 м · Авто</span><span id="rhs">430 м · Авто</span></label>
+<div id="stage"><img src="UE_Guard.png" alt="Штаб с 83 м"><img id="two" src="UE_GuardFar.png" alt="Проверочный вид"><div id="bar"></div></div>
+<input type="range" min="0" max="100" value="50" id="cut" aria-label="Граница сравнения">
+<div class="scroll"><table><thead><tr><th>Фасад штаба</th><th>Поле зрения</th><th>Медиана RGB</th><th>Тёплые</th><th>Белые</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p>В четырёх верхних строках замер охватывает центральные 48 × 12 м фасада с окнами. В двух нижних строках измерен центр здания в кадрах игрового прогона без изменения объектива. Считаются тёплые пиксели с R − B ≥ 15 и светлые нейтральные с минимумом каналов 200 и разбросом меньше 15. Метод проверяет смену цвета в игре. Точная историческая краска неизвестна.</p>
+<h2>Игровой прогон на Apple M4</h2>
+<p id="info"></p>
+<div class="scroll"><table><thead><tr><th>Ракурс</th><th>Кадров</th><th>Медиана, мс</th><th>p95, мс</th></tr></thead><tbody id="bench"></tbody></table></div>
+<p>В каждом замере используется отдельный интервал после перемещения камеры. В стриминге всего города результат будет зависеть от окружения и HLOD.</p>
+<footer><a href="NG17.json">Манифест</a><a href="../../Docs/Historical/NevskyGates.md">Источники и протокол</a><a href="color.json">Замеры цвета</a></footer>
+<script>
+const data=/*DATA*/;
+const titles={Approach:"Начало Невского",Bank:"Частный банк",Society:"Невский, 2",Guard:"Штаб · 83 м",Portico:"Портал штаба",GuardFar:"Штаб · 430 м",GuardWide:"Широкий угол",GuardLOD3:"Последний LOD"};
+const captions={UE_:"UE 5.9 · Metal, фиксированная экспозиция",Game_:"Игровой кадр · UE 5.9, штатная камера тестового уровня","":"Blender · Cycles"};
+const $=id=>document.getElementById(id);
+function menu(id,items,selected,cb){
+ const el=$(id);el.replaceChildren();
+ for(const [key,name] of Object.entries(items)){
+  const b=document.createElement("button");b.textContent=name;b.setAttribute("aria-pressed",key===selected);
+  b.onclick=()=>cb(key);el.append(b)
+ }
+}
+function show(key,mode){
+ const opts=Object.fromEntries(Object.entries(captions).filter(([k])=>data.frames.includes(k+key)));
+ if(!(mode in opts))mode="UE_";
+ menu("angles",titles,key,k=>show(k,mode));menu("modes",opts,mode,m=>show(key,m));
+ $("frame").src=$("open").href=mode+key+".png";$("caption").textContent=$("frame").alt=titles[key]+" · "+opts[mode]
+}
+const pairs={GuardFar:"Удаление камеры",GuardLOD3:"Принудительный последний LOD"};
+function pair(k){
+ menu("pairs",pairs,k,pair);$("two").src="UE_"+k+".png";$("rhs").textContent=k==="GuardFar"?"430 м · Авто":"83 м · Последний LOD"
+}
+$("cut").oninput=e=>{const p=e.target.value+"%";$("bar").style.left=p;$("two").style.clipPath="inset(0 0 0 "+p+")"};
+function row(id,cols){const tr=$(id).insertRow();for(const s of cols)tr.insertCell().textContent=s}
+for(const [k,v] of Object.entries(data.color))row("metrics",[titles[k],v.hfov+"°",v.median_rgb.join(" / "),v.warm_pct+"%",v.white_pct+"%"]);
+for(const [k,v] of Object.entries(data.standalone))row("metrics",["Игра · "+v.distance_m+" м","Штатное",v.median_rgb.join(" / "),v.warm_pct+"%",v.white_pct+"%"]);
+for(const [k,v] of Object.entries(data.game))row("bench",[titles[k],v.n,v.median_ms.toFixed(2),v.p95_ms.toFixed(2)]);
+$("info").textContent=data.models+" мешей, "+data.actors+" акторов. Проверено "+data.sw+" перемещений капсулы. Количество треугольников от ближнего к дальнему уровню детализации — "+data.lod.join(" → ")+".";
+show("Approach","UE_");pair("GuardFar")
+</script>
+</html>

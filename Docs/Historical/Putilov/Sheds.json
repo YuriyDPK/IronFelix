@@ -1,0 +1,1152 @@
+{
+  "schema": "PF17.1",
+  "id": "PF17_Sheds",
+  "epoch": "1917-12",
+  "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Sheds_1917",
+  "requires": [
+    "Works"
+  ],
+  "preview_only": false,
+  "frame": "CI17.1",
+  "transform": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "reference_cm": [
+    -608968.74019,
+    -293765.44814,
+    0
+  ],
+  "yaw_deg": -65.28408750622125,
+  "bounds_cm": [
+    [
+      -601494.692,
+      -353748.671,
+      -15.7
+    ],
+    [
+      -548699.309,
+      -284489.005,
+      4446.5
+    ]
+  ],
+  "plot_corners_cm": [
+    [
+      -621808.1501,
+      -275676.79,
+      0
+    ],
+    [
+      -582086.80962,
+      -361974.03857,
+      0
+    ],
+    [
+      -537121.40115,
+      -341277.12958,
+      0
+    ],
+    [
+      -576842.74163,
+      -254979.88102,
+      0
+    ]
+  ],
+  "seams_cm": {
+    "MainGate": [
+      -600934.55792,
+      -291608.6182,
+      12.0
+    ],
+    "NorthGate": [
+      -589761.33522,
+      -286465.74991,
+      12.0
+    ],
+    "HwyN": [
+      -568390.19382,
+      -273343.60214,
+      12.0
+    ],
+    "HwyS": [
+      -612537.53981,
+      -295817.80615,
+      12.0
+    ],
+    "Junction": [
+      -608968.74019,
+      -293765.44814,
+      12.0
+    ],
+    "WestRoad": [
+      -588397.26701,
+      -338458.33898,
+      12.0
+    ],
+    "Machine": [
+      -597004.23581,
+      -300147.50385,
+      18.0
+    ],
+    "Smith": [
+      -589555.42067,
+      -296718.92499,
+      18.0
+    ],
+    "Foundry": [
+      -581492.37707,
+      -293668.13363,
+      18.0
+    ],
+    "CanalSouth": [
+      -573527.018,
+      -331063.36133,
+      12.0
+    ],
+    "CanalNorth": [
+      -564988.13235,
+      -327133.03922,
+      12.0
+    ]
+  },
+  "existing": "Existing.json#/blocks",
+  "replace_automatically": [],
+  "generator": {
+    "pf_common": "e0ae04c2443950741101675984d3c1512663e1452e7c764b080f2e1a4bbccb05",
+    "model": "566ecf35f06d53749e5fd2ba4bf132cf5682bdf38ecc2b4054328d78a95700c3",
+    "office": "7205db5f43cbdf89ba1e5fee6aadee2347ed293392cb54c14231053bb85c2be1",
+    "load_test": "9b7c15a4479fc09dae2103b1f9264bb8796508e18e84cfe6d388dd9278472b10",
+    "assembly": "9dc6e40fc8de10d2eb9363d439c917a5c76d3032ccd87bb12c809a52b34ab107",
+    "crew": "4ad92509a491e0aee817d846108df05b8d44917df67460f75522297e0c271124",
+    "axis": "5b37c51e45db683de99cc822f402363f6e9e5dcd3e795fb4292cf4936a7c9a8b",
+    "paths": "2174d862873c130a31b6b95742eb03acea15dedc1542247a65d48079a2a99593",
+    "effects": "e07d930e6fc7bab20048b9648f79d0b2587384e5ede95ba8042ea69c6bcf333b",
+    "finishes": "a2bce184bc9d1f1ba6db996f69ca81c0822e91af58ba1115e5416b204a48316b",
+    "motion": "75b39c26d37950b9b23cb7b385d5e9cbf9ff23b51422eb5b2e92d3df4840e387",
+    "survey": "5462c68f9858734594482e70e726e2ccd52a903edf247df037ea8d231fd1b158",
+    "historical": "9990c29c6f235ecf93fc9d62b3ab09e51baa7dd3ade1b1ae6e4e67ed86bb5051",
+    "place": "ec678bb2556e44322d251acedbd8bd5a7f037043d69a55dc217e49cc17ecbe81",
+    "editor": "81abbee6d7eb65c830879a5bf717f14951e7c0decda99c0584f0773b9a511127",
+    "study": "a3ed18350f6343a3c42e369a4d6894b1412f047795f45ac9a9c5d77f0a45e02e",
+    "runner": "7d6e21f0cf441380ae82967e364e0bf3f9ecf0f89935e00e05b8274ed2cf106d",
+    "play": "87915d8c4c126b81c5e82cdff96b09237acb62952884091e1a43ef00f384b365",
+    "check_source": "2bcac60b6a0f8325a6ba52e9efa0d346b0faab423fa63beea6c2f7eb7c015213"
+  },
+  "evidence": {
+    "Sources.md": "c41a3d9cc172020c7cc5bc4e3084f971c8485aa01957b63a121f7c1ad724db54",
+    "Existing.json": "fbc1971791a0e63d727da95d5110e4fc0563abb37ace656f3caf01aaa2505018",
+    "PF17.blend": "b302d1dcc7e9a0b409147cd45adc48d26862a646f01bb7cfea6b32bff6f3db65",
+    "layout.json": "bb7995230663e962fc6b853c936ee51cda6391f72fb94046ce763991266459e2",
+    "Stations.json": "54ef1d470b87907e123cc14927e7f5a4224437a4d63d7dd815685f1897c54093",
+    "mesh_stats.json": "85e5c3ef1af0961536374fe2a85e33ad167b3a3e0ae40fd2d63fe7b7a894c149",
+    "dependencies.json": "2b4b8cd13c1e7ef3a799942aacdb8de0da181259adc97b30e3c5fb49b568ece3",
+    "Plan.svg": "d0a7ffb671f698317806a548e02f13c274527f6083ca15a65054501b4a477465",
+    "Suvorin.json": "50e2c34a8833673f117d9ff961251fb56808c6c4e455f69a97d17f1c333d24b7",
+    "Suvorin.svg": "504143f330ab179e5da6ae70272f0f777b405df3e2735cf314b52681ce6503ba"
+  },
+  "actors": {
+    "PF17_Arcade_01": "FAB4AEC5534DE0662AB35D85190669BB",
+    "PF17_CargoDoor_01": "957959054242B5B505D5AF9D0CFA9C06",
+    "PF17_Chimney_01": "E05508EF404C769B14354C805C78E093",
+    "PF17_RangeBoilerWest_01": "88F3BE464842288EB5DDA7B5C3DF28B7",
+    "PF17_RangeBoiler_01": "8346EC35B34B7FC0DCA0E9A6DBE290F6",
+    "PF17_RangeCastStore_01": "F834B4D817442C68A2FBFD975EB7C3CE",
+    "PF17_RangeCoal_01": "D2B63FD34C4DEEA6E8B3F8AAC3A0D73D",
+    "PF17_RangeDispatch_01": "073C83F538417E19885168A418C3BB03",
+    "PF17_RangeDry_01": "1EC1BFD4E64DEDA631954587134C36C6",
+    "PF17_RangeFitting_01": "2501C1BA814F178B9884DB9F53AACA9B",
+    "PF17_RangePattern_01": "0C9FAAFFB44A4B022871289B5E40E090",
+    "PF17_RangeRepairWest_01": "FCEDC813794654DA9F7BA0ABC290C3F7",
+    "PF17_RangeRepair_01": "68DC2D27F049868BEEACC1ADF2D63E18",
+    "PF17_RangeRoll_01": "856FD9FAFE427701AE54E081423BF641",
+    "PF17_RangeShed_01": "19675D5DDC40F2E75A002DAFAD5B4553",
+    "PF17_RangeSpares_01": "AA387B25B84D2E8043B44CA2BDE2505F",
+    "PF17_RangeSteel_01": "5B49A87978448F7158239E8C0F3A0415",
+    "PF17_RangeStorage_01": "740B7DF785419070DFC63CA36510B7FF",
+    "PF17_RangeStore_01": "578503B33B47B258CFE57F9A0ED29901",
+    "PF17_RangeTimber_01": "2F43FE163844A9AFDC56BDBA8DFFF99C",
+    "PF17_RangeTool_01": "6BEA1B9E9A4029AEFDEF6BB7660614D7",
+    "PF17_RangeWagon_01": "B74916140F457BC319A64583EB2AEC00",
+    "PF17_RangeWarehouse_01": "5178E2CC6445AEA4440AB5BB1F509197"
+  },
+  "models": {
+    "Arcade": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/f241ae191cc64d/SM_PF17_Arcade",
+      "mesh_size_cm": [
+        600.0,
+        87.8,
+        803.1
+      ],
+      "static_envelope_cm": [
+        [
+          -601494.692,
+          -353748.671,
+          -15.7
+        ],
+        [
+          -548699.309,
+          -284489.005,
+          787.4
+        ]
+      ],
+      "digest": "f241ae191cc64d",
+      "fbx_sha256": "ab90c6379b9743db74cda693836ac8d05380471e170146485ff9d60969f31653",
+      "count": 632,
+      "transforms": "layout.json#/models/Arcade/places",
+      "animated": false,
+      "lods": [
+        424,
+        225,
+        87
+      ],
+      "nanite": false,
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2"
+      ]
+    },
+    "CargoDoor": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/ff87688d593156/SM_PF17_CargoDoor",
+      "mesh_size_cm": [
+        600.0,
+        100.5,
+        745.0
+      ],
+      "static_envelope_cm": [
+        [
+          -600932.317,
+          -353267.094,
+          0
+        ],
+        [
+          -548930.015,
+          -284719.71,
+          745.0
+        ]
+      ],
+      "digest": "ff87688d593156",
+      "fbx_sha256": "78894c46b08158361052fb6439b7211eab7732384a882e72c66ae1aa78d27061",
+      "count": 122,
+      "transforms": "layout.json#/models/CargoDoor/places",
+      "animated": false,
+      "lods": [
+        156
+      ],
+      "nanite": false,
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Wood"
+      ]
+    },
+    "RangeRoll": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/561727da9a503e/SM_PF17_RangeRoll",
+      "mesh_size_cm": [
+        18052.997,
+        4206.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -586118.021,
+          -332312.763,
+          726.0
+        ],
+        [
+          -574748.755,
+          -314154.833,
+          1253.0
+        ]
+      ],
+      "digest": "561727da9a503e",
+      "fbx_sha256": "b07e57327e75719705d63fa225332fd87a0717c92e23d4dedcc515ec3402fff3",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeRoll/places",
+      "animated": false,
+      "lods": [
+        1972,
+        1046,
+        404
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeWagon": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/a3ad1230d4e1aa/SM_PF17_RangeWagon",
+      "mesh_size_cm": [
+        13853.0,
+        3006.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -572915.995,
+          -320109.045,
+          726.0
+        ],
+        [
+          -564392.899,
+          -306268.102,
+          1253.0
+        ]
+      ],
+      "digest": "a3ad1230d4e1aa",
+      "fbx_sha256": "1cd0371dbd725daaf89665781565cad446af72be603c7ee805315326ffc02bb4",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeWagon/places",
+      "animated": false,
+      "lods": [
+        1176,
+        624,
+        242
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeRepair": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/5c140ac7f1ce89/SM_PF17_RangeRepair",
+      "mesh_size_cm": [
+        12653.0,
+        2406.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -590412.071,
+          -332906.643,
+          726.0
+        ],
+        [
+          -582935.754,
+          -320406.642,
+          1253.0
+        ]
+      ],
+      "digest": "5c140ac7f1ce89",
+      "fbx_sha256": "af23a00ef1061058e28059d1e83c06959ff190cf1bfb85ffa714e7ed10452278",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeRepair/places",
+      "animated": false,
+      "lods": [
+        496,
+        262,
+        102
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeBoiler": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/81bf36d4938cfe/SM_PF17_RangeBoiler",
+      "mesh_size_cm": [
+        7853.0,
+        2406.288,
+        616.4
+      ],
+      "static_envelope_cm": [
+        [
+          -583250.019,
+          -318754.782,
+          726.0
+        ],
+        [
+          -577780.675,
+          -310615.063,
+          1342.4
+        ]
+      ],
+      "digest": "81bf36d4938cfe",
+      "fbx_sha256": "e8c45cd76654c428626965198df72682ba6756c4c657d484f6c38bb147496ca6",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeBoiler/places",
+      "animated": false,
+      "lods": [
+        512,
+        272,
+        104
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangePattern": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/172bf83594ce71/SM_PF17_RangePattern",
+      "mesh_size_cm": [
+        7253.0,
+        2406.288,
+        616.4
+      ],
+      "static_envelope_cm": [
+        [
+          -578201.32,
+          -292107.627,
+          726.0
+        ],
+        [
+          -572982.847,
+          -284512.944,
+          1342.4
+        ]
+      ],
+      "digest": "172bf83594ce71",
+      "fbx_sha256": "4eaad065a635c4a301a6dc096b2307eaf1571209e1414588f7b8e117c4f9626f",
+      "count": 1,
+      "transforms": "layout.json#/models/RangePattern/places",
+      "animated": false,
+      "lods": [
+        500,
+        264,
+        102
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeStore": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/a4eff9f7587ae3/SM_PF17_RangeStore",
+      "mesh_size_cm": [
+        10253.0,
+        1806.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -573153.546,
+          -303407.766,
+          726.0
+        ],
+        [
+          -567225.751,
+          -293338.778,
+          1253.0
+        ]
+      ],
+      "digest": "a4eff9f7587ae3",
+      "fbx_sha256": "1b64bad1c1e1cc4a4e82160c47ba563c5c9ac3386e301a6d0eda5847fb7fcdfe",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeStore/places",
+      "animated": false,
+      "lods": [
+        408,
+        216,
+        84
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeShed": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/b8537a7f9ebbf7/SM_PF17_RangeShed",
+      "mesh_size_cm": [
+        8453.0,
+        1806.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -566916.352,
+          -315084.212,
+          726.0
+        ],
+        [
+          -561741.171,
+          -306650.329,
+          1253.0
+        ]
+      ],
+      "digest": "b8537a7f9ebbf7",
+      "fbx_sha256": "ac7bd5c231ca90cedc7275633a79b5d65193f42fd43ea104b171a884b50ea508",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeShed/places",
+      "animated": false,
+      "lods": [
+        524,
+        278,
+        108
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeWarehouse": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/f781b6d26b3d6b/SM_PF17_RangeWarehouse",
+      "mesh_size_cm": [
+        11453.0,
+        3006.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -556254.308,
+          -340973.386,
+          726.0
+        ],
+        [
+          -548734.699,
+          -329312.584,
+          1253.0
+        ]
+      ],
+      "digest": "f781b6d26b3d6b",
+      "fbx_sha256": "779dd482ae5e3a34063fcf1b17185fb965b1ab8aaed679a0bf34963e764d641a",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeWarehouse/places",
+      "animated": false,
+      "lods": [
+        992,
+        526,
+        204
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeSteel": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/eae9f75f7e5b98/SM_PF17_RangeSteel",
+      "mesh_size_cm": [
+        14452.997,
+        3606.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -566154.301,
+          -346824.281,
+          726.0
+        ],
+        [
+          -556835.3,
+          -332187.434,
+          1253.0
+        ]
+      ],
+      "digest": "eae9f75f7e5b98",
+      "fbx_sha256": "5e01b820f2696515b2a2ddf646041525838d19be715791724f5d02e81a8665d4",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeSteel/places",
+      "animated": false,
+      "lods": [
+        640,
+        340,
+        132
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeTimber": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/0f78b745abb66f/SM_PF17_RangeTimber",
+      "mesh_size_cm": [
+        9053.0,
+        2406.288,
+        616.4
+      ],
+      "static_envelope_cm": [
+        [
+          -577453.145,
+          -353724.732,
+          726.0
+        ],
+        [
+          -571482.058,
+          -344494.943,
+          1342.4
+        ]
+      ],
+      "digest": "0f78b745abb66f",
+      "fbx_sha256": "0fdf10feda452240a2fa2c3aabf4b411ac55550138cf87b9f0c4a3718a22098e",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeTimber/places",
+      "animated": false,
+      "lods": [
+        536,
+        284,
+        110
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeCoal": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/c61971ddce52b1/SM_PF17_RangeCoal",
+      "mesh_size_cm": [
+        7253.0,
+        1806.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -571883.092,
+          -348645.137,
+          726.0
+        ],
+        [
+          -567209.655,
+          -341301.325,
+          1253.0
+        ]
+      ],
+      "digest": "c61971ddce52b1",
+      "fbx_sha256": "90a3d02b99b51e35477193dea6573b82552e6bf76fb0bc517101463e6eff776f",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeCoal/places",
+      "animated": false,
+      "lods": [
+        500,
+        264,
+        102
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeSpares": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/2e6b60e0a4eacf/SM_PF17_RangeSpares",
+      "mesh_size_cm": [
+        8453.0,
+        1806.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -595271.136,
+          -327144.736,
+          726.0
+        ],
+        [
+          -590095.955,
+          -318710.853,
+          1253.0
+        ]
+      ],
+      "digest": "2e6b60e0a4eacf",
+      "fbx_sha256": "d9a01f35c37c76aec53cb99d02690737c6e01c81abf43ae4710792425a54fef4",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeSpares/places",
+      "animated": false,
+      "lods": [
+        320,
+        170,
+        66
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeDispatch": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/d9ac95ec6cb67a/SM_PF17_RangeDispatch",
+      "mesh_size_cm": [
+        7853.0,
+        1806.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -572851.982,
+          -293272.811,
+          726.0
+        ],
+        [
+          -567927.673,
+          -285383.964,
+          1253.0
+        ]
+      ],
+      "digest": "d9ac95ec6cb67a",
+      "fbx_sha256": "9f3d152fc65cbef6b9b50631c7557078135a486fce5206a8484181aa7699843a",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeDispatch/places",
+      "animated": false,
+      "lods": [
+        512,
+        272,
+        104
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeTool": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/0e7f3df29e3dbe/SM_PF17_RangeTool",
+      "mesh_size_cm": [
+        3053.0,
+        1806.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -583764.158,
+          -291513.38,
+          726.0
+        ],
+        [
+          -580846.822,
+          -287984.815,
+          1253.0
+        ]
+      ],
+      "digest": "0e7f3df29e3dbe",
+      "fbx_sha256": "ade7c70992d5ad9cc2426d3603baad5eedfb22a1a0103fab1adf076be78d4d7e",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeTool/places",
+      "animated": false,
+      "lods": [
+        240,
+        128,
+        64
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeFitting": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/54263ee6da07e5/SM_PF17_RangeFitting",
+      "mesh_size_cm": [
+        5453.0,
+        2406.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -564135.303,
+          -324619.369,
+          726.0
+        ],
+        [
+          -559669.445,
+          -318659.791,
+          1253.0
+        ]
+      ],
+      "digest": "54263ee6da07e5",
+      "fbx_sha256": "fb530113ccb8331a39baf688cef99941fc77ac58390fd8a666ea0f71cb6f26b8",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeFitting/places",
+      "animated": false,
+      "lods": [
+        232,
+        122,
+        64
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeRepairWest": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/99b71ede2d2cb7/SM_PF17_RangeRepairWest",
+      "mesh_size_cm": [
+        6053.0,
+        2406.288,
+        616.4
+      ],
+      "static_envelope_cm": [
+        [
+          -561752.208,
+          -337277.655,
+          726.0
+        ],
+        [
+          -557035.478,
+          -330773.042,
+          1342.4
+        ]
+      ],
+      "digest": "99b71ede2d2cb7",
+      "fbx_sha256": "5720dbb3d7be712adf79521f783f4d1c0b12b37ba1ced4e09b399211ac1f9ca5",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeRepairWest/places",
+      "animated": false,
+      "lods": [
+        388,
+        206,
+        80
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeDry": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/9f8fbbdb0ab638/SM_PF17_RangeDry",
+      "mesh_size_cm": [
+        5453.0,
+        1806.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -581079.498,
+          -351903.508,
+          726.0
+        ],
+        [
+          -577158.676,
+          -346194.802,
+          1253.0
+        ]
+      ],
+      "digest": "9f8fbbdb0ab638",
+      "fbx_sha256": "4707be11fd9c2c9a8d35945929a739948cfffe083c37e0f07a456421497ecd7e",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeDry/places",
+      "animated": false,
+      "lods": [
+        376,
+        200,
+        78
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeBoilerWest": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/6abbf4f031b321/SM_PF17_RangeBoilerWest",
+      "mesh_size_cm": [
+        4253.0,
+        3006.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -575481.879,
+          -340971.351,
+          726.0
+        ],
+        [
+          -570972.729,
+          -335850.972,
+          1253.0
+        ]
+      ],
+      "digest": "6abbf4f031b321",
+      "fbx_sha256": "d94c34b36a7b04df1a629c037a661c4a90ca352c4fbaa3de0d999d92a892321a",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeBoilerWest/places",
+      "animated": false,
+      "lods": [
+        200,
+        106,
+        64
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeStorage": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/b03c827b59abb5/SM_PF17_RangeStorage",
+      "mesh_size_cm": [
+        10253.0,
+        1806.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -601459.303,
+          -315335.638,
+          726.0
+        ],
+        [
+          -595531.507,
+          -305266.65,
+          1253.0
+        ]
+      ],
+      "digest": "b03c827b59abb5",
+      "fbx_sha256": "cf803145da675d7ea01d30c56cd4d7fbe218472e7df737c14b71b037ff4dc408",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeStorage/places",
+      "animated": false,
+      "lods": [
+        648,
+        344,
+        132
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "RangeCastStore": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/b8537a7f9ebbf7/SM_PF17_RangeCastStore",
+      "mesh_size_cm": [
+        8453.0,
+        1806.288,
+        527.0
+      ],
+      "static_envelope_cm": [
+        [
+          -575148.124,
+          -319203.428,
+          726.0
+        ],
+        [
+          -569972.943,
+          -310769.545,
+          1253.0
+        ]
+      ],
+      "digest": "b8537a7f9ebbf7",
+      "fbx_sha256": "63788283dc00107f0b2b24b5a5f21e3f62733524848144d07b0be8dac8f80c01",
+      "count": 1,
+      "transforms": "layout.json#/models/RangeCastStore/places",
+      "animated": false,
+      "lods": [
+        524,
+        278,
+        108
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Glass",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Roof",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9"
+      ]
+    },
+    "Chimney": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Works/Meshes/3747751df55635/SM_PF17_Chimney",
+      "mesh_size_cm": [
+        722.0,
+        722.0,
+        4446.5
+      ],
+      "static_envelope_cm": [
+        [
+          -593763.509,
+          -342118.802,
+          0.0
+        ],
+        [
+          -557281.532,
+          -288457.114,
+          4446.5
+        ]
+      ],
+      "digest": "3747751df55635",
+      "fbx_sha256": "f86c3e74ca60a6ad0a619caea11f65920ef0303b044cbc8f02b395c74bec4c93",
+      "count": 16,
+      "transforms": "layout.json#/models/Chimney/places",
+      "animated": false,
+      "lods": [
+        3508,
+        1860,
+        720
+      ],
+      "nanite": false,
+      "hulls": 1,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Brick",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Oil_174ceee113",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65"
+      ]
+    }
+  },
+  "packages": {
+    "Content/Environment/PalaceArt/Putilov/L_PF17_Sheds_1917.umap": "54760c0203a3cd50cf2179437495a3cb340e94fd77682371c5f66e9f8784234e",
+    "Content/Environment/PalaceArt/Putilov/Materials/MI_PF17_Clinker_99e7eeef5f.uasset": "1a8c0f37525d6286226d1bb95d472ca3cce5632a6ce74a51beaf9b170905d947",
+    "Content/Environment/PalaceArt/Putilov/Materials/MI_PF17_Oil_174ceee113.uasset": "3482146fc472b7fac3079662693819ede995c63e2cfb1fc474f73a7736a8362a",
+    "Content/Environment/PalaceArt/Putilov/Materials/MI_PF17_Red_10f9e6acf6.uasset": "ad4a5fa6cbee3f1870be47fb85c61a70ebb110a613f2b4cd3a487c4b40ba9024",
+    "Content/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f.uasset": "c9a6019c2fc99a7c4a7d9c09acfd5f3296142a8f5c79b2b6ba13a4a120c70b81",
+    "Content/Environment/PalaceArt/Putilov/Materials/MI_PF17_Snow_53cef4b7b9.uasset": "3d431c4952d0d4a1e0d08b76125d55bddd31f6432ab2ca6f4b5bf47e8cec1d9c",
+    "Content/Environment/PalaceArt/Putilov/Materials/MI_PF17_Soot_8a3d944a65.uasset": "334190658bd846d0ac03bf244dcdeebfcb9d5995661cbfe67f57e12e79eeb983",
+    "Content/Environment/PalaceArt/Putilov/Materials/MI_PF17_Stone_65e587b8c2.uasset": "436dc6c74fe9c8db1e67f3a516b732f74caa9177b8eea6972c073ca889dc22e2",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/0e7f3df29e3dbe/SM_PF17_RangeTool.uasset": "0b36f50296db36af77b3d9dfe81895ea320911a370b981f98765325d70c1248c",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/0f78b745abb66f/SM_PF17_RangeTimber.uasset": "419cec153ea4bf4b6e4e0f80806487dfc1e79bc6dea66c26d0742e8080119895",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/172bf83594ce71/SM_PF17_RangePattern.uasset": "9e59bb1a1f6c2583f22bc330f71e31a1789b6212e1b22e7a35bd5a78bcf06752",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/2e6b60e0a4eacf/SM_PF17_RangeSpares.uasset": "6d37f8258a80b49c73dc377004653485894308e4770c047ece12f6803c4dbe92",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/3747751df55635/SM_PF17_Chimney.uasset": "6341cb74cb056c56432580f7c77162f000f73ee9b63c59a557bd90bd5347aa04",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/54263ee6da07e5/SM_PF17_RangeFitting.uasset": "063a299237ef8b7b84d5f7791a56bfb60425cba6a2d10a5730cb6632a81a2717",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/561727da9a503e/SM_PF17_RangeRoll.uasset": "9b619b38dfd5346731ad4d8b0490e127976c8c2ce7ba953f8474705e9d847eb3",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/5c140ac7f1ce89/SM_PF17_RangeRepair.uasset": "a602878e929bfd71eac1a05736d01c0f4064e7155a778c169cbf89dc6f33403e",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/6abbf4f031b321/SM_PF17_RangeBoilerWest.uasset": "c22595d53132287afe64ccff04ca9685dc7a28a64f2123e7d56b562af6dee518",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/81bf36d4938cfe/SM_PF17_RangeBoiler.uasset": "b7dd850f4a6b42d06a9ca59748135a2719a23adcdc1f1778a3666d139bd198bd",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/99b71ede2d2cb7/SM_PF17_RangeRepairWest.uasset": "aae16f629215485e32ab39051ce740f2d62db7c12663fd89739bf0970613ab3c",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/9f8fbbdb0ab638/SM_PF17_RangeDry.uasset": "e147df6526a002a6eac088e6aab66fac77a877dddd504126466b2ba046a69366",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/a3ad1230d4e1aa/SM_PF17_RangeWagon.uasset": "1a98fb6e3c75395ccfc00e86ae89821b0add099bd755dd081fdc505e6399c7fc",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/a4eff9f7587ae3/SM_PF17_RangeStore.uasset": "4eaee4f9acb72595333fc266aa98fcbdf7cce8566688fed12a12f410c1610865",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/b03c827b59abb5/SM_PF17_RangeStorage.uasset": "f1054359e562f71d3f2215633d32c51605888cde4b92164992b2c24f8ee7b1ed",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/b8537a7f9ebbf7/SM_PF17_RangeCastStore.uasset": "be492bdccb19cf6f62f06a41746515d73b4ed241ed881300071014caad9aac63",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/b8537a7f9ebbf7/SM_PF17_RangeShed.uasset": "aaf76c418c47fddd4decf08de282a953be63d9eb50f1691d768ab86b0da5d1fa",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/c61971ddce52b1/SM_PF17_RangeCoal.uasset": "33f79286f86139bacf4df2230a1259a98d9fa3226cb4aef8d78ea6673ebdda3a",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/d9ac95ec6cb67a/SM_PF17_RangeDispatch.uasset": "0d9dc49901331e84ff3b46abb41f967ab1ab1a8e25390db765178eb59d813c21",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/eae9f75f7e5b98/SM_PF17_RangeSteel.uasset": "b2ce5abade19cb2f9360ba66d5f0723d1b310b77b56655c9af859449bf971845",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/f241ae191cc64d/SM_PF17_Arcade.uasset": "82ab2a30aa18916400dc1fc178f49e707ca2a054038acb21f77958f02ea12910",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/f781b6d26b3d6b/SM_PF17_RangeWarehouse.uasset": "0adb5e9e37f43272b2995f0b34dd0376357d0734b6f99af630f2f12838163afd",
+    "Content/Environment/PalaceArt/Putilov/Works/Meshes/ff87688d593156/SM_PF17_CargoDoor.uasset": "34f09d8c317a11228de4175e189ec60b12477f3a1095a4da624bb165d2e9fdbf"
+  },
+  "shared": {
+    "Content/Environment/Nevsky/BP_NevskyInstances.uasset": "15e8b5d6755dc384d6d60e2649c8f38c751df0e33c258f2d31ed4094ad97de9c",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Brick.uasset": "2e1274773eaa4c47cf5abd13a5e0320dd1d368f61a84b00a245908a88cbb262b",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Glass.uasset": "b8bebb95b48e17aac00cb0ec106c069f8e1ddec2c92a40f4f64987121c3eb7cf",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Iron.uasset": "44770018de587357a9984744dc3f49efb8eb0c663e4f27b87a1eb47032fc2e8a",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Roof.uasset": "55eaaff2fe99839d8721dba7147fd01870888b0a38f122d996ba53bfb3009021",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Wood.uasset": "a3079e1f483703266b4f71aec93ce0576977e22431ab712c881d8826aa520592",
+    "Content/Environment/PalaceArt/M_PA_Masonry.uasset": "102dde7c530abc9a75336f03a3bb1ec7c68fa901fd21501af5c6d5123f80de87",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_C.uasset": "d4af23982ceca5341a45abb6005aabb19a142cefc82993c7a8c59c4e6b9bea0a",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_N.uasset": "204cb864bb7f998734ae11e66fae47b2f4cdfc5f40f30f5352789e5a15e8d132",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_ORM.uasset": "dacf283ba0c396b9dd3af45afd4010f106a17010beb05cd3b44544bc6b77691c",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Folds_C.uasset": "fcd83f8d876d6bb164f082fa91df6162af8316c9aa632829605da1291f8ff8b4",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Folds_N.uasset": "1be2217aa789eb6f258d65ab46e8bced3a9dda21ebf04d45bb5bd9eccdbf7a70",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Folds_ORM.uasset": "5c4ed3ba6c33c59f850ce5c9e17965363fad8a41a511a06bf2bae1ea098c0232",
+    "Content/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_C.uasset": "5d90eb7579ca40ce9c950b90fefa8351691e495fb6b7f7cb5ad1c65933471432",
+    "Content/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_N.uasset": "84f260e5762bd4bdae23d98c57e2cda9faf551a46817c8fdaee81ee007ba497a",
+    "Content/Environment/PalaceArt/Tiles/T_PA_brick_wall_001_ORM.uasset": "e3e52f33a56e4d26807fc01c78b0a36bb69975dab28db3c0327597f76b921a1f",
+    "Content/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_C.uasset": "875df8ef56c3cc270520ab1b8dc67a255225c321e2043ffff99cd3b4bb1b76c4",
+    "Content/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_N.uasset": "63eef58d3b26ed81a18e68cc6bbb686243f45bfd4117cd69b36bdc09d0553375",
+    "Content/Environment/PalaceArt/Tiles/T_PA_dark_wooden_planks_ORM.uasset": "7ddd8c2c79836e3f83a494cf047796d0aafed1327b3fe750d705082a3154134c",
+    "Content/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_C.uasset": "ffb41f19f09a45195d746be009cbbe0566607de38fc48f762c8dae8ea0d98d03",
+    "Content/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_N.uasset": "e538f59e3d63b1a22e955303b54ca7d1e76c9f47d99884ee03ebe4680d3fdef3",
+    "Content/Environment/PalaceArt/Tiles/T_PA_grey_plaster_02_ORM.uasset": "63322e2955513ed4fc3d46a95b53ea04adb953eeda4c6a19368acdd945f12b72"
+  }
+}

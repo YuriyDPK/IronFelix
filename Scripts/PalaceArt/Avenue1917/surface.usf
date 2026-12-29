@@ -1,0 +1,101 @@
+// AV17. Period and depth in metres. Only on the selected facade slots.
+// Kind 0 lime, 1 linear rustication, 2 dressed stone, 3 polished stone,
+// 4 residential glazing, 5 shop, 6 bank, 7 the lined lights at No.17, 8 Astoria.
+float3 p=PosCm*0.01;
+float3 n=normalize(Parameters.TangentToWorld[2]);
+float3 U=abs(n.x)>abs(n.y)?float3(0,1,0):float3(1,0,0);
+float3 V=float3(0,0,-1);
+float2 wall=float2(dot(U,p),-p.z);
+bool cap=abs(n.z)>.72;
+if(cap){wall=p.xy; U=float3(1,0,0);V=float3(0,1,0);}
+float2 uv=wall/max(.08,Metres);
+float3 base=Texture2DSample(Tile,TileSampler,uv).rgb;
+float2 normal=Texture2DSample(Bump,BumpSampler,uv).rg*2-1;
+float3 orm=Texture2DSample(Packed,PackedSampler,uv).rgb;
+float mottling=Texture2DSample(Tile,TileSampler,wall*float2(.21,.079)+.19).g;
+float3 color=base*Paint;
+float rough=Rough+.30*(orm.g-.7);
+float2 relief=normal*Strength;
+float z=p.z;
+float2 view=float2(dot(Parameters.CameraVector,U),Parameters.CameraVector.z);
+float ndv=saturate(abs(dot(Parameters.CameraVector,n)));
+float aa=max(fwidth(wall.x),fwidth(wall.y));
+float close=1-smoothstep(.04,.18,aa);
+float variation=(sin(dot(p.xy,float2(.91,.42))+.33*p.z)+sin(dot(p.xy,float2(2.35,.61))-.13*p.z))*.5;
+if(Kind<4 || Kind>7.5){
+    float stone=(Kind==2 || Kind==3);
+    float h=Limit;
+    float row=floor((z+.004)/h);
+    float pitch=Gray;
+    float2 g=float2(wall.x/pitch+frac(row*.5), (z+.004)/h);
+    float2 d=(frac(g+.5)-.5)*float2(pitch,h);
+    float2 width=abs(d);
+    float cut=(Kind==1 || Kind==8)?1-smoothstep(4.5,4.6,z):stone;
+    float joint=min(width.y, (stone>.5 && Kind!=3)?width.x:2.);
+    float edge=(1-smoothstep(.006,.016+aa*.65,joint))*close*cut*(cap?0:1);
+    float bevel=1-smoothstep(.001,.027+aa*.48,joint);
+    float fleck=frac(52.982*frac(dot(floor(g),float2(.06711056,.00583715))));
+    color*=1+.045*variation+.19*(mottling-.32)+stone*(fleck-.5)*.136;
+    color*=1-.37*edge;
+    relief+=((stone>.5 && Kind!=3 && width.x<width.y)?float2(sign(d.x),0):float2(0,-sign(d.y)))*.32*bevel*close*cut*(cap?0:1);
+    rough+=.18*edge;
+    // Salt marks and a damp water table. The height varies continuously along the block.
+    float damp=1-smoothstep(.28,1.4,z+.23*variation+.33*mottling);
+    color*=lerp(float3(1,1,1),float3(.64,.60,.54),damp);
+    rough-=.138*damp;
+    if(Kind==8){
+        // Upper ceramic band, separated from the rendered middle storeys.
+        float2 t=abs(frac(wall/float2(.23,.115)+.5)-.5);
+        float tile=1-smoothstep(.012,.036,min(t.x,t.y));
+        if(z>22.4){color*=float3(.68,.76,.72)*(1-.24*tile*close);rough=.43+.19*tile*close;}
+    }
+}else{
+    // Behind the glass a small parallax shift reveals drapery or a shop display.
+    float2 back=float2(wall.x,z)-view*(Kind==5?.42:.23)/max(.49,ndv);
+    float x=back.x;
+    float fold=cos(x*33.6+.5*sin(x*3.2+back.y*1.1));
+    float linen=.62+.17*fold+.055*fold*fold+.09*sin(x*7);
+    float cloth=smoothstep(.14,.41,abs(frac(x/2.57)-.5)+.055*cos(back.y*2));
+    float stripe=smoothstep(.02,.08,abs(frac(back.y/.18)-.5));
+    float3 room=float3(.031,.029,.026)*(.83+.19*variation);
+    float3 fabric=lerp(float3(.21,.145,.081),float3(.45,.388,.29),saturate(.49+.48*variation));
+    if(Kind==6){
+        room=lerp(room,float3(.26,.205,.135)*(.78+.14*stripe),.72*smoothstep(1.48,1.51,back.y)* (1-smoothstep(3.2,3.21,back.y)));
+    }else if(Kind==5){
+        float shelf=abs(frac((back.y-.69)/.58+.5)-.5);
+        float item=frac(x*6.28);
+        float id=frac(17.37*frac(floor(x*6.28)*.097));
+        float stock=(1-smoothstep(.42,.46,abs(item-.5)))*(1-smoothstep(.21+id*.43,.24+id*.43,frac((back.y-.69)/.58)));
+        float3 spine=lerp(float3(.094,.042,.024),float3(.36,.197,.09),id);
+        spine=lerp(spine,float3(.068,.135,.12),step(.8,id));
+        float gilt=smoothstep(.26,.27,shelf)*(1-smoothstep(.29,.30,shelf));
+        float3 display=lerp(room,spine+gilt*.092,stock);
+        display=lerp(display,float3(.195,.109,.047),1-smoothstep(.022,.055,shelf));
+        // Preserve the address associations in NW17. Only two book dealers.
+        float station=dot(p.xy,float2(-.23005,.97318))+200;
+        float side=dot(p.xy,float2(-.97318,-.23005))+26;
+        bool books=(side<22 && station>144.6 && station<164.4)||(side>32 && station>243.5 && station<298.);
+        float2 card=abs(frac(back*float2(1.82,1.66))-.5);
+        float matboard=step(max(card.x,card.y),.406);
+        float printArea=step(max(card.x,card.y),.331);
+        float3 cards=lerp(float3(.061,.048,.036),float3(.392,.316,.231),matboard);
+        cards=lerp(cards,float3(.157,.129,.100)*(.68+mottling+.4*variation),printArea);
+        if (!books) {
+            bool photo=side<22 && ((station>164.4 && station<183.4) || (station>323.5 && station<406.2));
+            display=photo?cards:lerp(fabric*linen*.63,display,.11);
+        }
+        room=lerp(fabric*linen*.55,display,(1-smoothstep(2.32,2.38,back.y))*step(.68,back.y)*close);
+    }else{
+        room=lerp(room,fabric*linen,lerp(.27,cloth,close)*(Kind==7?.96:.61));
+    }
+    float fresnel=pow(1-ndv,3);
+    float fog=saturate(.1+mottling*.43+.16*variation);
+    float3 sky=lerp(float3(.07,.083,.086),float3(.26,.355,.415),saturate(.26-view.y*.96));
+    color=lerp(room,sky,saturate(.27+fresnel*.63+fog*.32))*(.86+.25*base.g);
+    rough=.14+.095*fog+.08*orm.g;
+}
+OutNormal=mul(Parameters.TangentToWorld,normalize(n+relief.x*U+relief.y*V));
+OutRough=clamp(rough,.09,.96);
+OutMetal=Metal;
+OutAO=orm.r;
+return max(0.001,color);

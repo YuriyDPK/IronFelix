@@ -1,0 +1,529 @@
+{
+  "schema": "PF17.1",
+  "id": "PF17_Motion",
+  "epoch": "1917-12",
+  "level": "/Game/Environment/PalaceArt/Putilov/L_PF17_Motion_1917",
+  "requires": [
+    "Works",
+    "Shops"
+  ],
+  "preview_only": false,
+  "frame": "CI17.1",
+  "transform": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "reference_cm": [
+    -608968.74019,
+    -293765.44814,
+    0
+  ],
+  "yaw_deg": -65.28408750622125,
+  "bounds_cm": [
+    [
+      -597145.584,
+      -309727.428,
+      34.552
+    ],
+    [
+      -579534.805,
+      -294905.463,
+      792.0
+    ]
+  ],
+  "plot_corners_cm": [
+    [
+      -621808.1501,
+      -275676.79,
+      0
+    ],
+    [
+      -582086.80962,
+      -361974.03857,
+      0
+    ],
+    [
+      -537121.40115,
+      -341277.12958,
+      0
+    ],
+    [
+      -576842.74163,
+      -254979.88102,
+      0
+    ]
+  ],
+  "seams_cm": {
+    "MainGate": [
+      -600934.55792,
+      -291608.6182,
+      12.0
+    ],
+    "NorthGate": [
+      -589761.33522,
+      -286465.74991,
+      12.0
+    ],
+    "HwyN": [
+      -568390.19382,
+      -273343.60214,
+      12.0
+    ],
+    "HwyS": [
+      -612537.53981,
+      -295817.80615,
+      12.0
+    ],
+    "Junction": [
+      -608968.74019,
+      -293765.44814,
+      12.0
+    ],
+    "WestRoad": [
+      -588397.26701,
+      -338458.33898,
+      12.0
+    ],
+    "Machine": [
+      -597004.23581,
+      -300147.50385,
+      18.0
+    ],
+    "Smith": [
+      -589555.42067,
+      -296718.92499,
+      18.0
+    ],
+    "Foundry": [
+      -581492.37707,
+      -293668.13363,
+      18.0
+    ],
+    "CanalSouth": [
+      -573527.018,
+      -331063.36133,
+      12.0
+    ],
+    "CanalNorth": [
+      -564988.13235,
+      -327133.03922,
+      12.0
+    ]
+  },
+  "existing": "Existing.json#/blocks",
+  "replace_automatically": [],
+  "generator": {
+    "pf_common": "e0ae04c2443950741101675984d3c1512663e1452e7c764b080f2e1a4bbccb05",
+    "model": "566ecf35f06d53749e5fd2ba4bf132cf5682bdf38ecc2b4054328d78a95700c3",
+    "office": "7205db5f43cbdf89ba1e5fee6aadee2347ed293392cb54c14231053bb85c2be1",
+    "load_test": "9b7c15a4479fc09dae2103b1f9264bb8796508e18e84cfe6d388dd9278472b10",
+    "assembly": "9dc6e40fc8de10d2eb9363d439c917a5c76d3032ccd87bb12c809a52b34ab107",
+    "crew": "4ad92509a491e0aee817d846108df05b8d44917df67460f75522297e0c271124",
+    "axis": "5b37c51e45db683de99cc822f402363f6e9e5dcd3e795fb4292cf4936a7c9a8b",
+    "paths": "2174d862873c130a31b6b95742eb03acea15dedc1542247a65d48079a2a99593",
+    "effects": "e07d930e6fc7bab20048b9648f79d0b2587384e5ede95ba8042ea69c6bcf333b",
+    "finishes": "a2bce184bc9d1f1ba6db996f69ca81c0822e91af58ba1115e5416b204a48316b",
+    "motion": "75b39c26d37950b9b23cb7b385d5e9cbf9ff23b51422eb5b2e92d3df4840e387",
+    "survey": "5462c68f9858734594482e70e726e2ccd52a903edf247df037ea8d231fd1b158",
+    "historical": "9990c29c6f235ecf93fc9d62b3ab09e51baa7dd3ade1b1ae6e4e67ed86bb5051",
+    "place": "ec678bb2556e44322d251acedbd8bd5a7f037043d69a55dc217e49cc17ecbe81",
+    "editor": "81abbee6d7eb65c830879a5bf717f14951e7c0decda99c0584f0773b9a511127",
+    "study": "a3ed18350f6343a3c42e369a4d6894b1412f047795f45ac9a9c5d77f0a45e02e",
+    "runner": "7d6e21f0cf441380ae82967e364e0bf3f9ecf0f89935e00e05b8274ed2cf106d",
+    "play": "87915d8c4c126b81c5e82cdff96b09237acb62952884091e1a43ef00f384b365",
+    "check_source": "2bcac60b6a0f8325a6ba52e9efa0d346b0faab423fa63beea6c2f7eb7c015213"
+  },
+  "evidence": {
+    "Sources.md": "c41a3d9cc172020c7cc5bc4e3084f971c8485aa01957b63a121f7c1ad724db54",
+    "Existing.json": "fbc1971791a0e63d727da95d5110e4fc0563abb37ace656f3caf01aaa2505018",
+    "PF17.blend": "b302d1dcc7e9a0b409147cd45adc48d26862a646f01bb7cfea6b32bff6f3db65",
+    "layout.json": "bb7995230663e962fc6b853c936ee51cda6391f72fb94046ce763991266459e2",
+    "Stations.json": "54ef1d470b87907e123cc14927e7f5a4224437a4d63d7dd815685f1897c54093",
+    "mesh_stats.json": "85e5c3ef1af0961536374fe2a85e33ad167b3a3e0ae40fd2d63fe7b7a894c149",
+    "dependencies.json": "2b4b8cd13c1e7ef3a799942aacdb8de0da181259adc97b30e3c5fb49b568ece3",
+    "Plan.svg": "d0a7ffb671f698317806a548e02f13c274527f6083ca15a65054501b4a477465",
+    "Suvorin.json": "50e2c34a8833673f117d9ff961251fb56808c6c4e455f69a97d17f1c333d24b7",
+    "Suvorin.svg": "504143f330ab179e5da6ae70272f0f777b405df3e2735cf314b52681ce6503ba"
+  },
+  "actors": {
+    "PF17_A_BridgeFoundry_01": "1A3B0F7D2E48114351F60CAC19719D7B",
+    "PF17_A_BridgeMachine_01": "E13878EB3148EDACA712E1AB72BA1CAB",
+    "PF17_A_BridgeSmith_01": "43706DA06D43396C0798E0907564E361",
+    "PF17_A_Chuck_01": "BD310FF77B413BCBA21855BF19567B26",
+    "PF17_A_Chuck_02": "F31D37E91E4ADBA961E15299C95B75F6",
+    "PF17_A_Chuck_03": "18E08473CE4EB42E468899942A1612A7",
+    "PF17_A_Chuck_04": "85F426A86F4C7E8FA7917DBBA7D336FC",
+    "PF17_A_Chuck_05": "5193F8EA0942F88481034FBC9F54F2AB",
+    "PF17_A_Chuck_06": "101555603E4509F341F8BCA600EF5FC0",
+    "PF17_A_Crank_01": "1FE50C162F4F91F49BBBDB8D96C111AD",
+    "PF17_A_Crank_02": "DD08BFD9494DF9678F8407B47D4D7FB3",
+    "PF17_A_Crank_03": "C13F3910B149A8538977D0AB2C815011",
+    "PF17_A_Crank_04": "87F8096DE24093D046981A87AD18A385",
+    "PF17_A_Crank_05": "D1ED5B6AD34F82838A2A39AFC9F664C1",
+    "PF17_A_Crank_06": "DDD031661848A621537C0A95D6FD32A2",
+    "PF17_A_Crank_07": "C007B1CB8C4F19FD96D254BCFA3FB47B",
+    "PF17_A_Flywheel_01": "0570055C3D433370935B8EBD583E055B",
+    "PF17_A_Flywheel_02": "E812C97C1D45E0F63285D1A112797BA0",
+    "PF17_A_Flywheel_03": "ABD33FD7DA42520FF02BF881928AF7B6",
+    "PF17_A_Ram_01": "08F2C0B9C7487080A2233D950DEE1448",
+    "PF17_A_Ram_02": "B9DAD2AF5748C10B22BF14AC2D8FB8B5",
+    "PF17_A_Ram_03": "78628EE9CC4CE0C7731F0C850B2DE2FE",
+    "PF17_A_Ram_04": "E9A94A532242858A00C8198697F91630",
+    "PF17_A_Ram_05": "6079EBFFC54FA970B95798A57C0B91C4",
+    "PF17_A_Ram_06": "8D970310484963A9353B80BC12684F68",
+    "PF17_A_Ram_07": "EFC48CB6CD4549EA98E6F8A722EADEF7",
+    "PF17_I_Belt_01": "4172161AA1445CA44BD819B49E3AF56D",
+    "PF17_Motion": "78CFBB37B94BF7D68AA4EBB2202BFCB8"
+  },
+  "models": {
+    "A_Chuck": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/3d4c876d1531d1/SM_PF17_A_Chuck",
+      "mesh_size_cm": [
+        182.6,
+        60.4,
+        59.352
+      ],
+      "static_envelope_cm": [
+        [
+          -597106.831,
+          -303960.068,
+          130.124
+        ],
+        [
+          -595721.257,
+          -301043.765,
+          189.476
+        ]
+      ],
+      "digest": "3d4c876d1531d1",
+      "fbx_sha256": "b361e58918ccf180e5b14f867bf08704f6760ee5b3f0d9378ffaba0ff3ccec10",
+      "count": 6,
+      "transforms": "layout.json#/models/A_Chuck/places",
+      "animated": true,
+      "lods": [
+        320,
+        170,
+        66
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+      ]
+    },
+    "I_Belt": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/0fb7fe302379d5/SM_PF17_I_Belt",
+      "mesh_size_cm": [
+        16.1,
+        63.2,
+        350.4
+      ],
+      "static_envelope_cm": [
+        [
+          -597145.584,
+          -309727.428,
+          188.6
+        ],
+        [
+          -593067.496,
+          -300965.814,
+          539.0
+        ]
+      ],
+      "digest": "0fb7fe302379d5",
+      "fbx_sha256": "6d7e6dcd122bf788b484d1556fb6f3beba8f48b1e8356f565adb33d4e96b7722",
+      "count": 17,
+      "transforms": "layout.json#/models/I_Belt/places",
+      "animated": false,
+      "lods": [
+        24
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/M_PF17_Strap_dd2d978a9b"
+      ]
+    },
+    "A_Flywheel": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/b0170cf3cd93d8/SM_PF17_A_Flywheel",
+      "mesh_size_cm": [
+        335.696,
+        77.2,
+        335.696
+      ],
+      "static_envelope_cm": [
+        [
+          -595613.047,
+          -308650.16,
+          34.552
+        ],
+        [
+          -592392.099,
+          -301772.515,
+          370.248
+        ]
+      ],
+      "digest": "b0170cf3cd93d8",
+      "fbx_sha256": "4e9b5f299cdad1ead0e5cb85ee0ac1746025a81d0b8e87c5e979129762c66afd",
+      "count": 3,
+      "transforms": "layout.json#/models/A_Flywheel/places",
+      "animated": true,
+      "lods": [
+        1584,
+        840,
+        324
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+      ]
+    },
+    "A_Ram": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/064d58bff563da/SM_PF17_A_Ram",
+      "mesh_size_cm": [
+        123.9,
+        148.0,
+        197.7
+      ],
+      "static_envelope_cm": [
+        [
+          -589768.245,
+          -304282.337,
+          162.7
+        ],
+        [
+          -586571.538,
+          -297567.483,
+          360.4
+        ]
+      ],
+      "digest": "064d58bff563da",
+      "fbx_sha256": "af38afd51512c5f2c7f4fdebe150ad3d37f0798c86014478901b0696990bb125",
+      "count": 7,
+      "transforms": "layout.json#/models/A_Ram/places",
+      "animated": true,
+      "lods": [
+        24
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+      ]
+    },
+    "A_Crank": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/ecc47b5a7b8c84/SM_PF17_A_Crank",
+      "mesh_size_cm": [
+        40.326,
+        205.832,
+        205.832
+      ],
+      "static_envelope_cm": [
+        [
+          -589833.737,
+          -304133.291,
+          272.784
+        ],
+        [
+          -586619.44,
+          -297470.173,
+          478.616
+        ]
+      ],
+      "digest": "ecc47b5a7b8c84",
+      "fbx_sha256": "b71297bdbe170511e8fd614f381397e7ca61ddd0edac5ebb5eda4f59e1f7027c",
+      "count": 7,
+      "transforms": "layout.json#/models/A_Crank/places",
+      "animated": true,
+      "lods": [
+        944,
+        500,
+        194
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+      ]
+    },
+    "A_BridgeMachine": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/e23273020bdf3e/SM_PF17_A_BridgeMachine",
+      "mesh_size_cm": [
+        263.0,
+        1935.0,
+        361.2
+      ],
+      "static_envelope_cm": [
+        [
+          -597084.288,
+          -302526.425,
+          430.8
+        ],
+        [
+          -595216.584,
+          -301478.456,
+          792.0
+        ]
+      ],
+      "digest": "e23273020bdf3e",
+      "fbx_sha256": "37d5d62394b3c4173cba9fe5e89bb5b3681d39cc4d03661cf44171ad0f67d207",
+      "count": 1,
+      "transforms": "layout.json#/models/A_BridgeMachine/places",
+      "animated": true,
+      "lods": [
+        3192,
+        1692,
+        654
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+      ]
+    },
+    "A_BridgeSmith": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/6ce42ff1a771b4/SM_PF17_A_BridgeSmith",
+      "mesh_size_cm": [
+        263.0,
+        1548.0,
+        361.2
+      ],
+      "static_envelope_cm": [
+        [
+          -589260.256,
+          -299450.243,
+          430.8
+        ],
+        [
+          -587744.1,
+          -298564.087,
+          792.0
+        ]
+      ],
+      "digest": "6ce42ff1a771b4",
+      "fbx_sha256": "e3300d884987a00a1f754aeca03d410285e7bf8e05b4ceee75ade02b40c282bf",
+      "count": 1,
+      "transforms": "layout.json#/models/A_BridgeSmith/places",
+      "animated": true,
+      "lods": [
+        3192,
+        1692,
+        654
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+      ]
+    },
+    "A_BridgeFoundry": {
+      "asset": "/Game/Environment/PalaceArt/Putilov/Shops/Meshes/d23c14ffbb1c18/SM_PF17_A_BridgeFoundry",
+      "mesh_size_cm": [
+        263.0,
+        2322.0,
+        361.2
+      ],
+      "static_envelope_cm": [
+        [
+          -581754.057,
+          -296115.243,
+          430.8
+        ],
+        [
+          -579534.805,
+          -294905.463,
+          792.0
+        ]
+      ],
+      "digest": "d23c14ffbb1c18",
+      "fbx_sha256": "2e50a18aefeb537dcb442783c0788301e0cbc24f7592967de1b9073183df13b3",
+      "count": 1,
+      "transforms": "layout.json#/models/A_BridgeFoundry/places",
+      "animated": true,
+      "lods": [
+        3192,
+        1692,
+        654
+      ],
+      "nanite": false,
+      "hulls": 0,
+      "materials": [
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6",
+        "/Game/Environment/PalaceArt/Finishes/MI_PA_Iron",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f",
+        "/Game/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115"
+      ]
+    }
+  },
+  "packages": {
+    "Content/Environment/PalaceArt/Putilov/L_PF17_Motion_1917.umap": "46415c44a66ce2b0107ad9a42b942044062723ecc513886bab2ca67d9a8f9649",
+    "Content/Environment/PalaceArt/Putilov/Materials/MI_PF17_Cast_7ac1c7b6a6.uasset": "9b5c57ade223cb0189325eb9e67dd2f8bbcb7ff82f8bec70d082c64f3c2ce196",
+    "Content/Environment/PalaceArt/Putilov/Materials/MI_PF17_Rust_80ec6ffa3f.uasset": "c9a6019c2fc99a7c4a7d9c09acfd5f3296142a8f5c79b2b6ba13a4a120c70b81",
+    "Content/Environment/PalaceArt/Putilov/Materials/MI_PF17_Steel_e4f70bd115.uasset": "fd8a14dee2dac5c0aa65130537a3bac99199bcf64ed1706c6bb02074cf133d41",
+    "Content/Environment/PalaceArt/Putilov/Materials/M_PF17_Strap_dd2d978a9b.uasset": "eee3379fdc2589722068913e7b88de83f625c120ed2af8c75b0b3f5e6f2219bc",
+    "Content/Environment/PalaceArt/Putilov/Motion/LS_PF17_Motion_1917.uasset": "0e402d69a46bfd3e98587212c745a5221dfdc20d6772bb200f58a1184c65df05",
+    "Content/Environment/PalaceArt/Putilov/Shops/Meshes/064d58bff563da/SM_PF17_A_Ram.uasset": "9a33c751e8a9d1d668915c759092c758e76c3d8f30b55e4f7b192d8e9c9926c5",
+    "Content/Environment/PalaceArt/Putilov/Shops/Meshes/0fb7fe302379d5/SM_PF17_I_Belt.uasset": "0ff9e8be3d7dac349e93420edf714571d4c501f2d62ae884e95630f1ec0f9b97",
+    "Content/Environment/PalaceArt/Putilov/Shops/Meshes/3d4c876d1531d1/SM_PF17_A_Chuck.uasset": "92cc02dc65274645514b03686a3d421bde7340983de5fb1b066f943190d41914",
+    "Content/Environment/PalaceArt/Putilov/Shops/Meshes/6ce42ff1a771b4/SM_PF17_A_BridgeSmith.uasset": "d4762dd9edbad7b1c38416f89c18e6f128544b74c2cb4de34bc8ca346a65efda",
+    "Content/Environment/PalaceArt/Putilov/Shops/Meshes/b0170cf3cd93d8/SM_PF17_A_Flywheel.uasset": "1958dd5baff22b8ddf04ebfef5003580e469e54fdf93b29fe086cfb31a7c29e9",
+    "Content/Environment/PalaceArt/Putilov/Shops/Meshes/d23c14ffbb1c18/SM_PF17_A_BridgeFoundry.uasset": "59cfb122f43f4f8b986ff2fc91ea1c7979245f6a9af20b4417fa7b4108a2e80c",
+    "Content/Environment/PalaceArt/Putilov/Shops/Meshes/e23273020bdf3e/SM_PF17_A_BridgeMachine.uasset": "a7a3fb48b8249586ed3cbf8e305d53adfc867fac873987fdf61ba225830bbfc6",
+    "Content/Environment/PalaceArt/Putilov/Shops/Meshes/ecc47b5a7b8c84/SM_PF17_A_Crank.uasset": "e739f680931c43ec392b9ba29f3653ec38f7a2f95fb38731fff3c9e7964156ee"
+  },
+  "shared": {
+    "Content/Environment/Nevsky/BP_NevskyInstances.uasset": "15e8b5d6755dc384d6d60e2649c8f38c751df0e33c258f2d31ed4094ad97de9c",
+    "Content/Environment/PalaceArt/Finishes/MI_PA_Iron.uasset": "44770018de587357a9984744dc3f49efb8eb0c663e4f27b87a1eb47032fc2e8a",
+    "Content/Environment/PalaceArt/M_PA_Masonry.uasset": "102dde7c530abc9a75336f03a3bb1ec7c68fa901fd21501af5c6d5123f80de87",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_C.uasset": "d4af23982ceca5341a45abb6005aabb19a142cefc82993c7a8c59c4e6b9bea0a",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_N.uasset": "204cb864bb7f998734ae11e66fae47b2f4cdfc5f40f30f5352789e5a15e8d132",
+    "Content/Environment/PalaceArt/Tiles/T_PA_Cast_ORM.uasset": "dacf283ba0c396b9dd3af45afd4010f106a17010beb05cd3b44544bc6b77691c"
+  },
+  "bindings": {
+    "PF17_A_Chuck_01": "StaticMeshActor_0",
+    "PF17_A_Chuck_02": "StaticMeshActor_1",
+    "PF17_A_Chuck_03": "StaticMeshActor_2",
+    "PF17_A_Chuck_04": "StaticMeshActor_3",
+    "PF17_A_Chuck_05": "StaticMeshActor_4",
+    "PF17_A_Chuck_06": "StaticMeshActor_5",
+    "PF17_A_Flywheel_01": "StaticMeshActor_6",
+    "PF17_A_Flywheel_02": "StaticMeshActor_7",
+    "PF17_A_Flywheel_03": "StaticMeshActor_8",
+    "PF17_A_Ram_01": "StaticMeshActor_9",
+    "PF17_A_Ram_02": "StaticMeshActor_10",
+    "PF17_A_Ram_03": "StaticMeshActor_11",
+    "PF17_A_Ram_04": "StaticMeshActor_12",
+    "PF17_A_Ram_05": "StaticMeshActor_13",
+    "PF17_A_Ram_06": "StaticMeshActor_14",
+    "PF17_A_Ram_07": "StaticMeshActor_15",
+    "PF17_A_Crank_01": "StaticMeshActor_16",
+    "PF17_A_Crank_02": "StaticMeshActor_17",
+    "PF17_A_Crank_03": "StaticMeshActor_18",
+    "PF17_A_Crank_04": "StaticMeshActor_19",
+    "PF17_A_Crank_05": "StaticMeshActor_20",
+    "PF17_A_Crank_06": "StaticMeshActor_21",
+    "PF17_A_Crank_07": "StaticMeshActor_22",
+    "PF17_A_BridgeMachine_01": "StaticMeshActor_23",
+    "PF17_A_BridgeSmith_01": "StaticMeshActor_24",
+    "PF17_A_BridgeFoundry_01": "StaticMeshActor_25"
+  }
+}
